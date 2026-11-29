@@ -3,7 +3,7 @@
   "title": "Flash Gordon Conquers the Universe",
   "year": 1940,
   "country": "US",
-  "last_verified": "2026-11-15",
+  "last_verified": "2026-11-30",
   "byline": null,
   "layers": {
     "print": {
@@ -11,9 +11,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Credited to Universal Pictures. The Internet Archive item dates it 1941, while the queue row says 1940. It was published after 1930, so it is free only if its copyright was not renewed in the 28th-year window. I could not confirm a renewal or its absence. I did not check the Catalog of Copyright Entries volumes or the Copyright Office catalog (Stanford's renewal database is a book-renewal index and does not cover films, so it was not a usable source either way).",
-          "source": "Internet Archive item metadata (no license or copyright finding given)",
-          "url": "https://archive.org/details/flash_gordon1"
+          "note": "Universal Pictures serial. Wikipedia gives a release date of March 3, 1940, while the Internet Archive item is dated 1941. Either way it was published after 1930, so its print is free only if its copyright was not renewed in the 28th-year window. The renewal volumes identified for this check are two Internet Archive items: 'Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1967, Vol 21 No 1-2' (catalogofc19673211213libr) and the matching Jan-Dec 1968 volume, Vol 22 No 1-2 (catalogofc19683221213libr). Each item covers a full year, not a half-year. I have not confirmed a search of either volume's entries for this title. I did not check the 1969 volume, and I found no original registration record. No renewal result is established, so this is not verified public domain.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1967 and 1968 (Internet Archive item metadata)",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
         }
       ]
     },
@@ -22,7 +22,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a sound serial, so the recorded track would normally share the print's status, which is unresolved. I did not confirm any composer credits or the origin of the music.",
+          "note": "The recorded track would normally share the print's status, which is unresolved. I did not confirm any composer credits or the origin of the music.",
           "source": "Internet Archive item metadata",
           "url": "https://archive.org/details/flash_gordon1"
         }
@@ -57,15 +57,15 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “Flash Gordon Conquers the Universe” (renewals ~1967, 1968, 1969)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1968 (Vol 22 Nos 1-2) on archive.org",
+        "url": "https://archive.org/details/catalogofc19683221213libr"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1967 (Vol 21 Nos 1-2) on archive.org",
+        "url": "https://archive.org/details/catalogofc19673211213libr"
       },
       {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
@@ -74,18 +74,18 @@
     {
       "url": "https://archive.org/details/flash_gordon1",
       "label": "Flash Gordon Conquers the Universe, Part 1 (Universal Pictures)",
-      "quality": "Internet Archive item in the Short films and Movies and films collections; 19 minutes"
+      "quality": "Internet Archive item in the Short Format Films and Movies collections; 19 minutes"
     }
   ],
-  "editorial": "Flash Gordon Conquers the Universe is a Universal Pictures sound serial. The Internet Archive holds Part 1, a 19-minute episode. Its description has Flash, Dale and Zarkov returning to Planet Mongo to find an antidote for the Purple Death. A creator would want it as ready-made period science-fiction adventure footage.\n\nThe rights question is unresolved. The Archive dates the item 1941 and the queue says 1940. Either way it was published after 1930, so its print is free only if its copyright was not renewed in the 28th-year window. I could not confirm a renewal or its absence, and the Archive item gives no license. Check the renewal records before reusing the footage. The Flash Gordon characters and source material carry their own rights, and the film's copyright expiring would not end them.",
+  "editorial": "Flash Gordon Conquers the Universe is a 12-chapter Universal Pictures serial. Wikipedia gives its release as March 3, 1940, and says it was adapted from Alex Raymond's Flash Gordon strip for King Features Syndicate. The Internet Archive holds Part 1, a 19-minute episode in which Flash, Dale and Zarkov return to Planet Mongo to find an antidote for the Purple Death. A creator would want it as ready-made period science-fiction adventure footage.\n\nThe rights question is unresolved. The Archive dates the item 1941 and Wikipedia says 1940. Either way the film was published after 1930, so its print is free only if its copyright was not renewed in the 28th-year window. I have not confirmed a search of the 1967 or 1968 renewal catalogs for this title, and I did not check 1969, so I cannot call the print cleared. The Flash Gordon strip and characters carry their own rights, and I did not search any record for them, so their status is undetermined.",
   "faq": [
     [
       "Is Flash Gordon Conquers the Universe public domain?",
-      "Not established. It is a Universal serial from 1940 or 1941 (sources differ), so it is free only if its copyright was never renewed. I could not confirm that either way, and the Internet Archive item specifies no license."
+      "Not established. It is a Universal serial from 1940 (the Archive item says 1941), so it is free only if its copyright was never renewed. I have not confirmed a search of the 1967 or 1968 renewal catalogs for this title and did not check 1969, so treat it as unconfirmed."
     ],
     [
       "Can I use the Flash Gordon characters in a new work?",
-      "Not safely. The film's copyright status does not settle any separate rights in the characters or source material. I did not confirm those rights, so clear them independently."
+      "Not safely. The serial was adapted from King Features Syndicate's comic strip, and the film's copyright status does not settle the rights in the strip or its characters. I did not search any record for the strip, so clear those rights separately."
     ]
   ]
 }

@@ -3,7 +3,7 @@
   "title": "The Last Man on Earth",
   "year": 1964,
   "country": "IT",
-  "last_verified": "2026-11-15",
+  "last_verified": "2026-11-30",
   "byline": "Bit Git — RightsAtlas research (AI-assisted, human-reviewed)",
   "layers": {
     "print": {
@@ -11,7 +11,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The two Internet Archive items carry different labels. TheLastManOnEarth_72 has a CC0 1.0 license URL and its metadata says 'In the Public Domain'. TheLastManOnEarthHD has a Public Domain Mark 1.0 license URL (checked in the items' metadata). Both are uploader labels, not rights determinations. The film was released in 1964. Cornell's public domain guide lists works published 1964-1977 with proper notice as protected for 95 years from publication, with no renewal step needed. A missed renewal therefore cannot by itself have put a 1964 US film into the public domain. Any public domain status would have to rest on a failure of the copyright notice, and no document establishing that was located. The common online claim that the film was lost through a failure to renew is not supported by this reading.",
+          "note": "The Internet Archive item TheLastManOnEarth_72 carries a CC0 1.0 license label and the usage-rights text 'In the Public Domain'. Both come from the uploader and are not rights determinations. The film was released in 1964 (US 6 May 1964, Italy 19 August 1964). Cornell's public domain guide lists works published 1964-1977 with proper notice as protected for 95 years from publication, with no renewal step needed. A missed renewal therefore cannot by itself have put a 1964 US film into the public domain. Any public domain status would have to rest on a failure of the copyright notice. No search of the Copyright Office catalog or the Catalog of Copyright Entries was performed for this dossier, so the notice question is unresolved. Wikipedia says the film entered the public domain in the 1980s, but this was not tied to a primary record here.",
           "source": "Cornell University Library — Copyright & Fair Use: Public Domain",
           "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         },
@@ -28,7 +28,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a sound film, and its recorded track normally shares the film print's copyright status, so the score layer follows the unresolved print layer. No separate score registration was located.",
+          "note": "This is a sound film, and its recorded track normally shares the film print's copyright status, so the score layer follows the unresolved print layer. No search for a separate score registration was performed for this dossier.",
           "source": "Internet Archive — TheLastManOnEarth_72 metadata",
           "url": "https://archive.org/details/TheLastManOnEarth_72"
         }
@@ -80,16 +80,22 @@
       ]
     }
   },
-  "watch": [],
-  "editorial": "The Last Man on Earth (1964) is a horror film starring Vincent Price as Dr. Robert Morgan, the only healthy survivor of a plague that has turned the rest of humanity into night-dwelling creatures. Franca Bettoia and Giacomo Rossi Stuart also appear. The Internet Archive metadata credits Ubaldo Ragona as director, lists Robert L. Lippert as creator, and says it is based on Richard Matheson's novel \"I am Legend\". Two Internet Archive items host it, with different free-use labels: CC0 1.0 on one and Public Domain Mark 1.0 on the other.\n\nThe rights trap has two parts. First, the print's free status is unconfirmed. Those labels are uploader designations. Works published from 1964 to 1977 with proper notice are protected for 95 years without renewal, so the popular explanation that the film lapsed through a missed renewal does not hold up. Any public domain claim would have to rest on a notice failure that this research did not document. The Italian-American co-production origin also leaves a possible URAA restoration question open. Second, Matheson's novel is a separate work still treated as protected. Under Stewart v. Abend, a new commercial adaptation or reuse of the story can require a license from the novel's owner even if the print itself were free.",
+  "watch": [
+    {
+      "url": "https://archive.org/details/TheLastManOnEarth_72",
+      "label": "The Last Man on Earth (1964) — Internet Archive (CC0 1.0 label)",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "The Last Man on Earth (1964) is a horror film starring Vincent Price as the only healthy survivor of a plague that has turned the rest of humanity into night-dwelling creatures. Ubaldo Ragona directed the Italian version and Sidney Salkow the US English version. The production companies were Associated Producers (Robert L. Lippert) and Produzioni La Regina. It is based on Richard Matheson's novel \"I Am Legend\"; Matheson's screenplay credit uses the pseudonym Logan Swanson. The Internet Archive item TheLastManOnEarth_72 hosts it with a CC0 1.0 label.\n\nThe rights trap has two parts. First, the print's free status is unconfirmed. The Archive label is an uploader designation. Works published from 1964 to 1977 with proper notice are protected for 95 years without renewal, so the popular explanation that the film lapsed through a missed renewal does not hold up. Any public domain claim would have to rest on a notice failure that this research did not document. The Italian-American co-production origin also leaves a possible URAA restoration question open. Second, Matheson's novel is a separate work whose registration and renewal were not checked. If it is still protected, a new commercial adaptation or reuse of the story would need clearance from its rights holder even if the print itself were free.",
   "faq": [
     [
       "The film is hosted everywhere as public domain. Is that confirmed?",
-      "No. The Internet Archive's CC0 and Public Domain Mark labels are uploader designations. Works published 1964–1977 with notice are protected for 95 years without a renewal filing, so a missed renewal is not a route to public domain here. Only a failure of the copyright notice could be, and this research found no record showing that. The Italian-American co-production origin also leaves a URAA restoration claim unresolved."
+      "No. The Internet Archive's CC0 label is an uploader designation. Works published 1964–1977 with notice are protected for 95 years without a renewal filing, so a missed renewal is not a route to public domain here. Only a failure of the copyright notice could be, and this research did not search for a record showing that. The Italian-American co-production origin also leaves a URAA restoration claim unresolved."
     ],
     [
       "Can I make a new adaptation based on this film?",
-      "Not without clearing the underlying novel. Richard Matheson's I Am Legend is a separate protected work. Under Stewart v. Abend, its owner can restrict distribution of a derivative film even if the film print is free to use."
+      "Only after clearing the underlying novel if it is still protected. Richard Matheson's I Am Legend is a separate work, and its registration and renewal status was not verified here. If it is protected, its rights holder can restrict a new adaptation even if the film print is free to use."
     ]
   ]
 }
