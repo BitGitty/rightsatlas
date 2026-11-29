@@ -3,7 +3,7 @@
   "title": "The Little Shop of Horrors",
   "year": 1960,
   "country": "US",
-  "last_verified": "2026-11-15",
+  "last_verified": "2026-11-30",
   "byline": "Bit Git — RightsAtlas research (AI-assisted, human-reviewed)",
   "layers": {
     "print": {
@@ -11,9 +11,21 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia reports that Corman did not believe the film had much financial prospect after its initial theatrical run, so he did not bother to copyright it, and the film entered the public domain. It gives a release date of September 14, 1960. This is a secondary source. No Catalog of Copyright Entries page, Copyright Office record or notice-failure document was fetched. Other web claims about a later registration or a lapsed renewal were not confirmed and conflict with the 'never copyrighted' account, so the print is not marked verified.",
+          "note": "Wikipedia reports that Corman did not believe the film had much financial prospect after its initial theatrical run, so he did not bother to copyright it, and the film entered the public domain. It gives a release date of September 14, 1960. This is a secondary source. No Catalog of Copyright Entries volume, Copyright Office record or notice-failure document was fetched, so the print is not marked verified.",
           "source": "Wikipedia: The Little Shop of Horrors (1960 film)",
-          "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors"
+          "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors_(1960_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "The Wikipedia infobox, fetched 2026-11-30, lists the distributors as The Filmgroup and American International Pictures.",
+          "source": "Wikipedia: The Little Shop of Horrors (1960 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors_(1960_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "The Internet Archive item for this film carries a Public Domain Mark 1.0 license tag in its metadata. That tag was set by the uploader, so it is not evidence of the film's legal status.",
+          "source": "Internet Archive metadata: TheLittleShopOfHorrors1960",
+          "url": "https://archive.org/details/TheLittleShopOfHorrors1960"
         }
       ]
     },
@@ -22,9 +34,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the score to cellist Fred Katz, with Ronald Stein uncredited. This is a sound film, so the recorded track would normally share the film's own copyright status. No registration for the music was checked, so its status is not confirmed.",
+          "note": "The Wikipedia infobox, fetched 2026-11-30, lists Fred Katz for the music, with Ronald Stein under 'Uncredited'. The article text says the score, written by cellist Fred Katz, was originally written for A Bucket of Blood. This is a sound film, so the recorded track would normally share the film's own copyright status. No registration for the music was checked, so its status is not confirmed.",
           "source": "Wikipedia: The Little Shop of Horrors (1960 film)",
-          "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors"
+          "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors_(1960_film)"
         }
       ]
     },
@@ -33,9 +45,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the screenplay to Charles B. Griffith. Its status follows the film's. The 1982 stage musical and 1986 film are separate derivative works, and their songs and book are not covered by anything said here about the 1960 film.",
+          "note": "The screenplay is credited to Charles B. Griffith. Its status follows the film's. The 1982 stage musical and 1986 film are separate derivative works, and their songs and book are not covered by anything said here about the 1960 film.",
           "source": "Wikipedia: The Little Shop of Horrors (1960 film)",
-          "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors"
+          "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors_(1960_film)"
         }
       ]
     },
@@ -81,7 +93,7 @@
       "quality": "unknown"
     }
   ],
-  "editorial": "Roger Corman directed and produced The Little Shop of Horrors, released September 14, 1960 and distributed by The Filmgroup and American International Pictures, from a screenplay by Charles B. Griffith. Jonathan Haze, Jackie Joseph and Mel Welles lead the cast, with Jack Nicholson in a supporting role. The music is credited to cellist Fred Katz, with Ronald Stein uncredited. A creator might want it as a short, quotable horror comedy about a man and his carnivorous plant.\n\nWikipedia reports that Corman did not think the film had much financial prospect after its initial theatrical run, so he did not copyright it, and the film entered the public domain. That is a secondary account. No primary record is attached here, and other web sources give conflicting stories about registration and renewal, so the print stays Undetermined. The rights trap is the franchise built on top of it. The 1982 stage musical and the 1986 film are separate derivative works, so their songs and book are not covered by the 1960 film's status. The title is also used by a licensed musical franchise, so avoid it as branding.",
+  "editorial": "Roger Corman produced and directed The Little Shop of Horrors, released September 14, 1960, from a screenplay by Charles B. Griffith. Wikipedia's infobox lists The Filmgroup and American International Pictures as distributors. Jack Nicholson appears as Wilbur Force. Fred Katz is credited with the music; the same infobox lists Ronald Stein as uncredited.\n\nWikipedia reports that Corman did not think the film had much financial prospect after its initial theatrical run, so he did not copyright it, and the film entered the public domain. That is a secondary account. No primary record is attached here, so the print stays Undetermined. The Internet Archive copy is tagged Public Domain Mark, but the uploader set that tag, so it is not proof. The rights trap is the franchise built on top of it. The 1982 stage musical and the 1986 film are separate derivative works, so their songs and book are not covered by the 1960 film's status. The title is also used by a licensed musical franchise, so avoid it as branding.",
   "faq": [
     [
       "Can I use the songs from Little Shop of Horrors?",
