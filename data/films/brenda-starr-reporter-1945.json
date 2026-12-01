@@ -3,7 +3,7 @@
   "title": "Brenda Starr, Reporter",
   "year": 1945,
   "country": "US",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-02",
   "byline": null,
   "layers": {
     "print": {
@@ -11,8 +11,8 @@
       "evidence": [
         {
           "type": "cce_renewal_entry",
-          "note": "The OCR text of the Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1972 volume (Parts 12-13), has renewal-section cross-reference lines for 'BRENDA STARR, REPORTER' for Chap. no. 1 ('HOT NEWS'), Chap. no. 6 ('MAN HUNT'), Chap. no. 7 ('HIDEOUT OF TERROR') and Chap. no. 8 ('KILLER AT LARGE'). The full main entries were not retrieved. The renewal numbers, renewal dates and claimant are therefore unconfirmed. Renewal of the other chapters is also unconfirmed. Each chapter was registered and renewed separately. The entries need to be checked against the page images.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1972 (OCR full text)",
+          "note": "The Name Index of the 1972 Catalog of Copyright Entries (Motion Pictures and Filmstrips) lists 'BRENDA STARR, REPORTER' marked (R), meaning renewal, under Columbia Pictures Industries, Inc. I could not read the detailed renewal entries in the text fetched, so I did not capture any chapter number, registration date, renewal date, renewal number or page. Each chapter of a serial is registered and renewed separately. I have not checked which of the 13 chapters were renewed, so some could still be public domain. Status is undetermined chapter by chapter.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1972 (OCR full text, Name Index)",
           "url": "https://archive.org/details/catalogofc19723261213libr"
         }
       ]
@@ -22,9 +22,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a sound serial, so the recorded track normally shares the film's own copyright status. That status is still unconfirmed. I did not identify the composer or any separate music rights.",
-          "source": "Analysis",
-          "url": "https://archive.org/details/catalogofc19723261213libr"
+          "note": "Inference only, not shown by any source I checked: a sound serial's recorded music may follow the film's copyright status, but that depends on which chapters were renewed, and I have not established that. I did not identify the composer or any separate music rights.",
+          "source": "Inference from the film layer; no source for the music",
+          "url": ""
         }
       ]
     },
@@ -33,9 +33,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The serial is based on the Brenda Starr comic strip by Dale Messick. The strip's own copyright and renewal status was not checked, and the strip's rights are separate from the film's.",
-          "source": "Internet Archive item metadata (Part 1 of 13), used for background only",
-          "url": "https://archive.org/details/brenda-starr-reporter-part-1-of-13"
+          "note": "The serial is based on the Brenda Starr comic strip by Dale Messick. Wikipedia gives the strip's first publication as June 30, 1940, from the Chicago Tribune New York News Syndicate. I did not check the strip's own copyright renewal status, and its rights are separate from the film's. Even if the film's chapters were free, the underlying strip could still be protected.",
+          "source": "Wikipedia, 'Brenda Starr, Reporter' (strip origin and date); Internet Archive item metadata lists Dale Messick as a topic",
+          "url": "https://en.wikipedia.org/wiki/Brenda_Starr,_Reporter"
         }
       ]
     },
@@ -55,12 +55,12 @@
     "negative_result": false,
     "diy_links": [
       {
-        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Brenda Starr, Reporter”)",
+        "label": "US Copyright Office public records — search “Brenda Starr, Reporter” for each chapter's renewal",
         "url": "https://publicrecords.copyright.gov/"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volumes by hand; only the 1972 volume was consulted",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries 1972, Motion Pictures and Filmstrips (archive.org) — renewal section, check each chapter",
+        "url": "https://archive.org/details/catalogofc19723261213libr"
       }
     ]
   },
@@ -68,18 +68,18 @@
     {
       "url": "https://archive.org/details/brenda-starr-reporter-part-1-of-13",
       "label": "Brenda Starr, Reporter, Part 1 of 13 (Hot News), Internet Archive",
-      "quality": "Single chapter; the item description reads '1945 Columbia chapter serial. Chapter 1: Hot News'. The page says nothing about clearance."
+      "quality": "Single chapter; the item metadata reads '1945. Columbia chapter serial. 1. Hot News'. The page says nothing about rights clearance."
     }
   ],
-  "editorial": "Brenda Starr, Reporter is a 13-chapter Columbia Pictures serial from 1945. It adapts Dale Messick's newspaper comic strip. Serial fans and comic-adaptation collectors seek it out as an early screen version of the strip. The Internet Archive item for Part 1 of 13 was confirmed. I did not confirm that the other chapters are hosted there.\n\nThe rights trap is that the film does not look like a lapsed copyright. A 1972 Catalog of Copyright Entries volume has renewal-section cross-references for this serial. They cover Chapters 1, 6, 7 and 8. This comes from an OCR text search. The full entries, renewal numbers and dates were not confirmed, and the other chapters were not checked. Each chapter was registered and renewed separately. Treat the chapters as possibly still protected until the entries are confirmed. Copies circulate freely online, but hosting on the Internet Archive does not clear anything. The comic strip underneath is a separate copyright, and I did not check it.",
+  "editorial": "Brenda Starr, Reporter is a 13-chapter Columbia Pictures serial from 1945, starring Joan Woodbury. It adapts Dale Messick's newspaper comic strip, which began on June 30, 1940. Serial fans and comic-adaptation collectors seek it out as an early screen version of the strip. The Internet Archive hosts at least Part 1 of 13 (Hot News).\n\nThe rights trap is that free copies are not cleared. The 1972 Catalog of Copyright Entries name index lists a renewal for 'Brenda Starr, Reporter' by Columbia Pictures Industries, Inc. Each chapter was registered and renewed separately, and I did not confirm which chapters were renewed. I did not check the comic strip's copyright, which is separate, or who composed the music.",
   "faq": [
     [
       "Is Brenda Starr, Reporter (1945) in the public domain?",
-      "Unconfirmed. A 1972 Catalog of Copyright Entries volume has renewal-section cross-references for Chapters 1, 6, 7 and 8 of the Columbia serial. The full entries were not verified, and the other chapters were not checked. Each chapter was registered and renewed separately. Treat it as possibly protected. Free copies on the Internet Archive are not a rights clearance."
+      "Unknown. The 1972 Catalog of Copyright Entries name index shows a renewal for the serial by Columbia Pictures Industries, Inc. Each chapter was registered and renewed separately, and I did not confirm which of the 13 chapters were renewed. Free copies on the Internet Archive are not a rights clearance."
     ],
     [
       "Can I reuse clips from the Internet Archive copies?",
-      "Do not assume you can. Some chapters appear to have renewal entries, and the Dale Messick comic strip is a separate source work. You would need a license from the rights holder, or a legal opinion, before reusing clips commercially."
+      "Do not assume you can. A renewal is indexed for the serial, which chapters it covers is unverified, and the Dale Messick comic strip is a separate source work that I did not check. You would need a license from the rights holder, or a legal opinion on the specific chapter, before reusing clips commercially."
     ]
   ]
 }
