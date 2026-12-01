@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-01",
  "items": {
   "catalogofcopyrig391213lib": {
    "ok": true,
@@ -667,7 +667,7 @@
    "kind": "watch"
   },
   "Ace_of_Hearts_1921": {
-   "ok": false,
+   "ok": true,
    "film": "the-ace-of-hearts-1921",
    "kind": "evidence"
   },
@@ -1044,10 +1044,5 @@
  },
  "repaired": [],
  "dropped": [],
- "unrepaired_evidence": [
-  {
-   "film": "the-ace-of-hearts-1921",
-   "was": "Ace_of_Hearts_1921"
-  }
- ]
+ "unrepaired_evidence": []
 }
