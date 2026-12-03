@@ -1,0 +1,74 @@
+{
+  "id": "a-christmas-carol-1938",
+  "title": "A Christmas Carol",
+  "year": 1938,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The Catalog of Copyright Entries 1965 Motion Pictures lists the renewal: 'A Christmas Carol, a photoplay in seven reels by Loew's. Based on a novel by Charles Dickens. © 8Dec38; L8482. Metro-Goldwyn-Mayer, Inc. (PWH); 9Dec65; R375825.' The title, studio, 1938 date and Dickens source match this film, so the film was renewed and is still protected.",
+          "source": "Catalog of Copyright Entries 1965 Motion Pictures, archive.org",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Dickens's novella A Christmas Carol was first published in London on 19 December 1843, and Dickens died in 1870. The work is long out of copyright in the US and the UK, so the source story is free to use. MGM's screenplay and film expression are not.",
+          "source": "Wikipedia, A Christmas Carol (first publication) and Charles Dickens (death year)",
+          "url": "https://en.wikipedia.org/wiki/A_Christmas_Carol"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1965,
+      1966,
+      1967
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries 1965 Motion Pictures (archive.org) — renewal entry R375825",
+        "url": "https://archive.org/details/catalogofc19653191213libr"
+      },
+      {
+        "label": "US Copyright Office public records",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "MGM's 1938 A Christmas Carol is a seven-reel photoplay based on Charles Dickens's novel. It was registered on 8 December 1938 as L8482. A creator might want it as a ready-made holiday classic, but this version is not free to reuse.\n\nThe trap is the renewal. The 1965 Catalog of Copyright Entries shows Metro-Goldwyn-Mayer, Inc. renewing the film on 9 December 1965 as R375825. That keeps the film protected, so a copy found online is not cleared by that fact. Only the Dickens story underneath is free. Anyone wanting the tale can adapt it from the book, but should not lift footage or screenplay from the MGM film. The status of the music score has not been determined.",
+  "faq": [
+    [
+      "Can I use clips from the 1938 MGM A Christmas Carol?",
+      "No. MGM renewed the copyright in December 1965 (R375825), so the film is still protected. Only the underlying Dickens story is free to adapt."
+    ],
+    [
+      "Is the Dickens story itself free to use?",
+      "Yes. The novella was first published in 1843 and Dickens died in 1870, so its term expired long ago. You can make your own adaptation, but you cannot copy MGM's screenplay or footage."
+    ]
+  ]
+}
