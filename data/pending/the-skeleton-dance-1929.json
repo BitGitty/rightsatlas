@@ -1,0 +1,93 @@
+{
+  "id": "the-skeleton-dance-1929",
+  "title": "The Skeleton Dance",
+  "year": 1929,
+  "country": "US",
+  "last_verified": "2026-12-03",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Duke CSPD's Public Domain Day 2025 page names the film in its Films section: 'The Skeleton Dance, directed by Walt Disney and animated by Ub Iwerks (the first Silly Symphony short from Disney)'. The Internet Archive record lists a publication date of 1929-08-22. A work published in 1929 is out of US copyright by term (1929 + 95 years, free on 1 Jan 2025).",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2025 (Films section); Internet Archive item record",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2025/"
+        },
+        {
+          "type": "term_expiry",
+          "note": "The Internet Archive item 'The Skeleton Dance (1929)' lists Walt Disney Studios, a publication date of 1929-08-22, and the description 'The first Silly Symphony.'",
+          "source": "Internet Archive item record",
+          "url": "https://archive.org/details/the-skeleton-dance-1929"
+        }
+      ]
+    },
+    "score": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The Internet Archive record credits the music to Carl W. Stalling and Edvard Grieg ('March of the Trolls', from the Lyric Suite). The score is part of the 1929 film as published, so it shares the film's term status. This covers only the original track. A new score or re-recording on a modern copy is separate. Duke's page does not mention music credits, and this note does not show when the track was recorded.",
+          "source": "Internet Archive item record (music credits)",
+          "url": "https://archive.org/details/the-skeleton-dance-1929"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "A Walt Disney Studios short, first released in 1929 and listed by Duke as directed by Walt Disney. The score borrows from Grieg's 'March of the Trolls' per the Internet Archive record; that work is far older and does not affect the film's term. The story is covered by the same term expiry as the print.",
+          "source": "Duke CSPD, Public Domain Day 2025; Internet Archive item record",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2025/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1956,
+      1957,
+      1958
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/the-skeleton-dance-1929",
+      "label": "The Skeleton Dance (1929) — Internet Archive (item exists; record lists the original 1929 score and no later additions, but the video itself was not inspected)",
+      "quality": "standard"
+    }
+  ],
+  "editorial": "The Skeleton Dance is the first Silly Symphony, a Walt Disney Studios short. The Internet Archive record dates it 1929-08-22 and credits the animation to Ub Iwerks, Les Clark and Wilfred Jackson, and the music to Carl W. Stalling and Edvard Grieg ('March of the Trolls'). Duke's page lists it as directed by Walt Disney and animated by Ub Iwerks. Four skeletons leave a graveyard at midnight and dance. Duke's Center for the Study of the Public Domain listed it among the films entering the US public domain on 1 January 2025.\n\nThe print, the original soundtrack and the story are free by term expiry. The trap is the modern copies. Disney+ sources and high-quality rips are not the 1929 release. Anything added to them, such as a new score, colorization or new titles, can carry its own protection. Disney's trademarks in its characters and studio branding are a separate question and were not checked here. Use a plain transfer of the 1929 film. Do not rip a copy-protected streaming or disc source.",
+  "faq": [
+    [
+      "Can I reuse The Skeleton Dance in my own video or project?",
+      "Yes for the 1929 film itself: its US copyright ended by term. Use a plain copy of the original and check that the version you use adds no new score, colorization or titles."
+    ],
+    [
+      "Does Disney still control anything about this short?",
+      "Not the copyright in the 1929 film. Disney trademarks and branding on modern releases are a separate matter and were not checked here. Avoid using Disney logos or presenting your work as a Disney release."
+    ]
+  ]
+}
