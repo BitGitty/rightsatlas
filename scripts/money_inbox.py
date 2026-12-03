@@ -1,0 +1,129 @@
+"""MONEY-INBOX v1 (2026-12-03). Owner: Nan owns the money accounts and replies with her Ko-fi link + Amazon Store ID.
+Daily: read the bitgitcode inbox (IMAP, the AlertMail app password) for mail FROM her, pull out
+  https://ko-fi.com/<name>  and  <store>-20  (strict patterns), check the Ko-fi page answers 200, write
+data/money.json, rebuild + run the acceptance tests, commit + push (UTC), and mail the owner what changed.
+Nothing found = exit 0 quietly. Already set = no change.
+
+    python scripts/money_inbox.py            # what the daily task runs
+    python scripts/money_inbox.py --dry      # show what it would set, change nothing
+    python scripts/money_inbox.py --check    # self-test of the parser
+"""
+import email
+import imaplib
+import json
+import os
+import re
+import subprocess
+import sys
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+MONEY = ROOT / "data" / "money.json"
+CREDS = Path(r"D:\shared-tools\alertmail\creds.json")
+SENDER = "nanwiin@gmail.com"
+KOFI_RE = re.compile(r"https?://(?:www\.)?ko-fi\.com/([A-Za-z0-9_]{3,40})\b")
+TAG_RE = re.compile(r"\b([a-z0-9][a-z0-9-]{1,40}-2[0-9])\b")
+
+
+def parse(text: str) -> dict:
+    """Her reply text -> {'kofi_url', 'amazon_tag'} (only the parts found). Quoted lines (our own e-mail) ignored."""
+    own = "\n".join(l for l in text.splitlines() if not l.lstrip().startswith(">"))
+    own = own.split("On ")[0] if re.search(r"\nOn .+wrote:", own) else own   # Gmail quote header
+    out = {}
+    k = [m for m in KOFI_RE.findall(own) if m.lower() not in ("rightsatlas_example",)]
+    if k:
+        out["kofi_url"] = f"https://ko-fi.com/{k[0]}"
+    t = [m for m in TAG_RE.findall(own.lower()) if not m.startswith("rightsatlas-20") or "rightsatlas-20" in own.lower()]
+    if t:
+        out["amazon_tag"] = t[0]
+    return out
+
+
+def body_text(msg) -> str:
+    parts = msg.walk() if msg.is_multipart() else [msg]
+    for p in parts:
+        if p.get_content_type() == "text/plain":
+            return p.get_payload(decode=True).decode(p.get_content_charset() or "utf-8", "replace")
+    return ""
+
+
+def fetch_replies() -> list:
+    c = json.loads(CREDS.read_text(encoding="utf-8"))
+    m = imaplib.IMAP4_SSL("imap.gmail.com")
+    m.login(c["user"], c["pass"])
+    m.select("INBOX", readonly=True)
+    _, ids = m.search(None, f'(FROM "{SENDER}" SINCE "01-Dec-2026")')
+    texts = []
+    for i in ids[0].split():
+        _, data = m.fetch(i, "(RFC822)")
+        texts.append(body_text(email.message_from_bytes(data[0][1])))
+    m.logout()
+    return texts
+
+
+def kofi_ok(url: str) -> bool:
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 RightsAtlas"})
+        return urllib.request.urlopen(req, timeout=20).status == 200
+    except Exception:
+        return False
+
+
+def run(*cmd):
+    return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace")
+
+
+def check():
+    assert parse("Ko-fi: https://ko-fi.com/rightsatlas\nAmazon: rightsatlas-20") == \
+        {"kofi_url": "https://ko-fi.com/rightsatlas", "amazon_tag": "rightsatlas-20"}
+    assert parse("thanks!\n\n> Ko-fi: https://ko-fi.com/rightsatlas\n> Amazon: rightsatlas-20") == {}, "quoted text ignored"
+    assert parse("my store is nanwin0a-20 ok") == {"amazon_tag": "nanwin0a-20"}
+    assert parse("Ko-fi https://ko-fi.com/NanWin_RA") == {"kofi_url": "https://ko-fi.com/NanWin_RA"}
+    print("money_inbox self-check passed")
+
+
+def main() -> int:
+    if "--check" in sys.argv:
+        check()
+        return 0
+    found = {}
+    for t in fetch_replies():
+        for k, v in parse(t).items():
+            found.setdefault(k, v)
+    cur = json.loads(MONEY.read_text(encoding="utf-8"))
+    new = {k: v for k, v in found.items() if not cur.get(k)}
+    if "kofi_url" in new and not kofi_ok(new["kofi_url"]):
+        print(f"ko-fi page does not answer yet: {new.pop('kofi_url')}")
+    if not new:
+        print(f"nothing new (found: {found or 'no reply yet'})")
+        return 0
+    if "--dry" in sys.argv:
+        print(f"would set: {new}")
+        return 0
+    cur.update(new)
+    MONEY.write_text(json.dumps(cur, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    env = dict(os.environ, SITE_ORIGIN="https://rightsatlas.net")
+    b = subprocess.run([sys.executable, "build.py"], cwd=ROOT, env=env, capture_output=True, text=True)
+    t = run(sys.executable, "tests/test_acceptance.py")
+    if b.returncode or t.returncode:
+        MONEY.write_text(json.dumps({**cur, **{k: "" for k in new}}, indent=1) + "\n", encoding="utf-8")
+        print(f"build/tests failed, money.json rolled back:\n{b.stderr[-500:]}{t.stdout[-500:]}")
+        return 1
+    d = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000")
+    os.environ.update(GIT_COMMITTER_DATE=d, TZ="UTC")
+    run("git", "add", "data/money.json")
+    run("git", "commit", "-q", "--date", d, "-m", f"Money links on: {', '.join(new)} (from Nan's reply)")
+    run("git", "pull", "-q", "--rebase")
+    p = run("git", "push", "-q")
+    status = "pushed" if p.returncode == 0 else f"PUSH FAILED: {p.stderr[-300:]}"
+    note = f"RightsAtlas money links switched on: {new}. Git: {status}. Live after the next deploy (~5 min)."
+    subprocess.run([sys.executable, r"D:\shared-tools\alertmail\alertmail.py", "--name", "RightsAtlas money"],
+                   input=note, text=True)
+    print(note)
+    return 0 if p.returncode == 0 else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

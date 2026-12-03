@@ -49,7 +49,9 @@ SUGGEST_URL = "https://github.com/BitGitty/rightsatlas/issues/new?template=film-
 
 # 11-25 owner: earning is a main goal, without hurting trust. Empty = plain search links, no income. Fill in only
 # once a payout account exists in a legally allowed name (owner is on an S Pass). The link never touches a verdict.
-AMAZON_TAG = ""
+MONEY = json.loads((ROOT / "data" / "money.json").read_text(encoding="utf-8"))
+AMAZON_TAG = MONEY["amazon_tag"]
+KOFI = MONEY["kofi_url"].rstrip("/")   # empty = no Support / priority-check buttons anywhere
 
 
 def buy_line(f):
@@ -187,6 +189,8 @@ def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="s
       <a href="{BASE}corrections/">Corrections</a>
       <a href="{BASE}suggest/">Suggestions</a>
       <a href="{BASE}about/">About</a>
+      <a href="{BASE}license-data/">Use our data</a>{f'''
+      <a href="{KOFI}" rel="noopener" target="_blank">Support the research</a>''' if KOFI else ''}
     </nav>
   </div>
   <div class="footin follow"><span>Follow us:</span>
@@ -383,7 +387,8 @@ answers are wrong so often.</p>
         sig = signup_box("New public-domain finds by e-mail, about once a month")
     else:
         sig = signup_box(f"Get an e-mail when we confirm the answer for {ft}", f["id"])
-    body = body.replace("</article>", sig + "</article>", 1)
+    # 12-03: 0 sign-ups in 9 days with the box at the very end; now right under the answer, where readers are
+    body = body.replace('<div class="risk">', sig + '<div class="risk">', 1)
     # 11-22: a page with no answer and almost no evidence stays out of Google until research fills it (thin pages
     # are what Google's "scaled content" demotion targets). It is still reachable on the site.
     if ps == "undetermined" and sum(len(L.get("evidence", [])) for L in f["layers"].values()) <= 2:
@@ -967,6 +972,7 @@ def suggest_page(backlog_count):
     body = f"""<h1>Suggestions</h1>
 <p class="lead">A film to research, a mistake to fix, or an idea for the site — tell us directly.
 No account needed.</p>
+{f'<p class="priority"><strong>Need an answer fast?</strong> A <a href="{KOFI}/commissions" rel="noopener" target="_blank">priority check</a> (US$29) puts your film at the front of the queue, with the evidence pack, within 7 days. Paying never changes the verdict. Free suggestions below still get researched, just in queue order.</p>' if KOFI else ''}
 
 <form id="sform" novalidate>
   <fieldset class="skindset">
@@ -1285,7 +1291,7 @@ def build():
 
     extras = []
     extra_nav = {"methodology": "how", "about": "about"}
-    for extra in ("methodology", "about", *(f"entering-public-domain-{y}" for y in CLASSES)):
+    for extra in ("methodology", "about", "license-data", *(f"entering-public-domain-{y}" for y in CLASSES)):
         src = ROOT / "content" / f"{extra}.html"
         if src.exists():
             extras.append(extra)
@@ -1298,8 +1304,26 @@ def build():
             if rest.startswith("DESC:"):
                 first, _, rest = rest.partition("\n")
                 desc = first[5:].strip()
+            if extra.startswith("entering-public-domain-"):
+                # 12-03: our most-read page had no sign-up box; offer the New Year list right under the heading
+                yr = extra.rsplit("-", 1)[1]
+                rest = rest.replace("</h1>", "</h1>" + signup_box(
+                    f"Get the full 1 January {yr} list by e-mail, plus what becomes free next", f"pd-day-{yr}"), 1)
             (d / "index.html").write_text(
                 page(title.strip(), desc, rest, nav=nav_key, path=f"{extra}/"), encoding="utf-8")
+            if extra == "license-data":   # 10 sample rows, same fields as the licensed file
+                import csv, io
+                buf = io.StringIO()
+                w = csv.writer(buf)
+                w.writerow(["id", "title", "year", "country", "layer", "status", "evidence_source", "evidence_url",
+                            "last_verified", "page"])
+                for f in [f for f in films if f["layers"]["print"]["status"] == "verified_pd"][:10]:
+                    for name, L in f["layers"].items():
+                        ev = (L.get("evidence") or [{}])[0]
+                        w.writerow([f["id"], f["title"], f["year"], f.get("country", "US"), name, L.get("status"),
+                                    ev.get("source", ""), ev.get("url", ""), f.get("last_verified", ""),
+                                    f"{HOST}{BASE}film/{f['id']}/"])
+                (d / "sample.csv").write_text(buf.getvalue(), encoding="utf-8")
 
     songs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(SONGS.glob("*.json"))] if SONGS.exists() else []
     if songs:

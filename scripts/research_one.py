@@ -575,8 +575,16 @@ def main() -> int:
                   "country": d.get("country", "US")}, d) for d in thin_films(n)]
     else:
         jobs = [(r, None) for r in next_rows(n, only)]
+    if not jobs and "--auto" in args and not refresh:
+        # 12-03: the topic list ran dry ~12-02 and the lab sat idle all day; spend the run on thin pages instead
+        jobs = [({"id": d["id"], "title": d["title"], "year": d["year"],
+                  "country": d.get("country", "US")}, d) for d in thin_films(n)]
+        if jobs:
+            print("no new titles left: refreshing thin pages instead")
     if not jobs:
         print("nothing left to research")
+        if "--auto" in args:   # leave a record so the daily status names the real cause, not "did not run"
+            log_run("-", "idle", ["topic list empty and no thin pages: add new topics"])
         return 0
     start, made = time.time(), []
     for row, old in jobs:

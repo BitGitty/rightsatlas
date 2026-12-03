@@ -227,6 +227,8 @@ def evaluate(f: dict):
     blocked = [r for r in f["runs_today"] if r["result"] == "blocked"]
     if not f["runs_today"]:
         fails.append("research did not run today (no run record)")
+    elif all(r["result"] == "idle" for r in f["runs_today"]):
+        fails.append("research is IDLE: the topic list is empty - add new topics (data/queues)")
     elif not queued and not any(r["result"] in ("refreshed", "deferred") for r in f["runs_today"]):
         warns.append(f"research ran but all {len(blocked)} title(s) were blocked")
     if not f["made_2d"]:
