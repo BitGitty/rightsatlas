@@ -1,0 +1,98 @@
+{
+  "id": "big-business-1929",
+  "title": "Big Business",
+  "year": 1929,
+  "country": "US",
+  "last_verified": "2026-12-03",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Works published in 1929 entered the US public domain on January 1, 2025 by term expiry, so no renewal search is needed.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2025 (general 1929-to-2025 term rule only)",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2025/"
+        },
+        {
+          "type": "publication_record",
+          "note": "Released April 20, 1929 by Metro-Goldwyn-Mayer, as a silent film with English intertitles.",
+          "source": "Wikipedia, Big Business (1929 film)",
+          "url": "https://en.wikipedia.org/wiki/Big_Business_(1929_film)"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "note",
+          "note": "Big Business was released in 1929 as a silent film. Any music score or soundtrack on a circulating copy was added later and has its own rights. I did not check a specific copy, so the score layer is undetermined for any given copy.",
+          "source": "Wikipedia, Big Business (1929 film)",
+          "url": "https://en.wikipedia.org/wiki/Big_Business_(1929_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "note",
+          "note": "Wikipedia lists H.M. Walker for the titles and describes the script as by McCarey (uncredited) and H.M. Walker. The page does not say whether the film was adapted from an earlier work or is an original story, and no other source was checked. Whether any underlying work exists is undetermined.",
+          "source": "Wikipedia, Big Business (1929 film)",
+          "url": "https://en.wikipedia.org/wiki/Big_Business_(1929_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1956,
+      1957,
+      1958
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Big Business”, ~1956, 1957, 1958)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/big-business_1929",
+      "label": "Big Business (1929), Internet Archive",
+      "quality": "web copy"
+    },
+    {
+      "url": "https://archive.org/details/big_business",
+      "label": "Big Business (1929), Internet Archive",
+      "quality": "web copy"
+    }
+  ],
+  "editorial": "Big Business is a silent Laurel and Hardy short with a runtime of 18:47 per Wikipedia, distributed by Metro-Goldwyn-Mayer. It was released on April 20, 1929. Stan Laurel and Oliver Hardy star, with James Finlayson as the furious home owner. It was directed by James W. Horne and supervised by Leo McCarey; titles by H.M. Walker. Wikipedia reports that the Library of Congress selected it for the National Film Registry in 1992. I could not open the Library of Congress listing itself to confirm this. Because it was released in 1929, it entered the US public domain on January 1, 2025.\n\nThe film's copyright status is clear for the 1929 release, but the story layer is undetermined because no source was checked for an underlying work. Any music score on a circulating copy was added later and may be protected. A modern release can also carry other protected additions, such as new titles or added commentary. Laurel and Hardy are also names and likenesses that estates and licensors may assert. This dossier does not confirm whether any active mark exists. Use a plain copy of the 1929 film, and check that nothing newer is baked into the version you take.",
+  "faq": [
+    [
+      "Can I upload Big Business to YouTube or use clips in my own film?",
+      "In the US, the 1929 film itself reached term expiry on January 1, 2025. The story layer is undetermined, because this dossier did not confirm whether the film draws on an earlier work. Take the clip from a plain copy. Do not use a copy that has a newer score, new titles or other added material, because those additions can carry their own rights."
+    ],
+    [
+      "Does the Laurel and Hardy name stay protected?",
+      "The film's copyright has expired, but names, likenesses and character marks can still be claimed separately. This dossier did not confirm any active mark. Do not use the names on merchandise or in a way that suggests endorsement without checking first."
+    ]
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "betty-boop-1930",
+  "title": "Betty Boop",
+  "year": 1930,
+  "country": "US",
+  "last_verified": "2026-12-03",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Dizzy Dishes, the Fleischer Studios cartoon in which Betty Boop first appears, was published in 1930. A US work published in 1930 had a 95-year term that expired at the end of 2025, so the work is in the public domain by term and renewal does not affect the outcome. Duke's Public Domain Day 2026 page discusses Betty Boop's introduction in Dizzy Dishes among the 1930 works whose US copyright ended.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2026",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
+        },
+        {
+          "type": "research_note",
+          "note": "The Internet Archive record dates the cartoon 1930-08-09 and lists Dave Fleischer as creator. Its description says Betty is nameless in this cartoon and calls her a Helen Kane-like caricature and an anthropomorphic French poodle.",
+          "source": "Internet Archive, Dizzy Dishes (1930)",
+          "url": "https://archive.org/details/dizzy-dishes_1930"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's recorded sound was published with the 1930 release, so the 1930 term covers it. I found no source that identifies the music in Dizzy Dishes. Any separately owned pre-existing compositions in the soundtrack need their own check. Duke's page mentions the 'Boop Oop A Doop' tagline but does not identify the music. A modern copy with a newly added score or re-recorded audio is a separate matter.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2026",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Dizzy Dishes was published in 1930, so the term for the 1930 cartoon has expired. I found no source on whether it draws on earlier works, so I make no claim on that point. Later Betty Boop cartoons and later character designs are not covered by this entry.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2026",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's Betty Boop article says Fleischer Studios retains trademark rights in the character and that Global Icons Inc. holds licensing rights as of 2021. Trademark does not expire with copyright, so merchandise and branding uses of the name and likeness carry separate risk. I did not check the USPTO registrations.",
+          "source": "Wikipedia, Betty Boop",
+          "url": "https://en.wikipedia.org/wiki/Betty_Boop"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (renewals and assignments filed 1978 or later)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/dizzy-dishes_1930",
+      "label": "Dizzy Dishes (1930), dated 1930-08-09, Internet Archive",
+      "quality": "unknown"
+    },
+    {
+      "url": "https://archive.org/details/BettyBoopDizzyDishes1930",
+      "label": "Betty Boop: Dizzy Dishes (1930), Fleischer Studios, Internet Archive",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "Betty Boop first appears in Dizzy Dishes, a Fleischer Studios cartoon published in 1930. The Internet Archive record dates it 9 August 1930 and lists Dave Fleischer as creator. In that cartoon she is nameless. The Internet Archive's description calls her a Helen Kane-like caricature and an anthropomorphic French poodle. Duke's Public Domain Day 2026 page discusses her debut in this cartoon among the 1930 works whose US copyright ended. A creator can use the 1930 cartoon itself and its first-appearance design. The soundtrack was published with the film, but any separately owned pre-existing compositions in it need their own check.\n\nThe trap is that the copyright term and the trademark are separate. Wikipedia reports that Fleischer Studios retains Betty Boop trademark rights, with licensing held by Global Icons Inc. as of 2021. Using the name or likeness to sell merchandise or suggest a brand link can draw a trademark claim even though the 1930 cartoon is free. The later, more human Betty Boop designs and the 1931 and later cartoons come from different publication years and do not follow the 1930 debut. Check each against its own date.",
+  "faq": [
+    [
+      "Can I reuse Betty Boop from Dizzy Dishes in my own project?",
+      "You can reuse the 1930 cartoon and the Betty Boop version that appears in it, because a US work published in 1930 is in the public domain by term. Check any separately owned music in the soundtrack first. Later versions of the character are not covered. Avoid presenting your project as an official Betty Boop product, because Fleischer Studios retains trademark rights."
+    ],
+    [
+      "Is every Betty Boop cartoon free to use now?",
+      "No. Only the 1930 debut material is free by term. Cartoons from later years have their own publication dates and need their own check of copyright and renewal status."
+    ]
+  ]
+}
