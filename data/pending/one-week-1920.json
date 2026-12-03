@@ -1,0 +1,74 @@
+{
+  "id": "one-week-1920",
+  "title": "One Week",
+  "year": 1920,
+  "country": "US",
+  "last_verified": "2026-12-03",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released September 1, 1920 by Metro Pictures. A work published in the US in 1920 had a copyright term of at most 75 years (28-year first term plus a 47-year renewal term), so it was free in the US by 1 January 1996. The Cornell chart lists US works published before 1931 as public domain due to copyright expiration. Renewal is moot: even if the film was renewed, the maximum 75-year term ended 31 Dec 1995, so the film is free in the US whether or not it was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States; 17 U.S.C. §304",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "statute",
+          "note": "17 U.S.C. §304 gives pre-1978 copyrights a total term of 75 years. The 1998 extension to 95 years applied only to copyrights still in their renewal term in 1998, which a 1920 work was not.",
+          "source": "17 U.S.C. §304, Cornell LII",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Music on a modern copy is a separate work from the 1920 film. One example is guitarist Bill Frisell's soundtrack, released in 1995 on his album 'The High Sign/One Week'. That recording and composition are not covered by the film's expiry.",
+          "source": "Wikipedia, One Week (1920 film)",
+          "url": "https://en.wikipedia.org/wiki/One_Week_(1920_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Credited as written by Edward F. Cline and Buster Keaton. Wikipedia says it was likely inspired by Home Made, a 1919 Ford Motor Company educational short, and gives no source for it being wholly original. The story is part of the same film published in 1920, so the same term of at most 75 years applies and it was free in the US by 1996.",
+          "source": "Wikipedia, One Week (1920 film); 17 U.S.C. §304",
+          "url": "https://en.wikipedia.org/wiki/One_Week_(1920_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": null,
+    "diy_links": []
+  },
+  "watch": [],
+  "editorial": "One Week is a short film that Buster Keaton and Edward F. Cline directed. Metro Pictures released it on September 1, 1920. Sybil Seely plays the bride and Joe Roberts plays the piano mover. It was the first of Keaton's independent releases, though he had filmed The High Sign earlier. The Library of Congress selected it for the National Film Registry in 2008.\n\nThe film itself is free to use in the US. It was published in 1920, so its US term of at most 75 years ended by 1996. Renewal does not change the outcome, because even a renewed 1920 work's maximum term ended by 1996. The trap is the copy you pull from. A later score added to a copy, such as Bill Frisell's 1995 soundtrack, is its own protected work. Use a copy without added music and add your own. Or check the licence on the specific recording you want to reuse.",
+  "faq": [
+    [
+      "Can I reuse One Week (1920) in my own video or sell a copy?",
+      "Yes for the 1920 film itself in the US. It was published in 1920, so its US term of at most 75 years ended by 1996. Check the soundtrack on the particular copy. A score added later, such as Bill Frisell's 1995 recording, is separately protected, so use a copy without added music or your own music."
+    ],
+    [
+      "Do I need to check a renewal for One Week?",
+      "No. Even a renewed 1920 work's term ended by 1996, so renewal does not change the outcome. Renewal decides current protection only for works published from 1923 to 1963."
+    ]
+  ]
+}
