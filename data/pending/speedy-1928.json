@@ -1,0 +1,91 @@
+{
+  "id": "speedy-1928",
+  "title": "Speedy",
+  "year": 1928,
+  "country": "US",
+  "last_verified": "2026-12-03",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Published 1928 (the Internet Archive record dates it April 7, 1928). US copyright in works published in 1928 expired at the end of 2023, so the film entered the public domain on January 1, 2024. Duke CSPD's 2024 Public Domain Day page lists Speedy among the 1928 films.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2024",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Speedy was a silent theatrical release (Duke CSPD calls it Harold Lloyd's last silent theatrical release). The 1928 images are free, but any music on a modern copy is a separate recording or composition and may be protected. Check the specific copy's credits.",
+          "source": "Duke CSPD, Public Domain Day 2024",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Internet Archive record credits the story and writing to John Grey, Lex Neal and Howard Emmett Rogers, with Ted Wilde directing. It is an original screen story, and I found no earlier published source that it adapts. This was not checked further.",
+          "source": "Internet Archive item speedy_1928",
+          "url": "https://archive.org/details/speedy_1928"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1955,
+      1956,
+      1957
+    ],
+    "negative_result": "Not needed: the print is public domain by term expiry, so renewal does not apply.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Speedy”, ~1955, 1956, 1957)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/speedy_1928",
+      "label": "Speedy (1928) on the Internet Archive",
+      "quality": "unrestored upload, 640x480; its metadata lists a separate MP3 audio track, so the music on this copy is not the 1928 print"
+    }
+  ],
+  "editorial": "Speedy is Harold Lloyd's last silent theatrical release, directed by Ted Wilde and released in April 1928. Lloyd plays a young man who tries to save a family's horse-drawn streetcar line. The Internet Archive record lists Ann Christy, Bert Woodruff and Babe Ruth in the cast, and credits the story to John Grey, Lex Neal and Howard Emmett Rogers. It is a strong source for clips of the era and of the period's New York locations. Duke's Center for the Study of the Public Domain listed it among the 1928 films that entered the US public domain on January 1, 2024.\n\nThe rights trap is the soundtrack, not the picture. The 1928 images are free by term expiry. The Internet Archive copy carries a separate audio track, and modern Blu-ray or streaming releases usually add new scores, new titles or restoration work. Those additions can be protected even though the underlying film is not. Use a copy whose music you can trace, or add your own score. Lloyd's name and likeness are a separate question, and I did not check them.",
+  "faq": [
+    [
+      "Can I use clips from Speedy in my own video?",
+      "Yes for the 1928 picture. It is a 1928 US publication, and Duke CSPD lists it among the works that entered the public domain on January 1, 2024. Check the music on your source copy: a modern score, new intertitles or other added material can be separately protected."
+    ],
+    [
+      "Is a restored Blu-ray of Speedy free to copy?",
+      "The 1928 film is free, but a disc release may add a new score or titles that remain protected. Ripping a copy-protected disc can also violate 17 U.S.C. 1201. Use an unprotected copy of the film, or one whose added material is licensed or in the public domain."
+    ]
+  ]
+}
