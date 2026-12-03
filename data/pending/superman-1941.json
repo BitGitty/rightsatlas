@@ -1,0 +1,93 @@
+{
+  "id": "superman-1941",
+  "title": "Superman",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's article on the film says the cartoons fell into the public domain when National Comics failed to renew their copyrights in the late 1960s/early 1970s. This dossier relies on Wikipedia for that lapse and has not seen the primary renewal record. The renewal claimant on record is unknown. The cartoons were released by Paramount Pictures and produced by Fleischer Studios, so it is not shown that National Comics was the relevant renewal owner. No Catalog of Copyright Entries volume or Copyright Office database search has been run, so the layer cannot report a negative result and stays unverified. If a search is done later, name the exact CCE volume (for example, Motion Pictures 1969) and the database searched.",
+          "source": "Wikipedia, Superman (1941 film)",
+          "url": "https://en.wikipedia.org/wiki/Superman_(1941_film)"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, so the recorded track normally shares the print's status. That status is itself unverified, and no separate music-rights check was made.",
+          "source": "research note",
+          "url": ""
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The cartoon features the Superman character, whose rights are a separate question from the cartoon print. No source has been cited here showing who holds the character rights today or whether they have lapsed, so this layer is undetermined. Wikipedia's account of the renewal lapse refers only to the cartoons.",
+          "source": "Wikipedia, Superman (1941 film)",
+          "url": "https://en.wikipedia.org/wiki/Superman_(1941_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Internet Archive hosts a collection titled 'THE COMPLETE ORIGINAL SUPERMAN TOONS - REMASTERED 4K HDR | Golden Age Fleisher Series'. Its description says it contains all 17 episodes of the Golden Age Superman theatrical cartoons, remastered and restored in 4K HDR by IPM Entertainment Studios, and the page carries a '© 2023 IPM Entertainment LLC' notice. Any added audio, upscaling or graphics in such a remaster could carry separate claims. I did not examine the remaster's contents or check its rights.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/the-complete-original-superman-toons-remastered-4k-hdr-golden-age-fleisher-series"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal volumes for 1968 and 1969 by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (search “Superman”; note it covers 1978+ records, so it will not show 1968–1969 renewals)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/superman.-1941.-s-01-e-01.-superman.aka.-the.-mad.-scientist",
+      "label": "Superman (1941), aka The Mad Scientist — Internet Archive upload",
+      "quality": "unverified user upload; condition not checked"
+    }
+  ],
+  "editorial": "Superman, also known as The Mad Scientist, is the first of the seventeen Superman cartoons. Dave Fleischer directed it, Fleischer Studios produced it, and Paramount released it on September 26, 1941.\n\nThe trap is that the cartoon and the character are separate questions. Wikipedia says the cartoons fell into the public domain when National Comics did not renew their copyrights in the late 1960s/early 1970s. I did not search the renewal records; no Catalog of Copyright Entries volume (for example, Motion Pictures 1968 or 1969) or database has been checked. The renewal claimant on record is unknown. Even if the print is free, the Superman character is a separate question that this dossier has not resolved, so new Superman material, logos and marketing can raise problems that the cartoon's status does not settle.",
+  "faq": [
+    [
+      "Is the 1941 Superman cartoon free to reuse?",
+      "Possibly, but I could not confirm it. Wikipedia says the renewal lapsed, but I have not seen the primary record and have not searched the renewal records. Search them yourself using the links given before you rely on it."
+    ],
+    [
+      "Can I make new Superman work after using this cartoon?",
+      "The cartoon's status does not settle that. The character is a separate question that I have not resolved, and a free print would not cover new Superman material, logos or branding."
+    ]
+  ]
+}
