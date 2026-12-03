@@ -1,0 +1,84 @@
+{
+  "id": "plane-crazy-1928",
+  "title": "Plane Crazy",
+  "year": 1928,
+  "country": "US",
+  "last_verified": "2026-12-03",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Walt Disney and Ub Iwerks cartoon. Duke CSPD's Public Domain Day 2024 page lists Plane Crazy (the silent version) among works entering the US public domain on 1 January 2024. The same page says the copies released after sound was added carry a 1929 (MCMXXIX) notice, so the sound version entered the public domain on 1 January 2025. Silent version: 1 Jan 2024. Sound version: 1 Jan 2025. Both terms have now expired.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2024 (listing and footnote 5 on the sound versions)",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Duke CSPD's Public Domain Day 2024 page lists the silent version of this Walt Disney and Ub Iwerks cartoon as entering the public domain on 1 January 2024. The sound version entered on 1 January 2025, per the same page's footnote on the 1929 notices.",
+          "source": "Duke CSPD, Public Domain Day 2024",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1955,
+      1956,
+      1957
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Plane Crazy”, ~1955, 1956, 1957)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/plane-crazy_1928",
+      "label": "Plane Crazy (1928) on the Internet Archive, credited to Walt Disney and Ub Iwerks",
+      "quality": "unverified"
+    }
+  ],
+  "editorial": "Plane Crazy is an early Mickey Mouse cartoon directed by Walt Disney and Ub Iwerks. It exists in a silent version and a later version with sound added.\n\nDuke's Center for the Study of the Public Domain lists the silent version among the works that entered the US public domain on 1 January 2024. Duke also says the sound versions carry 1929 notices, so they entered on 1 January 2025. The trap is that Mickey Mouse as a character brand is a separate question. Trademark rights do not expire with copyright, and the trademark layer here is left undetermined. Do not use Mickey, the name or the image, in a way that suggests Disney sponsors your project. The score layer is also left undetermined: this record has no primary source on the soundtrack's copyright status. Check any modern copy for added music or titles.",
+  "faq": [
+    [
+      "Can I upload Plane Crazy to YouTube or use clips in my own video?",
+      "The cartoon's copyright has expired in the US: the silent version on 1 January 2024 and the sound version on 1 January 2025. Use a copy with no later added music or titles you don't have rights to. Do not present your work as a Disney product."
+    ],
+    [
+      "Does the public domain status let me use Mickey Mouse on merchandise?",
+      "No. This record covers the film. Trademark is marked undetermined because it was not researched, and trademark law can still restrict how you use Mickey's name and image to sell goods or to suggest Disney is involved."
+    ]
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "id": "cinderella-1911",
+  "title": "Cinderella",
+  "year": 1911,
+  "country": "US",
+  "last_verified": "2026-12-03",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Cinderella (1911) is a Thanhouser Company film. The Internet Archive item gives its release date as December 22, 1911. thanhouser.org says only 'December 1911', and some sources list December 21. US works published before 1923 are public domain. The term for a 1911 work was at most 75 years, so it had run out by 1987 at the latest. No renewal question arises.",
+          "source": "Internet Archive item metadata; Thanhouser Film Preservation: Cinderella (1911)",
+          "url": "https://archive.org/details/Cinderella1911"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. thanhouser.org credits 'Scored by Andrew Crow' on the 2011 restored release. Any modern score or recording on a given copy is a separate work and is not covered by the print's expiry.",
+          "source": "Thanhouser Film Preservation",
+          "url": "https://thanhouser.org/films/cinderella/"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Internet Archive item describes the film as 'based on the fairy tale by Charles Perrault'. Perrault's tale is centuries old and far outside copyright.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/details/Cinderella1911"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "thanhouser.org lists a 2011 restoration by the British Film Institute, National Film Archive, scored by Andrew Crow. A faithful restoration adds no new copyright in the images. A new score can be protected.",
+          "source": "Thanhouser Film Preservation",
+          "url": "https://thanhouser.org/films/cinderella/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": null,
+    "diy_links": []
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/Cinderella1911",
+      "label": "Cinderella (1911), Thanhouser, starring Florence La Badie",
+      "quality": "MP4 stream, about 15 minutes"
+    }
+  ],
+  "editorial": "This is the Thanhouser Company's Cinderella, directed by George O. Nichols and released in December 1911 (the Internet Archive gives December 22). Florence La Badie plays Cinderella and Harry Benham plays the prince. thanhouser.org lists it at 900 feet and a running time of about 14 minutes. EYE Filmmuseum holds a print that thanhouser.org lists as complete. The BFI also holds a print, and its completeness is not recorded. A creator can use it as a short silent fairy-tale piece.\n\nThe images are free because the film was published in 1911. Works published before 1923 are public domain in the US, and no renewal check is needed. The trap is the copy. The 2011 BFI restoration is credited with a score by Andrew Crow. Take a copy that has no modern soundtrack, or score it yourself. Do not assume that a clean version is free of all additions.",
+  "faq": [
+    [
+      "Can I reuse the 1911 Thanhouser Cinderella in my own video?",
+      "Yes for the picture. It was published in 1911, and US works published before 1923 are public domain. Check which copy you start from, because the 2011 restored release carries a newer score by Andrew Crow that is a separate work."
+    ],
+    [
+      "Does the Perrault source story create a rights problem?",
+      "No. The Internet Archive describes the film as based on Charles Perrault's fairy tale, which is centuries old."
+    ]
+  ]
+}
