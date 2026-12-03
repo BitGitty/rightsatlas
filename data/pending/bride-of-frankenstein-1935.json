@@ -1,0 +1,81 @@
+{
+  "id": "bride-of-frankenstein-1935",
+  "title": "Bride of Frankenstein",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1962 (Vol 16, Nos 1-2), Renewal Registrations (July-Dec 1962), B section. Entry text as read from the archive.org full text: \"BRIDE OF FRANKENSTEIN, a photoplay in eight reels by Universal Pictures Corp. © 26Apr35; LP5500. Universal Pictures Co., Inc. (PWH); 12Dec62; R306308.\" So: original registration LP5500 dated 26 Apr 1935; renewal R306308 registered 12 Dec 1962; renewal claimant Universal Pictures Co., Inc., tagged PWH (proprietor of copyright in a work made for hire). A page number was not captured.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips 1962 (archive.org full text)",
+          "url": "https://archive.org/stream/catalogofcopyr3161213libr/catalogofcopyr3161213libr_djvu.txt"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "inferred",
+          "note": "Inferred, not verified. This is a sound film, so the recorded soundtrack and music were presumably covered by the registered and renewed photoplay. The composer was not identified, and I did not check for any separate registration or renewal of the music.",
+          "source": "Inferred from the print renewal entry above",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "inferred",
+          "note": "Inferred, not verified. The film is an adaptation of the Frankenstein story, and Mary Shelley's 1818 novel is long out of copyright. The film's own screenplay and added story elements are presumably part of the registered and renewed photoplay. Only the underlying novel material is free. No credits source was fetched, so the screenplay and source-material credits are unconfirmed.",
+          "source": "Inferred from the renewal entry for the photoplay",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962,
+      1963,
+      1964
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (renewals filed 1978 or later, not needed here because the renewal was found in 1962)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1962 Motion Pictures volume (archive.org), containing the renewal",
+        "url": "https://archive.org/details/catalogofcopyr3161213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Bride of Frankenstein is Universal Pictures' 1935 sequel to its 1931 Frankenstein. It is a studio-owned film. The 1962 Catalog of Copyright Entries lists the original registration as LP5500, dated 26 April 1935. It lists the renewal as R306308, registered 12 December 1962 by Universal Pictures Co., Inc. with the PWH (work made for hire) tag. That renewal came in the film's 28th year, which is the timing needed to keep the first term alive. A creator who wants clips or the full film should treat the print as still protected, not abandoned.\n\nThe trap is the Frankenstein name. Mary Shelley's 1818 novel is free for anyone to adapt, but that does not free this film. The film's own screenplay, story elements, soundtrack and filmed images are presumably covered by the renewed Universal copyright. I inferred this and did not check credits or separate music registrations. Reusing the novel's plot is fine. Copying the film's footage, dialogue or music needs a licence from the rights holder, or a fair-use analysis for a small excerpt. Universal's character marks and branding are a separate question that I did not research.",
+  "faq": [
+    [
+      "Is Bride of Frankenstein (1935) in the public domain in the US?",
+      "No. The 1962 Catalog of Copyright Entries lists renewal R306308 for the film, registered 12 December 1962 by Universal Pictures Co., Inc. (PWH). The original registration was LP5500, dated 26 April 1935. The first term was therefore extended. Check the renewal entry yourself before relying on this."
+    ],
+    [
+      "Can I adapt Mary Shelley's Frankenstein without clearing Universal's film?",
+      "Yes, for the novel. The 1818 book is free to use. The 1935 film's own screenplay, scenes, images and soundtrack are presumably protected (inferred, credits not checked), so do not copy them. Build from the novel instead."
+    ]
+  ]
+}
