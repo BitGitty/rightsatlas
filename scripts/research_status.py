@@ -162,7 +162,9 @@ def traffic():
            "sum(case when ts > now() - interval '7 days' and (referrer ilike '%google.%' or referrer ilike '%bing.%' "
            "or referrer ilike '%duckduckgo%') then 1 else 0 end), "
            "sum(case when ts > now() - interval '1 day' then 1 else 0 end) "
-           "from pageviews where site = 'rightsatlas' and ts > now() - interval '14 days'")
+           # 12-03: bots + our own test browsers out (11-17..21 had ~1,000 test/bot views reported as readers)
+           "from pageviews where site = 'rightsatlas' and ts > now() - interval '14 days' "
+           "and coalesce(kind, '') not in ('bot', 'automation')")
     try:
         out = subprocess.run([sys.executable, "D:/roomkaki/backend/run_sql.py", "-c", sql], capture_output=True,
                              text=True, encoding="utf-8", errors="replace", timeout=60).stdout.splitlines()
