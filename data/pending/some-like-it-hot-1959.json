@@ -1,0 +1,76 @@
+{
+  "id": "some-like-it-hot-1959",
+  "title": "Some Like It Hot",
+  "year": 1959,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No renewal search was performed and no renewal record was retrieved. A 1959 film is public domain only if it lacked a copyright notice or was not renewed. Neither is established here, so the print must be treated as protected until a renewal search is done by hand. The printed Catalog of Copyright Entries ended in 1978 and does not cover renewals filed in 1986-1987. Those are only in the Copyright Office online records.",
+          "source": "U.S. Copyright Office public records (landing page only; no search run)",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The recorded soundtrack of a sound film normally shares the film's copyright status. Because the print's status is undetermined, so is the score.",
+          "source": "research note",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the screenplay by Billy Wilder and I. A. L. Diamond is based on a screenplay by Robert Thoeren and Michael Logan for the 1935 French film Fanfare of Love (Fanfare d'amour). Wikipedia also says the original script was untraceable, so Walter Mirisch bought the rights to the script of the 1951 German remake, Fanfaren der Liebe. The French source's own US status was not checked.",
+          "source": "Wikipedia, Some Like It Hot (context only, not a primary source)",
+          "url": "https://en.wikipedia.org/wiki/Some_Like_It_Hot"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Some Like It Hot”, 1986 and 1987)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Some Like It Hot is Billy Wilder's 1959 comedy for the Mirisch Company, released through United Artists in March 1959. Wikipedia says it is based on the 1935 French film Fanfare of Love (Fanfare d'amour). A creator would want it for its famous cross-dressing farce and its black-and-white cinematography by Charles Lang.\n\nThe rights trap is that nothing here shows the film is free to use. A 1959 US film is public domain only if it lacked a copyright notice or its copyright was never renewed, and the renewal window ran 1986 to 1987. I could not confirm either point. No renewal search was performed in this session. The printed Catalog of Copyright Entries ended in 1978, so renewals from 1986-1987 are only in the Copyright Office online records. Archive.org upload pages are not evidence of status. Until a hand search of the Copyright Office records for 1986-1987 comes back empty, treat the print, the score and the story as protected.",
+  "faq": [
+    [
+      "Is Some Like It Hot (1959) in the public domain?",
+      "Not established. A 1959 US film is public domain only if it lacked a copyright notice or was not renewed in 1986-1987. I could not check either point, so assume it is protected until you search the Copyright Office public records (publicrecords.copyright.gov) yourself. The printed Catalog of Copyright Entries does not cover those years."
+    ],
+    [
+      "Can I use a copy from the Internet Archive?",
+      "Not safely. An upload there does not show the film is public domain, and uploaders often post protected films. Confirm the renewal status first."
+    ]
+  ]
+}

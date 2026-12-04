@@ -1,0 +1,88 @@
+{
+  "id": "the-three-stooges-1934",
+  "title": "The Three Stooges",
+  "year": 1934,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The queue row is titled only 'The Three Stooges' (1934) with the note 'Men in Black'. This dossier treats it as the Columbia short Men in Black (dir. Raymond McCarey, released 28 September 1934, Columbia Pictures). Because the release was in 1934, any renewal would fall in 1962. Wikipedia supports only these film facts.",
+          "source": "Wikipedia, Men in Black (1934 film)",
+          "url": "https://en.wikipedia.org/wiki/Men_in_Black_(1934_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "No renewal search is supported or recorded here. The Catalog of Copyright Entries Motion Pictures and Filmstrips volumes for 1962 (Vol 16) and 1963 (Vol 17) have not been searched, and the Copyright Office public catalog has not been searched. No renewal entry was located and absence is not verified, so the print status stays undetermined.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1962, Vol 16 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score's status is assumed to follow the print's, which is undetermined, so the score is too. Any separate music-cue copyright was not checked.",
+          "source": "research note",
+          "url": "https://archive.org/details/the-three-stooges-003-men-in-black-1934-moe-larry-curley-div-x-da-baron-18m-05s"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search 'Men in Black', Columbia Pictures, 1934)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1962 Motion Pictures and Filmstrips, Jan-Dec, Vol 16 (archive.org) - check the renewal listings by hand",
+        "url": "https://archive.org/details/catalogofcopyr3161213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1963 Motion Pictures and Filmstrips, Jan-Dec, Vol 17 (archive.org) - check for renewals published the following year",
+        "url": "https://archive.org/details/catalogofcopyr3171213libr"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/the-three-stooges-003-men-in-black-1934-moe-larry-curley-div-x-da-baron-18m-05s",
+      "label": "Men in Black (1934), Internet Archive upload (18m 05s)",
+      "quality": "DivX rip in the Community Video collection; the identifier resolves, but the upload does not establish the film's rights status"
+    }
+  ],
+  "editorial": "The queue row says only 'The Three Stooges, 1934'. The best match is Men in Black, the Columbia short directed by Raymond McCarey and released 28 September 1934. It is the only Stooges short nominated for an Academy Award (Best Short Subject, Comedy).\n\nThe rights trap is that its status is unresolved. A 1934 release could only be public domain through a missing renewal in 1962, and this research did not confirm that. No CCE volume or Copyright Office search is recorded as completed. Public availability on Internet Archive does not mean the film is free to reuse. Do not treat the film as free until the 1962 and 1963 CCE volumes and the Copyright Office catalog have been checked by hand. Separately, 'Three Stooges' names and likenesses are commonly licensed, and no trademark research was done here.",
+  "faq": [
+    [
+      "Is Men in Black (1934) in the public domain?",
+      "Not established. It is a 1934 Columbia release, so only a missing 1962 renewal could free it. No renewal search is recorded as completed, and the Copyright Office catalog was not searched. Do the full check before treating it as free."
+    ],
+    [
+      "Can I use the Internet Archive copy in my project?",
+      "An Internet Archive upload is not proof of public-domain status. The listed copy is a DivX rip in the Community Video collection. Use it for viewing, and clear the print's renewal status before reusing it. Also clear any Stooges name or likeness licensing if you use it commercially."
+    ]
+  ]
+}
