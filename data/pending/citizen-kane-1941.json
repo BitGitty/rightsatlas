@@ -1,0 +1,66 @@
+{
+  "id": "citizen-kane-1941",
+  "title": "Citizen Kane",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Searched the text of the archive.org item for the Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1968 (Vol 22, No 1-2). The item page now lists it as covering January-December 1968. The search covered only the portion of the text the fetch tool retrieved. I cannot say which pages or sections that was, or whether it was the whole volume. I found no match for 'CITIZEN KANE' in that portion. This result is inconclusive: a partial read that finds nothing does not show the entry is absent, and it gives no reason to doubt a renewal. A work published in 1941 would be renewed in year 27 or 28, which means 1968 or 1969. I did not search the 1969 CCE volumes, and I did not search any other 1968 volume. No renewal number, date or claimant is confirmed here. Follow-up: the US Copyright Office records and the CCE motion-picture volumes for 1968-1969.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1968 (archive.org) - partial text searched, no match found, inconclusive",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969
+    ],
+    "negative_result": "Inconclusive. Only a retrieved portion of the 1968 Motion Pictures CCE item (archive.org) was searched, and it showed no match for 'CITIZEN KANE'. The 1969 volumes and any other 1968 volumes were not searched. This does not weaken the view that the film was renewed.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “Citizen Kane” (renewals filed 1978 or later; also useful for checking any 1968-1969 entry)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — 1968 Motion Pictures item (Parts 12-13, Vol 22 No 1-2); only a partial text search was done, so check it fully and also the 1969 volumes",
+        "url": "https://archive.org/details/catalogofc19683221213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Citizen Kane (1941) is believed to still be protected by copyright in the US. This dossier has not confirmed that. I did not verify a renewal number, date or claimant, and I am not stating any. The one check I ran was a partial text search of a 1968 Catalog of Copyright Entries motion-picture volume. It found no match, and that result is inconclusive. It is not a reason to doubt the renewal. The 1969 volumes and the rest of 1968 were not searched.\n\nA creator who wants clips or footage should confirm the status in the US Copyright Office records and the Catalog of Copyright Entries volumes for 1968-1969. If the film is still protected, get a license from the current rights holder. I did not research the current owner, any score or music registration, any restoration or any trademark claims.",
+  "faq": [
+    [
+      "Is Citizen Kane in the public domain in the US?",
+      "It is believed to still be protected. I have not confirmed the renewal record. My one partial search of a 1968 Catalog of Copyright Entries volume was inconclusive. Confirm the record in the Copyright Office or CCE volumes for 1968-1969 before relying on any use."
+    ],
+    [
+      "Can I use a clip of Citizen Kane because it was made in 1941?",
+      "Not on the basis of age alone. The film is believed to still be protected, so you would need a license or a fair-use analysis for the specific use. Free copies online are not evidence that the film is free. Confirm the status in the Copyright Office or CCE records."
+    ]
+  ]
+}
