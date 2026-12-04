@@ -1,0 +1,90 @@
+{
+  "id": "them-1954",
+  "title": "Them!",
+  "year": 1954,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No search of the Catalog of Copyright Entries or of the Copyright Office renewal records was performed for Them! (1954). No registration or renewal record was looked up, so the renewal status is unknown and a missing renewal cannot be claimed. For a work published in 1954, the renewal year is year 28 (calendar 1982), and a renewal could be filed early in year 27 (1981). The renewal window is therefore 1981-1982. It has to be checked by hand in the Copyright Office public records.",
+          "source": "No search performed; no volume cited as evidence",
+          "url": null
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Inference only: the film has a soundtrack, and no music copyright registration, composer or publisher was checked. The score's status is unresolved.",
+          "source": "RightsAtlas inference (no external source)",
+          "url": null
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "An Internet Archive upload by Filmsleague, titled 'Them (1954)', has a main file named 'Them 1954 colorized.mp4'. The page does not name a colorizer or a colorization date, and no colorization copyright was located. Whether this copy is a protected colorized version is unverified. Do not reuse it without clearing it.",
+          "source": "Internet Archive item page, Filmsleague upload, 'Them 1954 colorized.mp4'",
+          "url": "https://archive.org/details/them-1954-filmsleague"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1981,
+      1982
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Them!”, ~1981, 1982)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1954 (archive.org) — original registration",
+        "url": "https://archive.org/details/catalogofcopyrig381213lib"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/Them.theatrical",
+      "label": "Them! (1954), community upload of the theatrical version. Rights status unresolved.",
+      "quality": "unverified community upload; the item page lists color and sound, but picture and audio quality were not checked"
+    }
+  ],
+  "editorial": "Them! (1954) is the Warner Bros. giant-ant monster film directed by Gordon Douglas. The cast includes James Whitmore, James Arness, Edmund Gwenn and Sandy Descher. Its Internet Archive upload is a community copy, not a rights-cleared one. A reuser wants it for clips, remixes and horror-history projects.\n\nThe trap is the print itself. No renewal search has been done yet, so neither the existence nor the absence of a renewal is established. Assume the film is protected until the Copyright Office records say otherwise. A separate Internet Archive upload is labeled as a colorized version. Its colorizer and any colorization copyright are unverified, so clear it before any reuse.",
+  "faq": [
+    [
+      "Can I use clips of Them! (1954) today?",
+      "Not safely yet. The print's renewal status is unresolved. Search publicrecords.copyright.gov for a renewal filed around 1981 to 1982 before relying on it. Assume it is protected until that check is done."
+    ],
+    [
+      "Is the colorized Them! on archive.org free to reuse?",
+      "Not safely. The upload is labeled colorized, but no colorizer or colorization copyright was found, and the underlying film's status is also unresolved. Being hosted on the Internet Archive does not clear the rights."
+    ]
+  ]
+}
