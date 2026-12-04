@@ -1,0 +1,92 @@
+{
+  "id": "popeye-the-sailor-1933",
+  "title": "Popeye the Sailor",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips 1961 volume, renewal section: POPEYE THE SAILOR, a motion picture in one reel, original claimant Paramount Productions (registration MP4160), renewed by United Artists Associated, Inc. (proprietor of copyright in a work made for hire), renewal received 20 Mar 1961, renewal number R272748. The title, studio and one-reel format match the 1933 Fleischer short. I could not read the OCR text of the original registration line cleanly, so the original registration date is not quoted here.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1961 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1933 short is a sound film, so its recorded track shares the status of the film itself. The renewed copyright covers the whole motion picture, track included. I have not separately checked the status of any underlying song.",
+          "source": "RightsAtlas analysis",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The short features the Popeye character from E.C. Segar's Thimble Theatre comic strip, published by King Features. The strip is a separate work with its own copyright history. I did not check strip publication dates or renewals, so this layer is left undetermined.",
+          "source": "RightsAtlas analysis",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Popeye is a long-running commercial character and brand. I did not verify who owns current marks or what they cover, so this layer is undetermined. Check before using the name or character on merchandise.",
+          "source": "RightsAtlas analysis",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1960,
+      1961,
+      1962
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Popeye the Sailor”, ~1960, 1961, 1962)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Popeye the Sailor (1933) is the Fleischer Studios short that launched Popeye as a Paramount cartoon series, a one-reeler in the Betty Boop series. It matters to anyone making Popeye compilations, remixes or history videos, because it is the character's first screen appearance.\n\nThe rights trap is that this short is not free to reuse. The 1961 Catalog of Copyright Entries lists a renewal for a one-reel Popeye the Sailor: registration MP4160, original claimant Paramount Productions, renewed by United Artists Associated, Inc. as a work made for hire (R272748, received 20 March 1961). Because of that renewal, the print's US copyright did not lapse at 28 years. Popeye as a character also has separate comic-strip and trademark layers that I did not resolve.",
+  "faq": [
+    [
+      "Can I upload the 1933 Popeye the Sailor cartoon to YouTube or use clips in my film?",
+      "Not on the basis of a lapsed copyright. A renewal appears in the 1961 Catalog of Copyright Entries (R272748, United Artists Associated, Inc.), so treat the film as protected. Copies on Internet Archive do not change that. Get a licence or rely on fair use for brief clips."
+    ],
+    [
+      "Is Popeye the character free to use if I make my own cartoon?",
+      "Not safely. I did not resolve the status of the Thimble Theatre strip underlying the character, and I found nothing confirming that Popeye trademarks are free. Check the strip and the current marks before using the name, face or catchphrases commercially."
+    ]
+  ]
+}

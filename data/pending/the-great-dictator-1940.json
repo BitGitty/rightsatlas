@@ -1,0 +1,85 @@
+{
+  "id": "the-great-dictator-1940",
+  "title": "The Great Dictator",
+  "year": 1940,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips 1968 (Vol 22, Nos 1-2): 'GREAT DICTATOR, A PHOTOPLAY IN THIRTEEN REELS BY CHARLES CHAPLIN FILM CORP. © 31Oct40; L10041. ROY EXPORT CO. ESTABLISHMENT; 18Apr68; R433974.' The volume's name index also lists 'THE GREAT DICTATOR (R)' under Roy Export Co. Establishment. The 1940 copyright was renewed in its 28th year, so the print is still under copyright.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1968 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film. The recorded soundtrack is part of the same renewed motion-picture copyright (R433974) and is not free of it. I did not confirm any separate music registration.",
+          "source": "Derived from the renewal entry above",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Catalog entry describes the work as a photoplay by Charles Chaplin, and it was renewed with the film. The story and screenplay are covered by the same renewal. I did not find or verify any pre-existing source work.",
+          "source": "Derived from the renewal entry above",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1967,
+      1968,
+      1969
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Great Dictator”, ~1967, 1968, 1969)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Great Dictator is Charles Chaplin's 1940 sound feature, registered in the Catalog of Copyright Entries as a photoplay in thirteen reels by Charles Chaplin Film Corp. It was registered on 31 October 1940 as L10041. A creator might want it for its fame, its clip value and its place in Chaplin's career.\n\nIt is not a clearance candidate. The copyright was renewed on 18 April 1968 as R433974, with Roy Export Co. Establishment as the renewal claimant. That renewal covers the film, its soundtrack and its screenplay. Copies on video sites do not change that status, and the renewal entry is the thing to check before reuse.",
+  "faq": [
+    [
+      "Is The Great Dictator in the public domain in the US?",
+      "No. The 1940 copyright was renewed in 1968 (R433974, Roy Export Co. Establishment), so the film, its soundtrack and its story remain protected. Reuse needs a license or a fair-use analysis."
+    ],
+    [
+      "Does an Internet Archive copy mean I can reuse the film?",
+      "No. Hosting on a video site is not a rights determination. The renewal record is what controls, and this film has one."
+    ]
+  ]
+}

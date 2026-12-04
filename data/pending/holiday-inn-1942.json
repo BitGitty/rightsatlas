@@ -1,0 +1,85 @@
+{
+  "id": "holiday-inn-1942",
+  "title": "Holiday Inn",
+  "year": 1942,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No renewal entry was found, but the check is incomplete. Only the first ~39,000 characters of the Jan–Jun 1970 Catalog of Copyright Entries motion-picture volume were read verbatim. The 1969 volumes were not read. Absence of a renewal is therefore not established.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan–Jun 1970 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19703241213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Irving Berlin wrote twelve songs for the film, including 'White Christmas'. The separate copyright and renewal status of each song was not checked.",
+          "source": "Wikipedia, Holiday Inn (film)",
+          "url": "https://en.wikipedia.org/wiki/Holiday_Inn_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Universal released a colorized version on 2008-10-14, colorized by Legend Films. Colorization is added material that can carry its own copyright. No faithful restoration was identified.",
+          "source": "Wikipedia, Holiday Inn (film)",
+          "url": "https://en.wikipedia.org/wiki/Holiday_Inn_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1969,
+      1970,
+      1971
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Holiday Inn”, ~1969, 1970, 1971)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, Jan–Jun 1970 (archive.org) — check the renewal listings for HOLIDAY INN",
+        "url": "https://archive.org/details/catalogofc19703241213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Holiday Inn is the 1942 musical in which Irving Berlin wrote twelve songs for the story of a country inn that opens only on holidays. One of them, 'White Christmas', won the 1943 Academy Award for Best Original Song. A creator would want it for the Christmas and holiday-season material. It is also the film in which the song first appeared.\n\nThis dossier does not establish that any part of the film is free to use. The renewal check for the 1942 film is incomplete: the 1970 catalog volume was only partly read and the 1969 volumes were not read. The Berlin songs are separate works with their own copyright histories, and none of their status has been checked. Clearing the print therefore does not clear the music. Copies online include colorized versions. A colorization such as Legend Films' 2008 version for Universal is added material and can carry its own copyright. Check the renewal records yourself before reusing the film.",
+  "faq": [
+    [
+      "Is Holiday Inn (1942) in the public domain?",
+      "Not established. The renewal search is incomplete, and no renewal or lapse has been confirmed from the Catalog of Copyright Entries or the Copyright Office records. Treat the film as protected until you have checked them."
+    ],
+    [
+      "Can I use 'White Christmas' from the film?",
+      "Do not assume so. The songs have their own copyright status, separate from the film's, and this research did not confirm it. Check each song's registration and renewal before using the music."
+    ]
+  ]
+}
