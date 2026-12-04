@@ -1,0 +1,72 @@
+{
+  "id": "house-of-wax-1953",
+  "title": "House of Wax",
+  "year": 1953,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No renewal search was performed. The Copyright Office public records and the Catalog of Copyright Entries (Motion Pictures, 1980 and 1981 renewal-year volumes) were not queried, so the print's status is unresolved. Do not treat it as public domain until those renewal records are checked by hand.",
+          "source": "No renewal search performed",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "Basic film facts, as stated on the Wikipedia article fetched 2026-12-04: premiered in New York on April 10, 1953, with general release on April 25; directed by André de Toth; Warner Bros. Pictures; stars Vincent Price; described as the first color 3D feature from a major American studio. The article also says the Library of Congress selected it for the National Film Registry in 2014. The Library of Congress registry page itself returned HTTP 403 and was not read directly.",
+          "source": "Wikipedia, House of Wax (1953 film)",
+          "url": "https://en.wikipedia.org/wiki/House_of_Wax_(1953_film)"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1980,
+      1981
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “House of Wax”, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "House of Wax is the 1953 Warner Bros. horror film directed by André De Toth and starring Vincent Price, made for 3D exhibition. A creator would want it for its star and for its clips and posters.\n\nThe rights trap is that its copyright status has not been established. No renewal search was performed, so we could neither find nor rule out a renewal registration. A 1953 studio film from Warner Bros. should be assumed protected until a renewal search is done by hand.",
+  "faq": [
+    [
+      "Is House of Wax (1953) in the public domain?",
+      "Not established. No renewal search was performed, so we could not confirm whether the 1953 copyright was renewed. Run the Copyright Office public records search for renewals filed in 1980 and 1981 before reusing the film."
+    ],
+    [
+      "Can I use the Internet Archive copy of House of Wax?",
+      "An upload being online does not clear it. Its legal status depends on the unresolved renewal question. Some uploads may also include material that is not part of the original film."
+    ]
+  ]
+}
