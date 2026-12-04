@@ -1,0 +1,92 @@
+{
+  "id": "pinocchio-1940",
+  "title": "Pinocchio",
+  "year": 1940,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1967 volume lists the renewal: PINOCCHIO, from the story by Collodi, a motion picture in ten reels by Walt Disney Productions, originally registered 3JAN40 (L9415), renewed 20MAR67 by Walt Disney Productions (PWH), renewal no. R406910. The title, claimant and 1940 registration match this film, so the copyright was renewed in its 28th year.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1967, Vol 21 No 1-2 (Library of Congress, Copyright Office)",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score (by Leigh Harline and Paul J. Smith) is part of the film's soundtrack, so the renewed copyright in the film covers the soundtrack as heard in the film. The separately published sheet music for the songs (for example 'When You Wish Upon a Star') was not checked: no CCE music registration or renewal volumes were searched, and those songs may have their own registrations and renewals. This note makes no claim about them.",
+          "source": "Wikipedia, Pinocchio (1940 film)",
+          "url": "https://en.wikipedia.org/wiki/Pinocchio_(1940_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The source novel, Carlo Collodi's The Adventures of Pinocchio, was published in 1883, so the underlying story can be reused freely. Disney's own additions to the story are part of the renewed 1940 film and remain protected.",
+          "source": "Wikipedia, Pinocchio (1940 film)",
+          "url": "https://en.wikipedia.org/wiki/Pinocchio_(1940_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film had a digital restoration for its 1992 theatrical reissue, and a 70th Anniversary Edition Blu-ray, with a new restoration by Lowry Digital, was released on March 10, 2009. The underlying film is still under renewed copyright, so these releases are not a route to free reuse.",
+          "source": "Wikipedia, Pinocchio (1940 film)",
+          "url": "https://en.wikipedia.org/wiki/Pinocchio_(1940_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1967,
+      1968,
+      1969
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Pinocchio”, ~1967, 1968, 1969)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Pinocchio is Walt Disney Productions' second animated feature. It premiered at the Center Theatre in New York on February 7, 1940, and was released in theatres on February 23. Ben Sharpsteen and Hamilton Luske supervised the direction, and Leigh Harline and Paul J. Smith wrote the score. It is a popular reuse request because the story is old and familiar, but the film is not free to use.\n\nThe rights trap is the renewal. The film was registered on January 3, 1940 (L9415), and Walt Disney Productions renewed it on March 20, 1967 (R406910), as the 1967 Catalog of Copyright Entries shows. Collodi's novel, published in 1883, is free to adapt. The Disney film's own character designs, animation and soundtrack are not. A new version made from the novel is safe. Footage or the soundtrack taken from the 1940 film is not. Separately published sheet music for the songs was not checked.",
+  "faq": [
+    [
+      "Can I use clips from Disney's 1940 Pinocchio?",
+      "No. Walt Disney Productions renewed the copyright on March 20, 1967 (R406910). Copies of the film, including restored releases, still carry that protection."
+    ],
+    [
+      "Can I make my own Pinocchio film or book?",
+      "Yes, if you work from Collodi's novel, which was published in 1883. Do not copy Disney's added elements, such as its character designs, animation or songs. Also check Disney's trademark rights before you use the name or characters commercially."
+    ]
+  ]
+}
