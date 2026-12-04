@@ -1,0 +1,103 @@
+{
+  "id": "island-of-lost-souls-1932",
+  "title": "Island of Lost Souls",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1960 (Vol. 14, No. 1-2), Renewal Registrations section, lists: ISLAND OF LOST SOULS, a photoplay in eight reels by Paramount Productions, © 29Dec32; L3518. Emka, Ltd. (PWH); 8Jan60; R249574. The renewal was filed inside the 28th-year window, so the copyright continued. I did not record the printed page number.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1960, Vol. 14 No. 1-2 (full text, Renewal Registrations section)",
+          "url": "https://archive.org/stream/catalogofcopyr3141213libr/catalogofcopyr3141213libr_djvu.txt"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film. The score and soundtrack are treated as part of the film's renewed copyright (R249574). No composer credit was identified.",
+          "source": "Derived from the print-layer renewal entry (CCE 1960, R249574)",
+          "url": "https://archive.org/stream/catalogofcopyr3141213libr/catalogofcopyr3141213libr_djvu.txt"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source novel, H. G. Wells's The Island of Doctor Moreau, was published in 1896 (Heinemann, UK; Stone & Kimball, US). A work published in 1896 is long past any US term, so the novel itself is free. The 1932 screenplay and the film's original additions are covered by the renewed film copyright.",
+          "source": "Wikipedia, The Island of Doctor Moreau (publication year and publishers)",
+          "url": "https://en.wikipedia.org/wiki/The_Island_of_Doctor_Moreau"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Per Wikipedia (citing Dave Kehr, New York Times, 21 Oct 2011), the original camera negative is lost and the film survived only through positive prints of varying quality. Criterion's 2011 DVD and Blu-ray transfer was assembled from several surviving elements. I could not confirm which elements were used, because the Criterion and DVD Talk pages blocked access. Wikipedia says Eureka's Masters of Cinema release followed in 2012 and uses the same restoration. This is unverified, because it rests on Wikipedia alone. Any added commentary and booklet material is separately protected. The film itself remains under its renewed copyright.",
+          "source": "Wikipedia, Island of Lost Souls (1932 film), home media section; cites Kehr, New York Times, 21 Oct 2011 (secondary source, not a primary release page)",
+          "url": "https://en.wikipedia.org/wiki/Island_of_Lost_Souls_(1932_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Island of Lost Souls”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/island.-of.-lost.-souls.-1932",
+      "label": "Island of Lost Souls (1932), full film, about 70 min (user upload; not a rights clearance)",
+      "quality": "user upload, full feature"
+    },
+    {
+      "url": "https://archive.org/details/island-of-lost-souls-1932",
+      "label": "Island Of Lost Souls 1932, full film, about 70 min (user upload; not a rights clearance)",
+      "quality": "user upload, full feature"
+    }
+  ],
+  "editorial": "Island of Lost Souls is Paramount's 1932 adaptation of H. G. Wells's 1896 novel The Island of Doctor Moreau. Plenty of creators want it: it is a landmark of early horror, and the Internet Archive hosts full-length copies. That popularity is why many people assume it is free to reuse.\n\nIt is not free. Paramount registered the film on 29 December 1932 (L3518), and the 1960 Catalog of Copyright Entries lists a renewal filed 8 January 1960 by EMKA, Ltd. (R249574), so the copyright was extended. Only Wells's novel is free, and you can adapt that. The 1932 screenplay, the images and the recorded sound are not. The Internet Archive uploads show what people have posted, not what has been cleared. Treat any clip, poster or still from the film as still under copyright unless you can clear it.",
+  "faq": [
+    [
+      "Can I upload or sell the 1932 film Island of Lost Souls?",
+      "Not on the basis of public domain. The 1932 copyright was renewed in January 1960 (R249574), per the Catalog of Copyright Entries. Being on the Internet Archive does not clear it. Get a licence from the current rights holder, or rely on a use you can defend, such as fair use."
+    ],
+    [
+      "Can I make my own film from the same story?",
+      "Yes, if you start from H. G. Wells's 1896 novel The Island of Doctor Moreau, which is free to adapt. Do not copy the 1932 film's own additions, such as its screenplay, dialogue and scenes. Those are covered by the renewed film copyright."
+    ]
+  ]
+}

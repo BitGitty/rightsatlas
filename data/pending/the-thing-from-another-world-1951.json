@@ -1,0 +1,81 @@
+{
+  "id": "the-thing-from-another-world-1951",
+  "title": "The Thing from Another World",
+  "year": 1951,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Our catalog script listed renewal RE0000050597 (1979), titled 'The Thing from another world; screenplay. By Charles Lederer & R K O Radio Pictures, Inc.', claimant R K O General, Inc. (PWH). I could not open the record detail on the JavaScript-based Copyright Office site, and I did not check a Catalog of Copyright Entries volume. The entry is titled as a renewal of the screenplay. It is not confirmed that it covers the motion picture itself. The renewal status of the film is therefore undetermined. Before reuse, open the record and check the 1979 CCE Motion Pictures renewal volume.",
+          "source": "US Copyright Office public records (RE0000050597), unopened",
+          "url": null
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's article on the film credits the music to Dimitri Tiomkin. It says nothing about a copyright renewal for the score. We did not search for a score renewal in the Copyright Office public records or in any Catalog of Copyright Entries music renewal volume, so the score's status is undetermined.",
+          "source": "Wikipedia, The Thing from Another World",
+          "url": "https://en.wikipedia.org/wiki/The_Thing_from_Another_World"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on John W. Campbell Jr.'s novella 'Who Goes There?', published in Astounding Science Fiction, August 1938. Wikipedia's article on the novella says 'Campbell renewed the copyright in 1965.' That is the only source. I did not check it against a Catalog of Copyright Entries volume, so the renewal rests on Wikipedia alone. To confirm it, search the 1965 or 1966 CCE Books/Pamphlets renewal volumes.",
+          "source": "Wikipedia, Who Goes There?",
+          "url": "https://en.wikipedia.org/wiki/Who_Goes_There%3F"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1978,
+      1979,
+      1980
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Thing from Another World”, ~1978, 1979, 1980)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Thing from Another World is RKO's science-fiction horror film, released April 7, 1951. It was produced by Edward Lasker and Howard Hawks through Hawks's Winchester Pictures Corporation. Christian Nyby is the credited director, and sources dispute how much of it Hawks directed. Charles Lederer wrote the screenplay, with uncredited work by Hawks and Ben Hecht, and Dimitri Tiomkin composed the score. It adapts John W. Campbell Jr.'s 1938 novella 'Who Goes There?', and the film was selected for the National Film Registry in 2001.\n\nIts rights status is unresolved. Our catalog search listed a 1979 renewal, RE0000050597, titled as a renewal of the screenplay by Charles Lederer and RKO Radio Pictures, with R K O General, Inc. as claimant. We could not open the record, so we do not know whether it covers the film itself. Wikipedia says Campbell renewed the story's copyright in 1965. That rests on Wikipedia alone and is unchecked against the CCE. We did not search for a score renewal, so the score's status is unknown. Do not treat the film as free to reuse. Check the Copyright Office record and the CCE volumes yourself.",
+  "faq": [
+    [
+      "Is The Thing from Another World (1951) in the public domain?",
+      "Unknown. Our catalog search listed a 1979 renewal, RE0000050597, titled as a renewal of the screenplay by Charles Lederer and RKO Radio Pictures. We could not open the record, so we cannot say whether it covers the film. Check the record and the 1979 CCE Motion Pictures renewal volume before relying on any copy."
+    ],
+    [
+      "Does a free online copy mean I can reuse the film?",
+      "No. Uploads on the Internet Archive or elsewhere do not settle the rights. The film's status, the Tiomkin score's status and the Campbell story's status are each unconfirmed here. Verify them before reuse, or get a license from the rights holder."
+    ]
+  ]
+}

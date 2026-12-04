@@ -1,0 +1,93 @@
+{
+  "id": "the-day-the-earth-stood-still-1951",
+  "title": "The Day the Earth Stood Still",
+  "year": 1951,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Renewal NOT verified. No Copyright Office record or Catalog of Copyright Entries page showing a renewal for this film could be read. The Copyright Office public-records site returned no searchable content when fetched, and no CCE volume was searched. A 1951 film's 28th-year renewal window fell in 1979, so a 1979 renewal is plausible, but it is unconfirmed. Status stays 'undetermined' (likely not PD, unverified) until the record is checked.",
+          "source": "US Copyright Office public records (search portal only; no record read)",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "The metadata of an Internet Archive item for the film quotes a videodisc sleeve notice: 'Copyright notice on videodisc sleeve: c1951, Twentieth Century-Fox Film Corporation, renewed, 1979, Twentieth Century-Fox Film Corporation'. This is third-party video-release text, not a Copyright Office record. It is corroboration only.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/thedaytheearthstoodstill_201608"
+        },
+        {
+          "type": "research_note",
+          "note": "The same item's file metadata shows video files of about 712 seconds (11:52), against a stated release playing time of 92 minutes ('according to: Film daily yearbook, 1952'). It is therefore a short excerpt, not the full film. I did not check other Internet Archive items.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/thedaytheearthstoodstill_201608"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The music is by Bernard Herrmann, per the film's Wikipedia page. The score's status depends on the film's renewal, which is unverified, and I did not check whether the underlying score has a separate registration or renewal.",
+          "source": "Wikipedia, The Day the Earth Stood Still",
+          "url": "https://en.wikipedia.org/wiki/The_Day_the_Earth_Stood_Still"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay by Edmund H. North is based on the 1940 short story 'Farewell to the Master' by Harry Bates. It was first published in Astounding Science Fiction, October 1940. I did not check whether the story's copyright was renewed.",
+          "source": "Wikipedia, Farewell to the Master",
+          "url": "https://en.wikipedia.org/wiki/Farewell_to_the_Master"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1978,
+      1979,
+      1980
+    ],
+    "negative_result": "Not completed. No renewal record was read, and no CCE volume was searched, so there is neither a confirmed hit nor a confirmed miss.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “The Day the Earth Stood Still”, renewals registered 1979 (also check 1978 and 1980)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — search for the 1979 Motion Pictures and Filmstrips volumes and check the renewal listings under “Day the Earth Stood Still”",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+1979+motion+pictures+and+filmstrips"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Day the Earth Stood Still is Twentieth Century-Fox's 1951 science-fiction feature. Robert Wise directed it, Edmund H. North wrote the screenplay, and Bernard Herrmann composed the music. It was released on September 18, 1951 and runs 92 minutes. North adapted it from Harry Bates's short story 'Farewell to the Master', first published in Astounding Science Fiction in October 1940. A creator would want it for the Klaatu and Gort imagery and for Herrmann's score.\n\nThe print's US status is undetermined. A sleeve notice on an Internet Archive item says 'renewed, 1979', and a 1979 renewal would fit the 28-year window, so it is likely not public domain. But that is third-party video-release text, and we could not read a Copyright Office or Catalog of Copyright Entries record to confirm the renewal. Check one of those before relying on it. The Internet Archive item we checked is only an excerpt of about 12 minutes, not a clean, licensed copy of the film.",
+  "faq": [
+    [
+      "Is The Day the Earth Stood Still in the public domain in the US?",
+      "Unconfirmed. It is likely not public domain: an Internet Archive sleeve notice says the film was renewed in 1979. We have not confirmed the renewal in the Copyright Office or Catalog of Copyright Entries records. If the renewal is confirmed, reuse likely requires a licence from the rights holder."
+    ],
+    [
+      "Can I use the Internet Archive copy of the film?",
+      "Do not assume so. The item we checked runs only about 12 minutes, against a 92-minute film. Being hosted there does not clear the rights, and a renewed copyright, if confirmed, would still apply to the underlying film."
+    ]
+  ]
+}
