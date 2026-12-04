@@ -1,0 +1,74 @@
+{
+  "id": "psycho-1960",
+  "title": "Psycho",
+  "year": 1960,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "The 1960 Catalog of Copyright Entries (Motion Pictures, Jan-Dec 1960) lists PSYCHO, Shamley Productions, released by Paramount Pictures, 108 min., sd., b&w, based on the novel by Robert Bloch. Claimant Shamley Productions, Inc.; registered 16 Jun 1960; LP16674. The film was therefore registered, and a renewal in its 28th year (1987-1989) is the question. I did not retrieve a renewal record in this session, so I cannot call the print public domain.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1960 CCE entry states the film is based on the novel by Robert Bloch. The novel's own publication and renewal status was not checked, so the story layer is unresolved.",
+          "source": "Catalog of Copyright Entries, 1960 Motion Pictures",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1987,
+      1988,
+      1989
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Psycho”, ~1987, 1988, 1989)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Psycho is Alfred Hitchcock's 1960 thriller, released by Paramount Pictures and based on Robert Bloch's novel. The 1960 Catalog of Copyright Entries shows it registered on 16 June 1960 as LP16674 by Shamley Productions, Inc., a 108-minute black-and-white sound feature. Nothing in the registration record suggests a notice failure, so any claim that the print is free would have to rest on a missing renewal.\n\nThe rights trap is that the renewal record has not been confirmed here. Until someone finds a Copyright Office renewal record or shows that none exists for 1987-1989, treat the film as protected. The source novel is a second, separate copyright. The film is not a safe reuse candidate on the evidence gathered, and clips from copies found online carry the same risk.",
+  "faq": [
+    [
+      "Is Psycho (1960) in the public domain?",
+      "Not on this evidence. It was registered in 1960 as LP16674, and no missing-notice or missing-renewal record has been found. Check the Copyright Office public records for a 1987-1989 renewal before assuming anything."
+    ],
+    [
+      "Does the Robert Bloch novel affect reuse?",
+      "Yes. The film is based on the novel, which has its own copyright term. Even if the film's print were free, the story layer would need separate clearance. The novel's status was not checked here."
+    ]
+  ]
+}
