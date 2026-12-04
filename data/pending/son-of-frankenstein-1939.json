@@ -1,0 +1,85 @@
+{
+  "id": "son-of-frankenstein-1939",
+  "title": "Son of Frankenstein",
+  "year": 1939,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1966 (Vol 20 Nos 1-2) lists SON OF FRANKENSTEIN, a photoplay in eleven reels by Universal Pictures Co., © 24Jan39, renewed 4Feb66 under R37941 (claimant Universal Pictures Co., Inc., PWH). The volume's name index also marks the title as renewed under Universal Pictures Co., Inc. A timely renewal in the 28th year means the 1939 film is still under copyright.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips 1966, archive.org",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, so the recorded track is part of the renewed 1939 motion picture and shares the print's status. This note does not establish whether the score has separate registrations.",
+          "source": "Derived from the print renewal entry",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Frankenstein characters descend from Mary Shelley's 1818 novel, which is long out of copyright. The 1939 screenplay's original material, such as the Ygor and Wolf von Frankenstein roles, is part of the renewed film and remains protected.",
+          "source": "Derived from the print renewal entry",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967,
+      1968
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Son of Frankenstein”, ~1966, 1967, 1968)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Son of Frankenstein is Universal's 1939 horror sequel. Its copyright was registered on 24 January 1939 and renewed by Universal Pictures Co., Inc. on 4 February 1966 under R37941. The 1966 Catalog of Copyright Entries confirms the renewal, so the print is still under copyright.\n\nA creator should not treat this as a free film just because Internet Archive hosts uploads labelled \"restored\" or \"colorized\". The Frankenstein story itself comes from Mary Shelley's 1818 novel, but the 1939 film's screenplay, performances and soundtrack are in the renewed copyright. Licence it from the rights holder, or use only the underlying novel.",
+  "faq": [
+    [
+      "Is Son of Frankenstein (1939) in the public domain?",
+      "No. Universal's copyright was renewed on 4 February 1966 (R37941), so the film is still protected. Copies posted online do not change that."
+    ],
+    [
+      "Can I use Mary Shelley's Frankenstein story without clearing rights?",
+      "The 1818 novel and its basic characters are free to use. The 1939 film's added material is not, including its screenplay, the Ygor role and the recorded soundtrack. Build from the novel, not from the film."
+    ]
+  ]
+}
