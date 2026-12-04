@@ -1,0 +1,91 @@
+{
+  "id": "little-women-1933",
+  "title": "Little Women",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1960 volume, renewal section, reads: \"LITTLE WOMEN, a photoplay in twelve reels by RKO Radio Pictures. © 16Nov33; 14333. Metro-Goldwyn-Mayer, Inc. (PWH); 17Nov60; R266185.\" That is original registration 14333 (16 Nov 1933), renewed 17 Nov 1960 as R266185 by Metro-Goldwyn-Mayer, Inc. as proprietor of a work made for hire (PWH). The entry was read in the archive.org full text of this volume on 2026-12-04. The page number was not captured, so check the printed page by hand if you need to cite it.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1960 (archive.org full text)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The score is part of the sound film, so it follows the film's renewal (R266185, 17 Nov 1960, Metro-Goldwyn-Mayer, Inc., work made for hire). We did not check separately whether the music was registered or renewed as its own work. Treat it as not free unless that is checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1960 (archive.org full text)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Max Steiner is credited as composer. This is a credit only. It does not show the score's legal status.",
+          "source": "Wikipedia, Little Women (1933 film)",
+          "url": "https://en.wikipedia.org/wiki/Little_Women_(1933_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Louisa May Alcott's novel Little Women, published 1868-1869, long past US copyright term. Only the underlying novel is free. This film's own screenplay and staging are part of the renewed film.",
+          "source": "Wikipedia, Little Women (1933 film), source novel dates",
+          "url": "https://en.wikipedia.org/wiki/Little_Women_(1933_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1960,
+      1961,
+      1962
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Little Women”, ~1960, 1961, 1962)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "George Cukor's 1933 Little Women was made by RKO Radio Pictures, with music by Max Steiner. It adapts Louisa May Alcott's 1868-1869 novel. A creator might want it for clips, remixes or a period-drama reference.\n\nThe rights trap is that the film appears to be under copyright. The Catalog of Copyright Entries for 1960 lists a renewal (R266185, dated 17 Nov 1960) in the name of Metro-Goldwyn-Mayer, Inc. for the photoplay registered on 16 Nov 1933 as 14333. On that basis the 1933 film, including its soundtrack as part of the film, is still protected. We did not separately check whether the music was registered as its own work. Only the novel underneath is free to adapt, and you cannot use this film's version of it.",
+  "faq": [
+    [
+      "Can I use clips from the 1933 Little Women?",
+      "Not safely. A 1960 renewal covers the film, so clips from the 1933 version are likely still protected. Check the catalog entry yourself, or clear the rights with the current owner. Fair use may apply to some uses, but that is a separate question."
+    ],
+    [
+      "Can I make my own film of Little Women?",
+      "Yes. Alcott's novel, published 1868-1869, is free to adapt. Do not copy this film's screenplay, dialogue changes, score or visuals, because those belong to the renewed film."
+    ]
+  ]
+}
