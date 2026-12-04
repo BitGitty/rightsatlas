@@ -1,0 +1,91 @@
+{
+  "id": "the-wolf-man-1941",
+  "title": "The Wolf Man",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures 1969 (Vol 23 No 1-2) lists the renewal of 'WOLF MAN, A PHOTOPLAY IN EIGHT REELS', Universal Pictures Co., © 15DEC41, L10910, renewed 25JAN69 by Universal Pictures, Division of Universal City Studios, Inc. (PWH), renewal no. R455081. The film was renewed in its 28th year, so US copyright runs its full term.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score is part of the sound film and shares the print's renewed copyright. Wikipedia credits it to Hans J. Salter, Frank Skinner and Charles Previn, with Universal Pictures as rights holder. Nothing found suggests it is separately free of copyright.",
+          "source": "Wikipedia, The Wolf Man (1941 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Wolf_Man_(1941_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay is an original by Curt Siodmak with no direct literary source (Wikipedia). It was registered as part of the renewed photoplay (R455081), so it carries the same term as the film.",
+          "source": "Wikipedia, The Wolf Man (1941 film); CCE 1969 Motion Pictures volume",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969,
+      1970
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Wolf Man”, ~1968, 1969, 1970)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/the-wolf-man-1941_202406",
+      "label": "The Wolf Man (1941) on the Internet Archive. Hosted copy only; this is not a rights clearance.",
+      "quality": "unverified"
+    }
+  ],
+  "editorial": "The Wolf Man is Universal's 1941 horror picture, written by Curt Siodmak and produced and directed by George Waggner. Wikipedia describes it as one of three top-tier Universal monsters without a direct literary source. Universal produced and distributed it in 1941.\n\nThe rights trap is that the film was renewed. The Catalog of Copyright Entries for 1969 records the renewal of the photoplay (original registration L10910, dated 15DEC41) as R455081, filed 25JAN69 by Universal Pictures, Division of Universal City Studios, Inc. That keeps the film, its score and its screenplay under US copyright. A copy hosted on the Internet Archive does not change that status. Clips, posters and the character's name would also need separate clearance from Universal.",
+  "faq": [
+    [
+      "Is The Wolf Man (1941) in the public domain in the US?",
+      "No. The 1969 Catalog of Copyright Entries lists a renewal, R455081, filed 25JAN69 by Universal for the 1941 photoplay. The film is still under copyright, and so are its score and screenplay."
+    ],
+    [
+      "Can I use the Internet Archive copy of The Wolf Man in my project?",
+      "Not on the strength of the hosting. A copy being on the Internet Archive does not clear the rights. Universal's renewed copyright still applies, so you would need a license or a clear fair-use basis."
+    ]
+  ]
+}

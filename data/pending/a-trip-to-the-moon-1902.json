@@ -1,0 +1,101 @@
+{
+  "id": "a-trip-to-the-moon-1902",
+  "title": "A Trip to the Moon",
+  "year": 1902,
+  "country": "FR",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released 1 September 1902 by Star Film Company. The Cornell copyright term chart lists US works first published before 1931 as public domain due to copyright expiration, so the 1902 print is public domain in the US by term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Reasoning from the term rule, not a registry finding. Under 17 U.S.C. §104A(h)(6), a restored work must be in the US public domain only because of missing formalities, pre-1972 sound recording status, or lack of national eligibility. A 1902 film is in the US public domain through expiration of term, so it is outside URAA restoration.",
+          "source": "17 U.S.C. §104A (Cornell LII)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1902 film was silent. Any music on a modern copy is a separate work and may be protected. One Internet Archive copy of this film is listed with sound, so check who composed or recorded it before reuse.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/details/a-trip-to-the-moon-le-voyage-dans-la-lune-1902"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is based on Jules Verne's novels From the Earth to the Moon (1865) and Around the Moon (1870), and is thought to borrow from H. G. Wells's The First Men in the Moon (1901). All of these were published in 1901 or earlier, which the Cornell chart places in the US public domain (works published before 1931).",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2011 restoration premiered at the Cannes Film Festival with a new soundtrack by the French band Air. It was completed at Technicolor's laboratories in Los Angeles and used a hand-coloured print given to the Filmoteca de Catalunya in 1993. A faithful restoration adds no US copyright in the images. The new soundtrack, and any added titles or material, can be protected.",
+          "source": "Wikipedia (secondary, not primary)",
+          "url": "https://en.wikipedia.org/wiki/A_Trip_to_the_Moon"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records, for renewals filed 1978 or later",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org), Motion Pictures volumes",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/a-trip-to-the-moon-le-voyage-dans-la-lune-1902",
+      "label": "A Trip To The Moon (Le Voyage Dans La Lune) (1902), colour, includes a sound track",
+      "quality": "good"
+    },
+    {
+      "url": "https://archive.org/details/le-voyage-dans-la-lune-1902-georges-melies",
+      "label": "Le Voyage Dans La Lune (A Trip to the Moon), 1902, silent",
+      "quality": "good"
+    }
+  ],
+  "editorial": "A Trip to the Moon is Georges Méliès's 1902 science-fiction short, released 1 September 1902 by his Star Film Company. It loosely adapts Jules Verne's From the Earth to the Moon and Around the Moon, and is thought to borrow from H. G. Wells's The First Men in the Moon. It is among the best-known images in film history. A creator might want it for a documentary, a music video or a remix.\n\nThe 1902 film itself is free in the US by term. Renewal does not apply, because it was published before 1923. The trap is the modern copies. The 2011 restoration premiered at Cannes with a new soundtrack by the band Air, and that music, along with any added titles or material, is a separate work that may be protected. Internet Archive copies differ in colour and sound, so check what is on the copy you download. Use a silent transfer, or add your own score.",
+  "faq": [
+    [
+      "Can I use A Trip to the Moon in my own video?",
+      "Yes, as to the 1902 images. The film was published in 1902, and its US term expired long ago. Use a copy without a modern score, or confirm that the score is also free to use."
+    ],
+    [
+      "Is the 2011 hand-coloured restoration with the Air soundtrack free to use?",
+      "Not as a package. The restored images of a public-domain film add no new US copyright if the restoration is faithful. The Air soundtrack and any new titles or added material are separate works that may be protected, so take the images without that audio."
+    ]
+  ]
+}
