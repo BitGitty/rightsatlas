@@ -1,0 +1,97 @@
+{
+  "id": "frosty-the-snowman-1969",
+  "title": "Frosty the Snowman",
+  "year": 1969,
+  "country": "US",
+  "last_verified": "2026-12-04",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "statute_term",
+          "note": "A work first published in 1969 falls in the 1964-1977 band. Under 17 U.S.C. 304(a), renewal of such a work is automatic and a renewal application is not a condition of the extended term. The total term is 95 years from the date the copyright was originally secured. This is why the film is still protected.",
+          "source": "17 U.S.C. 304 (Cornell LII)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "UNVERIFIED. Our catalog script listed renewal RE0000752663 (1997), 'Frosty, the snowman', by Videocraft International, Ltd. The Copyright Office page loads only as a script-driven shell with no record text. I could not read the number, title, claimant or date, so this is not confirmed. It is extra evidence only. The status above does not depend on it.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detail/RE0000752663"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "statute_term",
+          "note": "If the score was first published with the 1969 special, the same automatic 95-year term applies under 17 U.S.C. 304(a). Publication date and authorship of the score have not been checked separately.",
+          "source": "17 U.S.C. 304 (Cornell LII)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "UNVERIFIED. Our catalog script listed renewal RE0000775990 (1998), 'Frosty the snowman. Background music for the television film', claimant Maury Laws & Jules Bass. The record page returns no readable text, so the number, title, claimant and date are not confirmed. A 1998 filing would also fall outside the year-28 window (1997), which is one more reason not to rely on it.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detail/RE0000775990"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The special is based on the song 'Frosty the Snowman', released in 1950, by Walter E. Rollins and Steve Nelson. Romeo Muller adapted the story for television. I have not searched the Catalog of Copyright Entries (1950 Class E registration, or the 1977-78 renewal volumes) and have not checked any volume or year, so the song's own status is unknown. It matters if anyone uses the song or its lyrics apart from the special.",
+          "source": "Wikipedia article on the special",
+          "url": "https://en.wikipedia.org/wiki/Frosty_the_Snowman_(TV_special)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1996,
+      1997,
+      1998
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Frosty the Snowman”, ~1996, 1997, 1998)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Frosty the Snowman is the Rankin/Bass half-hour special that first aired on CBS on December 7, 1969. Romeo Muller adapted the 1950 Rollins and Nelson song for TV. Jimmy Durante narrates, Jackie Vernon voices Frosty and Billy De Wolfe plays Professor Hinkle. Mushi Production in Tokyo did the animation. A creator would want it for its recognisable look and its place in the holiday broadcast schedule.\n\nThe special is not available to reuse freely. A work first published in 1969 gets automatic renewal under US law and a 95-year term from publication, so it stays protected whether or not any renewal was filed. Our catalog script also listed a 1997 renewal for the film (RE0000752663) and a 1998 renewal for the background music (RE0000775990). I could not read either record, so treat both as unverified extra leads. Neither one is the reason for protection. Ask the rights holder for a licence, or use only the idea of a snowman.",
+  "faq": [
+    [
+      "Can I upload or remix Frosty the Snowman (1969)?",
+      "No. A 1969 work is protected for 95 years from publication because renewal was automatic. Get a licence from the rights holder. Our script also listed 1997 and 1998 renewals, but I could not read those records, so they are unverified."
+    ],
+    [
+      "Does the 1950 song's status let me use the special?",
+      "No. The special is a separate work with its own protected term. I have not searched the Catalog of Copyright Entries for the song, so its own status is undetermined. Check it before using the song or lyrics alone."
+    ]
+  ]
+}
