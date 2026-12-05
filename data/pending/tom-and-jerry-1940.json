@@ -1,0 +1,79 @@
+{
+  "id": "tom-and-jerry-1940",
+  "title": "Tom and Jerry",
+  "year": 1940,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Puss Gets the Boot, the first Tom and Jerry short, was released by Loew's, Inc. on February 10, 1940. Renewal records were not checked: this session did not open the Catalog of Copyright Entries or the Copyright Office records for 1967-1968, so there is no result either way. Because it is a 1940 US release, the print is not public domain by term. Public domain would need a missing notice or a missing renewal, and neither a missing notice nor a missing renewal has been checked or shown.",
+          "source": "Wikipedia, Puss Gets the Boot (release date and distributor only)",
+          "url": "https://en.wikipedia.org/wiki/Puss_Gets_the_Boot"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, so the recorded track would normally share the print's status. Since the print's status is unresolved, so is the score's.",
+          "source": "Reasoning from the print layer",
+          "url": "https://en.wikipedia.org/wiki/Puss_Gets_the_Boot"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1967,
+      1968
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “Tom and Jerry” / “Puss Gets the Boot” (renewal years 1967, 1968)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures volumes for 1967 and 1968 by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/01.-puss-gets-the-boot-1940",
+      "label": "Puss Gets the Boot (1940), MGM — user-uploaded copy; the uploader describes it as the un-restored Turner print",
+      "quality": "MPEG4 file; runtime not confirmed"
+    }
+  ],
+  "editorial": "Tom and Jerry began with Puss Gets the Boot, a short released by Loew's, Inc. (MGM) on February 10, 1940. According to Wikipedia, William Hanna and Joseph Barbera directed it, though neither was credited. Wikipedia also lists it as nominated for the Academy Award for Best Short Subject: Cartoons (1941 ceremony).\n\nThe rights trap is that the copyright status of this 1940 print is unproven. Renewal records were not checked, so there is no result either way. Public domain would require a missing notice or a missing renewal. Neither has been checked or shown, so the print should be treated as protected until the Catalog of Copyright Entries and Copyright Office records are checked by hand. An Archive.org upload does not change the film's copyright status. The Tom and Jerry characters and name are also franchise assets that copyright expiry would not clear.",
+  "faq": [
+    [
+      "Is Puss Gets the Boot in the public domain?",
+      "Not established. It is a 1940 US release, so it is not public domain by term. It could only be public domain through a missing notice or a missing renewal, and neither a missing notice nor a missing renewal has been checked or shown. Check the renewal records yourself using the links above before reusing it."
+    ],
+    [
+      "Does an Archive.org upload mean I can reuse it?",
+      "No. Uploaders add their own descriptions and tags, and they say nothing about the film's real copyright status. Treat the copy as a viewing aid, not as a license."
+    ]
+  ]
+}
