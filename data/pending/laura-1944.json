@@ -1,0 +1,85 @@
+{
+  "id": "laura-1944",
+  "title": "Laura",
+  "year": 1944,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, Jan-Dec 1972 (Vol. 26, Nos. 1-2): 'LAURA, a photoplay in 10 reels by Twentieth Century-Fox Film Corp. © 11Oct44; L13194. Twentieth Century-Fox Film Corp. (PWH); 17Jan72; R521462.' The film was registered in 1944 and renewed by the studio on 17 January 1972, so the US copyright was extended to its full term.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1972, archive.org",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "David Raksin's score is part of the film's recorded soundtrack and shares the film's renewed status. The theme 'Laura' (with later Johnny Mercer lyrics) is also a separately published song with its own copyright, which was not checked here.",
+          "source": "Wikipedia, Laura (1944 film)",
+          "url": "https://en.wikipedia.org/wiki/Laura_(1944_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Vera Caspary's 1943 novel Laura. The novel's own copyright renewal was not checked, so the story layer is undetermined.",
+          "source": "Wikipedia, Laura (1944 film)",
+          "url": "https://en.wikipedia.org/wiki/Laura_(1944_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1971,
+      1972,
+      1973
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Laura”, ~1971, 1972, 1973)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Laura is Otto Preminger's 1944 Twentieth Century-Fox noir with Gene Tierney, Dana Andrews, Clifton Webb and Vincent Price. It is based on Vera Caspary's 1943 novel, and David Raksin wrote the score. It is a tempting source for noir compilations and essays because of its fame and its theme tune. The Library of Congress added it to the National Film Registry in 1999.\n\nIt is not a free film. The Catalog of Copyright Entries lists the 1944 registration (L13194, dated 11 October 1944) and a renewal by Twentieth Century-Fox on 17 January 1972 (R521462). Copies on Internet Archive are uploads of a still-protected work, so this entry does not point to any. The recorded score goes with the film. The song 'Laura' has its own separate copyright, and the underlying novel's status is unchecked.",
+  "faq": [
+    [
+      "Is the 1944 film Laura in the public domain in the US?",
+      "No. Twentieth Century-Fox registered it in October 1944 and renewed it on 17 January 1972 (R521462), as the 1972 Catalog of Copyright Entries shows. The renewal keeps the print under copyright for its full term."
+    ],
+    [
+      "Can I use the theme song 'Laura' from the film?",
+      "Not on the strength of the film's status. The score is part of the renewed film. The song is also a separately published work with its own copyright, which was not checked here. Clear it separately."
+    ]
+  ]
+}

@@ -1127,3 +1127,6 @@
 {"date": "2026-12-05", "id": "out-of-the-past-1947", "result": "queued", "reasons": []}
 {"date": "2026-12-05", "id": "laura-1944", "result": "blocked", "reasons": ["fact-check: layers.restorations.evidence[0]: The note calls the 2019 Eureka UK Blu-ray a 'restored extended version containing deleted footage'. The only source cited is Wikipedia, and nothing in the dossier shows who restored it or when. The extended cut had already appeared on the earlier Fox DVD, so the restoration claim is unsupported. The 2005 DVD, 2012 Blu-ray and 2019 Eureka dates are also not tied to any release-specific source. -> Remove 'restored'. Say that Eureka released a UK Blu-ray on 14 Jan 2019 that includes the extended cut, and cite the Eureka release page or a retailer listing. Otherwise mark the restoration and release details as unverified."]}
 {"date": "2026-12-05", "id": "touch-of-evil-1958", "result": "queued", "reasons": []}
+{"date": "2026-12-05", "id": "laura-1944", "result": "queued", "reasons": []}
+{"date": "2026-12-05", "id": "rear-window-1954", "result": "blocked", "reasons": ["not_pd/restored claim without a renewal-registration citation"]}
+{"date": "2026-12-05", "id": "vertigo-1958", "result": "queued", "reasons": []}
