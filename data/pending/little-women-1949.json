@@ -1,0 +1,85 @@
+{
+  "id": "little-women-1949",
+  "title": "Little Women",
+  "year": 1949,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures 1976 volume, lists the renewal: LITTLE WOMEN, by Loew's, Inc., copyrighted 11FEB49, renewed 23FEB76 by Metro-Goldwyn-Mayer, Inc. (PWH), renewal number R628861. The volume's index also lists Little Women under R628861. The original claimant and date match the 1949 MGM film, so the print is renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, Jan-Dec 1976",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film. The recorded soundtrack was made for the film and shares its status, so it falls under the same renewed copyright (R628861). I did not research the score's composer or any separate music registrations.",
+          "source": "Derived from the print renewal entry",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts Louisa May Alcott's novel Little Women, which was published in the 1860s and is out of copyright in the US. This covers the underlying story only. The 1949 screenplay and film are a separate, renewed work.",
+          "source": "Project Gutenberg, Little Women by Louisa May Alcott",
+          "url": "https://www.gutenberg.org/ebooks/514"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1976,
+      1977,
+      1978
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Little Women”, ~1976, 1977, 1978)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Little Women (1949) is the Metro-Goldwyn-Mayer adaptation of Louisa May Alcott's novel. Loew's, Inc. registered it on 11 February 1949. On 23 February 1976, within the 28th-year renewal window, Metro-Goldwyn-Mayer, Inc. filed a renewal (R628861), which the 1976 Catalog of Copyright Entries for motion pictures records. The film's copyright was therefore renewed on time, and it is not in the public domain on the basis of a missed renewal.\n\nThe rights trap is that the novel is free but this film is not. A creator can adapt Alcott's book directly, as the earlier film versions did. They cannot lift this film's footage, screenplay or soundtrack without a licence from the current MGM rights holder. Copies of the film on the web do not change its status.",
+  "faq": [
+    [
+      "Can I use clips from the 1949 Little Women in my project?",
+      "Not without permission. The film's copyright was renewed in 1976 (R628861), so the footage and soundtrack are still protected. Only a licence from the rights holder, or a fair-use argument for a narrow use, would cover it."
+    ],
+    [
+      "Is the story of Little Women free to adapt?",
+      "Yes. Alcott's novel is out of copyright in the US, so you can make your own adaptation from the book. Do not copy the 1949 film's screenplay, characters as the film shaped them, or its visuals."
+    ]
+  ]
+}
