@@ -1,0 +1,94 @@
+{
+  "id": "batman-1943",
+  "title": "Batman",
+  "year": 1943,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The Catalog of Copyright Entries, Motion Pictures 1971, lists a renewal for the Columbia serial 'Batman'. Chapter 1, 'The Electrical Brain' (original registration L12638), was renewed on 27 May 1971 as R506411. The renewal claimant is Columbia Pictures Industries, Inc. (PWH). Only part of the volume was read, and no page numbers were recorded. Each chapter of a serial is registered and renewed separately. Chapters 2-15 were not checked, so their status is unconfirmed. Status: chapter 1 renewed, chapters 2-15 not checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1971 (archive.org item catalogofc19713251213libr, OCR text, partly read)",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The music for the serial is credited to Lee Zahler on Wikipedia. No registration or renewal for the score was found, and its status was not determined. The 1971 Motion Pictures volume was only partly read, and a search there for 'Zahler' found no entry. No other volume or year was searched. The score may have its own registration separate from the photoplay.",
+          "source": "Wikipedia, Batman (serial), for the composer credit; CCE 1971 Motion Pictures volume, partly read",
+          "url": "https://en.wikipedia.org/wiki/Batman_(serial)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The serial adapts the DC Comics characters Batman and Robin. I did not check the copyright status of the source comics, so this layer stays undetermined.",
+          "source": "Wikipedia, Batman (serial), used for background only",
+          "url": "https://en.wikipedia.org/wiki/Batman_(serial)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Internet Archive item 'Batman 1943 colorized cliffhanger serial (Lewis Wilson)' was uploaded by George Fergus on 29 November 2022. The item lists 15 MP4 video files. The uploader's description says: 'I colorized this using AI software that doesn't always get the colors right, but I think it looks fairly natural. Hopefully a more professional job will be done someday.' The colorization is the uploader's own claim and is not independently verified. Colorization is added material and can carry its own protection.",
+          "source": "Internet Archive item page, uploader George Fergus",
+          "url": "https://archive.org/details/batman-1943-colorized"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1970,
+      1971,
+      1972
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Batman”, ~1970, 1971, 1972)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/batman-1943-colorized",
+      "label": "Batman (1943) 15-chapter serial, AI-colorized upload",
+      "quality": "colorized, unofficial upload"
+    }
+  ],
+  "editorial": "Batman (1943) is a 15-chapter Columbia serial. Lewis Wilson plays Batman, Douglas Croft plays Robin and J. Carrol Naish plays the villain. A creator might want it for early live-action Batman and Robin footage.\n\nThe rights trap is that the film is not free for reuse just because copies circulate online. The 1971 Catalog of Copyright Entries shows Columbia Pictures Industries renewing chapter 1, 'The Electrical Brain' (R506411). I read only part of that volume and confirmed only the chapter 1 entry. Chapters 2-15 were not checked, and each chapter of a serial is registered and renewed separately. The score, credited to Lee Zahler, was not checked and may have its own registration. I also did not check the status of the source comics, so Batman and Robin may be protected separately. Uploads on the Internet Archive, including the colorized version, do not show that the film is free. Clear rights with the copyright owner before using clips.",
+  "faq": [
+    [
+      "Is the 1943 Batman serial in the public domain?",
+      "Not shown to be. Chapter 1 has a confirmed Columbia renewal in the 1971 Catalog of Copyright Entries (R506411). Chapters 2-15 were not checked. The score and the source comics were not checked either. Do not treat the serial as free to reuse on this evidence."
+    ],
+    [
+      "Can I use clips if they are posted on the Internet Archive?",
+      "Being hosted there does not make the film free to use. Chapter 1 was renewed, the other chapters are unchecked, and the colorized upload may add its own layer on top. Get a licence from the rights holder before using clips."
+    ]
+  ]
+}
