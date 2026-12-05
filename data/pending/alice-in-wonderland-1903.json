@@ -1,0 +1,98 @@
+{
+  "id": "alice-in-wonderland-1903",
+  "title": "Alice in Wonderland",
+  "year": 1903,
+  "country": "UK",
+  "last_verified": "2026-12-06",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released in 1903, so its US copyright term ran out long ago. Cornell's term chart lists works published before 1931 as public domain in the US due to copyright expiration, and lists works published abroad before 1931 as public domain.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Non-US (UK) work. Per Cornell, the URAA restored copyright in foreign works that were in the US public domain on 1 January 1996 because of a failure to comply with US formalities. A 1903 print was in the public domain by term expiry, not by lost formalities, and Cornell lists foreign works published before 1931 as public domain, so restoration does not apply.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1903 film is described as a British silent fantasy film, so the images carry no original score. Any music on a modern copy is a separate recording or composition that may be protected.",
+          "source": "Internet Archive item description of the 1903 film",
+          "url": "https://archive.org/details/alice-in-wonderland-1903-directed-by-cecil-m.-hepworth-percy-stow"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Based on Lewis Carroll's Alice's Adventures in Wonderland (published 1865). Project Gutenberg lists the author as Lewis Carroll, 1832-1898. The book is long out of term.",
+          "source": "Project Gutenberg, Alice's Adventures in Wonderland (ebook 11)",
+          "url": "https://www.gutenberg.org/ebooks/11"
+        },
+        {
+          "type": "term_expiry",
+          "note": "The sequel Through the Looking-Glass (published 1871) is also long out of term. Project Gutenberg lists the author as Lewis Carroll, 1832-1898.",
+          "source": "Project Gutenberg, Through the Looking-Glass (ebook 12)",
+          "url": "https://www.gutenberg.org/ebooks/12"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The BFI partially restored the film, including its original tinting, and released it in 2010. A faithful restoration adds no new US copyright, but anything the 2010 release added (new music, new titles, other material) may be protected.",
+          "source": "Internet Archive item description of the 1903 film",
+          "url": "https://archive.org/details/alice-in-wonderland-1903-directed-by-cecil-m.-hepworth-percy-stow"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": null,
+    "diy_links": []
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/AliceInWonderland1903",
+      "label": "Alice In Wonderland (1903) on the Internet Archive",
+      "quality": "unknown"
+    },
+    {
+      "url": "https://archive.org/details/alice-in-wonderland-1903-directed-by-cecil-m.-hepworth-percy-stow",
+      "label": "Alice In Wonderland (1903), Hepworth and Stow, on the Internet Archive",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "Alice in Wonderland is a British silent fantasy film directed by Cecil Hepworth and Percy Stow. It was released in 1903. The original ran about 12 minutes, and only one copy of the original is known to exist. The restoration runs 9 minutes 35 seconds, so expect a shorter film than the original.\n\nThe 1903 film is public domain in the US by term, and so are Carroll's books. The trap is the copy you pick. The BFI partially restored the film with its tinting and released it in 2010, and a modern release may add a new score or titles that are still protected. Use a copy with no added music, or add your own score. Don't assume a restored release is free to lift as-is. No trademark has been checked.",
+  "faq": [
+    [
+      "Can I reuse the 1903 Alice in Wonderland footage in my own video?",
+      "Yes for the images. The 1903 film was published long before the US term cutoff, and the Carroll books it adapts are out of copyright too. Check the copy you use: any added score, new titles or other material from a modern release can be separately protected."
+    ],
+    [
+      "Is the BFI restoration free to use?",
+      "The film underneath is free. A faithful restoration adds no new US copyright. What the 2010 release added, such as new music or titles, may be protected. Use an unscored copy or add your own soundtrack, and don't rip a copy-protected disc."
+    ]
+  ]
+}

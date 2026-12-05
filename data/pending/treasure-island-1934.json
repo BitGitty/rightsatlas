@@ -1,0 +1,71 @@
+{
+  "id": "treasure-island-1934",
+  "title": "Treasure Island",
+  "year": 1934,
+  "country": "US",
+  "last_verified": "2026-12-06",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is based on Robert Louis Stevenson's novel Treasure Island, published in 1883. The novel is out of US copyright by term. This frees only the underlying book. It does not free the 1934 screenplay or the film's own expression.",
+          "source": "Project Gutenberg, Treasure Island by Robert Louis Stevenson (published 1883)",
+          "url": "https://www.gutenberg.org/ebooks/120"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1961,
+      1962,
+      1963
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Treasure Island”, ~1961, 1962, 1963)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Treasure Island (1934) is Metro-Goldwyn-Mayer's film of Stevenson's novel, directed by Victor Fleming. Wallace Beery plays Long John Silver and Jackie Cooper plays Jim Hawkins. People look for it because it is a famous early sound adaptation, and copies are easy to find online. Easy to find does not mean free to reuse.\n\nThe rights trap is the film's own copyright. Only the 1883 novel underneath it is out of copyright, and that does not free this film's screenplay or footage. We have not confirmed whether the 1934 film's copyright was renewed, so its status is undetermined. Do not treat it as public domain until you check the renewal records yourself. Online uploads of the film do not show any permission to reuse. We did not cite them as watch links for that reason.",
+  "faq": [
+    [
+      "Is the 1934 Treasure Island film public domain in the US?",
+      "Not confirmed. We could not verify a copyright renewal for the 1934 MGM film, so its status is undetermined. Check the Copyright Office and Catalog of Copyright Entries renewal records before reusing it. Only Stevenson's 1883 novel is confirmed free."
+    ],
+    [
+      "Can I make my own Treasure Island film from the novel?",
+      "Yes. Stevenson's novel was published in 1883 and is out of US copyright. Work from the book itself. Do not copy the 1934 screenplay, its added scenes or dialogue, or its footage, because the film's status is unconfirmed and it may still be protected."
+    ]
+  ]
+}
