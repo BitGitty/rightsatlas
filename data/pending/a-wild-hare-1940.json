@@ -1,0 +1,95 @@
+{
+  "id": "a-wild-hare-1940",
+  "title": "A Wild Hare",
+  "year": 1940,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Published 1940, so public domain would need a missing notice or a missing renewal. Under the 1909 Act the first term ran 28 years from publication and expired on 31 Dec 1968. A 1940 work could be renewed in 1967 and 1968, so both years are in the statutory window. I did not open the 1940 registration entry or any 1967 or 1968 renewal entry, so renewal status is unconfirmed. Treat the print as protected until a renewal search is done. 1969 is only a check for late or mis-indexed filings.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1940-1949 (archive.org)",
+          "url": "https://archive.org/details/Motionpict19401949librrich0010"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Unsupported inference, not sourced: I assumed the recorded track shares the film's copyright status. I found no record naming a separate claimant for the soundtrack. Status is unresolved.",
+          "source": "RightsAtlas analysis (unsupported inference)",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Bros. Merrie Melodies cartoon produced by Leon Schlesinger. The claimant for the film, character and story is unconfirmed. I found no Copyright Office or CCE entry naming one. Any assumption that the studio holds these rights is unsupported inference.",
+          "source": "RightsAtlas analysis (unsupported inference)",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1967,
+      1968
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips 1967 (archive.org) - 1967 renewal volume",
+        "url": "https://archive.org/details/catalogofc19673211213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips 1968 (archive.org) - 1968 renewal volume (term expired 31 Dec 1968)",
+        "url": "https://archive.org/details/catalogofc19683221213libr"
+      },
+      {
+        "label": "US Copyright Office public records - search “A Wild Hare” (renewal expected 1967 or 1968; 1969 only as a check for late or mis-indexed filings)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1940-1949 (archive.org)",
+        "url": "https://archive.org/details/Motionpict19401949librrich0010"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/a-wild-hare-1940",
+      "label": "Merrie Melodies - A Wild Hare (1940)",
+      "quality": "unknown",
+      "note": "User upload by A Donaire (2021), MP4 of the cartoon, described as Bugs Bunny and Merrie Melodies from 1940 by Warner Bros Cartoons. Completeness and whether it is a restored print are unknown. An upload does not clear rights."
+    }
+  ],
+  "editorial": "A Wild Hare is the Warner Bros. Merrie Melodies cartoon released on July 27, 1940, and Warner Bros. treats it as the debut of Bugs Bunny. Leon Schlesinger produced it. A creator would want it as the first appearance of one of the best-known animated characters.\n\nThe rights trap is that this film is not confirmed public domain. It dates from 1940, so a missing renewal in the 1967 and 1968 window (the first term expired 31 Dec 1968) would be the only route to free use. I could not confirm that either way. 1969 is only a check for late or mis-indexed filings. Bugs Bunny may also carry separate trademark claims that survive any copyright lapse. Do not assume the Internet Archive copy means the film is cleared.",
+  "faq": [
+    [
+      "Is A Wild Hare in the public domain?",
+      "Not confirmed. A 1940 film is free only if its copyright was never renewed, and I could not verify a renewal search. Check the Copyright Office records and the 1967 and 1968 catalog volumes (the first term expired 31 Dec 1968). Check 1969 only for late or mis-indexed filings."
+    ],
+    [
+      "Can I use Bugs Bunny in my own project?",
+      "Even if this one cartoon's print lapsed, the character may carry separate trademark claims. Avoid using the character name or likeness in a way that suggests affiliation or endorsement."
+    ]
+  ]
+}

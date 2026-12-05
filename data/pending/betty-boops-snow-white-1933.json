@@ -1,0 +1,83 @@
+{
+  "id": "betty-boops-snow-white-1933",
+  "title": "Betty Boop's Snow White",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Internet Archive lists a 1933 publication date, so public domain status would depend on a missing renewal. I searched one volume only: Catalog of Copyright Entries, Motion Pictures, 1961 Jul-Dec. I did not find a Snow White or Betty Boop renewal in it. Only part of that volume's text was readable to me, so my search of it is not exhaustive. I did not search the 1960 volume or the Jan-Jun 1961 volume, and I did not check the Copyright Office online database. This is not a non-renewal finding.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1961 Jul-Dec (archive.org)",
+          "url": "https://archive.org/details/CatalogOfCopyrightEntriesMotionPictures1961Jul-dec"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Internet Archive item description reads: \"Memorable rendition of \"St James Infirmary\" by Cab Calloway\". I did not verify that the performance is on the film's own soundtrack, and I did not check the song's copyright status. The song is a separate composition with its own authorship and publication history, so its status is independent of the film's renewal status.",
+          "source": "Internet Archive item description",
+          "url": "https://archive.org/details/bb_snow_white"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1960 (archive.org) — search for \"Snow White\" and \"Betty Boop\"",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1961 Jul-Dec (archive.org) — search for \"Snow White\" and \"Betty Boop\"",
+        "url": "https://archive.org/details/CatalogOfCopyrightEntriesMotionPictures1961Jul-dec"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1961 Jan-Jun (archive.org) — find the volume by search; I could not confirm its direct URL",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures+1961"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/bb_snow_white",
+      "label": "Betty Boop: Snow White (1933) on the Internet Archive, credited there to Max Fleischer",
+      "quality": "MPEG4, MPEG2 and OGG Video downloads are listed."
+    }
+  ],
+  "editorial": "Betty Boop's Snow White is a 1933 cartoon. The Internet Archive item, titled \"Betty Boop: Snow White\", gives a 1933 publication date and credits it to Max Fleischer. Its description reads: \"Memorable rendition of \"St James Infirmary\" by Cab Calloway\". I could not confirm the director, producer, distributor, exact release date or animation method from a cited source, so this entry does not state them.\n\nThe rights question is unresolved. Because the cartoon dates from 1933, it can be free only if its copyright was never renewed. I searched only the 1961 Jul-Dec Catalog of Copyright Entries volume, only part of its text was readable, and I found no renewal there. I did not search the 1960 or 1961 Jan-Jun volumes, so non-renewal is not established. The 'St. James Infirmary' song has its own copyright status, which I did not check. The Betty Boop character may carry separate trademark claims that I did not verify. Clear all of these before reusing it commercially.",
+  "faq": [
+    [
+      "Is Betty Boop's Snow White in the public domain?",
+      "Not confirmed. It dates from 1933, so it is free only if its copyright was never renewed. I searched only the 1961 Jul-Dec catalog volume, only part of its text was readable, and I found no renewal. The 1960 and 1961 Jan-Jun volumes have not been searched. Check them yourself before relying on it."
+    ],
+    [
+      "Can I use the Cab Calloway 'St. James Infirmary' sequence?",
+      "Not safely yet. The song has its own copyright status, separate from the film's renewal status. I checked neither. Settle both before reuse."
+    ]
+  ]
+}
