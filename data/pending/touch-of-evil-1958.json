@@ -1,0 +1,79 @@
+{
+  "id": "touch-of-evil-1958",
+  "title": "Touch of Evil",
+  "year": 1958,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "UNVERIFIED. The RightsAtlas catalog script reported a Copyright Office renewal record numbered RE0000288503 as a possible match for this film. When fetched on 2026-12-05, the record page returned only the text 'U.S. Copyright Office Public Records System' (a JavaScript shell). The title, registrant, claimant and date could not be read, so none are stated here. Confirm it against the record itself or the Catalog of Copyright Entries renewal volume.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/details/RE0000288503"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "UNCONFIRMED AND UNMATCHED. The catalog script also reported RE0000304496. When fetched on 2026-12-05, the page returned only a JavaScript shell. Nothing read so far shows that this record covers the 1958 film, so it is not cited as a second renewal.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/details/RE0000304496"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A sound film's recorded track is part of the motion picture and would normally share the film's status. That status is unconfirmed here, and no separate music clearance was researched.",
+          "source": "RightsAtlas analysis",
+          "url": ""
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1985,
+      1986
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “Touch of Evil” (renewal years ~1985, 1986)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Touch of Evil (1958) is a US film. The RightsAtlas catalog script reported two Copyright Office renewal record numbers that may relate to it: RE0000288503 and RE0000304496. I could not read either record page, because the Copyright Office site served only an empty page shell. So I have not confirmed that either record exists as described, what it covers, or who the claimant is. The only independent check made was fetching those two pages. No database search or Catalog of Copyright Entries volume was read. A renewal for a 1958 film would fall in roughly 1985 to 1986, but that is only the expected window.\n\nThe print status is provisional and undetermined. Until a renewal is confirmed from a readable primary source, such as the Copyright Office record or the Catalog of Copyright Entries renewal volume for the year, do not treat the film as public domain. Check the records, or license from the rights holder. Only the 1958 theatrical release was assessed. Other versions may have different copyright and restoration histories and were not researched. This dossier did not confirm the source material, any music rights, any marks or any restoration additions, so those layers stay undetermined.",
+  "faq": [
+    [
+      "Is Touch of Evil (1958) in the public domain in the US?",
+      "Unknown. The catalog script reported two renewal record numbers, RE0000288503 and RE0000304496, but I could not read either record, so they are unconfirmed. Do not assume the film is public domain. Check the Copyright Office records or the Catalog of Copyright Entries first."
+    ],
+    [
+      "Can I use a copy from the Internet Archive or YouTube?",
+      "Not safely on this evidence. This dossier did not research how those copies were uploaded or on what basis. A copy being online does not by itself show that the film is free to reuse. Confirm the film's status first, and note that only the 1958 release was assessed, not other versions."
+    ]
+  ]
+}
