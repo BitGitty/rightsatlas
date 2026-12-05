@@ -1,0 +1,90 @@
+{
+  "id": "alice-in-wonderland-1933",
+  "title": "Alice in Wonderland",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No renewal of the 1933 Paramount photoplay has been located. I fetched the archive.org full text of the Catalog of Copyright Entries, Motion Pictures and Filmstrips, Third Series, Vol 15, Parts 12-13, Number 1 (January-June 1961). The fetch tool returned only about 4% of the text (roughly 39,000 of 913,000 characters). That portion showed no ALICE IN WONDERLAND entry, and the rest was not read. This is not a complete search of the volume. Only this one volume has been checked. The 1960 volumes and the July-December 1961 volume have not been searched. The renewal number, renewal date, claimant and original registration details are not stated here. The film's US status is unresolved. Treat it as protected.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol 15, Parts 12-13, Number 1, Motion Pictures and Filmstrips, January-June 1961",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, so the recorded track shares the film's own status. That status is unresolved because no renewal has been located or ruled out.",
+          "source": "Same catalog volume as print",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts Lewis Carroll's Alice novels. Wikipedia gives the publication date of Alice's Adventures in Wonderland as November 1865 and of Through the Looking-Glass as December 1871 (title page dated 1872). Both were published before 1923, so they are in the US public domain. Paramount's screenplay and film-specific expression are a separate layer covered under print.",
+          "source": "Wikipedia: Alice's Adventures in Wonderland (publication date November 1865); Through the Looking-Glass (publication date December 1871)",
+          "url": "https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1960,
+      1961
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, January-June 1961 (archive.org): search the full text for ALICE IN WONDERLAND. Only this volume has been checked, and only in part. The 1960 volumes and July-December 1961 are unsearched.",
+        "url": "https://archive.org/details/catalogofcopyr3151213libr"
+      },
+      {
+        "label": "US Copyright Office public records (search “Alice in Wonderland”, 1960 and 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures volumes for 1960 and July-December 1961 by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/AliceInWonderland1933NormanMcleodCaryGrantCharlotteHenryLeonErrolEnglish",
+      "label": "Alice in Wonderland (1933), Norman Z. McLeod, English (hosted on Internet Archive; not a rights clearance)",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "Paramount's 1933 Alice in Wonderland was directed by Norman Z. McLeod. It is often assumed to be free because it circulates widely online. Creators like it for the Looking-Glass imagery, which suits remix, essay and teaching clips.\n\nThe film's US status is unresolved. No renewal of the photoplay has been located, and none has been ruled out. Only part of one catalog volume (January-June 1961) has been read, and it showed no entry. The 1960 volumes and July-December 1961 are unsearched. Until the Copyright Office record settles it, treat the print and its soundtrack as protected. Lewis Carroll's underlying books (1865 and 1871) are free. Upload counts on Internet Archive are not a rights clearance.",
+  "faq": [
+    [
+      "Is the 1933 Alice in Wonderland in the public domain?",
+      "Not confirmed either way. No renewal has been located, but the search is incomplete. Only part of the January-June 1961 catalog volume has been read. The 1960 volumes and July-December 1961 are unsearched. Treat the film and its soundtrack as protected until the Copyright Office record settles it. Only Carroll's source story is clearly free."
+    ],
+    [
+      "Can I use clips if it is on the Internet Archive?",
+      "An Internet Archive upload does not clear rights. Treat the film as protected unless you get a licence or rely on fair use. You can freely adapt Carroll's books and make your own version from them."
+    ]
+  ]
+}
