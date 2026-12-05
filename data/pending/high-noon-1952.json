@@ -1,0 +1,77 @@
+{
+  "id": "high-noon-1952",
+  "title": "High Noon",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Released July 24, 1952 by United Artists; produced by Stanley Kramer Productions (per the Wikipedia article on High Noon, fetched 2026-12-05). I did not find or fetch a Copyright Office record showing whether the film itself was renewed in its 28th year, so I make no claim that the print is free. The Copyright Office link is where that renewal search still has to be done.",
+          "source": "Wikipedia article on High Noon (release date and distributor); US Copyright Office public records (renewal search still to be done)",
+          "url": "https://en.wikipedia.org/wiki/High_Noon"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Two 1980 renewal entries (RE0000064152 and RE0000048891) for the song 'High noon; or, Do not forsake me' were reported by an internal queue script. They are reported but not yet verified against the Copyright Office record, so titles, claimants and dates are unconfirmed. Even if confirmed, they concern the song, which is a separate work from Tiomkin's instrumental score. They do not show whether the score was renewed. The score's status stays undetermined until a separate check is done.",
+          "source": "US Copyright Office public records (not yet checked)",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on 'The Tin Star', a 1947 short story by John W. Cunningham first published in Collier's magazine. I did not check whether that story's copyright was renewed.",
+          "source": "Wikipedia article on High Noon, used for the facts only",
+          "url": "https://en.wikipedia.org/wiki/High_Noon"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “High Noon”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "High Noon is Fred Zinnemann's 1952 western, written by Carl Foreman and produced by Stanley Kramer Productions for United Artists, with a score by Dimitri Tiomkin and a title song with lyrics by Ned Washington. It was one of the first 25 films the Library of Congress selected for the National Film Registry in 1989.\n\nThe music is the open question. Two 1980 renewal entries for the song 'High noon; or, Do not forsake me' have been reported, but they are not yet verified against the Copyright Office record. They concern the song only. They do not settle the status of the instrumental score. The film's own renewal status is unconfirmed, and the source story, Cunningham's 1947 'The Tin Star', is unchecked. Do not treat this film, its song or its score as free to use until the Copyright Office records have been checked.",
+  "faq": [
+    [
+      "Is High Noon in the public domain?",
+      "Not established. We did not confirm whether the film itself was renewed. Renewal entries for the song have been reported but not yet verified against the Copyright Office record. Treat it as protected until the record for the film is checked."
+    ],
+    [
+      "Can I use the song 'Do Not Forsake Me' from High Noon?",
+      "Assume no. Two 1980 renewal entries for the song have been reported but not yet verified against the Copyright Office record. Until they are checked, treat the song as protected and get a license. The entries do not cover the instrumental score, whose status is undetermined."
+    ]
+  ]
+}

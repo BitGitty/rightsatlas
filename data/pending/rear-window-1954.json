@@ -1,0 +1,81 @@
+{
+  "id": "rear-window-1954",
+  "title": "Rear Window",
+  "year": 1954,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Published 1954, so public domain would need a missing notice or a missing renewal. The film's own renewal was not searched in this session: no Catalog of Copyright Entries volume and no Copyright Office record for the motion picture was opened. The Copyright Office public-records site could not be read here because it loads results by JavaScript. Treat the print as unresolved and presume it is protected until the renewal record is checked by hand (Copyright Office records for 1981-1983, and the motion-picture renewal volumes of the Catalog of Copyright Entries).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Unverified. A queue script listed four 1982 renewal registrations (RE0000127560, RE0000121313, RE0000113380, RE0000131544) as hits for the title. I did not open them, and an attempt to read them in this session failed because the site returns no record data without JavaScript. Their titles, authors, claimants and subject matter are unknown. They fall in the film's year-28 renewal window, so they could relate to the film, the music or something else. No conclusion about the score or the film's renewal is drawn from them.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Cornell Woolrich's short story 'It Had to Be Murder', first published in February 1942 in Dime Detective Magazine. Per Stewart v. Abend, 495 U.S. 207 (1990): Woolrich died in 1968 without a surviving spouse or child, and on December 29, 1969 Chase Manhattan Bank renewed the copyright in the story. Woolrich had agreed in 1945 to assign the film rights to B.G. De Sylva Productions for $9,250. In 1953 Patron, Inc., the company formed by James Stewart and Alfred Hitchcock, obtained the film rights from De Sylva's successors in interest for $10,000. Patron and Paramount Pictures produced and distributed the film in 1954. The Court's text, as read, says nothing about the film's own copyright or renewal.",
+          "source": "Stewart v. Abend, 495 U.S. 207 (1990), Cornell LII",
+          "url": "https://www.law.cornell.edu/supremecourt/text/495/207"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1981,
+      1982,
+      1983
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Rear Window”, ~1981, 1982, 1983)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Rear Window (1954) was made by Patron Inc., the company James Stewart and Alfred Hitchcock formed, and distributed with Paramount, from Cornell Woolrich's 1942 Dime Detective story 'It Had to Be Murder'. A creator would want it for the single-apartment suspense setup and the Hitchcock name. This dossier found no evidence that the print is free. The film's own renewal was not searched here, so neither a missing notice nor a missing renewal is confirmed.\n\nThe rights trap that applies is the story. Woolrich died in 1968 and the story's copyright was renewed in 1969, and the Supreme Court decided Stewart v. Abend (1990) over the film's use of that renewed story. Patron obtained the film rights in 1953 from De Sylva's successors in interest, not from Woolrich. Even if the film print were ever shown to be free, a reuse could still touch the story rights. Four 1982 renewal registrations were listed by a queue script, but they were not opened, so their subject is unknown.",
+  "faq": [
+    [
+      "Can I use Rear Window footage in my own project?",
+      "Not on the evidence gathered here. The film's own renewal status is unconfirmed, and the underlying story's renewed copyright was the subject of Stewart v. Abend. Check the Copyright Office public records and the Catalog of Copyright Entries for the motion picture yourself, and treat the film as protected until you find a clean answer."
+    ],
+    [
+      "Do the 1982 renewal registrations tell us whether the film was renewed?",
+      "Not yet. A queue script listed four 1982 renewal registrations, but they were not opened here, so their titles and claimants are unverified. Open them in the Copyright Office public records before drawing any conclusion about the film or its music."
+    ]
+  ]
+}
