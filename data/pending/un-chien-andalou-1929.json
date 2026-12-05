@@ -1,0 +1,80 @@
+{
+  "id": "un-chien-andalou-1929",
+  "title": "Un Chien Andalou",
+  "year": 1929,
+  "country": "FR",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released in France on 6 June 1929. A work published in 1929 had a US copyright term of 95 years from publication, which ended on 31 December 2024. 1929 works entered the US public domain on 1 January 2025.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2025",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2025/"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "This is a French work, so URAA restoration (17 U.S.C. 104A) was checked. A foreign work that was still protected in France on 1 January 1996 and had lost US protection (for example through formalities) was restored, with a US term of 95 years from publication. A work that was already protected in the US simply kept that term. Either way, for a work published in 1929 the US term ended on 31 December 2024, so the film is in the US public domain now.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.copyright.gov/title17/92chap1.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "At the 1929 screening in Paris Buñuel played music live from a gramophone. Modern prints carry a soundtrack of Wagner's Liebestod and two Argentine tangos, which was first added to a print in 1960 under Buñuel's supervision. The 1929 film is silent, so the images are free. A 1960-era soundtrack, or a particular recording of the music on a modern copy, is a separate matter and may still be protected.",
+          "source": "Wikipedia, Un Chien Andalou (background only, not a primary source)",
+          "url": "https://en.wikipedia.org/wiki/Un_Chien_Andalou"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is credited as written by Luis Buñuel and Salvador Dalí and directed by Buñuel. I found no source showing the publication date or copyright term of the screenplay as a separate text, so the story layer is left undetermined. The picture's own status is covered in the print layer.",
+          "source": "Wikipedia, Un Chien Andalou (background only, not a primary source)",
+          "url": "https://en.wikipedia.org/wiki/Un_Chien_Andalou"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": "Not applicable: the film was published in 1929 and its US term ended on 31 December 2024, so its status does not depend on a renewal search.",
+    "diy_links": []
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/un-chien-andalou-1929-by-luis-bunuel",
+      "label": "Un chien andalou (1929), Internet Archive",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "Un Chien Andalou is a surrealist short written by Luis Buñuel and Salvador Dalí and directed by Buñuel. Its first screening was at the Studio des Ursulines in Paris, and it was released in France on 6 June 1929. At that Paris screening it was silent, with Buñuel playing music from a gramophone.\n\nThe picture itself is in the US public domain: its US term ended on 31 December 2024, so it has been free since 1 January 2025. As a French work it was checked for URAA restoration. Whether it was restored or simply kept its existing US term, the term ended in 2024 either way. The trap is the sound. Modern prints use a soundtrack of Wagner's Liebestod and two Argentine tangos, added in 1960 under Buñuel's supervision. A release that carries that track, or a particular recording of the music, should not be assumed to be free just because the 1929 images are. Check the track on any copy you use, or lay your own music over the picture. The screenplay's own term status was not established, so the story layer is undetermined.",
+  "faq": [
+    [
+      "Can I reuse Un Chien Andalou in my own video?",
+      "The 1929 images are out of US copyright term, so you can use footage from them. Your copy may carry the 1960 Wagner and tango soundtrack, or a newer recording, which is a separate matter. Safest is to take the picture and add your own music."
+    ],
+    [
+      "Does a modern restoration or release change the rights?",
+      "A faithful restoration adds no new US copyright in the images. Anything it adds can be protected, such as a new score, new or translated titles, or other extra material. I found no specific restoration to assess, so the restorations layer is left undetermined."
+    ]
+  ]
+}
