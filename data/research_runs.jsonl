@@ -1157,3 +1157,6 @@
 {"date": "2026-12-05", "id": "pandoras-box-1929", "result": "queued", "reasons": []}
 {"date": "2026-12-05", "id": "un-chien-andalou-1929", "result": "queued", "reasons": []}
 {"date": "2026-12-05", "id": "draculas-daughter-1936", "result": "blocked", "reasons": ["fact-check: layers.print.evidence[0].note: The note says 'I searched the full text' of the 1964 Catalog of Copyright Entries, Motion Pictures and Filmstrips (Parts 12-13). It doesn't show that the whole volume was read. The fetch tool reads only part of a long volume. It also doesn't say which section or page was checked, such as the renewal listings or the title index. The note's own conclusion is only 'no entry found', so it does not support a claim of a full scan. -> Replace 'full text' with what was actually done. For example: 'Searched the OCR text of the 1964 CCE Motion Pictures volume (Parts 12-13) for \"Dracula's Daughter\"; the OCR may be partial and no entry was found.' Name the section or page range if one was checked. Otherwise state that coverage is unconfirmed."]}
+{"date": "2026-12-05", "id": "draculas-daughter-1936", "result": "queued", "reasons": []}
+{"date": "2026-12-05", "id": "adventures-of-captain-marvel-1941", "result": "queued", "reasons": []}
+{"date": "2026-12-05", "id": "the-adventures-of-captain-marvel-1941", "result": "queued", "reasons": []}

@@ -1,0 +1,85 @@
+{
+  "id": "the-adventures-of-captain-marvel-1941",
+  "title": "The Adventures of Captain Marvel",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2026-12-05",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Volume 22, Parts 12-13 (Motion Pictures and Filmstrips), 1968, renewal registrations. OCR entry: \"ADVENTURES OF CAPTAIN MARVEL, a series of photoplays by Republic Productions. 2 reels each (no.1, 3 reels). Based on the character in Whiz comics magazine. © Repix, Inc., wholly owned subsidiary of National Telefilm Associates, Inc. (PWH). Chap. 1-6. © 28Mar41; L10386. 4Apr68; R433158. 7-12. © 28Mar41; L10481. 4Apr68; R53161.\" The two chapter groups were originally registered 28 Mar 1941 (L10386 and L10481) and each renewed 4 Apr 1968. The OCR is imperfect. The first date reads \"28Mart1\" in the scan and is corrected here from the second line. The renewal number R53161 looks truncated, so both renewal numbers are unverified. The volume page number was not confirmed. Renewal timing: a work registered 28 Mar 1941 was in its 28th year from 28 Mar 1968, so a renewal on 4 Apr 1968 falls inside the renewal window. Confidence in not_pd is moderate, because the claimant, dates and both chapter groups are legible but the exact RE/R numbers are not.",
+          "source": "Catalog of Copyright Entries 1968, Motion Pictures and Filmstrips, vol 22 parts 12-13 (archive.org full text)",
+          "url": "https://archive.org/stream/catalogofc19683221213libr/catalogofc19683221213libr_djvu.txt"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits the music to Cy Feuer. I found no separate music registration or renewal, and the renewal entry covers the photoplays and does not mention the music. I have not shown that the music is covered by the film's renewal, so the score layer is unresolved.",
+          "source": "Wikipedia, Adventures of Captain Marvel",
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Captain_Marvel"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The renewal entry says the serial is based on the character in Whiz Comics magazine. I did not check the copyright or renewal status of the Whiz Comics source material, so the story layer is unresolved.",
+          "source": "Catalog of Copyright Entries 1968, Motion Pictures and Filmstrips",
+          "url": "https://archive.org/stream/catalogofc19683221213libr/catalogofc19683221213libr_djvu.txt"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969,
+      1970
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Adventures of Captain Marvel”, ~1968, 1969, 1970)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Adventures of Captain Marvel is a 12-chapter serial from Republic Pictures (the catalog entry says Republic Productions), released 28 March 1941. It was directed by William Witney and John English and stars Tom Tyler and Frank Coghlan Jr. It was adapted from the Captain Marvel character in Whiz Comics magazine. A creator might want it for the serial format and its comic-book source, but the print is not free to reuse.\n\nThe rights trap is that the film was renewed. The two chapter groups (1-6 and 7-12) were registered 28 March 1941 (L10386 and L10481). The 1968 Catalog of Copyright Entries lists renewals for both, each filed 4 April 1968, which is inside the renewal window for a March 1941 registration. The claimant was Repix, Inc., a wholly owned subsidiary of National Telefilm Associates, Inc. Those renewals keep the print under copyright. The renewal numbers are not confirmed because the OCR is imperfect. I did not check the music (credited to Cy Feuer), the Whiz Comics source or any trademark on the character, any of which could add separate restrictions.",
+  "faq": [
+    [
+      "Is The Adventures of Captain Marvel (1941) in the public domain?",
+      "No. The 1968 Catalog of Copyright Entries lists renewals filed 4 April 1968 by Repix, Inc. for both chapters 1-6 and chapters 7-12, so the film's copyright was renewed. Do not treat copies circulating online as cleared."
+    ],
+    [
+      "Does the comic-book source matter if I want to reuse the serial?",
+      "Yes. The renewal entry says the serial is based on the character in Whiz Comics magazine. That source has its own copyright and possibly trademark status, which I did not check. Clearing the film alone would not clear the character."
+    ]
+  ]
+}
