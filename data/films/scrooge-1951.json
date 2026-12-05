@@ -3,7 +3,7 @@
   "title": "Scrooge (A Christmas Carol)",
   "year": 1951,
   "country": "UK",
-  "last_verified": "2026-11-21",
+  "last_verified": "2026-12-06",
   "byline": null,
   "layers": {
     "print": {
@@ -11,9 +11,15 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Not verified. The film opened in the UK on 22 Nov 1951 (Odeon Marble Arch) and in New York on 28 Nov 1951 as 'A Christmas Carol', six days later. Under 17 U.S.C. 104A(h)(6)(D), a restored work must not have been published in the US within 30 days of first publication in an eligible country, so URAA restoration may not apply. Whether a theatrical release counts as 'publication' in the legal sense is also unresolved. US status would then depend on whether the film carried a proper notice and was renewed (a renewal would have been due in 1979). The Copyright Office's public records site returned no usable content to a fetch because it needs JavaScript (Stanford's renewal database was not a usable alternative either, since it indexes book renewals, not films). No Catalog of Copyright Entries renewal volume was checked. No renewal-absence finding is claimed.",
-          "source": "17 U.S.C. 104A (Cornell LII)",
-          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+          "note": "A Catalog of Copyright Entries listing for July-December 1951 (motion pictures) reportedly shows 'A Christmas Carol' under Renown Film Productions, Ltd., with a registration numbered LP1341 dated 30 Nov 1951. This came from a summarized fetch, not verbatim page text, so the number, date and claimant are unverified. No US registration is confirmed, so no renewal obligation is established. No renewal search was completed, and no renewal-absence finding is claimed. publicrecords.copyright.gov returned only a JavaScript shell with no search results.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1951 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyri351213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's Wikipedia page states a UK release date of 22 November 1951 at the Odeon Marble Arch, with Renown Pictures as distributor. It also states a New York release date of 28 November 1951, that the film was released as 'A Christmas Carol' in the United States, and that United Artists handled the US release under that title. These are release facts only. They do not establish copyright status. The Wikipedia page was fetched on 2026-12-06 and was not cross-checked against a contemporary newspaper or trade listing.",
+          "source": "Wikipedia, Scrooge (1951 film)",
+          "url": "https://en.wikipedia.org/wiki/Scrooge_(1951_film)"
         }
       ]
     },
@@ -22,9 +28,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The recorded track normally shares the film's status. The separate musical composition was not independently researched, so it stays undetermined until the print question is resolved.",
-          "source": "17 U.S.C. 104A (Cornell LII)",
-          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+          "note": "Not researched. The composer (Wikipedia's film page names Richard Addinsell), the score's publication date and its copyright status are open questions.",
+          "source": null,
+          "url": null
         }
       ]
     },
@@ -33,7 +39,7 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "Source novella 'A Christmas Carol' by Charles Dickens was first published in 1843, long out of term in the US. This clears the underlying story only. The screenplay and film-specific additions are not covered by this finding.",
+          "note": "The source novella 'A Christmas Carol' by Charles Dickens was first published in 1843, long out of copyright term in the US. This clears only the underlying story. The screenplay and the film's own additions are not covered by this finding.",
           "source": "Project Gutenberg",
           "url": "https://www.gutenberg.org/ebooks/46"
         }
@@ -56,43 +62,29 @@
     }
   },
   "renewal_search": {
-    "renewal_years": [
-      1978,
-      1979,
-      1980
-    ],
+    "renewal_years": [],
     "negative_result": null,
     "diy_links": [
       {
-        "label": "US Copyright Office public records (1978+) — search “Scrooge (A Christmas Carol)” (renewals ~1978, 1979, 1980)",
+        "label": "US Copyright Office public records (1978+): search 'A Christmas Carol' and 'Scrooge', claimant Renown Film Productions (a registration reportedly numbered LP1341 is unverified)",
         "url": "https://publicrecords.copyright.gov/"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "label": "Catalog of Copyright Entries (archive.org): browse the motion picture and renewal volumes by hand",
         "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
-        "url": "https://publicrecords.copyright.gov/"
       }
     ]
   },
-  "watch": [
-    {
-      "url": "https://archive.org/details/a-christmas-carol-scrooge-1951",
-      "label": "A Christmas Carol: Scrooge (1951), Internet Archive",
-      "quality": "full feature upload"
-    }
-  ],
-  "editorial": "Scrooge (1951) is George Minter Productions' British version of Dickens' story. It opened at the Odeon Marble Arch on 22 November 1951, with Renown Pictures as UK distributor. It reached New York on 28 November 1951 under the title 'A Christmas Carol', with United Artists handling US distribution. A reuser must search US records under that title.\n\nThe story layer is clear: Dickens published the novella in 1843. The print is the open question. The UK and US openings came six days apart, which may keep the film out of URAA restoration, so the US result turns on notice and a 1979 renewal. Neither has been confirmed here. Check the US Copyright Office's public records under both titles before treating the print as free. Separately, the 2009 Blu-ray and the 2011 remastered edition from VCI carry their own added material.",
+  "watch": [],
+  "editorial": "Scrooge (1951) is the British Dickens adaptation. Per its Wikipedia page, it opened at the Odeon Marble Arch on 22 November 1951, with Renown Pictures as UK distributor. It reached New York on 28 November 1951 as 'A Christmas Carol', released by United Artists. These release details rest on Wikipedia alone. A reuser has to search US records under that title as well as 'Scrooge'.\n\nThe story layer is clear, because Dickens published the novella in 1843. The print is the open question. A Catalog of Copyright Entries listing reportedly shows a US registration (LP1341, 30 Nov 1951), but that is unverified, and no renewal search has been completed. Check the US Copyright Office public records under both titles before treating the print as free. The score and the VCI edition details were not verified.",
   "faq": [
     [
       "Is the 1951 Scrooge in the public domain in the US?",
-      "Not confirmed. Dickens' 1843 story is free. For the film, the UK opening (22 Nov 1951) and the New York opening (28 Nov 1951) fall within 30 days, which can take it outside URAA restoration, so the outcome rests on notice and renewal. Check renewal records for 1978 to 1980 under both titles yourself before relying on it."
+      "Not confirmed. Dickens' 1843 story is free. For the film, a US registration reportedly numbered LP1341 (30 Nov 1951, unverified) may exist, but it is unconfirmed, and no renewal search was completed. Search Copyright Office records under both titles yourself before relying on it."
     ],
     [
       "Can I use the VCI Blu-ray transfer?",
-      "A faithful copy of a free print adds no new copyright, but the VCI releases include bonus content and other added material that can be protected. Copying a copy-protected disc can also violate 17 U.S.C. 1201, so use an uploaded source copy instead."
+      "Not determined. The VCI releases include bonus features and other added material, and whether those are protected was not checked. Copying a copy-protected disc can also violate 17 U.S.C. 1201, so use an uploaded source copy instead."
     ]
   ]
 }

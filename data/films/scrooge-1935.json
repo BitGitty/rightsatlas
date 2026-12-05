@@ -3,7 +3,7 @@
   "title": "Scrooge",
   "year": 1935,
   "country": "UK",
-  "last_verified": "2026-11-21",
+  "last_verified": "2026-12-06",
   "byline": null,
   "layers": {
     "print": {
@@ -11,7 +11,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "British film produced by Julius Hagen and directed by Henry Edwards, released on 26 November 1935, with Paramount Pictures as US distributor per Wikipedia. A US public-domain claim for a film from this period needs a missing notice or a missing renewal. The 28th-year renewal window falls in the 1962 to 1964 Catalog of Copyright Entries volumes. No renewal volume was read in this session, so no absence of renewal is shown. As a British work it may also have had US copyright restored under the URAA, which depends on its US publication history and was not established. Wikipedia's infobox calls the film public domain, but that is not relied on.",
+          "note": "British film produced by Julius Hagen and directed by Henry Edwards, released on 26 November 1935, with Paramount Pictures as US distributor per Wikipedia. A US public-domain claim for a film from this period needs a missing notice or a missing renewal. The 28th-year renewal window falls in the 1962 to 1964 Catalog of Copyright Entries volumes. No renewal volume was read in this session, so no absence of renewal is shown. URAA restoration turns on whether the film was still protected in the UK on 1 January 1996, not on its US publication history. That was not established here. If it was, a missing US renewal alone probably would not make the film free, because URAA restoration would likely have given it a 95-year US term, which would run to 2030. Wikipedia says the film has entered the public domain, but that is not relied on.",
           "source": "Wikipedia article on the film, used for background only",
           "url": "https://en.wikipedia.org/wiki/Scrooge_(1935_film)"
         }
@@ -32,10 +32,10 @@
       "status": "verified_pd",
       "evidence": [
         {
-          "type": "term_expiry",
-          "note": "The film adapts Charles Dickens's novella A Christmas Carol, published in 1843. Works published in 1930 or earlier are in the US public domain by term, so the 1843 source is free. This covers the underlying story only. The 1935 screenplay and the film itself are separate works.",
-          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2026 (used for the term cutoff; the page does not discuss this novella)",
-          "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
+          "type": "publication_record",
+          "note": "The film adapts Charles Dickens's novella A Christmas Carol, first published in 1843. Project Gutenberg's catalog page describes it as a novella published in 1843 and marks it 'Public domain in the USA.' Under the general US rule, works published before 1923 are in the public domain. This covers the underlying story only. The 1935 screenplay and the film itself are separate works.",
+          "source": "Project Gutenberg, A Christmas Carol in Prose; Being a Ghost Story of Christmas, ebook #46",
+          "url": "https://www.gutenberg.org/ebooks/46"
         }
       ]
     },
@@ -91,15 +91,15 @@
       "quality": "full 78-minute feature, described as the uncut version"
     }
   ],
-  "editorial": "Scrooge is the 1935 British adaptation of Dickens's A Christmas Carol, described by the Internet Archive as the first sound version of the story. Henry Edwards directed and Julius Hagen produced. Seymour Hicks plays Scrooge opposite Donald Calthrop as Bob Cratchit. It opened on 26 November 1935, and Paramount Pictures handled US distribution. The Internet Archive hosts a 78-minute copy described as the uncut version.\n\nThe story is free because it rests on Dickens's 1843 novella. The film is a separate matter. As a 1935 British production, its US status turns on notice, renewal and possible URAA restoration. None of those were established here, so the print is unresolved even though the Internet Archive hosts a copy. The trap is the versions. The 60-minute edit from 1941, the Legend Films colorized releases (2007 and 2011 Blu-ray) and the Image Entertainment DVD (2002) may carry protected additions that the original film does not.",
+  "editorial": "Scrooge is the 1935 British adaptation of Dickens's A Christmas Carol, described by the Internet Archive as the first sound version of the story. Henry Edwards directed and Julius Hagen produced. Seymour Hicks plays Scrooge opposite Donald Calthrop as Bob Cratchit. It opened on 26 November 1935, and Paramount Pictures handled US distribution. The Internet Archive hosts a 78-minute copy described as the uncut version, and notes its invisible Marley's Ghost and Expressionistic cinematography.\n\nThe story is free because it rests on Dickens's 1843 novella. The film is a separate matter. As a 1935 British production, its US status turns on notice, renewal and possible URAA restoration. Restoration depends on whether the film was still protected in the UK on 1 January 1996, which was not established here. A missing US renewal alone probably would not make the film free, because restoration would likely have given it a 95-year US term. The print is therefore unresolved even though the Internet Archive hosts a copy. The trap is the versions. Wikipedia reports a 60-minute edit from 1941, Legend Films colorized releases (2007 and 2011 Blu-ray) and an Image Entertainment DVD (2002). Whether any of them carries a copyright claim on added material was not checked.",
   "faq": [
     [
       "Is the 1935 Scrooge safe to reuse in the US?",
-      "Not yet confirmed. The Dickens story is free, but the film's own US status was not established. It needs a renewal check in the 1962 to 1964 volumes and a URAA restoration check, and neither was completed here."
+      "Not yet confirmed. The Dickens story is free, but the film's own US status was not established. It needs a renewal check in the 1962 to 1964 volumes and a check of whether the film was protected in the UK on 1 January 1996. A missing US renewal alone probably would not free the film, because URAA restoration would likely have given it a 95-year US term. Neither check was completed here."
     ],
     [
       "Does a DVD or edited copy change the answer?",
-      "It can. A faithful copy of the film adds no new US copyright, but colorization, new titles, new music or a re-edit can be protected. The 60-minute edit, the Legend Films colorized editions and the Image Entertainment DVD are different versions, so check which one you are using. Ripping a copy-protected disc can break 17 U.S.C. 1201."
+      "It can. A faithful copy of the film adds no new US copyright, but colorization, new titles, new music or a re-edit can be protected. Wikipedia reports a 60-minute edit, Legend Films colorized editions and an Image Entertainment DVD, but no copyright claim on any of them was checked, so check which version you are using. Ripping a copy-protected disc can break 17 U.S.C. 1201."
     ]
   ]
 }
