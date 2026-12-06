@@ -1,0 +1,78 @@
+{
+  "id": "the-adventures-of-sherlock-holmes-1939",
+  "title": "The Adventures of Sherlock Holmes",
+  "year": 1939,
+  "country": "US",
+  "last_verified": "2026-12-06",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1967 (Vol 21, Nos 1-2) lists a renewal of 'Adventures of Sherlock Holmes, a photoplay in eight reels' by Twentieth Century-Fox Film Corp., originally registered 1 Sep 1939 as L9334, renewed 29 May 1967 as R410879 (proprietor of copyright in a work made for hire). The renewal falls in the 28th-year window, so the 1939 print is still under copyright.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips 1967, archive.org",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is a sound picture, so its recorded track and music are part of the renewed 1939 photoplay registration and share the print's status. I did not separately check any individual music registrations.",
+          "source": "Same renewal entry as the print layer",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967,
+      1968
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records: renewals filed 1978 or later (search “The Adventures of Sherlock Holmes”, ~1966, 1967, 1968)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org): browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Adventures of Sherlock Holmes is the 1939 Twentieth Century-Fox picture with Basil Rathbone as Holmes. A creator would want it as a well-known Holmes film for clips, essays or compilations. Its copyright was registered on 1 September 1939 (L9334).\n\nThe trap is the renewal. Twentieth Century-Fox renewed the registration on 29 May 1967 as R410879, and the 1967 Catalog of Copyright Entries volume lists it. That keeps the picture and its sound track under copyright, so a print found online is not free to reuse because it is old or widely circulated. Treat the film as protected unless you get a licence or have a separate basis such as fair use.",
+  "faq": [
+    [
+      "Can I upload or reuse this film because it is from 1939?",
+      "No. Fox renewed the 1939 copyright in 1967 (R410879), so the film is still protected. Age alone does not free it, and the Internet Archive or other sites carrying a copy does not change that."
+    ],
+    [
+      "Does the renewal cover the music and sound track too?",
+      "Yes, in the usual case. The sound track is part of the same renewed photoplay registration, so it shares the film's status. I did not check individual music registrations or the rights in the underlying Holmes stories, so clear those separately if you plan a licensed reuse."
+    ]
+  ]
+}
