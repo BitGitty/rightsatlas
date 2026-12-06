@@ -1,0 +1,84 @@
+{
+  "id": "42nd-street-1933",
+  "title": "42nd Street",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-06",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The Internet Archive item is titled 'Catalog of Copyright Entries, Third Series. Parts 12-13: Motion Pictures and Filmstrips Jan-Dec 1960: Vol 14 No 1-2'. On 2026-12-06 the item's full-text file was fetched. The tool returned about 789,000 of 913,137 characters, so the last roughly 124,000 characters were not read. Within the portion read, no entry for 'FORTY-SECOND STREET', '42ND STREET' or '42 STREET' was found, in either the current registrations or the renewals. This does not show that no renewal exists. The unread portion, the 1959 and 1961 volumes, and the scan itself were not checked. No renewal entry (renewal number, date, page or claimant) has been located or confirmed. The status stays undetermined until the scan or another volume is checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1960 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No renewal for the film has been located, so it is not known whether the soundtrack is covered by one. The separately published songs (music by Harry Warren, lyrics by Al Dubin) are different works with their own copyright and renewal history. Their registrations and renewals have not been searched. A check would search the 1932-33 song registrations and the 1959-61 renewals in the CCE Musical Compositions volumes.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1960 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1960 (archive.org): search the scan directly for the film's renewal entry (the full-text fetch covered only part of the volume)",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1959 volume (archive.org): search for 'Forty-Second Street' renewals filed in 1959. Locate the volume on archive.org; no link has been verified.",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures+1959"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/TheatricalTrailerFor42ndStreet",
+      "label": "Theatrical trailer for 42nd Street (1933). This is the trailer, not the feature.",
+      "quality": "trailer only"
+    }
+  ],
+  "editorial": "42nd Street is Warner Bros.' 1933 backstage musical, directed by Lloyd Bacon with musical numbers staged and directed by Busby Berkeley. A creator would want it for the Berkeley production numbers, which are some of the most recognizable early sound-era musical footage.\n\nThe copyright status of this film is not settled. No renewal entry has been located or confirmed. The partial check of the 1960 Motion Pictures volume found none in the part read, which does not prove that none exists. The 1959 and 1961 volumes were not checked. The soundtrack is part of the motion picture. The separately published songs have their own copyright and renewal history, which has not been searched. Full-length copies on the Internet Archive are not shown to be authorized by the rights holder, and being hosted there says nothing about their rights status. Only the trailer is cited here as a watch link.",
+  "faq": [
+    [
+      "Is 42nd Street (1933) in the public domain in the US?",
+      "Not determined. No renewal entry has been located or confirmed, and the search so far is partial. Part of the 1960 Catalog of Copyright Entries Motion Pictures volume was read and showed no entry. The rest of that volume and the 1959 and 1961 volumes were not checked. The separately published songs' own registrations and renewals have not been searched. Do not treat the film as public domain without finishing these checks."
+    ],
+    [
+      "Can I use clips of 42nd Street because a copy is on archive.org?",
+      "Not on that basis. Full-film copies there are not shown to be authorized by the rights holder, and a copy being online does not change the film's copyright. Clips need a licence, or a fair-use analysis that fits your specific use."
+    ]
+  ]
+}
