@@ -1,0 +1,84 @@
+{
+  "id": "monkey-business-1931",
+  "title": "Monkey Business",
+  "year": 1931,
+  "country": "US",
+  "last_verified": "2026-12-07",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips 1958 (Parts 12-13, Vol 12 No 1-2), renewal section: 'MONKEY BUSINESS, a photoplay in eight reels by Paramount Publix Corp. © 17Sep31; L2486. Emka, Ltd. (PWH); 18Dec58; R227023.' The 1931 film was renewed in its 28th year (renewal registered 18 Dec 1958, claimant Emka, Ltd.), so it kept its copyright for the extended term. A 1931 work renewed on time has 95 years of protection from publication, so this renewal extended protection through 31 Dec 2026. The 'not_pd' status is date-limited: the print is due to enter the US public domain on 1 Jan 2027, and this layer should be re-stamped as PD from that date. Separate questions (underlying works, restorations, and the provenance of the Internet Archive copy) still need their own checks.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1958 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film. The recorded soundtrack was made as part of the photoplay and shares its status: covered by the renewed copyright (R227023), which runs through 31 Dec 2026. The 'not_pd' status is date-limited: the soundtrack is due to enter the US public domain on 1 Jan 2027, and this layer should be re-stamped as PD from that date. Separate questions (underlying works, restorations, and the provenance of the Internet Archive copy) still need their own checks.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1958 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1958,
+      1959,
+      1960
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Monkey Business”, ~1958, 1959, 1960)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/monkey-business_202309",
+      "label": "Monkey Business (1931), full film, Internet Archive upload",
+      "quality": "unverified user upload; check rights status before reuse"
+    }
+  ],
+  "editorial": "Monkey Business is the Marx Brothers' third film for Paramount, registered for copyright on 17 September 1931 as an eight-reel photoplay. Paramount Publix Corp. was the original claimant. For a creator, it is a feature-length sound comedy, which is why it is so often asked about for clips, mashups and screenings.\n\nThe trap is that this film is not free today. Its copyright was renewed: the 1958 Catalog of Copyright Entries lists renewal R227023, registered 18 December 1958 to Emka, Ltd. That renewal extended protection for the print and the soundtrack through 31 December 2026. Both are due to enter the US public domain on 1 January 2027. Until then, the film is still protected.\n\nEven from that date, some questions need their own checks: underlying works, restorations, and where a given copy came from. Copies on the Internet Archive are uploads, not a clearance. Do not treat them as a rights statement or as permission.",
+  "faq": [
+    [
+      "Was Monkey Business (1931) renewed, or is it public domain through non-renewal?",
+      "It was renewed. The Catalog of Copyright Entries for 1958 lists 'MONKEY BUSINESS, a photoplay in eight reels by Paramount Publix Corp.', original registration L2486 of 17 Sep 1931, renewed by Emka, Ltd. on 18 Dec 1958 as R227023. Non-renewal does not apply to this film. The renewal extended protection through 31 Dec 2026, so the print and soundtrack are due to enter the US public domain on 1 Jan 2027."
+    ],
+    [
+      "Can I use the Internet Archive copies of Monkey Business in my own video?",
+      "Not on the strength of the upload. An upload is not a license. The film is protected through 31 Dec 2026 and is due to enter the US public domain on 1 Jan 2027. After that date, the print and soundtrack themselves no longer need a license. Separate checks are still needed for underlying works, restorations, and the provenance of the specific copy you want to use."
+    ]
+  ]
+}
