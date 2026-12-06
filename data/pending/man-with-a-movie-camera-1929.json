@@ -1,0 +1,97 @@
+{
+  "id": "man-with-a-movie-camera-1929",
+  "title": "Man with a Movie Camera",
+  "year": 1929,
+  "country": "SU",
+  "last_verified": "2026-12-06",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released on 9 April 1929, so its 95-year US term ended on 31 December 2024. It is in the US public domain from 1 January 2025. Renewal is irrelevant now. Duke CSPD states that works from 1929 entered the US public domain on 1 January 2025. The Duke page does not name this film, so the status rests on the 1929 publication date and the 95-year term.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2025 (general rule for 1929 works; does not name this film)",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2025/"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Soviet-made film. Whether or not URAA restored the film in 1996 under 17 U.S.C. 104A, a restored term is 95 years from publication. That ended on 31 December 2024, so the film is public domain in the US now.",
+          "source": "17 U.S.C. 104A (URAA restoration)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia describes the film as a 1929 Soviet experimental silent documentary with no intertitles, so the images are free. Any music on a modern copy is a separate work or recording with its own status. Check the specific release.",
+          "source": "Wikipedia, Man with a Movie Camera",
+          "url": "https://en.wikipedia.org/wiki/Man_with_a_Movie_Camera"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "A documentary with no literary source. No underlying work was identified. The film's own term has expired (released 1929, 95-year term ended 31 December 2024).",
+          "source": "Wikipedia, Man with a Movie Camera",
+          "url": "https://en.wikipedia.org/wiki/Man_with_a_Movie_Camera"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1956,
+      1957,
+      1958
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Man with a Movie Camera”, ~1956, 1957, 1958)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/man-with-a-movie-camera-1929-by-dziga-vertov",
+      "label": "Man with a Movie Camera (1929) by Dziga Vertov, Internet Archive",
+      "quality": "1080p"
+    }
+  ],
+  "editorial": "Man with a Movie Camera is Dziga Vertov's 1929 Soviet silent documentary. It is credited to Vertov and runs about 68 minutes.\n\nThe picture is free to reuse because the film was released in 1929 and its 95-year US term ended on 31 December 2024. The trap is the soundtrack. The film is silent, so any music on a copy you download belongs to whoever made it, and modern releases often add a new score. Use a copy with no music or add your own. Also check that any restored edition you copy from has not added new titles or other material.",
+  "faq": [
+    [
+      "Can I reuse footage from Man with a Movie Camera in my own video?",
+      "Yes for the images. The film was released in 1929 and its US term ended on 31 December 2024. Check the music on your source copy first, because a score added to a modern copy is a separate work."
+    ],
+    [
+      "Does the Soviet origin change the US copyright status?",
+      "No. Whether or not URAA restored the film in 1996 (17 U.S.C. 104A), a restored term is 95 years from publication. That ended on 31 December 2024, so the film is public domain in the US now."
+    ]
+  ]
+}

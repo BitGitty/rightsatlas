@@ -1213,3 +1213,6 @@
 {"date": "2026-12-06", "id": "man-with-a-movie-camera-1929", "result": "blocked", "reasons": ["man-with-a-movie-camera-1929: bad status 'probable_pd' on print"]}
 {"date": "2026-12-06", "id": "buck-rogers-1939", "result": "queued", "reasons": []}
 {"date": "2026-12-06", "id": "the-adventures-of-sherlock-holmes-1939", "result": "queued", "reasons": []}
+{"date": "2026-12-06", "id": "man-with-a-movie-camera-1929", "result": "queued", "reasons": []}
+{"date": "2026-12-06", "id": "seven-samurai-1954", "result": "queued", "reasons": []}
+{"date": "2026-12-06", "id": "rashomon-1950", "result": "blocked", "reasons": ["rashomon-1950: bad status 'pd' on story"]}
