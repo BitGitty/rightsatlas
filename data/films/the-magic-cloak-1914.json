@@ -3,7 +3,7 @@
   "title": "The Magic Cloak",
   "year": 1914,
   "country": "US",
-  "last_verified": "2026-07-16",
+  "last_verified": "2026-12-07",
   "byline": null,
   "layers": {
     "print": {
@@ -11,24 +11,40 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "Published 1914; works published before 1923 carried a flat maximum US copyright term of 75 years, so this film entered the public domain in the US no later than 1 January 1990."
+          "note": "Released in 1914. US works published before 1923 are out of copyright by term, so the film print is in the US public domain.",
+          "source": "US Copyright Office, Circular 15a: Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
         }
       ]
     },
     "score": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. Wikipedia says Louis F. Gottschalk wrote the music for the film, and that the home-video releases of the 16 mm prints carry different, and sometimes no, music, and none include Gottschalk's score. The Internet Archive item lists a piano score from the original Wizard of Oz stage musical (1903), with numbers dated 1903 and 1905. Those 1903 and 1905 compositions are public domain in the US by term. Only a modern recording or arrangement on a specific copy could carry new rights, and none has been shown. What audio a given copy carries is unverified.",
+          "source": "Wikipedia: The Magic Cloak of Oz; Internet Archive item metadata",
+          "url": "https://en.wikipedia.org/wiki/The_Magic_Cloak_of_Oz"
+        }
+      ]
     },
     "story": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the film adapts Baum's 1905 novel Queen Zixi of Ix. The Internet Archive description also states the adaptation and lists the novel as 'Queen Zixi of Ix; or the Story of the Magic Cloak'. A 1905 publication is out of US copyright by term.",
+          "source": "Wikipedia: The Magic Cloak of Oz; Internet Archive item metadata",
+          "url": "https://en.wikipedia.org/wiki/The_Magic_Cloak_of_Oz"
+        }
+      ]
     },
     "trademark": {
       "status": "undetermined",
       "evidence": [
         {
           "type": "research_note",
-          "note": "The 'Oz' name and characters are a longstanding franchise; copyright expiry of this 1914 film does not extinguish any separate trademark rights in Oz branding. Left undetermined pending a marks search.",
+          "note": "Copyright expiry does not end any trademark rights. This film is an adaptation of Queen Zixi of Ix, not a story set in Oz. No marks search was done, so any mark tied to Oz branding or the Oz Film Manufacturing Company name is unchecked.",
           "source": null,
           "url": null
         }
@@ -36,37 +52,37 @@
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the current prints are assembled from two films and are incomplete, and all titles are missing. It says 16 mm prints distributed by Em Gee have been released on home video with different, and sometimes no, music. It says a longer version released in 2009 with the Ultimate Collector's Editions of The Wizard of Oz runs 42 minutes and has no musical score. I found no confirmed restoration with new added material. A faithful restoration of a public-domain film adds no new US copyright. Anything a release adds, such as new titles or a new score, could be protected.",
+          "source": "Wikipedia: The Magic Cloak of Oz",
+          "url": "https://en.wikipedia.org/wiki/The_Magic_Cloak_of_Oz"
+        }
+      ]
     }
   },
   "renewal_search": {
-    "renewal_years": [
-      1941,
-      1942,
-      1943
-    ],
-    "negative_result": null,
-    "diy_links": [
-      {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “The Magic Cloak” (renewals ~1941, 1942, 1943)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
-        "url": "https://publicrecords.copyright.gov/"
-      }
-    ]
+    "renewal_years": [],
+    "negative_result": "Not applicable. A 1914 US publication is out of copyright by term, so no renewal search is needed.",
+    "diy_links": []
   },
   "watch": [
     {
       "url": "https://archive.org/details/Magic_Cloak_of_Oz_1914",
-      "label": "Internet Archive (full film)"
+      "label": "Internet Archive: The Magic Cloak of Oz (1914, silent)",
+      "quality": "DivX file encoded from a PAL DVD transfer of a print; the page also offers H.264 MP4 and Ogg video; not described as a restoration"
     }
   ],
-  "editorial": "The Magic Cloak of Oz is a 1914 American silent fantasy film directed by J. Farrell MacDonald and written and produced by L. Frank Baum for his Oz Film Manufacturing Company, adapting Baum's novel Queen Zixi of Ix. Distribution troubles delayed its release to 1917, and it survives only in truncated, re-edited form. As a 1914 US publication, the film print is public domain by expiry of the 75-year US copyright term; the Oz brand may carry separate trademark rights, so that layer is left undetermined.",
-  "faq": []
+  "editorial": "The Magic Cloak of Oz is a 1914 silent film associated with L. Frank Baum's Oz Film Manufacturing Company. J. Farrell MacDonald directed, and Baum wrote it and produced it with composer Louis F. Gottschalk. It adapts Baum's 1905 novel Queen Zixi of Ix and is not a story set in Oz. Wikipedia says it was reduced from a five-reel film to two two-reel films, \"The Magic Cloak\" and \"The Witch Queen\". The surviving prints are assembled from those and are incomplete. All titles are missing. Wikipedia says advertisements claimed a release by Paramount Pictures on September 28, 1914. A creator might want it as an early Baum fantasy film.\n\nThe film print is in the US public domain by term, and so are the 1905 source novel and the 1914 film itself. The audio is the open question. Wikipedia says the home-video releases carry different or no music and none use Gottschalk's score. The Internet Archive item lists a piano score from the 1903 Wizard of Oz stage musical, with numbers dated 1903 and 1905. Those compositions are public domain by term. Only a modern recording or arrangement on a specific copy could carry new rights, and none has been shown. What audio a given copy carries is unverified. Any trademark in Oz branding is unchecked.",
+  "faq": [
+    [
+      "Can I reuse the footage from the Internet Archive copy?",
+      "The 1914 film image is in the US public domain by term. The Internet Archive item is encoded from a PAL DVD transfer and lists a piano score of 1903 and 1905 stage-musical numbers. Those compositions are public domain by term. No modern recording or arrangement has been shown, but the audio on your copy is unverified. Replacing it with your own music avoids the question."
+    ],
+    [
+      "Is the story free to adapt?",
+      "The film adapts Baum's novel Queen Zixi of Ix, published in 1905, which is out of US copyright by term. Remakes and retellings of the story are free of copyright, but unchecked trademarks in Oz-related branding could still matter."
+    ]
+  ]
 }
