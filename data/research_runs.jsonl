@@ -1216,3 +1216,6 @@
 {"date": "2026-12-06", "id": "man-with-a-movie-camera-1929", "result": "queued", "reasons": []}
 {"date": "2026-12-06", "id": "seven-samurai-1954", "result": "queued", "reasons": []}
 {"date": "2026-12-06", "id": "rashomon-1950", "result": "blocked", "reasons": ["rashomon-1950: bad status 'pd' on story"]}
+{"date": "2026-12-06", "id": "rashomon-1950", "result": "blocked", "reasons": ["not_pd/restored claim without a renewal-registration citation"]}
+{"date": "2026-12-06", "id": "king-kong-1976", "result": "blocked", "reasons": ["not_pd/restored claim without a renewal-registration citation"]}
+{"date": "2026-12-06", "id": "christmas-in-connecticut-1945", "result": "queued", "reasons": []}
