@@ -1,0 +1,85 @@
+{
+  "id": "meet-me-in-st-louis-1944",
+  "title": "Meet Me in St. Louis",
+  "year": 1944,
+  "country": "US",
+  "last_verified": "2026-12-06",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1971 (Vol 25 No 1-2) lists a renewal for MEET ME IN ST. LOUIS, 13 reels, by Loew's, originally registered 2 Nov 1944 under LP12965 (as printed in the catalog text our script extracted: '112965'). The renewal was filed by Metro-Goldwyn-Mayer, Inc. (PWH) on 5 Nov 1971 as R516252, inside the 28th-year window. The entry in the same catalog column for MELODY PARADE is an unrelated Universal short.",
+          "source": "Catalog of Copyright Entries 1971, Motion Pictures and Filmstrips, via Internet Archive",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The soundtrack is part of the film as registered and renewed in 1971 (R516252), so the recorded track shares the print's renewed status. I did not check separate renewals of the individual songs' musical compositions.",
+          "source": "Same renewal entry as the print layer",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Sally Benson's Kensington stories (the series 5135 Kensington), which ran in The New Yorker from 14 June 1941 to 23 May 1942 and were collected in book form as Meet Me in St. Louis, published by Random House in 1942. I did not check whether those stories or the book were renewed, so the story layer is not resolved here.",
+          "source": "Wikipedia article on Sally Benson (background only, not primary evidence)",
+          "url": "https://en.wikipedia.org/wiki/Sally_Benson"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1971,
+      1972,
+      1973
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Meet Me in St. Louis”, ~1971, 1972, 1973)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Meet Me in St. Louis is Vincente Minnelli's 1944 Metro-Goldwyn-Mayer musical, released by Loew's, Inc. It is based on Sally Benson's Kensington stories from The New Yorker. Its songs include Hugh Martin and Ralph Blane's \"The Trolley Song,\" \"The Boy Next Door\" and \"Have Yourself a Merry Little Christmas.\" A creator might want its sequences for period or holiday projects, but the film is still under copyright.\n\nThe rights trap is the renewal. The 1971 Catalog of Copyright Entries shows that the 13-reel film was registered 2 Nov 1944 (LP12965) and MGM renewed it as R516252 on 5 Nov 1971. That renewal keeps the film protected, and with it the soundtrack that is part of the registered work. Do not treat an old or low-quality copy circulating online as a sign the film is free to reuse. The source stories' own renewal status was not checked, so that layer stays open.",
+  "faq": [
+    [
+      "Is Meet Me in St. Louis (1944) in the public domain in the US?",
+      "No. The 1971 Catalog of Copyright Entries lists a renewal filed by Metro-Goldwyn-Mayer, Inc. on 5 Nov 1971 (R516252), so the print remained protected. Reuse needs a license."
+    ],
+    [
+      "Can I use the songs, such as The Trolley Song, from the film?",
+      "Not on the strength of the film's status. The recorded soundtrack shares the film's renewed copyright. I did not check separate renewals of the song compositions, so assume they need clearance."
+    ]
+  ]
+}
