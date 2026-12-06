@@ -1,0 +1,85 @@
+{
+  "id": "city-lights-1931",
+  "title": "City Lights",
+  "year": 1931,
+  "country": "US",
+  "last_verified": "2026-12-07",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1958 Catalog of Copyright Entries motion-picture volume lists CITY LIGHTS, a photoplay in nine reels by Charles Chaplin, registered 1 Feb 1931 as L2034, renewed under R217556 with Charles Chaplin as claimant. The renewal was filed in the 28th year, so the 1931 copyright ran its full term. A 1931 work's term ends 31 Dec 2026, so the print is still protected today.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1958, Vol 12 No 1-2",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "City Lights is a sound-on-film release with a synchronized score, so the recorded track normally shares the film's own copyright and its renewed status. Wikipedia credits Chaplin as composer, with Arthur Johnston, and the theme La Violetera by José Padilla. I did not check the Padilla song's own status separately.",
+          "source": "Wikipedia, City Lights (film)",
+          "url": "https://en.wikipedia.org/wiki/City_Lights"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1931 registration and 1958 renewal both name Charles Chaplin as author of the photoplay. I found no pre-existing source work, so the story follows the film's renewed status.",
+          "source": "Catalog of Copyright Entries 1958 motion pictures volume",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1958,
+      1959,
+      1960
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “City Lights”, ~1958, 1959, 1960)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "City Lights is Charles Chaplin's silent-with-music feature, written, directed and produced by him and released through United Artists, with a Los Angeles premiere on 30 January 1931. Chaplin registered it on 1 February 1931 as L2034. The copyright was renewed in the 28th year as R217556, with Chaplin as claimant. Wikipedia credits him as composer of the score, with Arthur Johnston.\n\nAs of 7 December 2026 the film is still under copyright. It is not a lapsed-renewal case: the renewal secured the full term, and a 1931 work's term ends on 31 December 2026. The print and the synchronized score both stay protected until that date, and the pending 1 January 2027 date should be rechecked once it arrives. Any reuse before then needs a licence. Any post-2026 reuse should still check the score's underlying song, La Violetera by José Padilla, and the status of any modern restoration.",
+  "faq": [
+    [
+      "Can I use City Lights in my project today?",
+      "Not yet. The film was registered in 1931 and renewed in 1958 (R217556), so it is protected through 31 December 2026. Wait for the term to end or get a licence."
+    ],
+    [
+      "What should I check after the term ends?",
+      "The 1931 print and Chaplin's score should be free. Still check the licensing of any restored copy you use, since restorers can add protected material such as new titles or scores. Also check the status of La Violetera, the Padilla theme in the score."
+    ]
+  ]
+}
