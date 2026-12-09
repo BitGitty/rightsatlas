@@ -3,7 +3,7 @@
   "title": "Meet John Doe",
   "year": 1941,
   "country": "US",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-09",
   "byline": null,
   "layers": {
     "print": {
@@ -11,13 +11,13 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "A 1941 film needed a 28th-year renewal around 1968-1969. I read the 1968 and 1969 Catalog of Copyright Entries motion-picture volumes by automated text fetch, but only about 20% of each file was readable. The renewal sections were not reached, so I found no renewal entry but cannot call that a negative search. A hand search of the renewal sections, plus the Copyright Office records, is still needed.",
+          "note": "A 1941 film needed a 28th-year renewal around 1968-1969. Wikipedia states the film entered the US public domain because the claimants did not renew in the 28th year. That is a secondary claim only. I could not read the renewal sections of the 1968 and 1969 Catalog of Copyright Entries motion-picture volumes by text fetch, so no negative search is confirmed here. A hand search of those renewal sections is still needed.",
           "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1968",
           "url": "https://archive.org/details/catalogofc19683221213libr"
         },
         {
           "type": "research_note",
-          "note": "1969 volume: same truncation limit, no renewal entry seen in the portion read, renewal sections not reached.",
+          "note": "1969 volume: renewal sections not reached by text fetch, so no renewal entry was seen but this is not a negative search.",
           "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1969",
           "url": "https://archive.org/details/catalogofc19693231213libr"
         }
@@ -39,9 +39,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The source material and its registration and renewal history were not confirmed in this pass. A film adapted from an earlier work can still carry that work's separate copyright.",
-          "source": "Internet Archive item metadata, Meet John Doe [HD]",
-          "url": "https://archive.org/details/MeetJohnDoeHD"
+          "note": "Wikipedia says the film is based on Richard Connell's 1922 short story 'A Reputation' (Century Magazine), with a screenplay by Robert Riskin. I did not confirm the source's publication date or its copyright history in a primary record. A film adapted from an earlier work can carry that work's separate copyright.",
+          "source": "Wikipedia, Meet John Doe",
+          "url": "https://en.wikipedia.org/wiki/Meet_John_Doe"
         }
       ]
     },
@@ -54,7 +54,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia says the Library of Congress made a preservation negative in the 1970s, and that a 2001 digital restoration by Ken Barnes' Laureate Presentations used the best available European print and was released on DVD by Sanctuary and VCI. I did not check these against a primary page. Anything a restoration adds, such as new titles, a new score or other added material, can carry its own copyright. A faithful transfer adds none.",
+          "note": "Wikipedia reports a 2001 digital restoration by Ken Barnes' Laureate Presentations released on DVD. I did not check this against a primary page. Anything a restoration adds, such as new titles, a new score or other added material, can carry its own copyright. A faithful transfer adds none.",
           "source": "Wikipedia, Meet John Doe",
           "url": "https://en.wikipedia.org/wiki/Meet_John_Doe"
         }
@@ -95,15 +95,15 @@
       "quality": "unknown"
     }
   ],
-  "editorial": "Meet John Doe is a 1941 Frank Capra film starring Gary Cooper and Barbara Stanwyck. The Internet Archive lists Frank Capra Productions, Inc. as the creator of one copy. Creators look for it because copies are easy to find online.\n\nThe rights trap is that the print's status is not settled here. A film from 1941 is free only if its 28th-year renewal was never filed. I could not read the renewal sections of the 1968 and 1969 Catalog of Copyright Entries volumes in full, so no non-renewal is confirmed. Score, source story and any restored copy each need separate checks.",
+  "editorial": "Meet John Doe is a 1941 Frank Capra film, produced by Frank Capra Productions and distributed by Warner Bros., with a screenplay by Robert Riskin. The Internet Archive lists Frank Capra Productions, Inc. as the creator of one copy. Creators look for it because copies are easy to find online.\n\nThe rights trap is that the print's status is not confirmed here. A film from 1941 is free only if its 28th-year renewal was never filed. Wikipedia says no renewal was filed, but I could not read the renewal sections of the 1968 and 1969 Catalog of Copyright Entries volumes to confirm it. The score, the source story and any restored copy each need their own check.",
   "faq": [
     [
       "Is Meet John Doe in the public domain?",
-      "Not confirmed. A 1941 film is free only if no renewal was filed in its 28th year. My check of the 1968 and 1969 Catalog of Copyright Entries volumes was incomplete, so the print stays undetermined. Search the renewal sections and the Copyright Office records yourself before relying on it."
+      "Not confirmed. A 1941 film is free only if no renewal was filed in its 28th year. Wikipedia says none was filed, but I could not verify that in the Catalog of Copyright Entries renewal sections, so the print stays undetermined. Search those sections and the Copyright Office records before relying on it."
     ],
     [
       "Can I use any copy I find online?",
-      "Not automatically. Even if the print is free, a copy can add protected material such as new titles, a new score or other additions. Use a copy whose source you can check, and do not rip a copy-protected disc, because that can violate 17 U.S.C. 1201."
+      "Not automatically. Even if the print is free, a copy can add protected material such as new titles, a new score or other additions, as the 2001 DVD restoration might. Use a copy whose source you can check, and do not rip a copy-protected disc, because that can violate 17 U.S.C. 1201."
     ]
   ]
 }

@@ -3,15 +3,27 @@
   "title": "D.O.A.",
   "year": 1950,
   "country": "US",
-  "last_verified": "2026-11-23",
+  "last_verified": "2026-12-09",
   "byline": null,
   "layers": {
     "print": {
       "status": "undetermined",
       "evidence": [
         {
+          "type": "registration",
+          "note": "The Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1950, lists D.O.A. as a Harry M. Popkin Production released through United Artists, 1950, 83 min., sound, b&w, 35mm. Registration LP63, dated 21Apr50, claimant Cardinal Pictures, Inc. The notice year is given as 1949. This confirms a 1950 registration, so the renewal window ran through 1977 and 1978.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1950",
+          "url": "https://archive.org/details/catalogofcopyri341213libr"
+        },
+        {
           "type": "research_note",
-          "note": "The Public Domain Review says the film is in the US public domain 'due to an error related to the renewal of the copyright.' Wikipedia says similarly that a filing error left the copyright unrenewed. Both are secondary sources. I did not open a renewal volume of the Catalog of Copyright Entries or the Copyright Office public catalog to confirm that no renewal exists, so the print is not marked verified_pd. For the registration side, the Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1950 is on archive.org as catalogofcopyri341213libr. For the renewal side, a 1950 film's renewal window ran through 1977 and 1978. The Catalog of Copyright Entries, Fourth Series, Part 8, Renewals, Jan-June 1978 is on archive.org as catalogofcopyrig18libr. I did not locate the Jul-Dec 1978 renewal volume or the 1977 renewal volumes on archive.org, so those still need to be found and searched.",
+          "note": "A text search of the Catalog of Copyright Entries, Fourth Series, Part 8, Renewals, Jan-June 1978 found no entry for 'D.O.A', 'Cardinal Pictures' or 'Popkin'. That covers only one half-year volume. I did not locate or search the Jul-Dec 1978 renewals, the 1977 renewals, or the Copyright Office public catalog (publicrecords.copyright.gov). A later volume could still list a renewal, so non-renewal is not established and the print is not marked verified_pd. The Public Domain Review says the film is public domain through a renewal error, but that is a secondary claim.",
+          "source": "Catalog of Copyright Entries, Fourth Series, Part 8, Renewals, Jan-June 1978",
+          "url": "https://archive.org/details/catalogofcopyrig18libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The Public Domain Review says the film is in the US public domain 'due to an error related to the renewal of the copyright.' This is a secondary source and was not checked against the renewal records.",
           "source": "The Public Domain Review",
           "url": "https://publicdomainreview.org/collection/d-o-a-1950"
         }
@@ -22,9 +34,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the music to Dimitri Tiomkin. I did not check whether the score was separately registered or renewed. A sound film's recorded track normally shares the film's own status, but that is unconfirmed here.",
-          "source": "Wikipedia, D.O.A. (1950 film)",
-          "url": "https://en.wikipedia.org/wiki/D.O.A._(1950_film)"
+          "note": "The 1950 registration entry covers the sound motion picture (83 min., sd.). A sound film's recorded track normally shares the film's own status. I did not check whether any music was separately registered or renewed, so this layer is unresolved.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1950",
+          "url": "https://archive.org/details/catalogofcopyri341213libr"
         }
       ]
     },
@@ -33,9 +45,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the screenplay to Russell Rouse and Clarence Greene and mentions no earlier source work. I did not confirm the absence of an underlying published work or check the screenplay's own registration or renewal, so the story layer is unresolved.",
-          "source": "Wikipedia, D.O.A. (1950 film)",
-          "url": "https://en.wikipedia.org/wiki/D.O.A._(1950_film)"
+          "note": "The 1950 registration entry credits 'story and screenplay' to Russell Rouse and Clarence Greene, which suggests an original story rather than an adaptation. I did not check whether the screenplay was registered or renewed separately, so this layer is unresolved.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1950",
+          "url": "https://archive.org/details/catalogofcopyri341213libr"
         }
       ]
     },
@@ -73,18 +85,18 @@
     {
       "url": "https://archive.org/details/DOA1950",
       "label": "D.O.A. (1950) on the Internet Archive",
-      "quality": "Metadata gives the title as 'D.O.A. ( 1950)' and a runtime of about 83 minutes. Files include an MP4 at 640x480 and an Ogg video at 400x300. The description field reads only 'NA', so the source of the print is not stated."
+      "quality": "Metadata gives the title as 'D.O.A. (1950)' and a runtime of about 83 minutes, matching the 83-minute length in the 1950 registration. Files include an MPEG4 and an Ogg video. The description field reads only 'NA', so the source of the print is not stated."
     }
   ],
-  "editorial": "D.O.A. is a 1950 film noir directed by Rudolph Maté, who had been nominated for the Academy Award for Best Cinematography five years in a row in the 1940s. A poisoned man walks into a police station to report his own murder, and the opening is a long tracking shot down the station corridor. Harry Popkin Productions and Cardinal Pictures made it, and United Artists distributed it.\n\nThe Public Domain Review says the film is in the US public domain because of an error in renewing its copyright. That is a secondary claim. This dossier did not check the renewal records themselves, so the print stays undetermined until someone searches the 1977 and 1978 renewal records of the Catalog of Copyright Entries and the Copyright Office public records. The rights trap is the layers beyond the picture. Dimitri Tiomkin's score and the Rouse and Greene screenplay were not checked and may carry their own registrations. D.O.A. has also been remade several times, and any remake or modern re-release adds its own protected material.",
+  "editorial": "D.O.A. was registered for copyright in 1950 under LP63, dated 21Apr50, with Cardinal Pictures, Inc. as claimant. The Catalog of Copyright Entries lists it as a Harry M. Popkin Production released through United Artists, directed by Rudolph Maté, with story and screenplay by Russell Rouse and Clarence Greene. Its 83-minute length matches the runtime of the Internet Archive copy.\n\nThe Public Domain Review says the film is in the US public domain because of an error in renewing its copyright. This dossier could not confirm that. It found no listing in the Jan-June 1978 renewals volume, but it did not search the later 1978 volumes, the 1977 renewals or the Copyright Office catalog. Until those are searched, the print stays undetermined. The music and the screenplay were not checked for separate registrations. Any copy with added titles, a new score or other new material may also carry protection for those additions.",
   "faq": [
     [
       "Is D.O.A. (1950) free to reuse?",
-      "The Public Domain Review says its copyright lapsed through a renewal error. This dossier could not confirm that in the primary renewal records. Search the 1977 and 1978 renewal records of the Catalog of Copyright Entries and the US Copyright Office public records yourself before relying on it. Check the music and the story separately. Do not use the later remakes."
+      "The Public Domain Review says its copyright lapsed through a renewal error. This dossier found a 1950 registration (LP63) and no renewal in the Jan-June 1978 renewals volume. It did not search the Jul-Dec 1978 volume, the 1977 renewals or the Copyright Office public catalog, so the claim is unconfirmed. Search those yourself before relying on it, and check the music and the story separately."
     ],
     [
       "Where can I watch or download a copy?",
-      "The Internet Archive has an item at https://archive.org/details/DOA1950, about 83 minutes long. Its description field reads only 'NA', so the print's source and quality are unverified. Any version with added titles, a new score or other new material may carry protection for those additions."
+      "The Internet Archive has an item at https://archive.org/details/DOA1950, about 83 minutes long. Its description field reads only 'NA', so the print's source and quality are unverified. A copy with added titles, a new score or other new material may carry protection for those additions."
     ]
   ]
 }
