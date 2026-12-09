@@ -3,7 +3,7 @@
   "title": "The Mark of Zorro",
   "year": 1920,
   "country": "US",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-09",
   "byline": null,
   "layers": {
     "print": {
@@ -11,41 +11,62 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "Published 1920; works published before 1923 carried a flat maximum US copyright term of 75 years, so this film entered the public domain in the US no later than 1 January 1996."
+          "note": "Published in 1920. Works published before 1923 carried a flat maximum US copyright term of 75 years, so this film entered the US public domain no later than 1 January 1996.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/vidzo"
         },
         {
           "type": "research_note",
-          "note": "The Internet Archive item metadata gives the date as 1920 and its description states a release date of 5 December 1920. Other references may give late November 1920; either date falls in 1920, so the term reasoning above is unaffected.",
-          "source": "Internet Archive item metadata",
-          "url": "https://archive.org/metadata/vidzo"
+          "note": "The English Wikipedia article gives a release date of 27 November 1920. The Internet Archive item metadata gives the year 1920 in its date field. Both fall in 1920, so the term reasoning is unaffected.",
+          "source": "Wikipedia: The Mark of Zorro (1920 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Mark_of_Zorro_(1920_film)"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "partially_protected",
       "evidence": [
         {
           "type": "research_note",
-          "note": "The 1920 film is silent. The images are free, but any music on a modern copy or release is a separate work or recording with its own protection. No score has been identified. The Internet Archive metadata for the item cited under watch describes it as a silent film and names no music. Check who made and owns any score on the specific copy you use.",
+          "note": "The 1920 film is silent. The images are free, but any music on a modern copy or release is a separate work or recording with its own protection. The English Wikipedia article names Mortimer Wilson as composer of the original score. The Internet Archive item metadata lists the copy as a silent film with English intertitles and names no music. Check who made and owns any score on the specific copy you use.",
           "source": "Internet Archive item metadata",
           "url": "https://archive.org/metadata/vidzo"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
-      "evidence": [],
-      "note": "The film is reported to be based on Johnston McCulley's 1919 serial 'The Curse of Capistrano'. This research did not confirm the source story, its publication date or its US copyright status from a fetched page, so no status is given. Later Zorro stories and films are separate works and are not covered by this entry."
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The Internet Archive item credits the scenario as based on Johnston McCulley's story 'The Curse of Capistrano'. The English Wikipedia article on the film describes it as a 1919 serial in All-Story Weekly. A work published in 1919 carried a flat 75-year US term, so the source story has been out of copyright in the US since no later than 1 January 1995.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/vidzo"
+        },
+        {
+          "type": "research_note",
+          "note": "The English Wikipedia article on the film says it is based on 'The Curse of Capistrano', a 1919 serial in All-Story Weekly by Johnston McCulley. Later Zorro stories by McCulley and later Zorro films are separate works and are not covered by this entry.",
+          "source": "Wikipedia: The Mark of Zorro (1920 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Mark_of_Zorro_(1920_film)"
+        }
+      ]
     },
     "trademark": {
       "status": "undetermined",
       "evidence": [],
-      "note": "Zorro is a franchise character: expiry of this film's copyright does not extinguish trademark rights or rights in later Zorro works held by rights holders. No mark was checked in this research. Check the USPTO register before any branded use of the Zorro name or logo."
+      "note": "Zorro is a franchise character. Expiry of this film's copyright does not extinguish trademark rights or rights in later Zorro works held by rights holders. No mark was checked in this research. Check the USPTO register before any branded use of the Zorro name or logo."
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": [],
-      "note": "No restoration or preservation was identified in this research, and no source was found for any restoration credit. A faithful restoration adds no new US copyright, but any added music or new titles on a restored release could be protected. Check the specific release before reuse."
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The English Wikipedia article says the film was preserved by the Academy Film Archive in 2012. Preservation by itself adds no new US copyright. A faithful restoration adds none either, but any added music or new titles on a specific release could be protected. No restored release was examined here.",
+          "source": "Wikipedia: The Mark of Zorro (1920 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Mark_of_Zorro_(1920_film)"
+        }
+      ],
+      "note": "No modern restored release with added music or titles was identified, so no status beyond undetermined is given. Check the specific release before reuse."
     }
   },
   "renewal_search": {
@@ -57,15 +78,15 @@
   "watch": [
     {
       "url": "https://archive.org/details/vidzo",
-      "label": "Internet Archive — The Mark of Zorro (1920) (about 107 min, 640x480 MPEG4). This is longer than the roughly 90 minutes reported for the original, which could mean a slowed transfer or added material. Check the copy for added music or titles before treating it as a clean full print.",
+      "label": "Internet Archive: The Mark of Zorro (1920), about 107 min, 640x480 MPEG4, silent with English intertitles. Check the copy for added music or titles before treating it as a clean full print.",
       "quality": "480p"
     }
   ],
-  "editorial": "The Mark of Zorro is a 1920 silent swashbuckler directed by Fred Niblo and produced by Douglas Fairbanks, who also stars as Don Diego Vega and his masked alter ego. It was distributed by United Artists. For a creator it offers a ready-made masked-hero adventure, with Marguerite De La Motte, Noah Beery and Robert McKim in the cast.\n\nThe film was published in 1920, so its copyright term ran out in the US by term alone. The trap is everything around the print. A modern score or new titles on a restored release can be protected separately, and the Zorro name and later Zorro films and stories sit with their own rights holders. The source story's status was not confirmed here. Use a clean copy of the film and supply your own music.",
+  "editorial": "The Mark of Zorro is a 1920 silent swashbuckler directed by Fred Niblo and produced by Douglas Fairbanks, who also stars as Don Diego Vega and his masked alter ego. It was distributed by United Artists. The cast includes Marguerite De La Motte, Noah Beery and Robert McKim. It is based on Johnston McCulley's 1919 All-Story Weekly serial 'The Curse of Capistrano', and the film was selected for the National Film Registry in 2015 according to Wikipedia.\n\nThe film was published in 1920, so its US copyright ran out by term alone, and the 1919 source serial has run out too. The trap is everything around the print. The original score is credited to Mortimer Wilson, and any music or new titles on a modern release can be protected separately. The Zorro name and later Zorro films and stories sit with their own rights holders. Use a clean copy of the picture and supply your own music.",
   "faq": [
     [
       "Can I reuse footage from the 1920 Mark of Zorro in my own video?",
-      "The 1920 film itself, as published, is out of copyright in the US because its 75-year term has expired. Use a faithful copy of the picture and avoid music or added titles from a modern release unless that release is also cleared."
+      "The 1920 film as published is out of copyright in the US because its 75-year term has expired. Use a faithful copy of the picture. Avoid music or added titles from a modern release unless that release is also cleared."
     ],
     [
       "Can I call my project 'Zorro' or use the Zorro logo?",
