@@ -3,7 +3,7 @@
   "title": "Detour",
   "year": 1945,
   "country": "US",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-09",
   "byline": null,
   "layers": {
     "print": {
@@ -11,17 +11,17 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Searched the Catalog of Copyright Entries motion-picture volumes for 1972 (catalogofc19723261213libr), 1973 (catalogofc19733271213libr) and 1974 (catalogofcopyrig3281213li) and found no Detour renewal. The check was a read-through of the volume text by a summarizing tool, not a literal string search, so it is not conclusive. One apparent 1974 hit, R587019, turned out to be 'Dark passage'. The original 1945 registration entry was not located. Non-renewal is therefore not proven here.",
+          "note": "Read-through of the Catalog of Copyright Entries motion-picture volumes for 1972, 1973 and 1974 (archive.org full text, which came back truncated and partly summarized) found no 'Detour' and no 'Producers Releasing' entry. This was not a complete literal string search of every page, so it is not conclusive. The 1945 registration entry was not located and no Copyright Office record search was completed. Non-renewal is not proven.",
           "url": "https://archive.org/details/catalogofc19733271213libr"
         },
         {
           "type": "research_note",
-          "note": "Companion renewal volume for 1974, read the same way, with no Detour entry found.",
+          "note": "Companion 1974 motion-picture renewal volume, read the same way, with no Detour entry found.",
           "url": "https://archive.org/details/catalogofcopyrig3281213li"
         },
         {
           "type": "research_note",
-          "note": "Companion renewal volume for 1972, read the same way, with no Detour entry found.",
+          "note": "Companion 1972 motion-picture renewal volume, read the same way, with no Detour entry found.",
           "url": "https://archive.org/details/catalogofc19723261213libr"
         }
       ]
@@ -31,7 +31,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits Leo Erdody with the original score. Detour is a sound film, so the recorded track would normally share the print's status. No separate music registration or renewal was checked.",
+          "note": "Wikipedia credits Leo Erdody with the score. Detour is a sound film, so the recorded track would normally share the print's status. No separate music registration or renewal was checked.",
           "url": "https://en.wikipedia.org/wiki/Detour_(1945_film)"
         }
       ]
@@ -41,7 +41,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The screenplay adapts Martin M. Goldsmith's 1939 novel of the same title. Whether the novel's copyright was renewed could not be confirmed, so the source's status is unknown.",
+          "note": "The screenplay adapts Martin M. Goldsmith's 1939 novel Detour: An Extraordinary Tale, published by the Macaulay Company. Whether the novel's copyright was renewed was not confirmed, so the source's status is unknown.",
           "url": "https://mysteryfile.com/Goldsmith/Detour.html"
         }
       ]
@@ -55,7 +55,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The Film Foundation describes a restoration by the Academy Film Archive and The Film Foundation, using a MoMA 35mm duplicate negative, a Brussels nitrate print and a Cinémathèque Française print. Roundabout Entertainment removed the French and Flemish subtitles from the Brussels print and filled missing frames. This looks like a faithful restoration with no added score or titles, so it should add no new US copyright. That is not confirmed for every release of it.",
+          "note": "The Film Foundation describes a restoration by the Academy Film Archive and The Film Foundation, using a MoMA 35mm duplicate negative, a Brussels nitrate print and a Cinémathèque Française print for one missing shot. Roundabout Entertainment painted out the burned-in Flemish and French subtitles from the Brussels print scans. The page mentions no new score or added titles, so it looks faithful and should add no new US copyright. That is not confirmed for every release of it, including the Criterion edition.",
           "url": "https://www.film-foundation.org/detour-current"
         }
       ]
@@ -91,19 +91,19 @@
     {
       "url": "https://archive.org/details/detour1945HD",
       "label": "Detour (1945) [HD], Internet Archive",
-      "quality": "HD, tagged with a Public Domain Mark"
+      "quality": "HD, about 69 minutes, tagged with a Public Domain Mark"
     },
     {
       "url": "https://archive.org/details/Detour",
       "label": "Detour, Internet Archive",
-      "quality": "standard, tagged public domain by the uploader"
+      "quality": "standard, 67 minutes, tagged public domain by the uploader"
     }
   ],
-  "editorial": "Detour is a 1945 film noir directed by Edgar G. Ulmer for the Poverty Row studio Producers Releasing Corporation, with a score by Leo Erdody. It had a Boston premiere on November 15, 1945, and was selected for the National Film Registry in 1992. The film adapts Martin M. Goldsmith's 1939 novel. Reusers like it for its cheap, tight noir look, and several copies circulate on the Internet Archive.\n\nThe rights trap is that the film's public-domain status is widely repeated but not confirmed here. A read-through of the 1972, 1973 and 1974 renewal volumes found no Detour entry, but the method was not a literal search and the 1945 registration was not located. The 1939 novel is a separate work with its own renewal history, which was not checked. The Academy Film Archive and Film Foundation restoration removed subtitles from a Belgian print and filled missing frames. That appears faithful, but check what any specific restored release adds before reusing it.",
+  "editorial": "Detour is a 1945 film noir directed by Edgar G. Ulmer for the Poverty Row studio Producers Releasing Corporation, with a score by Leo Erdody and a screenplay by Martin Goldsmith. It opened in Boston on November 15, 1945, and was selected for the National Film Registry in 1992. Reusers like it for its cheap, tight noir look, and several copies circulate on the Internet Archive.\n\nThe rights trap is that the film's public-domain status is widely repeated but not confirmed here. A read-through of the 1972, 1973 and 1974 renewal volumes found no Detour entry, but the text came back truncated, the method was not a full literal search, and the 1945 registration was not located. The film adapts Goldsmith's 1939 novel, a separate work whose renewal history was not checked. The Academy Film Archive and Film Foundation restoration painted out subtitles from a Belgian print and appears faithful, but check what any specific restored release adds before reusing it.",
   "faq": [
     [
       "Can I upload the Internet Archive copy of Detour to my own channel?",
-      "The Internet Archive tags its copies as public domain, but this review did not prove that no renewal exists. A read-through of the 1972 to 1974 renewal volumes found nothing, which is suggestive, not conclusive. Run your own search of the Copyright Office and renewal records first. Do not assume a restored release is free to reuse."
+      "The Internet Archive tags its copies as public domain, but this review did not prove that no renewal exists. A read-through of the 1972 to 1974 renewal volumes found nothing, which is suggestive, not conclusive. Run your own search of the Copyright Office records first. Do not assume a restored release is free to reuse."
     ],
     [
       "Does the 1939 novel affect my use of the film?",

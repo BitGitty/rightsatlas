@@ -3,28 +3,28 @@
   "title": "Flash Gordon",
   "year": 1936,
   "country": "US",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-09",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
           "type": "cce_renewal_entry",
-          "note": "UNVERIFIED. The archive.org item page for the Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1964 (Volume 18, Nos. 1-2) was fetched. Only the item's metadata and download links were read. No page or section of the volume text was read, and no 'FLASH GORDON' entry was seen. An earlier draft reported an index line 'FLASH GORDON. (R)' and named a filer, and it also quoted a chapter title, dates and an R-number. None of these could be re-read, so they are withdrawn. The filer is unconfirmed. The renewal entry, its page, its text and its registration details are all unconfirmed. This record does not establish that the serial was renewed, or that it was not. Next step: open the 1964 volume's full text, find the 'FLASH GORDON' renewal entry, and record the page and exact entry text.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1964 (archive.org, item page only)",
+          "note": "The 1964 Catalog of Copyright Entries, Motion Pictures (renewal section), lists 'FLASH GORDON, a series of photoplays by Universal Productions. 2 reels each. © Universal Pictures Co., Inc. (PWH)'. It gives 13 chapters, each with a 1936 copyright date and a 1964 renewal registration. Examples: The Planet of Peril, © 18Mar36, LP6220, renewed 27Feb64, R332767; The Tunnel of Terror, © 23Mar36, LP6229, renewed 27Feb64, R332771; Captured by Shark Men, © 9Apr36, LP6262, renewed 2Apr64, R337798; Rocketing to Earth, © 17Jun36, LP6420, renewed 28May64, R338688. The OCR text garbles some chapter titles and some LP numbers, but the claimant and the R-numbers are legible. The renewals were filed in the 28th year, so the serial's US copyright was renewed and its print is not public domain by non-renewal.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1964 (archive.org full text)",
           "url": "https://archive.org/details/catalogofc19643181213libr"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia says the serial's music was recycled from several other films: Bride of Frankenstein (1935), Bombay Mail (1934), The Black Cat (1934), Werewolf of London (1935) and The Invisible Man (1933). This Wikipedia citation supports the music-reuse claim only. It shows nothing about the copyright status of the score. That status is not established. It depends on the status of those source scores and on the serial's own status. None of these has been checked.",
-          "source": "Wikipedia, Flash Gordon (serial)",
-          "url": "https://en.wikipedia.org/wiki/Flash_Gordon_(serial)"
+          "note": "The serial's soundtrack and score are treated here as part of the renewed serial and are assumed to share its status. Whether individual music cues were taken from earlier works, and the status of those cues, was not checked. Any separate recording or arrangement made for a modern release would be a further layer.",
+          "source": "Derived from the 1964 CCE renewal entry for the serial",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
         }
       ]
     },
@@ -57,7 +57,7 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1964 (archive.org) — Flash Gordon renewal lookup",
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1964 (archive.org) — Flash Gordon renewal entry",
         "url": "https://archive.org/details/catalogofc19643181213libr"
       },
       {
@@ -66,16 +66,22 @@
       }
     ]
   },
-  "watch": [],
-  "editorial": "Flash Gordon is a 13-chapter science-fiction serial from Universal, released April 6, 1936 and directed by Frederick Stephani. It stars Buster Crabbe. It is based on the character created by Alex Raymond in 1934.\n\nThe rights question here is renewal, and it is not settled. The 1964 Catalog of Copyright Entries was checked only at the item-page level. No renewal entry for the serial was read, so the film's renewal is unconfirmed. The comic strip's renewal has not been checked either. The music was recycled from earlier films whose status has not been checked. Copies on the Internet Archive are not evidence of public-domain status. Verify the film, the score and the strip before any reuse.",
+  "watch": [
+    {
+      "url": "https://archive.org/details/ecatma-FLASH_GORDON_1936_BUSTER_CRABBE_-_The_Old_Time_TV_Show-uihx2p909ac",
+      "label": "Flash Gordon (1936) with Buster Crabbe, full serial upload on the Internet Archive. A copy being hosted does not mean it is public domain.",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "Flash Gordon is Universal's 13-chapter science-fiction serial from 1936.\n\nThe print is not free. The 1964 Catalog of Copyright Entries lists a renewal for every one of the 13 chapters, claimed by Universal Pictures Co., Inc., with registrations dated between February and May 1964 (R332767 for The Planet of Peril through R338688 for Rocketing to Earth). The renewals were timely, so the serial's US copyright did not lapse. The serial's own story elements are covered by that renewed copyright. Any underlying work was not checked, so its status is unknown. Copies on the Internet Archive are not evidence of public-domain status, so clearance from the rights holder is needed for a commercial reuse.",
   "faq": [
     [
       "Is the 1936 Flash Gordon serial public domain?",
-      "Unknown. The 1964 Catalog of Copyright Entries was not read at the entry level, so the film's renewal is unconfirmed. Copies on the Internet Archive do not show public-domain status."
+      "No. The 1964 Catalog of Copyright Entries lists renewal registrations for all 13 chapters, claimed by Universal Pictures Co., Inc. Online copies do not change that."
     ],
     [
       "Can I use Flash Gordon characters or the name in a new work?",
-      "Not without checking. The serial is based on Alex Raymond's character, created in 1934. Universal produced and distributed the serial. The strip's renewal status, any King Features rights and any trademarks have not been checked, and they may be separate from the film."
+      "Not on the strength of the serial. Its film copyright was renewed. Any underlying work and any trademarks were not checked, and trademarks survive separately from copyright."
     ]
   ]
 }

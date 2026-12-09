@@ -3,7 +3,7 @@
   "title": "Bride of the Monster",
   "year": 1955,
   "country": "US",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-09",
   "byline": null,
   "layers": {
     "print": {
@@ -11,7 +11,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "No renewal search was completed. A catalog script flagged an entry: RE0000216687 (1984), 'Bride of the monster', claimant Packing Service Corporation (Sidney Barton). Nobody opened that record, because publicrecords.copyright.gov needs an interactive search, and no Catalog of Copyright Entries renewal volume was found. It is not confirmed that the entry is this film. A 1984 registration also falls outside the normal renewal window for a 1955 work (1982-1983), so it may be a late or unrelated filing, and its legal effect is unresolved until the record is read. The print stays undetermined. Wikipedia says the ending credits name 'Filmakers Releasing Organization' as the copyright holder.",
+          "note": "No renewal search was completed. A catalog script flagged an entry, RE0000216687 (1984), 'Bride of the monster', claimant Packing Service Corporation (Sidney Barton). The record could not be opened, because publicrecords.copyright.gov needs an interactive search. No Catalog of Copyright Entries renewal volume could be found on archive.org either. It is not confirmed that the entry is this film. A 1984 registration also falls outside the normal renewal window for a 1955 work (1982-1983), so it may be a late or unrelated filing. Its legal effect is unresolved until the record is read. The print stays undetermined.",
           "source": "U.S. Copyright Office public records",
           "url": "https://publicrecords.copyright.gov/"
         }
@@ -60,7 +60,7 @@
       1982,
       1983
     ],
-    "negative_result": "No renewal search was completed. The Copyright Office 1978+ public records could not be opened without an interactive search, and no Catalog of Copyright Entries renewal volume was found. This is not a finding that no renewal exists.",
+    "negative_result": "No renewal search was completed. The Copyright Office 1978+ public records could not be opened without an interactive search, and no Catalog of Copyright Entries renewal volume was found on archive.org. This is not a finding that no renewal exists.",
     "diy_links": [
       {
         "label": "US Copyright Office public records (1978+) — look up renewal RE0000216687 and search “Bride of the Monster”",
@@ -74,12 +74,17 @@
   },
   "watch": [
     {
+      "url": "https://archive.org/details/bride-of-the-monster-1955",
+      "label": "Bride Of The Monster (1955) — Internet Archive upload",
+      "quality": "unverified"
+    },
+    {
       "url": "https://archive.org/details/Popcornarchive-brideOfTheMonster1955",
       "label": "Bride Of The Monster (1955) — Popcorn Archive upload",
       "quality": "unverified"
     }
   ],
-  "editorial": "Bride of the Monster is a 1955 science-fiction horror film written by Alex Gordon and Ed Wood. Per Wikipedia, it was made by Rolling M. Productions and premiered at Hollywood's Paramount theater on May 11, 1955. Creators look for it because it is an Ed Wood title that is available online, including an upload on the Internet Archive.\n\nThe open question is the copyright renewal. A catalog script flagged a 1984 entry, RE0000216687, titled 'Bride of the monster' and filed by Packing Service Corporation. No renewal search was completed, and nobody could open the record to confirm that it is this film. A 1984 registration for a 1955 film is outside the normal renewal window (1982-1983), so it may be a late or unrelated filing. Its legal effect is unresolved until the record is read. Free availability on the Internet Archive is not a clearance. A 2008 colorized release from Legend Films adds a separate layer. The score and screenplay were not independently checked.",
+  "editorial": "Bride of the Monster is a 1955 science-fiction horror film directed by Edward D. Wood Jr. and written by Alex Gordon and Ed Wood. Per Wikipedia, it was made by Rolling M. Productions and premiered on May 11, 1955. Frank Worth is credited as composer. Creators look for it as an Ed Wood title with Bela Lugosi that is available online, including two uploads on the Internet Archive.\n\nThe open question is the copyright renewal. A catalog script flagged a 1984 entry, RE0000216687, titled 'Bride of the monster' and filed by Packing Service Corporation. The record could not be opened here, so it is not confirmed that it is this film. A 1984 registration for a 1955 film is outside the normal renewal window (1982-1983), so it may be a late or unrelated filing. Its legal effect is unresolved until the record is read. Free hosting on the Internet Archive is not a clearance. A 2008 colorized release from Legend Films adds a separate layer. The score and screenplay were not independently checked.",
   "faq": [
     [
       "Is Bride of the Monster safe to reuse?",
