@@ -1,0 +1,110 @@
+{
+  "id": "the-new-adventures-of-batman-and-robin-1949",
+  "title": "The New Adventures of Batman and Robin",
+  "year": 1949,
+  "country": "US",
+  "last_verified": "2026-12-09",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "CCE Motion Pictures Jan-Jun 1976, p. 128: 'Batman and Robin. Episode no. 1', by Columbia Pictures Corporation, original copyright 26May49, renewed 1Jun76 as R634249 by Columbia Pictures Industries, Inc. (PWH). The OCR reads the original registration number imperfectly.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol. 30, Motion Pictures, Jan-Jun 1976 (archive.org)",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "CCE Motion Pictures Jan-Jun 1977, p. 124: chapter 'Robin's wild ride' (Batman and Robin, no. 3), by Columbia Pictures Corporation, renewed 7Feb77 as R654955 by Columbia Pictures Industries, Inc. (PWH). The original registration date for this chapter is unverified: the OCR text of the entry is unreliable on that date, so I do not report one.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol. 31, Motion Pictures, Jan-Jun 1977 (archive.org)",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "This is a 15-chapter serial. Chapters 1 and 3 are verified as renewed (Jan-Jun 1976 and Jan-Jun 1977 volumes). The other 13 chapters are unverified: I did not check them individually, and I did not read the Jul-Dec 1976, Jul-Dec 1977 or 1978 volumes. Treat the serial as protected pending a per-chapter check. Anyone relying on a specific other chapter should check its renewal.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, Jan-Jun 1976 and Jan-Jun 1977",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, so the recorded soundtrack and the credited music (Mischa Bakaleinikoff, per the serial's Wikipedia article) are most likely covered by the same copyright as the film. I did not search the CCE for a separate music registration, so none is reported. Treat as protected.",
+          "source": "Serial overview (credits)",
+          "url": "https://en.wikipedia.org/wiki/Batman_and_Robin_(serial)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The serial adapts the Batman and Robin characters, which DC owns. It is a sequel to Columbia's 1943 Batman serial. The characters and their comic-book sources are separately protected, so the film's renewal does not settle them.",
+          "source": "Serial overview",
+          "url": "https://en.wikipedia.org/wiki/Batman_and_Robin_(serial)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Batman and Robin are long-running franchise characters and names. I did not look up the registrations, so I cannot cite a specific active mark.",
+          "source": "No registry checked",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Per the serial's Wikipedia article, Columbia TriStar Home Video released the uncut serial in 1997 as a 2-tape VHS set. Sony Pictures Home Entertainment released a DVD in 2005 ('Batman and Robin: The Complete 1949 Movie Serial Collection'), which the article says was given a restoration. These are releases of a film with verified renewals for chapters 1 and 3, so no public-domain restoration question arises from them.",
+          "source": "Serial overview (Home media section)",
+          "url": "https://en.wikipedia.org/wiki/Batman_and_Robin_(serial)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1976,
+      1977
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures Jan-Jun 1976 (renewal of chapter 1, p. 128)",
+        "url": "https://archive.org/details/1976motionpictur3301213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures Jan-Jun 1977 (renewal of chapter 3, p. 124)",
+        "url": "https://archive.org/details/1977motionpictur3311213libr"
+      },
+      {
+        "label": "US Copyright Office public records (later renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Columbia Pictures released this 15-chapter serial between 26 May and 1 September 1949. Spencer Gordon Bennet directed and Sam Katzman produced. Robert Lowery plays Batman and Johnny Duncan plays Robin. It is the sequel to Columbia's 1943 Batman serial, and the villain is the Wizard (Leonard Penn).\n\nTreat the serial as protected pending a per-chapter check. The Catalog of Copyright Entries lists chapter 1 renewed on 1 June 1976 (R634249) and chapter 3, 'Robin's wild ride', renewed on 7 February 1977 (R654955). Both renewals are in the claimant name Columbia Pictures Industries. Those two chapters are verified as renewed. The other 13 chapters are unverified: I did not check them individually. The Batman and Robin characters are a separate layer, owned by DC. Online availability of a copy does not mean the film is cleared.",
+  "faq": [
+    [
+      "Is the 1949 Batman and Robin serial in the public domain?",
+      "Treat it as protected. The Catalog of Copyright Entries shows Columbia renewed chapter 1 in 1976 and chapter 3 in 1977. Those two chapters are verified as renewed; the other 13 are unverified and need a per-chapter check. Online copies are not clearance."
+    ],
+    [
+      "Can I use clips from colorized versions?",
+      "No clearance comes with them. I did not verify any specific colorized upload. A colorized copy would be a derivative of a film with renewed chapters, and any colorization would add its own layer on top of Columbia's rights."
+    ]
+  ]
+}
