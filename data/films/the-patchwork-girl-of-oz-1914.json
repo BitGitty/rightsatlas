@@ -3,7 +3,7 @@
   "title": "The Patchwork Girl of Oz",
   "year": 1914,
   "country": "US",
-  "last_verified": "2026-07-16",
+  "last_verified": "2026-12-09",
   "byline": null,
   "layers": {
     "print": {
@@ -11,62 +11,78 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "Published 1914; works published before 1923 carried a flat maximum US copyright term of 75 years, so this film entered the public domain in the US no later than 1 January 1990."
+          "note": "The film was released on 28 September 1914 in the US. Cornell's copyright chart lists works published before 1931 as public domain in the US because the copyright expired, with no conditions. A 1914 release falls in that band, so no renewal question arises.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. Louis F. Gottschalk composed an original score for it in 1914, and that score is old enough to be free. Any score on a modern copy is a separate work. The Internet Archive copy is described as a '70s punk mix', which is a modern addition. Use a copy without added music, or license or clear the music.",
+          "source": "Internet Archive metadata, produce-5_202311; Wikipedia, The Patchwork Girl of Oz (1914 film)",
+          "url": "https://archive.org/metadata/produce-5_202311"
+        }
+      ]
     },
     "story": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts L. Frank Baum's novel The Patchwork Girl of Oz. The novel was published before the 1914 film, so it falls in the pre-1931 band that Cornell's chart lists as public domain in the US by expiry. Wikipedia states the film was written and produced by Baum.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States; Wikipedia, The Patchwork Girl of Oz (1914 film)",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
     },
     "trademark": {
       "status": "undetermined",
       "evidence": [
         {
           "type": "research_note",
-          "note": "The 'Oz' name and characters are a longstanding franchise; copyright expiry of this 1914 film does not extinguish any separate trademark rights in Oz branding. Left undetermined pending a marks search.",
+          "note": "The 'Oz' name and characters are a longstanding franchise. Expiry of this film's copyright does not end any separate trademark rights in Oz branding. I did not run a marks search, so this layer stays undetermined.",
           "source": null,
           "url": null
         }
       ]
     },
     "restorations": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Wikipedia articles on the film and the Oz Film Manufacturing Company, read on 2026-12-09, report no archival restoration of this film. They do report one for His Majesty, the Scarecrow of Oz. I did not search the Library of Congress or AFI Catalog, so this is not a finding that no restoration exists. Versions with added material exist. Wikipedia says some versions carry uncredited narration by Jacqueline Lovell (a 1996 version), and the Internet Archive copy carries a '70s punk mix'. A faithful copy of the 1914 images adds no new US copyright. The added narration and music can be protected.",
+          "source": "Wikipedia, The Patchwork Girl of Oz (1914 film); Internet Archive metadata, produce-5_202311",
+          "url": "https://en.wikipedia.org/wiki/The_Patchwork_Girl_of_Oz_(1914_film)"
+        }
+      ]
     }
   },
   "renewal_search": {
-    "renewal_years": [
-      1941,
-      1942,
-      1943
-    ],
-    "negative_result": null,
-    "diy_links": [
-      {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “The Patchwork Girl of Oz” (renewals ~1941, 1942, 1943)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
-        "url": "https://publicrecords.copyright.gov/"
-      }
-    ]
+    "renewal_years": [],
+    "negative_result": "Not applicable: a 1914 publication is public domain by term expiry, so no renewal search is needed.",
+    "diy_links": []
   },
   "watch": [
     {
       "url": "https://archive.org/details/produce-5_202311",
-      "label": "Internet Archive (full film)"
+      "label": "Internet Archive copy (carries an added '70s punk mix' music track; not the original score)",
+      "quality": "unknown"
     }
   ],
-  "editorial": "The Patchwork Girl of Oz is a 1914 American silent fantasy film written and produced by L. Frank Baum for his Oz Film Manufacturing Company and directed by J. Farrell MacDonald, adapting Baum's 1913 novel of the same name. Its commercial failure crippled the studio's distribution and hastened the company's collapse. As a 1914 US publication, the film print is public domain by expiry of the 75-year US copyright term; the Oz brand may carry separate trademark rights, so that layer is left undetermined.",
-  "faq": []
+  "editorial": "The Patchwork Girl of Oz was written and produced by L. Frank Baum for his Oz Film Manufacturing Company, directed by J. Farrell MacDonald, and released on 28 September 1914. Wikipedia gives its running time as 81 minutes. It is a silent feature adapted from Baum's novel of the same name. According to Wikipedia, it was a commercial failure, which caused distribution problems for the later Oz Film titles and contributed to the company's failure. It is one of the few surviving Oz Film Manufacturing Company productions. Creators may want it as an early American fantasy feature with Baum's own screenplay.\n\nThe film's images and its source novel are both public domain in the US by term. The trap is the copy you pick. The Internet Archive copy is described as a punk mix, and some versions add narration. Those additions can be protected even though the 1914 images are free. Louis F. Gottschalk wrote the film's original 1914 score, which is a separate and older work. Oz names and branding may also carry trademark rights, which I did not check.",
+  "faq": [
+    [
+      "Can I reuse the 1914 Patchwork Girl of Oz footage?",
+      "Yes for the 1914 images. The film was released in 1914, so its copyright has expired in the US, and the novel it adapts is also free. Check the specific copy you use for added music or narration, which can be protected."
+    ],
+    [
+      "Is the music on the Internet Archive copy free to use?",
+      "Do not assume so. The Internet Archive copy is described as a '70s punk mix', a modern addition. Use a copy with no added music, or pair the images with your own or properly cleared music."
+    ]
+  ]
 }
