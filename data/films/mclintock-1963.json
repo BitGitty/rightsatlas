@@ -3,7 +3,7 @@
   "title": "McLintock!",
   "year": 1963,
   "country": "US",
-  "last_verified": "2026-11-23",
+  "last_verified": "2026-12-10",
   "byline": "Bit Git — RightsAtlas research (AI-assisted, human-reviewed)",
   "layers": {
     "print": {
@@ -11,15 +11,15 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia says Batjac failed to renew the copyright, that the copyright expired in 1991, and that the film was released by United Artists on November 13, 1963. Wikipedia also says a 1994 legal case determined the film was in the US public domain. It cites a Billboard headline from May 14, 1994 ('Court Rules for GoodTimes in McLintock! Case'). It also lists later litigation: Maljack Productions v. UAV Corp. (1997), consolidated with Batjac Productions, Inc. v. GoodTimes Home Video Corp., decided by the Ninth Circuit on Nov. 5, 1998 (48 U.S.P.Q.2d 1647). No Catalog of Copyright Entries volume (for example Motion Pictures 1991) and no Copyright Office public-records search was run for this dossier, so there is no CCE-level primary-source result and the print is not marked verified.",
-          "source": "Wikipedia, McLintock! (Copyright status)",
-          "url": "https://en.wikipedia.org/wiki/McLintock!"
+          "note": "Maljack Productions, Inc. v. GoodTimes Home Video Corp. (9th Cir., decided April 17, 1996, Nos. 94-56444 and 95-55632) states: 'The McLintock motion picture copyright expired in 1991, and the film itself is public domain work.' This is a federal appellate statement directly about this film. We did not find or cite a Catalog of Copyright Entries renewal volume, and we ran no Copyright Office renewal-absence search, so the gate's two-primary-citation test is not met and the layer is not marked verified here.",
+          "source": "Maljack Productions, Inc. v. GoodTimes Home Video Corp., 9th Cir. 1996",
+          "url": "https://caselaw.findlaw.com/us-9th-circuit/1340950.html"
         },
         {
-          "type": "copyright_gov_record",
-          "note": "A stronger, directly on-point primary source than Wikipedia exists in this same litigation family. The related, consolidated Ninth Circuit opinion Maljack Productions, Inc. v. GoodTimes Home Video Corp., 81 F.3d 881 (9th Cir. 1996) — fetched directly — states as a holding: 'The McLintock motion picture copyright expired in 1991, and the film itself is public domain work.' Batjac Productions, Inc. v. GoodTimes Home Video Corp., 160 F.3d 1223 (9th Cir. 1998) (docket 97-55947, decided 1998-11-05) is the later appeal in the same McLintock! copyright dispute that Wikipedia's article on this film also names; its full text could not be fetched directly in this pass (court-opinion hosts returned access errors), so it is cited by name and docket rather than quoted. A federal appellate holding directly on this film's copyright status is stronger evidence than a secondary summary of it either way.",
-          "source": "Maljack Productions, Inc. v. GoodTimes Home Video Corp., 81 F.3d 881 (9th Cir. 1996)",
-          "url": "https://caselaw.findlaw.com/us-9th-circuit/1340950.html"
+          "type": "research_note",
+          "note": "Wikipedia's article on the film says Batjac did not renew the copyright, that it expired in 1991, and that the film was released by United Artists on November 13, 1963. It also lists later litigation (Batjac Productions v. GoodTimes Home Video, Ninth Circuit, 1998). We did not read that later opinion.",
+          "source": "Wikipedia, McLintock! (Copyright status)",
+          "url": "https://en.wikipedia.org/wiki/McLintock!"
         }
       ]
     },
@@ -45,7 +45,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the screenplay to James Edward Grant and says the film is loosely based on Shakespeare's The Taming of the Shrew. The Shakespeare source is free. The screenplay itself is original and is tied to the film's own copyright, whose renewal record I did not verify from primary sources.",
+          "note": "Wikipedia says the film is loosely based on Shakespeare's The Taming of the Shrew, with a screenplay by James Edward Grant. The Shakespeare source is free. We did not check the screenplay's own copyright status. The Maljack opinion we read does not discuss the screenplay or its source. A later Batjac Productions v. GoodTimes Home Video dispute (C.D. Cal. 1997, 964 F. Supp. 1416; 9th Cir. 1998, 160 F.3d 1223) may involve copyright claims over the screenplay or other underlying material. We could not load either opinion, so what they held on the screenplay is unresolved here.",
           "source": "Wikipedia, McLintock!",
           "url": "https://en.wikipedia.org/wiki/McLintock!"
         }
@@ -56,7 +56,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "No trademark search was done, and no right-of-publicity research was done. These are separate issues. Trademark covers the title or other marks used in commerce. The right of publicity is a state-law right over a person's name and likeness, and it can be held by an estate or licensing company. Either can outlast copyright expiry. Neither was searched, so both are undetermined.",
+          "note": "No trademark search and no right-of-publicity research was done. Trademark covers the title or other marks used in commerce. The right of publicity is a state-law right over a person's name and likeness, and an estate or licensing company can hold it. Either can outlast copyright expiry. Neither was searched.",
           "source": null,
           "url": null
         }
@@ -88,20 +88,20 @@
   },
   "watch": [
     {
-      "url": "https://archive.org/details/mclintock-producers-cut-1963-4k",
-      "label": "McLintock! - Producer's Cut (1963) (4K), Internet Archive community upload",
-      "quality": "Unverified community upload (Oct 29, 2026). The uploader describes it as a 4K scan of the original camera negative and applied a Public Domain Mark themselves. The main file name (2160p ... WEB-DL ... SMURF.mkv) suggests a rip of a commercial streaming release, not an archival source. It may be a restored edition or an upscale with its own rights, and its provenance and rights are not confirmed."
+      "url": "https://archive.org/details/mc-lintock-1963_202606",
+      "label": "McLintock! (1963) - Full Movie, Internet Archive community upload",
+      "quality": "Community upload with unknown source and no verified provenance. The listing describes the John Wayne and Maureen O'Hara film directed by Andrew V. McLaglen. Per the Maljack opinion, the music in the film was separately copyrighted, so a copy of the full film is not clear for reuse of its audio."
     }
   ],
-  "editorial": "McLintock! is a 1963 comedy western directed by Andrew V. McLaglen and written by James Edward Grant. United Artists released it on November 13, 1963, and it loosely adapts Shakespeare's The Taming of the Shrew. According to Wikipedia, Batjac failed to renew the copyright, and the copyright expired in 1991. Wikipedia also reports a 1994 legal case and later Ninth Circuit litigation (Batjac Productions v. GoodTimes Home Video, 1998). We did not read those opinions or check their later history, and they should not be treated as settling anything. We also ran no Catalog of Copyright Entries or Copyright Office search, so the print layer stays undetermined here.\n\nThe music is the open question. Wikipedia says the score stayed under copyright and that Batjac retains the score rights. We could not verify any renewal record for the score or theme, so the score layer is undetermined. A creator who wants the footage should check or replace the soundtrack. Remastered releases exist (Paramount 2005 DVD, Olive Films 2013 Blu-ray, Paramount 2014 Blu-ray), and an edition may add protected material of its own. We did not research what those editions add.",
+  "editorial": "McLintock! is a 1963 comedy western directed by Andrew V. McLaglen, starring John Wayne and Maureen O'Hara, and released by United Artists on November 13, 1963. It is loosely based on Shakespeare's The Taming of the Shrew. In Maljack Productions v. GoodTimes Home Video (9th Cir. 1996), the court said the film's copyright expired in 1991 and that the picture itself is a public domain work. That is why the film circulates widely in cheap editions and on the Internet Archive.\n\nThe trap is the soundtrack. The same opinion said the music was separately copyrighted and still protected. That opinion is our only support, and we did not verify any music registration or renewal record, so the score layer stays undetermined. We also did not verify the film's own renewal records or any Catalog of Copyright Entries volume, so the print layer stays undetermined. The screenplay is also unresolved: a later Batjac v. GoodTimes dispute may bear on it, but we could not read it.",
   "faq": [
     [
       "Is McLintock! public domain?",
-      "Wikipedia says the copyright was not renewed and expired in 1991, and it reports a 1994 legal case on the question. We checked no renewal records and did not read the court opinions or their later history. Treat the print as unconfirmed and verify it before commercial use."
+      "The Ninth Circuit said in 1996 that the film's copyright expired in 1991 and the film itself is public domain. We did not run the Catalog of Copyright Entries or Copyright Office renewal checks ourselves, so confirm the print before commercial use. The music and the screenplay are separate questions."
     ],
     [
       "Can I reuse the music from McLintock!?",
-      "Not safely. Wikipedia says the score remained under copyright. We could not verify the renewal details for the score or theme, so check the full music cue sheet and the renewal records, or replace the audio."
+      "Not safely. The Ninth Circuit said the music was separately copyrighted and still protected. We did not verify a registration or renewal record for it. Replace the audio or clear the music rights before using the soundtrack."
     ]
   ]
 }

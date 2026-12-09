@@ -3,28 +3,28 @@
   "title": "Manos: The Hands of Fate",
   "year": 1966,
   "country": "US",
-  "last_verified": "2026-11-23",
+  "last_verified": "2026-12-10",
   "byline": null,
   "layers": {
     "print": {
-      "status": "likely_pd",
+      "status": "undetermined",
       "evidence": [
         {
-          "type": "registration_absence_search",
-          "note": "The Catalog of Copyright Entries, Third Series, Motion Pictures volumes for both Jan-Dec 1966 and Jan-Dec 1967 (archive.org, full text searched directly for 'Manos', 'Hands of Fate', and claimant Harold P. Warren) show no registration at all for this film in either year. The search method is confirmed working against these volumes: it correctly finds hundreds of other studios' genuine entries in the same text, and separately finds Warren's own screenplay registration (below) under a different title, so the absence here is a real miss, not a search failure.",
+          "type": "research_note",
+          "note": "Earlier research reported no registration for this film in the 1966 or 1967 Catalog of Copyright Entries motion-pictures volumes. I did not re-run that text search in this session. I only confirmed the 1966 volume resolves on archive.org (Vol 20 No 1-2, Motion Pictures and Filmstrips, Jan-Dec 1966).",
           "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, Jan-Dec 1966 (archive.org)",
           "url": "https://archive.org/details/catalogofc19663201213libr"
         },
         {
-          "type": "registration_absence_search",
-          "note": "Same search repeated against the Jan-Dec 1967 motion-pictures volume: no registration found there either.",
+          "type": "research_note",
+          "note": "Same earlier no-registration finding for the 1967 volume (Vol 21 No 1-2). The volume resolves, but the full-text search was not repeated this session.",
           "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, Jan-Dec 1967 (archive.org)",
           "url": "https://archive.org/details/catalogofc19673211213libr"
         },
         {
-          "type": "notice_failure_doc",
-          "note": "Wikipedia states plainly: 'Manos is in the public domain because director Harold Warren failed to include a copyright notice in the film.' Combined with the absence of any registration in the primary record above, print is treated as likely public domain rather than verified, since no Copyright Office document or court record stating the missing-notice fact directly was examined.",
-          "source": "Wikipedia article on the film",
+          "type": "research_note",
+          "note": "Wikipedia says director Harold Warren omitted a copyright notice from the film itself, and that the film was thought to be in the public domain until a copyrighted screenplay was discovered, which left its legal status uncertain. No Copyright Office document or court record stating the missing-notice fact directly was examined, so the print is left undetermined rather than verified.",
+          "source": "Wikipedia article on the film (not primary)",
           "url": "https://en.wikipedia.org/wiki/Manos:_The_Hands_of_Fate"
         }
       ]
@@ -34,7 +34,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the music to Russ Huddleston and Robert Smith Jr. I did not search for a separate copyright registration for the music: not searched in the Copyright Office public records (1978 onward) or in the 1966 Catalog of Copyright Entries. Its status may follow the print, but that is unconfirmed.",
+          "note": "Wikipedia says the soundtrack was composed by Russ Huddleston and Robert Smith Jr. I did not search for a separate registration of the music. It is a sound film, so the track may share the print's status, but that is unconfirmed.",
           "source": "Wikipedia article on the film (not primary)",
           "url": "https://en.wikipedia.org/wiki/Manos:_The_Hands_of_Fate"
         }
@@ -44,8 +44,8 @@
       "status": "undetermined",
       "evidence": [
         {
-          "type": "cce_entry",
-          "note": "The screenplay Wikipedia describes as 'discovered' is a real, registered work, just filed under a different name than the film: the Catalog of Copyright Entries, Third Series, Dramas and Works Prepared for Oral Delivery, Jan-Dec 1966 (archive.org, searched directly) lists 'FINGERS OF FATE, by Harold P. Warren. 6 l. A screenplay. (c) Harold P. Warren; 18May66; DU65701.' No 'Manos' registration exists in this or any motion-pictures volume checked, only this unpublished-screenplay registration under the working title 'Fingers of Fate,' owned by Warren himself (the film's own director), not a third party. Renewal is automatic for 1966 works, so renewal is not the open question; who currently holds Warren's rights (he died in 1985) was not researched.",
+          "type": "research_note",
+          "note": "Earlier research found a screenplay registration by Harold P. Warren under the working title 'Fingers of Fate' in the Catalog of Copyright Entries, Dramas and Works Prepared for Oral Delivery, Jan-Dec 1966, entry DU65701, dated 18May66. I did not re-read the entry this session. I only confirmed the volume resolves (Parts 3-4, Vol 20 No 1-2). Wikipedia also says a copyrighted screenplay left the film's legal status uncertain. Who holds Warren's rights today was not researched.",
           "source": "Catalog of Copyright Entries, Third Series, Dramas and Works Prepared for Oral Delivery, Jan-Dec 1966 (archive.org)",
           "url": "https://archive.org/details/catalogofcop196632034libr"
         }
@@ -56,7 +56,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia says a related trademark attempt by the director's son was abandoned in 2018. I did not check USPTO records, so I cannot say whether any mark is active today.",
+          "note": "Wikipedia says a related trademark application by the director's son was abandoned on December 6, 2018, for failure to respond or late response. I did not check USPTO records, so I cannot say whether any mark is active today.",
           "source": "Wikipedia article on the film (not primary)",
           "url": "https://en.wikipedia.org/wiki/Manos:_The_Hands_of_Fate"
         }
@@ -67,7 +67,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia says the original 16 mm workprint was discovered in 2011, and that a restored version was released on Blu-ray by Synapse Films on October 13, 2015. I did not confirm what the release adds beyond the film. A faithful restoration adds no new copyright, but any added material could be protected.",
+          "note": "Wikipedia says the original 16 mm workprint was discovered in 2011. It says the restoration was released on Blu-ray by Synapse Films on October 13, 2015, with an unrestored version ('Grindhouse') as one of the bonus features. I did not confirm what else the release adds. A faithful restoration adds no new copyright, but any added material could be protected.",
           "source": "Wikipedia article on the film (not primary)",
           "url": "https://en.wikipedia.org/wiki/Manos:_The_Hands_of_Fate"
         }
@@ -76,25 +76,25 @@
   },
   "renewal_search": {
     "renewal_years": [],
-    "negative_result": "No renewal search applies: renewal is automatic for works published 1964-1977. A 1966 work is protected for 95 years from publication only if the release carried a valid copyright notice. We instead searched the 1966 and 1967 CCE motion-pictures volumes for the ORIGINAL registration and found none (see print layer evidence) — consistent with the no-notice report. The screenplay is separately registered under the title 'Fingers of Fate' (DU65701, 1966), by Warren himself.",
+    "negative_result": "No renewal search applies: renewal is automatic for works published 1964-1977. Protection of a 1966 work therefore turns on whether the release carried a valid copyright notice. Earlier research reported no registration for the film in the 1966 and 1967 CCE motion-pictures volumes, and Wikipedia reports the film omitted a notice. I did not re-verify either point from a primary document this session. The screenplay is separately registered as 'Fingers of Fate' (DU65701, 1966) by Warren himself, per the earlier research.",
     "diy_links": []
   },
   "watch": [
     {
       "url": "https://archive.org/details/ManosTheHandsofFate_201508",
       "label": "Manos: The Hands of Fate (1966), Internet Archive",
-      "quality": "unverified print; metadata confirms title and year 1966, source of the transfer not stated"
+      "quality": "unverified print; the item resolves and is described as the 1966 film, but the transfer source is not stated"
     }
   ],
-  "editorial": "Manos: The Hands of Fate is a 1966 Texas horror film directed by Harold P. Warren. It premiered on November 15, 1966, at the Capri Theater in El Paso as a benefit for the local cerebral palsy fund. It reached a wide audience when Mystery Science Theater 3000 featured it in its fourth-season finale on January 30, 1993. A creator would want it for that cult fame.\n\nThe print is likely public domain. A direct search of the Catalog of Copyright Entries' 1966 and 1967 motion-pictures volumes found no registration for this film at all, which lines up with Wikipedia's direct statement that director Harold Warren released it without a copyright notice. That search also turned up what the 'copyrighted screenplay' story actually refers to: Warren registered his own script in 1966, not under the title 'Manos' but under the working title 'Fingers of Fate' (DU65701). It is Warren's own registration, not a third party's, so it is not a separate rights trap the way earlier write-ups implied — though who holds Warren's rights today, after his death in 1985, was not researched. Wikipedia also says a related trademark attempt by Warren's son was abandoned in 2018. The 2015 Synapse Blu-ray was made from a 16 mm workprint found in 2011, and what it adds was not confirmed. Use a plain archive.org copy rather than a disc rip, and check the score before any commercial use.",
+  "editorial": "Manos: The Hands of Fate is a 1966 Texas horror film written, directed and produced by Harold P. Warren, who also stars in it. It premiered on November 15, 1966, at the Capri Theater in El Paso as a benefit for the local cerebral palsy fund. It reached a wide audience when Mystery Science Theater 3000 featured it in its fourth-season finale on January 30, 1993. A creator would want it for that cult fame.\n\nThe rights trap is the screenplay. Wikipedia says the film was thought to be public domain because Warren left the copyright notice off the film, but that a copyrighted screenplay left its status uncertain. An earlier catalog search found Warren's own script registered in 1966 as 'Fingers of Fate' (DU65701). I did not confirm who holds his rights now. The music, credited to Russ Huddleston and Robert Smith Jr., was not checked. A trademark application by Warren's son was abandoned in 2018, and I did not check USPTO for any current mark. The 2015 Synapse Blu-ray restoration includes an unrestored 'Grindhouse' version as a bonus. What else it adds is unconfirmed, so use a plain archive.org copy rather than a disc rip.",
   "faq": [
     [
       "Can I reuse footage from Manos: The Hands of Fate?",
-      "Likely yes for the print. Wikipedia states director Harold Warren released it without a copyright notice, and a direct search of the 1966 and 1967 Catalog of Copyright Entries motion-pictures volumes found no registration for the film at all, which supports that. The 'copyrighted screenplay' some sources mention is Warren's own 1966 script registration under the title 'Fingers of Fate' (DU65701) — his own work, not evidence the film itself is protected. Use an archive.org copy rather than a Blu-ray rip."
+      "The status is unsettled. Wikipedia reports Warren omitted a copyright notice from the film, which points toward a public-domain print. It also says a copyrighted screenplay left the legal status uncertain. I could not confirm the missing-notice fact from a primary document. Get legal advice before commercial use, and use an archive.org copy rather than a Blu-ray rip."
     ],
     [
       "Is the Synapse restoration free to use?",
-      "Not safely. Anything the 2015 Synapse release adds, such as new titles or other material, may be protected on its own, and I did not confirm what it adds. Use a copy that has not been altered."
+      "Not safely. The 2015 Blu-ray release is a restoration from a 16 mm workprint found in 2011, with an unrestored version as a bonus feature. Anything it adds beyond the film may be protected on its own, and I did not confirm what it adds. Use a copy that has not been altered."
     ]
   ]
 }
