@@ -3,16 +3,16 @@
   "title": "Horse Feathers",
   "year": 1932,
   "country": "US",
-  "last_verified": "2026-11-20",
+  "last_verified": "2026-12-09",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Queue flagged renewal as likely absent, but I could not confirm that. Secondary web sources report a 1960 renewal (an Emka Ltd. notice appears on a soundtrack reissue) and a US expiry of 1 January 2028. I did not locate the renewal record itself. I read only the first 100,000 of about 912,000 characters of the Jan-Jun 1960 motion pictures CCE volume and found no Horse Feathers entry there. Treat as probably renewed and not free to use until a CCE renewal entry or a Copyright Office record is checked by hand.",
-          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures 1960 (Internet Archive)",
+          "type": "cce_renewal_entry",
+          "note": "The Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1960, has a renewal entry for HORSE FEATHERS, a photoplay by Paramount Publix Corp., copyright 18Aug32. The entry names Emka, Ltd. (PWH) as renewal claimant, with renewal date 8Jan60 and number R249564. Title, studio and year match this film. A renewal filed in 1960 for a 1932 work fell within the renewal window, so the copyright ran its full 95-year term. By my calculation, 95 years from 1932 puts the US expiry at the end of 2027.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1960 (Internet Archive)",
           "url": "https://archive.org/details/catalogofcopyr3141213libr"
         }
       ]
@@ -22,15 +22,22 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a sound film with a recorded track, which normally shares the film's copyright status. The print status is unresolved, so the score is too.",
-          "source": "Internet Archive item record for a Horse Feathers upload",
-          "url": "https://archive.org/details/19FreeDownloadAmpStreamingInternetArchive"
+          "note": "Not researched. The music (including songs such as 'I'm Against It' and 'Everyone Says I Love You') was not checked separately. The compositions may have their own registrations and renewals, so the film's renewal does not settle their status. The CCE music volumes were not searched.",
+          "source": "No source consulted for the score layer",
+          "url": ""
         }
       ]
     },
     "story": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The CCE entry shows only the renewal of the photoplay. The screenplay and any underlying material were not checked separately, so their status is not determined here.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1960 (Internet Archive)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
     },
     "trademark": {
       "status": "undetermined",
@@ -50,12 +57,8 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “Horse Feathers” (renewals ~1959, 1960, 1961)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries, Motion Pictures 1960 (archive.org) — Horse Feathers renewal R249564, 8 Jan 1960",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
       },
       {
         "label": "US Copyright Office public records (1978+ renewals/assignments)",
@@ -64,15 +67,15 @@
     ]
   },
   "watch": [],
-  "editorial": "Horse Feathers is a Paramount comedy with Groucho, Harpo, Chico and Zeppo Marx, directed by Norman Z. McLeod and released in August 1932. Groucho plays Professor Quincy Adams Wagstaff, the new head of Huxley College. It is one of the most quoted Marx Brothers films, and clips of it circulate widely.\n\nThe rights trap is that the queue's \"renewal absent\" flag looks wrong. Several Internet Archive uploads label the film public domain, but that is the uploader's label and not a legal finding. Secondary sources report a 1960 renewal and a 2028 expiry. Until a primary renewal record is checked, assume the print is still protected. Do not rely on the Internet Archive license tag.",
+  "editorial": "Horse Feathers is a Paramount comedy with Groucho, Harpo, Chico and Zeppo Marx, directed by Norman Z. McLeod and released in August 1932. Groucho plays Professor Quincy Adams Wagstaff, the new head of Huxley College.\n\nThe rights point is the renewal. The 1960 Catalog of Copyright Entries shows the film was renewed on 8 January 1960 by Emka, Ltd. as R249564, after Paramount Publix Corp. registered it on 18 August 1932. The renewal carried the film's copyright through its full 95-year term, which by my calculation ends at the close of 2027. Until then the film itself is protected in the US. Any public-domain label on a copy of the film is not supported by this renewal record. I did not check the music or the screenplay separately, so their status is open.",
   "faq": [
     [
       "Is Horse Feathers in the public domain in the US?",
-      "Probably not yet. I found no primary record either way. Secondary sources report that it was renewed in 1960, which would put US expiry at 1 January 2028. Check the Catalog of Copyright Entries renewal volumes by hand before reusing it."
+      "No, not yet. The 1960 Catalog of Copyright Entries lists a renewal for the film (R249564, filed 8 January 1960 by Emka, Ltd.). By my calculation, the 95-year term runs through the end of 2027. Check the date again once that year has passed. The songs and the screenplay were not checked separately."
     ],
     [
-      "Can I use the Internet Archive copies?",
-      "Not on the strength of the upload's public-domain label. That label comes from the uploader and does not establish the film's copyright status. Wait for confirmation of the renewal record, or for the term to expire."
+      "Can I use copies that are labeled public domain?",
+      "Not on the strength of the label. The renewal record shows the film is protected in the US until the term ends at the end of 2027, and it does not support a public-domain label. Hosting a copy online does not give you the right to reuse it."
     ]
   ]
 }

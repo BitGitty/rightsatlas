@@ -3,7 +3,7 @@
   "title": "Attack of the 50 Foot Woman",
   "year": 1958,
   "country": "US",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-09",
   "byline": null,
   "layers": {
     "print": {
@@ -11,8 +11,8 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Released May 18, 1958, so public domain would depend on a missing notice or a missing renewal (window about 1985-1987). I could not open the Catalog of Copyright Entries renewal volumes or query the Copyright Office public catalog in this session, so I make no renewal-absence finding. The Wikipedia article gives no copyright or renewal information either way.",
-          "source": "Researcher note",
+          "note": "Wikipedia gives a release date of May 18, 1958, so public domain would depend on a missing notice or a missing renewal. The 28th-year renewal falls in 1985, with 1986 as the late-filing edge. No renewal search was performed: I did not open any Catalog of Copyright Entries volume and did not query the Copyright Office public catalog. I make no renewal-absence finding. The link is only a pointer to where the search can be run. The Wikipedia article gives no copyright or renewal information either way.",
+          "source": "Researcher note (no renewal search performed)",
           "url": "https://publicrecords.copyright.gov/"
         }
       ]
@@ -33,7 +33,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Screenplay credited to Mark Hanna. I did not confirm whether any earlier source work exists.",
+          "note": "Screenplay credited to Mark Hanna. I did not confirm whether any earlier source work exists. The article mentions a 1993 HBO remake and a remake in development, which are separate derivative works.",
           "source": "Wikipedia film article",
           "url": "https://en.wikipedia.org/wiki/Attack_of_the_50_Foot_Woman"
         }
@@ -41,16 +41,23 @@
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "I did not search trademark records. Remakes exist, so a studio may claim marks or rights in its own versions; I know of no confirmed active mark on the title.",
+          "source": "Researcher note",
+          "url": "https://en.wikipedia.org/wiki/Attack_of_the_50_Foot_Woman"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
       "evidence": [
         {
           "type": "research_note",
-          "note": "A Warner Archive Collection Blu-ray is reported by The Digital Bits. I did not verify what, if anything, it adds beyond the film itself.",
-          "source": "The Digital Bits",
-          "url": "https://digitalbits.com/item/attack-of-the-50-foot-woman-wac-2022-bd"
+          "note": "Wikipedia reports that a Blu-ray was released in December 2022 by Warner Archive Collection, and earlier DVD releases from 2007. I did not confirm from a fetched review what master or scan the Blu-ray uses, so I make no claim about it, and its bearing on rights is unresolved.",
+          "source": "Wikipedia film article",
+          "url": "https://en.wikipedia.org/wiki/Attack_of_the_50_Foot_Woman"
         }
       ]
     }
@@ -58,13 +65,12 @@
   "renewal_search": {
     "renewal_years": [
       1985,
-      1986,
-      1987
+      1986
     ],
     "negative_result": null,
     "diy_links": [
       {
-        "label": "US Copyright Office public records (1978+) — search “Attack of the 50 Foot Woman” (renewals ~1985, 1986, 1987)",
+        "label": "US Copyright Office public records (1978+) — search “Attack of the 50 Foot Woman” (renewal due 1985; 1986 as late-filing edge)",
         "url": "https://publicrecords.copyright.gov/"
       },
       {
@@ -76,19 +82,19 @@
   "watch": [
     {
       "url": "https://archive.org/details/attack-of-the-50-foot-woman-1958_202510",
-      "label": "Attack Of The 50 Foot Woman 1958 (Internet Archive, Open Source Movies, about 66 min, b&w)",
-      "quality": "low-res 500x280"
+      "label": "Attack Of The 50 Foot Woman 1958 (Internet Archive, community upload, b&w)",
+      "quality": "unverified"
     }
   ],
-  "editorial": "Attack of the 50 Foot Woman is a Woolner Bros. Pictures production released by Allied Artists on May 18, 1958. Nathan H. Juran directed it under the credit Nathan Hertz, Mark Hanna wrote the screenplay, and Ronald Stein composed the score. The Internet Archive item describes the plot: Hayes meets a satellite on Route 66, grows to title size, and seeks revenge on her philandering husband and his girlfriend.\n\nThe rights trap is that a copy being easy to find online proves nothing. A 1958 release is not free by age alone. It depends on whether the film carried a valid notice and whether the copyright was renewed in the 1985-1987 window. I could not check either point here, and the Internet Archive item carries no license or copyright statement. Treat the print as unresolved until you have checked the renewal records yourself.",
+  "editorial": "Attack of the 50 Foot Woman is a Woolner Bros. Pictures production distributed in the US by Allied Artists, with a release date of May 18, 1958 per Wikipedia. Nathan H. Juran directed it under the credit Nathan Hertz, Mark Hanna wrote the screenplay, and Ronald Stein composed the score. Wikipedia lists a 66-minute running time. The Internet Archive page shows no duration, so I did not compare that copy with any cut.\n\nThe rights trap is that an easy-to-find copy proves nothing. A 1958 release is free only if it lacked a valid notice or its copyright was not renewed. The renewal fell due in 1985, with 1986 as the late-filing edge. I did not run a renewal search, and the Internet Archive item carries no license or copyright statement. Warner Archive released a Blu-ray in December 2022, and a 1993 HBO remake exists, so any reuse beyond the original print raises separate questions. Treat the print as unresolved until you have checked the renewal records yourself.",
   "faq": [
     [
       "Is Attack of the 50 Foot Woman (1958) in the public domain?",
-      "Not established here. A 1958 film is free only if it lacked a valid notice or its copyright was not renewed in the 1985-1987 window. I could not verify either, so check the Catalog of Copyright Entries renewal volumes and the Copyright Office public records (publicrecords.copyright.gov) before relying on it."
+      "Not established here. A 1958 film is free only if it lacked a valid notice or its copyright was not renewed (renewal due 1985, late-filing edge 1986). I did not run a renewal search, so check the Catalog of Copyright Entries renewal volumes and the Copyright Office public records (publicrecords.copyright.gov) before relying on it."
     ],
     [
       "Can I reuse the Internet Archive copy?",
-      "Being hosted there is not a rights clearance. The item's metadata has no license or copyright statement. Confirm the renewal status first, and treat the score, story and any restored or re-released versions as separate questions."
+      "Being hosted there is not a rights clearance. The item's page shows no license or copyright statement. Confirm the renewal status first, and treat the score, story, the 1993 remake and any restored or re-released versions as separate questions."
     ]
   ]
 }
