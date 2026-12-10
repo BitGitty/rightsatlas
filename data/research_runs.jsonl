@@ -1333,3 +1333,6 @@
 {"date": "2026-12-10", "id": "-", "result": "idle", "reasons": ["topic list empty and no thin pages: add new topics"]}
 {"date": "2026-12-10", "id": "-", "result": "idle", "reasons": ["topic list empty and no thin pages: add new topics"]}
 {"date": "2026-12-10", "id": "-", "result": "idle", "reasons": ["topic list empty and no thin pages: add new topics"]}
+{"date": "2026-12-11", "id": "one-body-too-many-1944", "result": "queued", "reasons": []}
+{"date": "2026-12-11", "id": "the-chase-1946", "result": "queued", "reasons": []}
+{"date": "2026-12-11", "id": "the-pleasure-garden-1925", "result": "blocked", "reasons": ["layer 'print' is likely_pd — not allowed in a candidate"]}
