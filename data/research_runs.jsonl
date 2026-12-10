@@ -1336,3 +1336,6 @@
 {"date": "2026-12-11", "id": "one-body-too-many-1944", "result": "queued", "reasons": []}
 {"date": "2026-12-11", "id": "the-chase-1946", "result": "queued", "reasons": []}
 {"date": "2026-12-11", "id": "the-pleasure-garden-1925", "result": "blocked", "reasons": ["layer 'print' is likely_pd — not allowed in a candidate"]}
+{"date": "2026-12-11", "id": "the-pleasure-garden-1925", "result": "blocked", "reasons": ["print verified_pd without a primary-source evidence entry"]}
+{"date": "2026-12-11", "id": "the-return-of-the-vampire-1944", "result": "blocked", "reasons": ["title/year does not match the queue row", "editorial asserts a legal conclusion but no layer has evidence", "no evidence on any layer — nothing researched to publish"]}
+{"date": "2026-12-11", "id": "the-speckled-band-1931", "result": "blocked", "reasons": ["not_pd/restored claim without a renewal-registration citation"]}
