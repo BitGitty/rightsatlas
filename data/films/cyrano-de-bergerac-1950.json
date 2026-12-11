@@ -3,7 +3,7 @@
   "title": "Cyrano de Bergerac",
   "year": 1950,
   "country": "US",
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-12-12",
   "byline": "José Ferrer won the Best Actor Oscar for Stanley Kramer's 1950 film of Rostand's play.",
   "layers": {
     "print": {
@@ -11,13 +11,13 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Partial check only. I tried to read the full text of the Catalog of Copyright Entries volume for January-June 1977 Motion Pictures (archive.org identifier 1977motionpictur3311213libr). It has a Renewal Registrations section. My fetch tool returned only the first part of the text, which ended in the index at 'Benson', before any 'C' or 'K' entries. The tool's own summary of the rest reported no 'Cyrano', but I cannot treat that as a real negative result. The July-December 1977 volume and the 1978 renewal volumes were not read. The volume at archive.org/details/catalogofcopyrig14libr is Fourth Series Part 4 (Motion Pictures and Filmstrips, January-June 1978, current registrations). Its preface says renewals are not in that part, so it would not show a renewal either way. I could not search the Copyright Office public records, because the site is a JavaScript app that returned no records to my fetch.",
-          "source": "Catalog of Copyright Entries, Jan-Jun 1977 Motion Pictures, archive.org",
+          "note": "Renewal status not established. The Catalog of Copyright Entries volume for Jan-Jun 1977 Motion Pictures was read by a fetch tool. It found no 'Cyrano' entry in the parts it read, but it also reported that the volume has no renewal section. That makes the result useless as proof of non-renewal. The Jul-Dec 1977 and 1978 renewal volumes and the Copyright Office public records were not searched. The 1978 renewals volume exists on archive.org as catalogofcopyrig18libr (Part 8: Renewals, Jan-June 1978) but was not read.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, Jan-Jun 1977, archive.org",
           "url": "https://archive.org/details/1977motionpictur3311213libr"
         },
         {
           "type": "research_note",
-          "note": "The Internet Archive item description reads 'PD due to lack of copyright renewal.' That is the uploader's claim, not a primary record. The file name suggests the upload is a Blu-ray rip. Do not rely on the claim until the renewal volumes and the Copyright Office records have been searched.",
+          "note": "The Internet Archive item description reads 'PD due to lack of copyright renewal.' That is the uploader's claim, not a primary record. Do not rely on it until the renewal volumes and the Copyright Office records have been searched.",
           "source": "Internet Archive item metadata",
           "url": "https://archive.org/details/cyrano-de-bergerac-1950-by-michael-gordon"
         }
@@ -28,18 +28,24 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Dimitri Tiomkin composed the score. It is a sound film, so the recorded track would normally share the film's own copyright status. Separate publishing rights in the underlying music were not checked.",
+          "note": "Dimitri Tiomkin composed the score. It is a sound film, so the recorded track would normally share the film's own copyright status, which is itself unresolved. Separate publishing rights in the underlying music were not checked.",
           "source": "Wikipedia: Cyrano de Bergerac (1950 film)",
           "url": "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_(1950_film)"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "The source is Edmond Rostand's French play Cyrano de Bergerac, which premiered at the Théâtre de la Porte Saint-Martin in December 1897. A play of that age is public domain in the US by term. This verified status covers the French play only. The film's screenplay is based on Brian Hooker's 1923 English translation, but this check did not confirm that translation's publication date, publisher or copyright record, so the translation is not cleared here. The film's own screenplay and dialogue changes are part of the film and share the print's unresolved status.",
+          "source": "Wikipedia: Cyrano de Bergerac (play)",
+          "url": "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_(play)"
+        },
+        {
           "type": "research_note",
-          "note": "Based on Edmond Rostand's 1897 French play. The screenplay uses Brian Hooker's 1923 English blank-verse translation, with Carl Foreman credited on the screenplay. I did not fetch a term record for the play or the translation.",
+          "note": "The film's article states that it uses poet Brian Hooker's 1923 English blank-verse translation as the basis for its screenplay. It does not give the translation's publisher or copyright status.",
           "source": "Wikipedia: Cyrano de Bergerac (1950 film)",
           "url": "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_(1950_film)"
         }
@@ -51,7 +57,14 @@
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration was identified. One Internet Archive copy appears to be a Blu-ray rip. Ripping a copy-protected disc can raise a DMCA issue under 17 U.S.C. 1201, and a faithful copy adds no new US copyright.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/details/cyrano-de-bergerac-1950-by-michael-gordon"
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -66,36 +79,36 @@
         "url": "https://publicrecords.copyright.gov/"
       },
       {
-        "label": "Catalog of Copyright Entries, Jan-Jun 1977 Motion Pictures, includes renewals (archive.org)",
+        "label": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977 (archive.org)",
         "url": "https://archive.org/details/1977motionpictur3311213libr"
       },
       {
-        "label": "Catalog of Copyright Entries, 1978 volumes (archive.org search; renewals are in a separate part from current registrations)",
-        "url": "https://archive.org/search?query=Catalog+of+Copyright+Entries+1978+Renewals"
+        "label": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, Jan-June 1978 (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyrig18libr"
       }
     ]
   },
   "watch": [
     {
       "url": "https://archive.org/details/Cyrano_DeBergerac",
-      "label": "Cyrano De Bergerac (1950), Internet Archive copy, produced by Stanley Kramer, directed by Michael Gordon",
-      "quality": "full feature, runtime 1:52:52, not checked for picture quality"
+      "label": "Cyrano De Bergerac (1950), Internet Archive copy, creator listed as Stanley Kramer",
+      "quality": "full feature, runtime 1:52:52, picture quality not checked"
     },
     {
       "url": "https://archive.org/details/cyrano-de-bergerac-1950-by-michael-gordon",
       "label": "Cyrano de Bergerac (1950), directed by Michael Gordon",
-      "quality": "full feature, runtime about 1h53m, appears to be a Blu-ray rip"
+      "quality": "full feature, about 1h53m, appears to be a Blu-ray rip"
     }
   ],
-  "editorial": "Cyrano de Bergerac (1950) was produced by Stanley Kramer Productions and released by United Artists. Michael Gordon directed, Carl Foreman wrote the screenplay from Brian Hooker's 1923 English translation of Rostand's play, and Dimitri Tiomkin wrote the score. José Ferrer won the Academy Award for Best Actor for the title role.\n\nThe rights trap is that the print's status is not proven. For a film published in 1950, the renewal window ran 1977 to 1978. I could read only the opening part of the January-June 1977 renewal catalog, and it did not reach the 'C' entries. I did not search the rest of 1977 or the 1978 renewals, and I could not search the Copyright Office records. The 'PD due to lack of renewal' label on one Internet Archive upload is an uploader's claim, not a record. Tiomkin's score, the Hooker translation and the Rostand play each raise a separate copyright question that this dossier did not resolve.",
+  "editorial": "Cyrano de Bergerac (1950) was produced by Stanley Kramer Productions and released by United Artists. Michael Gordon directed it, and Carl Foreman wrote the screenplay, which uses Brian Hooker's 1923 English blank-verse translation of Rostand's play as its basis. Dimitri Tiomkin wrote the score. José Ferrer won the Academy Award for Best Actor for the title role. A creator would want it for Ferrer's performance and for the verse dialogue.\n\nThe rights trap is the print. For a film published in 1950, the renewal window ran 1977 to 1978. This research did not find a renewal, but it did not prove there was none either. The one catalog volume read turned out to have no renewal section. The 1978 renewals and the Copyright Office records are unchecked. The 'PD due to lack of renewal' label on one Internet Archive upload is only an uploader's claim. The story layer is clear only for Rostand's 1897 French play. Hooker's English translation, which the screenplay is based on, was not separately cleared here. The score and the film's own screenplay follow the unresolved print.",
   "faq": [
     [
       "Was the 1950 Cyrano de Bergerac renewed?",
-      "Not confirmed either way. I could read only the first part of the January-June 1977 renewal catalog and did not reach the 'C' entries. The rest of 1977, the 1978 renewals and the Copyright Office records are unchecked. Run those searches before relying on the print."
+      "Not confirmed either way. The Jan-Jun 1977 motion picture catalog had no renewal section, so it proves nothing. The 1978 renewals volume and the Copyright Office records still need searching. Do not treat the print as free until they are checked."
     ],
     [
-      "Does the score or the source play have its own rights?",
-      "Possibly. Dimitri Tiomkin's score and Brian Hooker's 1923 translation, which the screenplay uses, were not cleared in this research. A sound film's track normally shares the film's status, but check the music and the translation separately."
+      "Can I reuse the source play or the translation?",
+      "The French play premiered in 1897 and is public domain in the US by term. Hooker's 1923 English translation was not confirmed here (publisher and copyright record not checked), so check it before reusing its text. None of this clears the 1950 film itself, its score or its screenplay changes."
     ]
   ]
 }

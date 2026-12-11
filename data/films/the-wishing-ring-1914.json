@@ -3,7 +3,7 @@
   "title": "The Wishing Ring",
   "year": 1914,
   "country": "US",
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-12-12",
   "byline": null,
   "layers": {
     "print": {
@@ -16,7 +16,7 @@
           "url": "https://silentera.com/PSFL/data/W/WishingRing1914.html"
         },
         {
-          "type": "term_rule",
+          "type": "term_expiry",
           "note": "Cornell's chart of US copyright terms lists works first published in the US before 1931, with no conditions, as having no copyright term: public domain due to copyright expiration.",
           "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
           "url": "https://guides.library.cornell.edu/copyright/publicdomain"
@@ -37,7 +37,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The film is based on Owen Davis's play 'The Wishing Ring' (per Silent Era). I could not confirm the play's publication date or its registration and renewal history, so the story layer is not marked as cleared.",
+          "note": "Silent Era credits the scenario to Maurice Tourneur, from the play 'The Wishing Ring' by Owen Davis. I could not confirm the play's publication date or its registration and renewal history, so the story layer is not marked as cleared.",
           "source": "Silent Era Progressive Silent Film List",
           "url": "https://silentera.com/PSFL/data/W/WishingRing1914.html"
         }
@@ -57,7 +57,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Silent Era says a print exists in the Library of Congress film archive and that a 35mm blow-up negative was made from a British 16mm reduction print. I could not identify who made that negative or whether it added a new score or titles. If it did, those additions could be protected.",
+          "note": "Silent Era says a print exists in the Library of Congress film archive (American Film Institute film collection) and that a 35mm blow-up negative was made from a British 16mm reduction print. I could not identify who made that negative or whether it added a new score or titles. If it did, those additions could be protected.",
           "source": "Silent Era Progressive Silent Film List",
           "url": "https://silentera.com/PSFL/data/W/WishingRing1914.html"
         }
@@ -73,10 +73,10 @@
     {
       "url": "https://archive.org/details/silent-the-wishing-ring-an-idyll-of-old-england",
       "label": "Internet Archive (full film)",
-      "quality": "Internet Archive copy; the metadata page lists Maurice Tourneur as director and Vivian Martin, Alec B. Francis, Chester Barnett and Gyp Williams in the cast"
+      "quality": "Internet Archive copy (MP4 derivative of an AVI upload); the metadata lists Maurice Tourneur as director and Vivian Martin, Alec B. Francis, Chester Barnett and Gyp Williams in the cast. It gives no provenance or restoration notes."
     }
   ],
-  "editorial": "The Wishing Ring: An Idyll of Old England is a silent comedy-drama released November 9, 1914 by World Film Manufacturing Company as a Shubert Feature. Maurice Tourneur directed it. Vivian Martin plays Sally, the parson's daughter, Alec B. Francis the Earl of Bateson and Chester Barnett his son Giles. Silent Era's cast list also includes Johnny Hines as a happy boy and Gyp Williams, whom it lists as a dog. The Internet Archive metadata lists Gyp Williams in the cast without describing it. A creator gets a Tourneur feature that survives, with a print in the Library of Congress film archive.\n\nThe film print is public domain in the US. It was published in 1914, and works first published in the US before 1931 are public domain due to copyright expiration (Cornell chart of US copyright terms). No renewal search was needed. Other layers are not cleared. The film adapts Owen Davis's play, and I could not confirm that play's publication or registration history, so check it before relying on the story. Any music on a modern copy is a separate work, and a copy made from the 35mm negative or another restoration may carry added material. Use the images with your own score or one you have cleared.",
+  "editorial": "The Wishing Ring: An Idyll of Old England is a silent comedy-drama released November 9, 1914 by World Film Manufacturing Company as a Shubert Feature. Maurice Tourneur directed it and wrote the scenario from Owen Davis's play. Vivian Martin plays Sally, the parson's daughter, Alec B. Francis the Earl of Bateson and Chester Barnett his son Giles. Silent Era's cast list also includes Johnny Hines as a happy boy and Gyp Williams as an orphaned dog. A creator gets an early Tourneur feature that survives, with a print in the Library of Congress film archive.\n\nThe film print is public domain in the US. It was published in 1914, and works first published in the US before 1931 are public domain due to copyright expiration (Cornell chart of US copyright terms). No renewal search was needed. Other layers are not cleared. The film adapts Owen Davis's play, and I could not confirm that play's publication or registration history, so check it before relying on the story. Any music on a modern copy is a separate work. Silent Era notes a 35mm blow-up negative made from a British 16mm reduction print, and a copy from that negative or another restoration may carry added material. Use the images with your own score or one you have cleared.",
   "faq": [
     [
       "Can I reuse the 1914 film footage of The Wishing Ring in the US?",
