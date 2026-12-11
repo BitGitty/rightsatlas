@@ -1,0 +1,82 @@
+{
+  "id": "showdown-1942",
+  "title": "Showdown",
+  "year": 1942,
+  "country": "US",
+  "last_verified": "2026-12-12",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Internet Archive item metadata for 'Showdown (1942)' (date 1942-10-16, creators listed as Izzy Sparber, Dave Fleischer, Steve Muffati) carries a Creative Commons Public Domain Mark. That is an uploader's label, not a renewal search. No Catalog of Copyright Entries renewal volume or Copyright Office record was searched for this entry, so non-renewal is unverified.",
+          "source": "Internet Archive metadata",
+          "url": "https://archive.org/metadata/showdown-1942_202406"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia states: 'The cartoons fell into the public domain when National Comics failed to renew their copyrights in the late 1960s/early 1970s.' It gives no renewal record or citation we checked, so this is a secondary claim, not a verified renewal search.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Showdown_(1942_film)"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1969,
+      1970
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Showdown”, ~1969, 1970)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "CCE Motion Pictures Jan-Dec 1970 (archive.org)",
+        "url": "https://archive.org/details/catalogofc19703241213libr"
+      },
+      {
+        "label": "CCE Motion Pictures Jan-Dec 1969 (archive.org)",
+        "url": "https://archive.org/details/catalogofc19693231213libr"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/showdown-1942_202406",
+      "label": "Showdown (1942) — Internet Archive",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "Showdown is a Superman cartoon released on 16 October 1942 and credited to Izzy Sparber. The premise: a crook commits crimes in a Superman costume, and Lois Lane grows suspicious. For a creator it is a short, self-contained piece of 1940s animation that is easy to clip or screen.\n\nThe rights trap is the character, not just the film. Wikipedia reports that the Superman cartoons fell into the public domain when National Comics failed to renew their copyrights in the late 1960s/early 1970s. I could not confirm that against a Catalog of Copyright Entries renewal volume or a Copyright Office record, so this entry leaves the print undetermined. Even if the print is free, reusing the Superman character or logo in new work is a separate question that this entry does not resolve.",
+  "faq": [
+    [
+      "Can I use this Superman cartoon in my own video?",
+      "The Internet Archive labels its copy with a Public Domain Mark, and Wikipedia says the copyright lapsed through non-renewal. I did not verify either claim against a renewal record, so check the Copyright Office public records yourself before relying on it. Even then, the free part would be this print, not new uses of Superman."
+    ],
+    [
+      "Does the Warner DVD or Blu-ray change the answer?",
+      "Per Wikipedia, Warner Home Video released it on DVD in April 2009 and Warner Bros. Home Entertainment on Blu-ray in May 2023. I did not check what those releases add, such as remastering or new material. Use the Internet Archive print as your source copy. Don't rip a copy-protected disc, because that can violate 17 U.S.C. 1201."
+    ]
+  ]
+}
