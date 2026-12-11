@@ -3,7 +3,7 @@
   "title": "Freaks",
   "year": 1932,
   "country": "US",
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-12-12",
   "byline": null,
   "layers": {
     "print": {
@@ -11,31 +11,31 @@
       "evidence": [
         {
           "type": "cce_renewal_entry",
-          "note": "The Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1959, lists a renewal for this film. The entry shows FREAKS, registered 23FEB32 as L2870, claimant Loew's, Inc., renewed 2MAR59 as R252434. The registration date, claimant and title match this 1932 film. A renewal filed in the 28th year of the original term keeps US copyright for the full 95-year term.",
+          "note": "The Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959, lists: \"FREAKS, a photoplay in seven reels by Metro-Goldwyn-Mayer Distributing Corp. © 23Feb32; L2870. Loew's, Inc. (PWH); 2Mar59; R252434.\" The title, the 1932 registration date and the Metro-Goldwyn-Mayer origin match this film. A renewal filed in the 28th year keeps the film under US copyright for the full 95-year term.",
           "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959 (Internet Archive)",
           "url": "https://archive.org/details/catalogofcopyrig3131213li"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "I did not research the music or soundtrack separately. I did not check whether any music credits are separate from the film's registration, so the score layer is not determined. The renewed film copyright (R252434) applies to the film itself.",
-          "source": "Internet Archive item metadata",
-          "url": "https://archive.org/details/freaks-1932_202506"
+          "type": "cce_renewal_entry",
+          "note": "Freaks is a sound film. I did not separately check for a separate registration of its music or soundtrack. The recorded track is treated as part of the film, whose registration (L2870) was renewed on 2 March 1959 as R252434 by Loew's, Inc., per the 1959 renewal volume.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959 (Internet Archive)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
           "type": "research_note",
-          "note": "I did not confirm in this session which source work the film adapts or when it was published, so the story layer is not determined. The renewed film copyright stands regardless.",
-          "source": "Internet Archive item metadata",
-          "url": "https://archive.org/details/freaks-1932_202506"
+          "note": "The film is based on the short story \"Spurs\" by Tod Robbins, first published in Munsey's Magazine in February 1923. A story published in 1923 is public domain in the US by term. This covers only the source story. The film's own screenplay and production are part of the renewed film copyright (R252434).",
+          "source": "Wikipedia, Freaks (1932 film), for the source story and its 1923 publication",
+          "url": "https://en.wikipedia.org/wiki/Freaks_(1932_film)"
         }
       ]
     },
@@ -71,15 +71,15 @@
       "quality": "unknown"
     }
   ],
-  "editorial": "Freaks is a 1932 film directed by Tod Browning. Its plot, per the Internet Archive's description, follows the trapeze artist Cleopatra, who marries the circus performer Hans once she learns of his inheritance. She plans to steal his fortune and run off with her lover.\n\nThe rights trap is that this film was renewed. The 1959 Catalog of Copyright Entries lists a renewal of the 23 February 1932 registration (L2870), filed 2 March 1959 as R252434 by Loew's, Inc. That keeps the film under US copyright. I did not research the music separately. A copy on the Internet Archive is not a rights clearance. Anyone reusing the film should license it from the current rights holder. I did not confirm who that is.",
+  "editorial": "Freaks is a 1932 Metro-Goldwyn-Mayer film directed by Tod Browning, released on 12 February 1932. It adapts Tod Robbins's short story \"Spurs\", first published in Munsey's Magazine in February 1923. The Internet Archive's description says the trapeze artist Cleopatra marries the circus performer Hans once she learns of his inheritance, planning to steal his fortune and run off with her lover.\n\nThe rights trap is that the film was renewed. The 1932 registration (L2870) was renewed on 2 March 1959 by Loew's, Inc. as R252434, so the film is still under US copyright. Only the source story \"Spurs\", published in 1923, is free by term. The film's own screenplay and production are not. I did not separately check for a registration of the music or soundtrack. The Internet Archive copy is not a rights clearance. Anyone reusing the film should license it from the current rights holder, whom I did not identify.",
   "faq": [
     [
       "Is Freaks (1932) public domain in the US?",
-      "No. The 1959 Catalog of Copyright Entries records a renewal of the film's 1932 registration, filed by Loew's, Inc. as R252434. The film is still under US copyright."
+      "No. The 1959 Catalog of Copyright Entries records a renewal of the film's 1932 registration, filed by Loew's, Inc. as R252434. The film is still under US copyright. Only its 1923 source story \"Spurs\" is free by term."
     ],
     [
       "Can I reuse the Internet Archive copy of Freaks?",
-      "No, not on the strength of its being online. Uploaded copies are not a rights clearance, and the film's copyright was renewed. Get a licence from the current rights holder before reusing it."
+      "No, not on the strength of its being online. The Internet Archive item metadata carries no licence or rights statement, and the film's copyright was renewed. Get a licence from the current rights holder before reusing it."
     ]
   ]
 }

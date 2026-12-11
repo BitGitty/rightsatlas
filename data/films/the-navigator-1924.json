@@ -3,7 +3,7 @@
   "title": "The Navigator",
   "year": 1924,
   "country": "US",
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-12-12",
   "byline": null,
   "layers": {
     "print": {
@@ -41,7 +41,12 @@
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "I did not confirm any specific modern restoration. The Internet Archive copy carries Portuguese subtitles, which are added material and may be protected even though the 1924 images are not. Check the specific copy you use."
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -69,7 +74,7 @@
       "quality": "Full feature, about 59 minutes, with Portuguese subtitles"
     }
   ],
-  "editorial": "The Navigator is a 1924 American silent comedy directed by Donald Crisp and Buster Keaton. Keaton plays Rollo, a millionaire who boards a ship he thinks is his way out of a rejected proposal. The ship belongs to the father of Betsy, who has also come aboard, and the two end up stranded at sea together. The Internet Archive record notes it was the most financially successful of Keaton's feature-length films made in-house for Metro or MGM.\n\nDuke's Center for the Study of the Public Domain lists it among the 1924 works that entered the US public domain on January 1, 2020, so the 1924 print is free to reuse. The rights trap is the copy, not the film. The Internet Archive copy carries Portuguese subtitles, and any modern copy may add its own music or other new material. Those additions can be protected even though the 1924 images are not. The story, trademark and restoration layers are not yet researched, so they stay undetermined.",
+  "editorial": "The Navigator is a 1924 American silent comedy directed by Donald Crisp and Buster Keaton. Keaton plays Rollo, a millionaire who boards a ship he thinks is his way out of a rejected proposal. The ship belongs to the father of Betsy, who has also come aboard, and the two end up stranded at sea together. The Internet Archive record notes it was the most financially successful of Keaton's feature-length films made in-house for Metro or MGM.\n\nDuke's Center for the Study of the Public Domain lists it among the 1924 works that entered the US public domain on January 1, 2020, so the 1924 print is free to reuse. The rights trap is the copy, not the film. The Internet Archive copy carries Portuguese subtitles, and any modern copy may add its own music or other new material. Those additions can be protected even though the 1924 images are not. The story, trademark and restoration layers are not yet fully researched, so they stay undetermined.",
   "faq": [
     [
       "Can I reuse footage from The Navigator in my own video?",
