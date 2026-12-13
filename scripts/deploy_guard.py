@@ -12,6 +12,7 @@ STATE, LOG, FAIL = ROOT / "data" / "deploy_guard_state.json", ROOT / "logs" / "d
 CLAUDE = str(Path.home() / "AppData" / "Roaming" / "npm" / "claude.ps1")
 TOKEN = r"D:\shared-tools\production_watch\.oauth_token"
 ALERT = r"D:\shared-tools\alertmail\alertmail.py"
+EXITS = r"D:\shared-tools\taskrun\exits.jsonl"
 GAP = 6 * 3600
 
 
@@ -25,6 +26,15 @@ def decide(runs, st, now):
     if now - st.get("last_fix", 0) < GAP:
         return "wait"
     return "mail" if st.get("fixers", 0) >= 2 else "fix"
+
+
+def failing_tasks(rows):
+    """exits.jsonl rows -> RightsAtlas task names whose last 2 runs both failed (12-13: Shorts killed 4 days running)."""
+    last = {}
+    for r in rows:
+        if r.get("task", "").startswith(("RightsAtlas", "RA-")):
+            last.setdefault(r["task"], []).append(r.get("exit", 0))
+    return sorted(t for t, ex in last.items() if len(ex) >= 2 and ex[-1] != 0 and ex[-2] != 0)
 
 
 def log(msg):
@@ -48,16 +58,30 @@ def main(dry=False):
     st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     verdict = decide(runs, st, time.time())
     if verdict == "ok":
-        if st:
-            log("deploy green again")
-            STATE.unlink()
-        return 0
+        rows = [json.loads(x) for x in open(EXITS, encoding="utf-8").readlines()[-3000:] if x.strip()]
+        bad = failing_tasks(rows)
+        if not bad:
+            if st:
+                log("all green again")
+                STATE.unlink()
+            return 0
+        if time.time() - st.get("last_fix", 0) < GAP or dry:
+            print("tasks failing:", bad)
+            return 0
+        if st.get("fixers", 0) >= 2:
+            verdict = "mail"
+        else:
+            FAIL.write_text("RightsAtlas scheduled task(s) failed their last 2 runs: " + ", ".join(bad) + "\n"
+                            "Their commands are in D:\\shared-tools\\taskrun\\tasks.json; their exits:\n" +
+                            "\n".join([json.dumps(r) for r in rows if r.get("task") in bad][-8:]), encoding="utf-8")
+            return launch(st, f"task {', '.join(bad)}")
     if verdict == "wait" or dry:
         print(verdict)
         return 0
     if verdict == "mail":
-        mail("NEEDS YOU: the RightsAtlas site deploy is still failing after 2 automatic fix attempts. "
-             f"Ask Claude to look at D:\\rightsatlas\\logs\\deploy_fail.log . Runs: https://github.com/BitGitty/rightsatlas/actions")
+        mail("NEEDS YOU: a RightsAtlas job (site deploy or scheduled task) is still failing after 2 automatic fix "
+             "attempts. Ask Claude to look at D:\\rightsatlas\\logs\\deploy_fail.log . "
+             "Runs: https://github.com/BitGitty/rightsatlas/actions")
         st["last_fix"] = time.time()
         STATE.write_text(json.dumps(st), encoding="utf-8")
         log("mailed owner: 2 fixers did not fix it")
@@ -66,7 +90,11 @@ def main(dry=False):
     tail = subprocess.run(["gh", "run", "view", str(rid), "--log-failed"], cwd=ROOT, capture_output=True, text=True,
                           encoding="utf-8", errors="replace", timeout=180).stdout.splitlines()[-80:]
     FAIL.write_text(f"run https://github.com/BitGitty/rightsatlas/actions/runs/{rid}\n" + "\n".join(tail), encoding="utf-8")
-    task = ("Follow D:\\rightsatlas\\scripts\\DEPLOY_FIX.md exactly. The RightsAtlas site deploy is failing; "
+    return launch(st, f"deploy run {rid}")
+
+
+def launch(st, what):
+    task = ("Follow D:\\rightsatlas\\scripts\\DEPLOY_FIX.md exactly. A RightsAtlas job is failing; "
             "the failing log is D:\\rightsatlas\\logs\\deploy_fail.log").replace("'", "''")
     env = dict(os.environ, PROD_KICK="1")
     if os.path.exists(TOKEN):
@@ -76,7 +104,7 @@ def main(dry=False):
                      creationflags=0x08000000, env=env, cwd=str(Path.home()))  # home = signed-in profile
     st.update(last_fix=time.time(), fixers=st.get("fixers", 0) + 1)
     STATE.write_text(json.dumps(st), encoding="utf-8")
-    log(f"FIXER STARTED for run {rid} (attempt {st['fixers']})")
+    log(f"FIXER STARTED for {what} (attempt {st['fixers']})")
     return 0
 
 
@@ -87,6 +115,10 @@ def check():
     assert decide([{"conclusion": None}, F, F], {}, 1e9) == "fix", "a running deploy is skipped"
     assert decide([F, F], {"last_fix": 1e9 - 60}, 1e9) == "wait", "one fixer per 6 h"
     assert decide([F, F], {"last_fix": 0, "fixers": 2}, 1e9) == "mail", "2 fixers failed -> owner"
+    rows = [{"task": "RightsAtlas-Shorts", "exit": 9012}, {"task": "RightsAtlas-Shorts", "exit": 9012},
+            {"task": "RA-MoneyInbox", "exit": 1}, {"task": "RA-MoneyInbox", "exit": 0}, {"task": "GG x", "exit": 1},
+            {"task": "GG x", "exit": 1}]
+    assert failing_tasks(rows) == ["RightsAtlas-Shorts"], "2 fails in a row only, RightsAtlas tasks only"
     print("deploy_guard check ok")
 
 

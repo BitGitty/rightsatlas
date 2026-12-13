@@ -15,4 +15,7 @@ Deploys failed 10 days (12-03 → 12-13) because a research draft tripped a test
    `echo FIXED: <what broke> - <what you changed> | python D:\shared-tools\alertmail\alertmail.py --name RightsAtlas`
    NEEDS YOU only for money, his accounts, or a real decision. Never send a password or token in the mail.
 6. Append one line to D:\rightsatlas\logs\deploy_guard.log: `<UTC time> FIXER <FIXED|NEEDS YOU> <what>`.
-Do not touch anything outside D:\rightsatlas. Do not start background jobs (this run exits when done).
+If the log names a SCHEDULED TASK instead of a deploy: read its command in D:\shared-tools\taskrun\tasks.json and the
+log that command writes; find the cause (frozen download with no timeout, expired login, bad data, empty queue) and fix it
+in that task's own folder. A login only the owner can renew = NEEDS YOU (say which page to open).
+Touch only D:\rightsatlas and the failing task's own folder. Do not start background jobs (this run exits when done).
