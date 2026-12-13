@@ -389,6 +389,10 @@ def finish(cand: dict, verify=True):
     cand.pop("_prefill", None)
     cand["watch"] = [w for w in cand.get("watch", []) if not verify or archive_ok(w.get("url"))]
     reasons = qc_candidate.qc(cand) + promote_candidate.gate(cand)
+    # 2026-12-13: Felix 1919 said "the 95-year rule does not apply" (true) but tests t16 bans the phrase for
+    # pre-1923 works, so every deploy failed for 10 days. Same regex as t16: block it here, before commit.
+    if cand.get("year", 9999) < 1923 and re.search(r"95[- ]year|95 years|\+ ?95\b", json.dumps(cand, ensure_ascii=False), re.I):
+        reasons.append("pre-1923 work mentions a 95-year term (tests t16 would block every deploy): drop the phrase")
     if verify:   # never take "we searched the renewals" on the model's word (Old Dark House, 2026-10-10)
         reasons += cce_check.reasons(cand)
     if verify:
@@ -515,6 +519,9 @@ def check() -> None:
     searchy["layers"]["print"]["evidence"] = [
         {"type": "registration", "url": "https://x.org/search?q=a", "note": "n"}]
     assert finish(searchy, verify=False)[1], "search-URL evidence must be blocked"
+    old = json.loads(json.dumps(good)); old["year"] = 1919
+    old["layers"]["print"]["evidence"][0]["note"] = "pre-1923, so the 95-year rule does not apply"
+    assert any("95-year" in r for r in finish(old, verify=False)[1]), "pre-1923 + '95-year' must be blocked (t16)"
     assert not archive_ok("https://archive.org/search?query=foo"), "search URL is not a watch link"
     assert link_dead("https://copyright.duke.invalid/publicdomainday/2024/"), "invented domain must be dead"
     # the fact-check verdict is parsed strictly: pass needs an explicit pass with no issues
