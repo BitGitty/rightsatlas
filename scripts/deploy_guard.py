@@ -28,13 +28,15 @@ def decide(runs, st, now):
     return "mail" if st.get("fixers", 0) >= 2 else "fix"
 
 
-def failing_tasks(rows):
-    """exits.jsonl rows -> RightsAtlas task names whose last 2 runs both failed (12-13: Shorts killed 4 days running)."""
+def failing_tasks(rows, since=""):
+    """exits.jsonl rows -> RightsAtlas task names whose last 2 runs both failed (12-13: Shorts killed 4 days running).
+    Tasks with no run since `since` (ISO) are disabled/retired (RedditWatch, off since 11-14) and skipped."""
     last = {}
     for r in rows:
         if r.get("task", "").startswith(("RightsAtlas", "RA-")):
-            last.setdefault(r["task"], []).append(r.get("exit", 0))
-    return sorted(t for t, ex in last.items() if len(ex) >= 2 and ex[-1] != 0 and ex[-2] != 0)
+            last.setdefault(r["task"], []).append((r.get("start", ""), r.get("exit", 0)))
+    return sorted(t for t, ex in last.items()
+                  if len(ex) >= 2 and ex[-1][1] != 0 and ex[-2][1] != 0 and ex[-1][0] >= since)
 
 
 def log(msg):
@@ -58,8 +60,8 @@ def main(dry=False):
     st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     verdict = decide(runs, st, time.time())
     if verdict == "ok":
-        rows = [json.loads(x) for x in open(EXITS, encoding="utf-8").readlines()[-3000:] if x.strip()]
-        bad = failing_tasks(rows)
+        rows = [json.loads(x) for x in open(EXITS, encoding="utf-8", errors="replace") if x.startswith("{") and x.rstrip().endswith("}")]
+        bad = failing_tasks(rows, time.strftime("%Y-%m-%dT%H:%M", time.gmtime(time.time() - 3 * 86400)))
         if not bad:
             if st:
                 log("all green again")
@@ -119,6 +121,8 @@ def check():
             {"task": "RA-MoneyInbox", "exit": 1}, {"task": "RA-MoneyInbox", "exit": 0}, {"task": "GG x", "exit": 1},
             {"task": "GG x", "exit": 1}]
     assert failing_tasks(rows) == ["RightsAtlas-Shorts"], "2 fails in a row only, RightsAtlas tasks only"
+    old = [{"task": "RightsAtlas-RedditWatch", "start": "2026-11-14T15:08", "exit": 1}] * 2
+    assert failing_tasks(old, "2026-12-10") == [], "a task not run for days is retired, not failing"
     print("deploy_guard check ok")
 
 

@@ -10,8 +10,8 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 EXITS = Path(r"D:\shared-tools\taskrun\exits.jsonl")
 WINDOWS = {"RightsAtlas-Research": 9, "RightsAtlas-ResearchStatus": 26, "RightsAtlas-Shorts": 26,
-           "RightsAtlas-RedditWeekly": 8 * 24 + 6, "RightsAtlas-RedditReplies": 9,
-           "RightsAtlas-SongResearch": 26}  # max hours since last run (weekly post: 8 days)
+           "RightsAtlas-RedditWeekly": 8 * 24 + 6, "RightsAtlas-RedditReplies": 9}  # max hours since last run
+# 12-13: SongResearch removed (disabled on purpose 11-21) - it made every heartbeat FAIL since 11-19 (97 alarms ignored).
 
 
 def problems(lines, now):
@@ -53,7 +53,8 @@ if __name__ == "__main__":
     if "--test" in sys.argv:
         demo()
         sys.exit(0)
-    found = problems(EXITS.read_text(encoding="utf-8", errors="replace").splitlines()[-3000:], datetime.now(timezone.utc))
+    # 12-13: the last 3000 lines cover ~1 day now, so the weekly Reddit run was "no run on record" -> read it all (15 MB)
+    found = problems(EXITS.read_text(encoding="utf-8", errors="replace").splitlines(), datetime.now(timezone.utc))
     if found:
         from research_status import send_telegram
         print(send_telegram("RightsAtlas HEARTBEAT FAIL\n" + "\n".join(found)))
