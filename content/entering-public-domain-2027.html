@@ -51,9 +51,7 @@ score recordings), and the dossier URL each will live at:</p>
 <script>
 (function () {
   var el = document.getElementById("countdown");
-  var target = new Date(new Date().getFullYear() + 1, 0, 1);
-  if (new Date().getMonth() === 0 && new Date().getDate() === 1)
-    target = new Date(new Date().getFullYear(), 0, 1);
+  var target = new Date(2027, 0, 1);  // 12-13: was "next 1 Jan" -> from 2 Jan 2027 it counted down to 2028
   function tick() {
     var ms = target - new Date();
     if (ms <= 0) { el.textContent = "The Class of 1931 is public domain now."; return; }

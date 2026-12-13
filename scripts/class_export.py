@@ -95,7 +95,7 @@ if __name__ == "__main__":
     if "--check" in sys.argv:
         check()
         raise SystemExit(0)
-    y = int(args[0]) if args else 1931
+    y = int(args[0]) if args else engine.pd_cutoff_year() + 1   # 12-13: was 1931 fixed -> rolls to 1932 on 1 Jan 2027
     recs = export(y)
     print(f"class of {y}: {len(recs)} films -> static/class-{y}.json + .csv "
           f"({sum(1 for r in recs if r['trademark_watch'])} carry trademark flags)")

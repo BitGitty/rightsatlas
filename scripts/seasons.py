@@ -51,8 +51,9 @@ def deadlines(today: date | None = None, collections: list | None = None) -> dic
     out = {}
     for c in in_season(today, collections):
         end = _window(c, today)[1].isoformat()
-        for i in c.get("films", []) + c.get("research", []):
-            out[i] = min(out.get(i, end), end)
+        # 12-13: "#nnn" keeps the collection's own order (famous first) - CI checkouts give every file the same mtime
+        for n, i in enumerate(c.get("films", []) + c.get("research", [])):
+            out[i] = min(out.get(i, f"{end}#{n:03d}"), f"{end}#{n:03d}")
     return out
 
 
@@ -78,6 +79,7 @@ def check() -> None:
     assert {c["slug"] for c in in_season(date(2026, 12, 20), cs)} == {"x", "n"}
     dl = deadlines(date(2026, 10, 20), cs + [{**xm, "lead_days": 60}])
     assert dl["a"] < dl["c"], "Halloween films come before Christmas films"
+    assert dl["a"] < dl["b"], "inside one collection, list order wins (famous first)"
     assert published({"films": ["a"], "research": ["b", "z"]}, {"a", "b"}) == ["a", "b"]
     print("seasons self-check passed")
 

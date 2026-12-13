@@ -94,6 +94,7 @@ COLLECTION_SHORT = {
     "new-years-eve": "New Year's Eve",
     "valentines-romance": "Valentine's",
     "independence-day-americana": "Independence Day",
+    "class-of-1931": "Class of 1931",
 }
 
 # plain-English risk tag for the "Can I..." panel — derived straight from the
