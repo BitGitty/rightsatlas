@@ -1,0 +1,92 @@
+{
+  "id": "call-her-savage-1932",
+  "title": "Call Her Savage",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Motion Pictures, Jan-Dec 1960 (Vol 14 Nos 1-2), Jan-Jun renewals: 'CALL HER SAVAGE, a photoplay in nine reels by Fox Film Corp. © 14Nov32; L3445, Twentieth Century-Fox Film Corp. (PWH); 13Jan60; R250206.' Title, studio and 1932 date match this film. Renewed in the 28th year, so the term is 95 years from publication.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1960, Library of Congress Copyright Office",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Sound film. The recorded soundtrack was part of the Fox Film Corp. photoplay and shares the renewed status of the film itself.",
+          "source": "Same renewal entry R250206",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the novel 'Call Her Savage' by Tiffany Thayer. I could not confirm the novel's publication date or its renewal status from a fetched source, so the story layer is not resolved.",
+          "source": "Wikipedia article on the film (not a primary source)",
+          "url": "https://en.wikipedia.org/wiki/Call_Her_Savage"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "MoMA restored the film in 2012 (To Save and Project series). 20th Century Fox Cinema Archives issued a DVD in 2014; DVD Talk believes it was not mastered from the MoMA restoration. Any restoration of a still-renewed film also sits under Fox's own copyright, which is the main barrier.",
+          "source": "Wikipedia article on the film (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Call_Her_Savage"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Call Her Savage”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Call Her Savage is a Fox Film Corporation melodrama released in November 1932. John Francis Dillon directed it from a screenplay by Edwin J. Burke, and Sam E. Rork produced it. Clara Bow plays Nasa Springer, a hard-living Texas woman, opposite Gilbert Roland. It was Bow's comeback vehicle, and it is based on Tiffany Thayer's novel of the same name. Creators want it for its pre-Code material and for Bow's late-career performance.\n\nThe rights trap is that the print is not free today. Fox registered the film on 14 November 1932, and Twentieth Century-Fox Film Corp. renewed it on 13 January 1960 as renewal R250206. A renewed 1932 work runs 95 years from publication and is expected to enter the US public domain on 1 January 2028. Until then, the many copies online, including the MoMA-restored version and Fox's 2014 DVD, are not safe to reuse on the strength of the date alone. The novel's own status is unresolved.",
+  "faq": [
+    [
+      "Can I use Call Her Savage in a project now?",
+      "Not on the strength of age alone. Fox renewed the 1932 copyright in 1960 (R250206), so the film is still protected. Wait for the term to end, expected 1 January 2028, or get a license."
+    ],
+    [
+      "Does the copy on the Internet Archive make it free to use?",
+      "No. An upload does not change the copyright. The renewal record shows the film is still protected, so reusing it now risks infringement however freely the copy circulates."
+    ]
+  ]
+}
