@@ -1,0 +1,88 @@
+{
+  "id": "shanghai-express-1932",
+  "title": "Shanghai Express",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-13",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The OCR text of the Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, Jan-Dec 1959, in the Renewal Registrations section, reads: 'SHANGHAI EXPRESS, a photoplay in nine reels by Paramount Publix Corp. © 15Feb32; L2857. Emka, Ltd. (PWH); 17Mar59; R233166.' I could not read a page number in the OCR text. The original registration is dated 15 Feb 1932 and the renewal was filed 17 Mar 1959, inside the 28th-year window. The renewal carries protection to 95 years from publication, through 31 Dec 2027, so the print is protected until then.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1959, archive.org full-text OCR",
+          "url": "https://archive.org/stream/catalogofcopyrig3131213li/catalogofcopyrig3131213li_djvu.txt"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's film page credits the music to W. Franke Harling and Rudolph G. Kopp. I did not search for any separate registration or renewal of the music, and I did not search under the names of the composers (Harling, Kopp). The status of the score is therefore undetermined.",
+          "source": "Wikipedia, Shanghai Express (film)",
+          "url": "https://en.wikipedia.org/wiki/Shanghai_Express_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the film is based on the 1931 short story 'Sky Over China' (also called 'China Pass') by Harry Hervey. Wikipedia gives only the year 1931. I did not identify the magazine or exact first-publication date, and I did not search the story's registration or renewal, so this layer is unsearched. The outcome turns on whether a renewal exists. If a renewal was filed, the term runs to 31 Dec 2026 and the story becomes free on 1 Jan 2027. If no renewal was filed, the story fell into the US public domain when the renewal window lapsed.",
+          "source": "Wikipedia, Shanghai Express (film)",
+          "url": "https://en.wikipedia.org/wiki/Shanghai_Express_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's reference 6 cites a bonus interview by Homay King on a Criterion Collection remastered Blu-ray, part of Criterion box set #1329 (Dietrich, von Sternberg in Hollywood). Only the existence of a home-video release was seen. No release year, restorer or restoration credit was verified, so it is not confirmed as a restoration. The film's print is under renewed copyright, so a restoration would not change who can clear it.",
+          "source": "Wikipedia, Shanghai Express (film)",
+          "url": "https://en.wikipedia.org/wiki/Shanghai_Express_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures Jan-Dec 1959 (archive.org full text) — renewal entry R233166",
+        "url": "https://archive.org/stream/catalogofcopyrig3131213li/catalogofcopyrig3131213li_djvu.txt"
+      },
+      {
+        "label": "US Copyright Office public records",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Shanghai Express is Josef von Sternberg's 1932 Paramount picture with Marlene Dietrich as Shanghai Lily, Clive Brook, Anna May Wong and Warner Oland, set on a train through war-torn China. Wikipedia lists the source as Harry Hervey's 1931 short story 'Sky Over China'.\n\nThe trap is that this one was renewed. The Catalog of Copyright Entries for 1959 records the registration of 15 Feb 1932 (L2857), renewed on 17 Mar 1959 by Emka, Ltd. as R233166. The renewal means protection runs 95 years from 1932, to 31 Dec 2027, with public-domain entry on 1 Jan 2028. Until then, treat the print as in copyright. Online copies do not change the film's copyright status, and I did not cite any.",
+  "faq": [
+    [
+      "Does Shanghai Express enter the public domain with the other 1932 films?",
+      "Yes, but not before 1 Jan 2028. The 1959 Catalog of Copyright Entries lists a renewal (R233166, filed 17 Mar 1959 by Emka, Ltd.) for the 1932 registration. That renewal holds protection through 31 Dec 2027, so the film is expected to enter the US public domain on 1 Jan 2028 with the rest of the 1932 class. Until then it is in copyright. Check the separate story and score rights, and check for any other changes, before relying on that date."
+    ],
+    [
+      "Can I use the copies on Internet Archive?",
+      "Not safely. A copy hosted online does not change the copyright status of the film. Because the renewal is on record, online copies should not be assumed to be cleared. Get a license from the rights holder before reuse."
+    ]
+  ]
+}
