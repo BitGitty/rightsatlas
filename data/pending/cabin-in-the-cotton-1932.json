@@ -1,0 +1,81 @@
+{
+  "id": "cabin-in-the-cotton-1932",
+  "title": "Cabin in the Cotton",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1959 Catalog of Copyright Entries motion-picture volume lists a renewal for CABIN IN THE COTTON, a photoplay in eight reels by First National Pictures, originally registered 15 Oct 1932 as L343. It was renewed on 20 Oct 1959 as RE44-301 by United Artists Associated, Inc. (PWH). Our script found this entry in the catalog text. The fetch tool could not retrieve that page of the volume to re-read it, but the volume itself was confirmed as the Jan-Dec 1959 Motion Pictures and Filmstrips catalog. The renewal means the 1932 print is still under copyright.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, so its recorded soundtrack and music share the film's renewed copyright status. We found no separate public-domain status for the track.",
+          "source": "Same renewal entry as the print layer",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the novel The Cabin in the Cotton by Harry Harrison Kroll. We did not confirm the novel's publication date or renewal status, so the story layer is unresolved.",
+          "source": "Wikipedia article on the film",
+          "url": "https://en.wikipedia.org/wiki/Cabin_in_the_Cotton"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Cabin in the Cotton”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — the 1959 Motion Pictures volume containing the renewal",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Cabin in the Cotton is a First National Pictures production, released 15 October 1932. Michael Curtiz directed, and Richard Barthelmess, Dorothy Jordan and Bette Davis star. It is adapted from Harry Harrison Kroll's novel The Cabin in the Cotton. A creator might want it as an early Bette Davis role and as a Depression-era Southern melodrama from the Warner Bros. orbit.\n\nThe rights trap is that the copyright was renewed. The 1959 Catalog of Copyright Entries records the renewal on 20 October 1959 as RE44-301, claimed by United Artists Associated, Inc., so the 1932 print is not public domain through a lapsed renewal. Under the 95-year term for 1932 works, the print is expected to enter the US public domain on 1 January 2028. Until then, treat the picture, its soundtrack and the underlying novel as unresolved or protected. We have not confirmed the novel's own copyright status.",
+  "faq": [
+    [
+      "Can I use clips from Cabin in the Cotton today?",
+      "Not safely. Its 1932 copyright was renewed in 1959 (RE44-301), so the print and soundtrack remain protected. Wait for the expected entry into the US public domain on 1 January 2028, or rely on a licence or a fair-use analysis for a specific use."
+    ],
+    [
+      "Is the 1959 renewal really for this film?",
+      "The entry names Cabin in the Cotton as a First National Pictures photoplay in eight reels. Its original registration was dated 15 October 1932, which matches the film's release date. Our script found the entry in the 1959 motion-picture volume of the Catalog of Copyright Entries."
+    ]
+  ]
+}
