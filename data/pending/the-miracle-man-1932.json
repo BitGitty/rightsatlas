@@ -1,0 +1,91 @@
+{
+  "id": "the-miracle-man-1932",
+  "title": "The Miracle Man",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1959: 'MIRACLE MAN, a photoplay in nine reels by Paramount Publix Corp. (C) 4Apr32; L2956. Emka, Ltd. (PWH); 6May59; R236273.' The 1932 registration was renewed on 6 May 1959 in the 28th year, so the print is still in its renewed term.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film. As a legal inference, the recorded soundtrack is part of the motion picture, so it likely follows the renewed status of the film. The CCE entry R236273 lists only the photoplay and does not itemize the soundtrack or any music. I did not check any separately published music or the underlying compositions, which could have a different status. The score layer is left open.",
+          "source": "Catalog of Copyright Entries 1959, entry R236273 (lists the photoplay only)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Internet Archive item description says the film is based on the novel by Frank L. Packard and the play by George M. Cohan. I did not confirm the publication dates or the renewal status of either source, so the story layer is left open.",
+          "source": "Internet Archive item description",
+          "url": "https://archive.org/details/the-miracle-man-1932"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Miracle Man”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/the-miracle-man-1932",
+      "label": "The Miracle Man (1932) on the Internet Archive",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "The Miracle Man is Paramount's 1932 sound remake of an earlier film of the same title. Norman Z. McLeod directed. Chester Morris plays 'Doc', Sylvia Sidney plays Helen, and John Wray plays 'The Frog'. The Internet Archive describes it as based on Frank L. Packard's novel and George M. Cohan's play. A reuser might want it for its cast and its con-men-meet-a-healer story.\n\nThe rights trap is that the film was renewed. Paramount Publix registered it on 4 April 1932 as L2956. The Catalog of Copyright Entries for 1959 lists a renewal on 6 May 1959 (R236273) in the name of Emka, Ltd. as proprietor of a work made for hire. That renewal means the film has not expired early, so do not treat it as free because it is old or because a copy is online. The soundtrack, any separately published music and the source novel and play were not separately checked. Check the current term status before you reuse it. A copy on the Internet Archive is not a license.",
+  "faq": [
+    [
+      "Is The Miracle Man (1932) in the public domain?",
+      "Not on the evidence found. The 1959 Catalog of Copyright Entries lists a renewal of the 1932 registration (R236273, filed 6 May 1959 by Emka, Ltd.). The print is therefore treated as still under its renewed term. Confirm the current term date before any reuse."
+    ],
+    [
+      "Does the Internet Archive copy mean I can reuse the film?",
+      "No. Hosting a copy is not a license or a rights finding. The renewal entry covers the photoplay. It does not itemize the soundtrack, any separately published music or the source novel and play, and those were not checked. This holds whatever site hosts a copy."
+    ]
+  ]
+}
