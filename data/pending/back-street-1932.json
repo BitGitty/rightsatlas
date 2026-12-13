@@ -1,0 +1,91 @@
+{
+  "id": "back-street-1932",
+  "title": "Back Street",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-13",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, Jan-Dec 1960 (vol. 14 no. 1-2) lists the renewal: BACK STREET, a photoplay in ten reels by Universal Pictures Corp., © 25Jul32, LP3164; renewed by Universal Pictures Co., Inc. (PWH), 17Jun60, R258415. The renewal was filed in the 28th year, so the 1932 copyright was extended.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1960 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Back Street is a sound film. Its recorded track is part of the same renewed 1932 Universal photoplay registration (LP3164, renewed as R258415), so the track has the same status as the picture.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The source work's publication and renewal status were not checked in this research pass, so the story layer is left undetermined. Check the source's own term separately before reuse.",
+          "source": "RightsAtlas research",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Back Street”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/back-street-1932-film-noir-drama",
+      "label": "Back Street (1932), Internet Archive copy, directed by John M. Stahl with Irene Dunne and John Boles",
+      "quality": "unknown; user upload of a copyrighted film, not a rights-cleared source"
+    }
+  ],
+  "editorial": "Back Street is Universal's 1932 drama directed by John M. Stahl, with Irene Dunne and John Boles. It tells of a woman whose devotion to a married man leaves her on the \"back streets\" of his life. Universal registered the photoplay on 25 July 1932 as LP3164. On 17 June 1960, in the 28th year, Universal Pictures Co., Inc. renewed it as R258415, as a work made for hire. That renewal is listed in the Catalog of Copyright Entries for 1960.\n\nThe trap is that copies of this film are easy to find online, and that does not make it free. Because of the 1960 renewal, the picture and its sound track are still under copyright, and the Internet Archive upload is not a license. Under the 95-year term for 1932 works, the protection should end after 2027. A reuser should not treat the film as free before 1 January 2028. Even then, the story layer, any trademark, and any new restoration additions would still need separate checks.",
+  "faq": [
+    [
+      "Is Back Street (1932) in the public domain in the US?",
+      "Not yet. Universal renewed the copyright on 17 June 1960 (R258415), so the 1932 film is still protected. Under the 95-year term, protection should run through the end of 2027. Do not rely on online copies as proof it is free."
+    ],
+    [
+      "Why can I find it on the Internet Archive if it is still protected?",
+      "Anyone can upload to the Internet Archive, so a copy being there says nothing about its rights status. The renewal entry in the 1960 Catalog of Copyright Entries is the evidence that matters. Get a license from the rights holder, or wait until the term expires, before reusing clips."
+    ]
+  ]
+}
