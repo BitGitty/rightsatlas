@@ -1,0 +1,81 @@
+{
+  "id": "rhapsody-in-blue-1945",
+  "title": "Rhapsody in Blue",
+  "year": 1945,
+  "country": "US",
+  "last_verified": "2026-12-13",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "An earlier script run reported a renewal entry for this film in the Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1972 (Vol 26 No 1-2). That report is unverified. A fresh search of the archive.org OCR text of that volume for RHAPSODY and GERSHWIN found no entry for RHAPSODY IN BLUE. The only near match was RUSSIAN RHAPSODY, a different film. The fetch tool may have read only part of this long volume, so this is not a complete negative. The OCR may also have missed the entry. The 1973 and 1974 CCE Motion Pictures volumes were not searched at all. The registration number, renewal number, claimant, renewal date and page are all unconfirmed. Next step: read the 1972 volume in full and check the 1973 and 1974 volumes by hand. A renewal filed in 1972-74 would not be in the post-1978 online Copyright Office records, so those records are not the place to check it.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1972",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The status of the film's soundtrack depends on the status of the print, which is unconfirmed. The Gershwin compositions are a separate question and need checking one by one. They were not researched here.",
+          "source": "Derived from the unconfirmed print layer",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits the story to Sonya Levien and the screenplay to Howard Koch and Elliot Paul. I did not research the copyright status of the underlying story material.",
+          "source": "Wikipedia film article",
+          "url": "https://en.wikipedia.org/wiki/Rhapsody_in_Blue_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1972,
+      1973,
+      1974
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1972 (Vol 26 No 1-2) — read the full volume by hand",
+        "url": "https://archive.org/details/catalogofc19723261213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — find the 1973 and 1974 Motion Pictures volumes (not yet searched)",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Rhapsody in Blue is Warner Bros.' 1945 biopic of George Gershwin. Wikipedia credits the screenplay to Howard Koch and Elliot Paul and the story to Sonya Levien.\n\nThe rights question is whether the film was renewed. An earlier script run reported a renewal entry, but we could not confirm it. We searched the OCR text of the 1972 Catalog of Copyright Entries (Motion Pictures, Vol 26) for the title and for Gershwin and found no entry. The fetch may have covered only part of that volume, so this is not a complete negative. The 1973 and 1974 volumes were not searched. Until the 1972, 1973 and 1974 printed catalogs are read in full, treat the film's status as undetermined and do not assume it is public domain. The Gershwin compositions in the soundtrack have their own status and must be cleared separately. Clear any use with the current rights holder.",
+  "faq": [
+    [
+      "Is the 1945 film Rhapsody in Blue public domain in the US?",
+      "Not established. An earlier script run reported a renewal, but we could not confirm it. A partial search of the 1972 Catalog of Copyright Entries text did not find it, and the 1973 and 1974 volumes were not searched. Read all three volumes in full before relying on any status."
+    ],
+    [
+      "Can I use the Gershwin music or a clip of the film?",
+      "Do not assume either is free to use. The film's status is unconfirmed, and the soundtrack's status depends on it. The Gershwin compositions have their own copyright history and were not researched here, so check each piece separately."
+    ]
+  ]
+}
