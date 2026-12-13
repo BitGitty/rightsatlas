@@ -1,0 +1,85 @@
+{
+  "id": "emma-1932",
+  "title": "Emma",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal R229941, filed 21 Jan 1959 by Loew's, Inc. (proprietor of copyright in a work made for hire) for EMMA, a photoplay in eight reels by Metro-Goldwyn-Mayer Distributing Corp., originally registered 18 Jan 1932 as L2766. The renewal appears in the Catalog of Copyright Entries, Motion Pictures, 1959 volume. The renewal was filed in the 28th year, so the 1932 copyright was extended to a 95-year term. The film has not yet expired by term.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Emma is a sound film. The 1959 renewal entry (R229941) covers the photoplay, but the entry does not say how the recorded music or sound track is covered. The score's status is inferred from the film's renewed status and is not confirmed. The original L2766 registration entry would need to be checked.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits the film as a screenplay by Leonard Praskins from a story by Frances Marion. That points to an original story written for the film, not an older published source. No search of the Catalog of Copyright Entries or Copyright Office records for a separate registration or renewal of the story has been done, so its status is undetermined.",
+          "source": "Emma (1932 film), Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emma_(1932_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Emma”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Emma (MGM, released 2 January 1932) was directed by Clarence Brown. Marie Dressler plays a devoted family servant, with Richard Cromwell, Jean Hersholt and Myrna Loy in the cast. The screenplay is by Leonard Praskins from a story by Frances Marion. A creator might want it for Dressler's performance, which is a good fit for early-sound-era or 1930s-themed projects.\n\nThe rights trap is that the film is still protected in the US. Loew's, Inc. renewed the copyright on 21 January 1959 (R229941), after the original registration L2766 of 18 January 1932. The renewal extended protection to a 95-year term, so the print is not free to use today. By term alone it is a 1932 work, and it should enter the public domain on 1 January 2028. Until then, do not treat any online copy as free to reuse.",
+  "faq": [
+    [
+      "Is Emma (1932) in the public domain in the US?",
+      "Not yet. MGM's copyright was registered in January 1932 and renewed by Loew's, Inc. in January 1959 (R229941). On the 95-year term it should expire at the end of 2027, so the film should be free from 1 January 2028."
+    ],
+    [
+      "Can I use clips from Emma now if I found a copy online?",
+      "Not safely. The renewal means the film is still protected, so a clip needs a license or a fair-use analysis. The story credit points to an original story, but its separate status and the status of the music have not been checked. Check both when the film's term ends."
+    ]
+  ]
+}

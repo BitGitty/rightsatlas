@@ -1,0 +1,85 @@
+{
+  "id": "arsene-lupin-1932",
+  "title": "Arsene Lupin",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1959 (Vol 13, Parts 12-13, no. 1-2). Entry as found by our script: ARSENE LUPIN, a photoplay in nine reels by Metro-Goldwyn-Mayer Distributing Corp., registered 8 Feb 1932 (L2827), renewed by Loew's, Inc. (PWH) on 10 Feb 1959, renewal R230221. The renewal falls in the film's 28th-year window, so the 1932 print is renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures 1959 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Arsene Lupin is a 1932 sound film. The recorded track was made with the picture and shares its status, so it is covered by the same renewed copyright.",
+          "source": "Derived from the print renewal entry",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the play Arsene Lupin by Maurice Leblanc (1864-1941) and Francis de Croisset (1877-1937). The play's US publication and copyright history was not confirmed, so this layer is left open.",
+          "source": "Wikipedia, Arsene Lupin (1932 film)",
+          "url": "https://en.wikipedia.org/wiki/Arsène_Lupin_(1932_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Arsene Lupin”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Arsene Lupin is the Metro-Goldwyn-Mayer adaptation of the Maurice Leblanc and Francis de Croisset play, directed by Jack Conway and released 5 March 1932. It stars John Barrymore and Lionel Barrymore together. MGM registered the film on 8 February 1932. Loew's, Inc. renewed it on 10 February 1959 under renewal R230221. That renewal keeps the 1932 picture in copyright for its full 95-year term, which runs out at the end of 2027.\n\nThe trap is the renewal. Nothing about this 1932 film lapsed, so the print, the soundtrack and MGM's film rights are all still owned. Do not treat a 1932 date as free. The play behind the film may be a separate matter, but its US status is unconfirmed. Any clip or upload before the term ends needs a licence from the rights holder. Check the renewal record yourself before you rely on this.",
+  "faq": [
+    [
+      "Is the 1932 MGM Arsene Lupin in the public domain in the US?",
+      "Not yet. Loew's, Inc. renewed the copyright on 10 Feb 1959 (R230221), so the film is protected for the full term, which ends at the close of 2027. Reuse before then needs permission."
+    ],
+    [
+      "Can I use the Leblanc and de Croisset play or the Lupin stories instead?",
+      "Possibly, but we have not confirmed the US status of the play, so do not assume it is free. The MGM film's own script, performances and soundtrack are covered by the renewed film copyright, so using the source material does not clear the film."
+    ]
+  ]
+}
