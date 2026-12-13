@@ -1,0 +1,81 @@
+{
+  "id": "movie-crazy-1932",
+  "title": "Movie Crazy",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-13",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures 1959 volume lists: MOVIE CRAZY, a photoplay in ten reels by Harold Lloyd Corp., © 15Sep32, LP3246; renewed by Harold Lloyd Corp. (PWH) 28Oct59, R244609. The film was published in 1932 and its 28-year term was renewed in 1959, so US protection continues. I could not re-read the entry text in the full-text file myself, so this rests on the entry our script extracted from this volume. Wikipedia's article also says the copyright was renewed in 1959.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1959, Vol 13",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, and the recorded track is part of the renewed motion picture registration. It shares the film's status.",
+          "source": "Derived from the renewal entry above",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "I did not confirm the film's source material or any credited story or gag contributors. Wikipedia credits cartoonist Ernie Bushmiller with gags, but I did not check how those rights were handled.",
+          "source": "Wikipedia, Movie Crazy",
+          "url": "https://en.wikipedia.org/wiki/Movie_Crazy"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Movie Crazy”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — Motion Pictures 1959 volume containing the Movie Crazy renewal",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Movie Crazy is Harold Lloyd's 1932 Paramount comedy, directed by Clyde Bruckman. Wikipedia lists a release date of 12 August 1932 and a running time of 98 minutes. Constance Cummings plays opposite Lloyd. It was his third sound feature and his first film in two years. Wikipedia reports that Bruckman fell ill during production and Lloyd stepped in to direct without credit. Lloyd's gags about a would-be film star in Hollywood make it a tempting clip source.\n\nThe copyright was renewed, so this is not a candidate for free reuse. The Catalog of Copyright Entries records the Harold Lloyd Corp. renewing the film on 28 October 1959 as R244609, in the 28th year after its 15 September 1932 registration. The renewal gives the film a full 95-year term from publication, which runs to the end of 2027. It enters the US public domain on 1 January 2028. Until then, treat the print and its soundtrack as protected. Do not use copies from unlicensed uploads without clearance from the rights holder.",
+  "faq": [
+    [
+      "Is Movie Crazy (1932) in the public domain in the US?",
+      "No. The Harold Lloyd Corp. renewed the copyright on 28 October 1959 (R244609), according to the Catalog of Copyright Entries. The film's 95-year US term runs through 2027. It is due to enter the public domain on 1 January 2028."
+    ],
+    [
+      "Can I use clips from Movie Crazy in my own video now?",
+      "Not without a licence or a fair-use justification. The renewal covers the picture and its recorded sound together. Fair use depends on your purpose and how much you take. Ask the Harold Lloyd rights holder for a licence if you need substantial footage. Otherwise wait until the term ends."
+    ]
+  ]
+}
