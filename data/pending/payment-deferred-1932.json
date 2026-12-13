@@ -1,0 +1,88 @@
+{
+  "id": "payment-deferred-1932",
+  "title": "Payment Deferred",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-13",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips), Jan-Dec 1959, renewal listing: \"PAYMENT DEFERRED, a photoplay in eight reels by Metro-Goldwyn-Mayer Distributing Corp. © 17Oct32; L3544. Loew's, Inc. (PWH); 27Oct59; R244648.\" The 1932 registration was renewed by Loew's, Inc. as proprietor of a work made for hire, so the film's US copyright was extended to its full renewed term.",
+          "source": "Catalog of Copyright Entries 1959 Motion Pictures (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Payment Deferred is a sound film. The recorded soundtrack was part of the same MGM photoplay registration (L3544, renewed as R244648), so it shares the print's renewed status.",
+          "source": "Catalog of Copyright Entries 1959 Motion Pictures (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts Jeffrey Dell's 1931 stage play, which in turn is based on C. S. Forester's 1926 novel Payment Deferred. The 1926 novel is old enough to be free by term; the 1931 play's status was not independently confirmed here. The film's own screenplay and added material are covered by the renewed film copyright.",
+          "source": "Wikipedia, Payment Deferred (film)",
+          "url": "https://en.wikipedia.org/wiki/Payment_Deferred_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Turner Classic Movies aired a print on 14 December 2011 that restored five cuts made for the 1939 re-release to satisfy the Production Code. No modern restoration with new protected additions was confirmed.",
+          "source": "Wikipedia, Payment Deferred (film)",
+          "url": "https://en.wikipedia.org/wiki/Payment_Deferred_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Payment Deferred”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — 1959 Motion Pictures volume containing the renewal R244648",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Payment Deferred is MGM's 1932 adaptation of C. S. Forester's 1926 novel, by way of Jeffrey Dell's 1931 stage play. Lothar Mendes directed. Charles Laughton plays the bank clerk who poisons his nephew with cyanide for his inheritance, and Maureen O'Sullivan, Dorothy Peterson, Verree Teasdale and Ray Milland share the cast. It came out on 7 November 1932 and is a documented early American film role for Laughton.\n\nThe rights trap is plain: this film is still under copyright. MGM registered it as L3544 on 17 October 1932, and Loew's, Inc. renewed it on 27 October 1959 as R244648. A 1932 film is not free just because it is old, and the renewal means the print and its sound track stay protected. Forester's 1926 novel is free by term, so you may adapt the book. You may not lift footage from the film.",
+  "faq": [
+    [
+      "Is the 1932 film Payment Deferred in the public domain?",
+      "No. The 1959 Catalog of Copyright Entries lists a renewal of the film's copyright by Loew's, Inc. (R244648). Check the Copyright Office records and the rights holder before reusing footage."
+    ],
+    [
+      "Can I adapt the story of Payment Deferred?",
+      "The 1926 Forester novel is free by term, so you can adapt it. Do not copy the film's screenplay, dialogue or scenes. The 1931 Jeffrey Dell play was not checked, and the film's own added material is protected."
+    ]
+  ]
+}
