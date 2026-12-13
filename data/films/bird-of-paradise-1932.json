@@ -3,7 +3,7 @@
   "title": "Bird of Paradise",
   "year": 1932,
   "country": "US",
-  "last_verified": "2026-11-29",
+  "last_verified": "2026-12-14",
   "byline": null,
   "layers": {
     "print": {
@@ -11,21 +11,27 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Searched a text copy of the Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1960 (renewal and registration sections, plus the name index) for 'Bird of Paradise' and for 'Tully'. No entry was found. The search was done by an automated reader, so it is not a manual page-by-page check of the scans. Not enough to rule out a renewal.",
+          "note": "Partial, summarized search of the Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1960 for 'Bird of Paradise' and 'Tully'. No entry was found. The text was read through an automated summarizer, not a literal string search or a page-by-page check of the scans. I cannot cite the specific renewal pages, sections or index pages that were covered, so the whole volume was not shown to be searched. OCR misspellings could also have been missed. This does not show the title was not renewed.",
           "source": "Catalog of Copyright Entries, Motion Pictures 1960 (archive.org)",
           "url": "https://archive.org/details/catalogofcopyr3141213libr"
         },
         {
           "type": "research_note",
-          "note": "The 1959 volume could only be searched in part (offsets 0, 400000 and 600000 of a roughly 800,000-character text). No 'Bird of Paradise', 'Tully' or 'Radio Pictures' renewal was found in those portions, but the whole volume was not covered. Wikipedia says the film entered the US public domain in 1960 because the copyright was not renewed in the 28th year. I have not confirmed that against a complete read of the primary record.",
+          "note": "Partial, summarized search of the 1959 Motion Pictures volume, done the same way. No 'Bird of Paradise' or 'Tully' entry was found, but I cannot cite the pages or sections covered. A renewal had to be filed in the 28th year after the 1932 registration, which means 1959 or 1960 depending on the registration date, so both volumes are relevant. The 1961 volume, which could hold a late renewal, was not checked.",
           "source": "Catalog of Copyright Entries, Motion Pictures 1959 (archive.org)",
           "url": "https://archive.org/details/catalogofcopyrig3131213li"
         },
         {
           "type": "research_note",
-          "note": "The Internet Archive metadata for Bird_of_Paradise_1932 carries a Creative Commons public-domain licence URL (creativecommons.org/licenses/publicdomain/). The metadata for BirdOfParadise (publisher RKO Radio Pictures) shows no licence. Both are uploader labels, not proof of status.",
-          "source": "archive.org metadata (fetched 2026-11-29)",
-          "url": "https://archive.org/details/Bird_of_Paradise_1932"
+          "note": "Wikipedia states: 'In 1960, the film entered the public domain in the United States because the claimants did not renew its copyright registration in the 28th year after publication per the Copyright Act of 1909.' This is a secondary source. The original 1932 registration (LP number) was not located.",
+          "source": "Wikipedia, Bird of Paradise (1932 film)",
+          "url": "https://en.wikipedia.org/wiki/Bird_of_Paradise_(1932_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Internet Archive metadata fetched 2026-12-14. Item Bird_of_Paradise_1932 has licenseurl = 'http://creativecommons.org/licenses/publicdomain/'; it has no 'rights' or 'creator' field. Item BirdOfParadise has creator = 'RKO Radio Pictures' and no licenseurl or 'rights' field. These are uploader labels, not proof of status.",
+          "source": "archive.org metadata API",
+          "url": "https://archive.org/metadata/Bird_of_Paradise_1932"
         }
       ]
     },
@@ -34,7 +40,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Max Steiner's score is on the film's own soundtrack, so it should share the film's status, which is not yet confirmed. No separate publication of the score was checked.",
+          "note": "Max Steiner is credited with the score (Wikipedia infobox: 'Music by Max Steiner'). It is on the film's own soundtrack, so it should share the film's status, which is not yet confirmed. No separate publication or renewal of the score was checked.",
           "source": "Wikipedia, Bird of Paradise (1932 film)",
           "url": "https://en.wikipedia.org/wiki/Bird_of_Paradise_(1932_film)"
         }
@@ -45,7 +51,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The film is based on Richard Walton Tully's 1912 play. Its publication and registration were not checked, so the story layer is not verified.",
+          "note": "The film is based on Richard Walton Tully's 1912 play (Wikipedia infobox). Whether and when the play text was published or registered was not verified, and a stage opening is not by itself publication. The story layer is not confirmed.",
           "source": "Wikipedia, Bird of Paradise (1932 film)",
           "url": "https://en.wikipedia.org/wiki/Bird_of_Paradise_(1932_film)"
         }
@@ -85,15 +91,15 @@
     },
     {
       "url": "https://archive.org/details/BirdOfParadise",
-      "label": "Bird of Paradise (1932), RKO Radio Pictures (publisher listed)",
+      "label": "Bird of Paradise (1932), RKO Radio Pictures (creator listed), 1:20:32",
       "quality": "unknown"
     }
   ],
-  "editorial": "Bird of Paradise is an RKO Radio Pictures release of August 12, 1932, directed by King Vidor, with Dolores del Río, Joel McCrea and John Halliday in the cast. It is adapted from Richard Walton Tully's 1912 play, and Max Steiner wrote the score. A creator might want it as a studio feature with a known director and cast. The Internet Archive has two items. One is labelled full film at 1:20:32. The second (publisher listed as RKO Radio Pictures) has not been checked for length or completeness.\n\nThe rights question is renewal. A 1932 film is free in the US only if its copyright was not renewed. Wikipedia says it was not. My own search of the 1960 Catalog of Copyright Entries motion-picture volume found no entry, but it was an automated text search, and the 1959 volume was only partly searched. I therefore mark the print undetermined. One Internet Archive item carries a public-domain licence label, which is an uploader's claim and not a record. The score rides with the soundtrack, and the underlying play's status is unchecked. I did not look for restorations or home-video releases, so I make no claim about them.",
+  "editorial": "Bird of Paradise is an RKO Radio Pictures release of 12 August 1932, directed by King Vidor, who was under contract to MGM and loaned to RKO producer David O. Selznick. Dolores del Río plays Luana and Joel McCrea plays Johnny Baker. Max Steiner wrote the score. It is adapted from Richard Walton Tully's 1912 play. A creator might want it as a pre-1934 studio feature with a known director and cast. The Internet Archive has two copies, each listed at about 1:20:32. I did not watch either.\n\nThe rights question is renewal. A 1932 film is free in the US only if its copyright was not renewed. A renewal had to be filed in the 28th year after the 1932 registration, which means 1959 or 1960 depending on the registration date. Wikipedia says it was not renewed. My partial, summarized search of the 1959 and 1960 Catalog of Copyright Entries motion-picture volumes found no entry for the title, but I cannot show which pages were covered, so it does not settle the question. I did not find the original registration or check the 1961 volume. I therefore leave the print undetermined. One Internet Archive item carries a public-domain licence label, which is an uploader's claim and not a record. The score rides with the soundtrack, and the play's publication and status are unchecked. I did not look for restorations or home-video releases, so I make no claim about them.",
   "faq": [
     [
       "Is Bird of Paradise (1932) in the public domain?",
-      "Probably, but I could not confirm it. Wikipedia says the copyright was not renewed. My search of the 1960 renewal catalog found no entry, and the 1959 volume was only partly searched. Read the renewal sections of both volumes, or ask the Copyright Office for its pre-1978 records, before you reuse it."
+      "Probably, but I could not confirm it. Wikipedia says the copyright was not renewed. My partial, summarized search of the 1959 and 1960 renewal catalogs found no entry, but it was not a literal page-by-page check, and the 1961 volume was not searched. Check the renewal sections yourself, or ask the Copyright Office for its pre-1978 records, before you reuse it."
     ],
     [
       "Can I use the Internet Archive copies?",
