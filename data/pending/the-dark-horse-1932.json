@@ -1,0 +1,91 @@
+{
+  "id": "the-dark-horse-1932",
+  "title": "The Dark Horse",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Released 8 June 1932 by First National Pictures and Warner Bros. The renewal window is 1959-1960. I could not confirm a renewal or its absence. The Catalog of Copyright Entries motion-picture volumes for 1959 and 1960 exist on archive.org, but I could not reliably search their full text for this title. I did not search the Copyright Office public catalog for 1978+ records.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1960 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is a sound release, so its recorded track normally shares the print's copyright status. That status is unresolved, so the score is unresolved too. I did not confirm any separate music credit or music copyright.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/TheDarkHorse1932Trailer"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits the story to Courtney Terrett and Darryl F. Zanuck and the screenplay to Joseph Jackson and Wilson Mizner. I did not confirm the publication or renewal status of any underlying story material.",
+          "source": "Wikipedia, The Dark Horse (1932 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Dark_Horse_(1932_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "An Internet Archive trailer listing says a 'pristine print' of the film was recently released on DVD. I did not identify the publisher or what that release added.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/TheDarkHorse1932Trailer"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Dark Horse”, ~1959, 1960)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "CCE Motion Pictures and Filmstrips 1959 (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      },
+      {
+        "label": "CCE Motion Pictures and Filmstrips 1960 (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Dark Horse is a 1932 political comedy. It was made by First National Pictures and distributed by Warner Bros., and Alfred E. Green directed. The cast includes Warren William, Bette Davis and Guy Kibbee. Wikipedia credits the story to Courtney Terrett and Darryl F. Zanuck, and the screenplay to Joseph Jackson and Wilson Mizner. A reuser would want it as a pre-Code Warner comedy with Davis in an early role.\n\nThe rights trap is that this is a 1932 studio film, so it is not public domain by term. I could not confirm whether a renewal was filed in the 1959-1960 window, so the print is undetermined and should not be treated as free until someone checks the renewal records. The same open question covers the soundtrack and the underlying story. The only Internet Archive item I confirmed is a trailer, not the feature, so no watch link is given.",
+  "faq": [
+    [
+      "Is The Dark Horse (1932) public domain in the US?",
+      "Not confirmed. It was published in 1932, so it is not public domain by term. It could be free only if the copyright was never renewed. I could not verify a renewal or its absence, so check the Catalog of Copyright Entries volumes for 1959-1960 and the Copyright Office public records before reusing it."
+    ],
+    [
+      "Can I use the Internet Archive trailer?",
+      "The Internet Archive lists a trailer for the film, but I did not clear it. It is a separate work from the feature, and the same renewal question applies. Do not assume the feature is free because the trailer is online."
+    ]
+  ]
+}
