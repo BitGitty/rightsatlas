@@ -1,0 +1,84 @@
+{
+  "id": "haunted-gold-1932",
+  "title": "Haunted Gold",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Vol. 14, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1960, renewal section, found by searching the volume's archive.org full text for 'HAUNTED GOLD': 'a photoplay in six reels by Vitagraph, Inc. © 7Feb33'. Renewed by United Artists Associated, Inc. (PWH, proprietor of copyright in a work made for hire), 9May60, R256869. Title, claimant and reel count match this film. The original registration number reads differently in the text I fetched (15635) than in the earlier draft (L3635), so it is not stated here. The printed page number was not captured, so the entry is not confirmed against the page scan.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol. 14, Parts 12-13, Motion Pictures and Filmstrips, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Inference only: the 1960 renewal covers the film as registered, and the soundtrack as part of the film is likely covered by it. The renewal entry does not mention music. Wikipedia credits John Peasano as composer, but the music's own status, including any separately published or pre-existing compositions, has not been checked.",
+          "source": "Catalog of Copyright Entries 1960 renewal entry for the film; Wikipedia, Haunted Gold",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Haunted Gold”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1960 Motion Pictures and Filmstrips (Third Series, Vol. 14, Parts 12-13) — full text on archive.org; search “HAUNTED GOLD” in the renewal section",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/haunted-gold-1932",
+      "label": "Haunted Gold (1932) on the Internet Archive, listed with John Wayne",
+      "quality": "unverified copy; Internet Archive metadata lists a roughly 58-minute 624x480 file"
+    }
+  ],
+  "editorial": "Haunted Gold is a six-reel Western released in 1932 by Warner Bros. Pictures. It was directed by Mack V. Wright and stars John Wayne. It is a remake of the 1928 film The Phantom City. Its copyright was registered in the name of Vitagraph, Inc. on 7 February 1933, which is a separate date from the 1932 release. A creator might want it as an early Wayne feature for clips, a documentary or a Western compilation. Copies circulate widely online, which makes it look free to use.\n\nThat appearance is misleading. The 1960 Catalog of Copyright Entries (Motion Pictures and Filmstrips) records a renewal of the film's copyright by United Artists Associated, Inc. on 9 May 1960 (R256869), as proprietor of a work made for hire. The entry was found by searching the volume's full text for the title. The printed page number was not captured and the entry has not been checked against the page scan, so this is not yet a fully verified finding. A timely renewal extended protection, so on this evidence the film is not in the public domain by lapse. The score's status is undetermined: the renewal entry does not mention music. Treat the film as protected, and do not rely on a free online copy as proof of status.",
+  "faq": [
+    [
+      "Is Haunted Gold (1932) public domain?",
+      "Not on the evidence found. The 1960 Catalog of Copyright Entries lists a renewal (R256869, 9 May 1960) by United Artists Associated, Inc. The entry has not been checked against the page scan. Check the current term and any later ownership changes before reusing it."
+    ],
+    [
+      "Can I use the Internet Archive copy in my project?",
+      "An upload to the Internet Archive does not change the copyright status. Because the film's copyright appears to have been renewed, the upload does not give you a license. Get permission from the rights holder, or use a different film with a verified public-domain print."
+    ]
+  ]
+}
