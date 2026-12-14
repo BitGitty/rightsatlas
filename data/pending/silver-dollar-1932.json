@@ -1,0 +1,91 @@
+{
+  "id": "silver-dollar-1932",
+  "title": "Silver Dollar",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Unverified lead from an earlier, uncited source: a renewal numbered R256876 for a photoplay called SILVER DOLLAR, possibly in the Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1960 (Jan-Dec 1960). This dossier has not confirmed that number, the claimant, the title match, the original registration or the renewal date. The volume was not fully scanned, and no full-text search of the whole volume is documented here, so the entry has been neither found nor ruled out. To check it, search that volume for 'SILVER DOLLAR' and 'R256876', then retrieve the original 1932 registration. Until then the film's renewal status is undetermined.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1960 (lead only, not confirmed)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score and soundtrack were not separately checked. A recorded track follows the film's status only for music written for the film. Any pre-existing compositions in the score are separate works with their own copyright and renewal status. The film's own renewal status is unconfirmed (see the print layer), so the score status is undetermined.",
+          "source": "Not separately researched",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the film is based on David Karsner's biography of the same name, and gives 1932 as the source work's year. A 1932 book is still protected in the US only if its copyright was renewed in 1959-60. The Stanford Copyright Renewal Database search for this book could not be completed (the site returned an empty result and then a CAPTCHA), so the book's renewal status was not checked.",
+          "source": "Wikipedia, Silver Dollar (film); Stanford Copyright Renewal Database (search not completed)",
+          "url": "https://en.wikipedia.org/wiki/Silver_Dollar_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia states: 'A copy is preserved in the Library of Congress.' It mentions no home-video release or restoration. Other prints and any restoration were not checked.",
+          "source": "Wikipedia, Silver Dollar (film)",
+          "url": "https://en.wikipedia.org/wiki/Silver_Dollar_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1960 (archive.org): check for a SILVER DOLLAR renewal",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+      },
+      {
+        "label": "Stanford Copyright Renewal Database (books): search Karsner, Silver Dollar, 1959-1960",
+        "url": "https://exhibits.stanford.edu/copyrightrenewals"
+      },
+      {
+        "label": "US Copyright Office public records (renewals filed 1978 or later)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Silver Dollar is a 1932 US film from First National Pictures, based on David Karsner's biography of the same name. Wikipedia says a copy is preserved in the Library of Congress. I did not check whether any other prints survive or whether a home-video release exists.\n\nIts US copyright status is not settled. An earlier, uncited source gave a possible renewal number, R256876, for a photoplay of this title. I have not confirmed it, so treat it only as a lead. If a renewal for this film is confirmed, a renewed 1932 work is protected for 95 years from publication, to the end of 2027. If no renewal exists, the film would be in the public domain. The source book is a separate work. It is protected only if it was renewed in 1959-60, and I did not verify that. The score was not checked separately, and any pre-existing music in it has its own status. Nothing here is cleared for reuse. Retrieve the original registration and the renewal entry, and search the book's renewal, before relying on any status.",
+  "faq": [
+    [
+      "Is Silver Dollar (1932) in the public domain in the US?",
+      "Undetermined. An earlier, uncited source gave a possible renewal number (R256876). It is unconfirmed, and the film's renewal has not been verified either way. If a renewal is confirmed, protection for this 1932 film would run to the end of 2027. If none exists, the film is public domain. Check the original registration and the renewal at the Copyright Office or in the Catalog of Copyright Entries."
+    ],
+    [
+      "Does the source book affect a reuse of the film?",
+      "It may. The film is based on David Karsner's 1932 biography Silver Dollar, which is a separate work. The book is protected only if its copyright was renewed in 1959-60. I did not complete that search, so its status is unverified."
+    ]
+  ]
+}
