@@ -1,0 +1,104 @@
+{
+  "id": "the-last-mile-1932",
+  "title": "The Last Mile",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Scanned the 1959 and 1960 CCE Motion Pictures renewal volumes for 'Last Mile', 'Wexley' and 'World Wide Pictures' and found no renewal. The scan covered only part of each volume's text, so non-renewal is not confirmed. A manual check of both volumes is still needed.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1959 renewals, Internet Archive",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "research_note",
+          "note": "1960 renewal volume, same partial scan, no 'Last Mile' renewal seen. The only 'LAST' renewal read was The Last Trail (Fox, 1933).",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1960 renewals, Internet Archive",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 1932 sound film. Its recorded track normally shares the film's own copyright status, so this layer follows the print's status, which is undetermined until the renewal check is done. Any later added music on a modern copy is separate.",
+          "source": "RightsAtlas analysis",
+          "url": "https://archive.org/details/TheLastMile"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Based on John Wexley's play, which opened on Broadway on 13 Feb 1930 at the Sam H. Harris Theatre. The play's publication and renewal status were not verified, so the source's term is undetermined.",
+          "source": "Wikipedia, The Last Mile (play)",
+          "url": "https://en.wikipedia.org/wiki/The_Last_Mile_(play)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Home-video editions exist, but no restoration or added material could be verified from a fetched page. Check any modern disc for new titles, music or other additions before reuse.",
+          "source": "RightsAtlas analysis",
+          "url": "https://archive.org/details/TheLastMile"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records: renewals filed 1978 or later (search “The Last Mile”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "CCE Motion Pictures 1959 renewals (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      },
+      {
+        "label": "CCE Motion Pictures 1960 renewals (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/TheLastMile",
+      "label": "The Last Mile (1932), Internet Archive, 70 min",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "The Last Mile (1932) is a prison drama about a death-row revolt. Samuel Bischoff directed and produced it through K.B.S. Productions, and Sono Art-World Wide Pictures released it on 17 Aug 1932. Preston Foster plays \"Killer\" Mears and Howard Phillips plays Walters. George E. Stone and Paul Fix are also in the cast. Seton I. Miller wrote the screenplay and Arthur Edeson shot it. A creator might want an early sound-era Preston Foster performance or a source for 1930s prison-film clips. The Internet Archive hosts a 70-minute copy tagged public domain.\n\nThe rights trap is that the print's status is not yet settled. Our scan of the 1959 and 1960 renewal volumes found no renewal, but it covered only part of each volume, and the Copyright Office catalogue could not be searched. The film also adapts John Wexley's 1930 Broadway play, and we did not confirm whether that play was renewed. The film was remade in 1959 with Mickey Rooney, so do not mix up the two versions. Until both checks are done, treat the film as unconfirmed.",
+  "faq": [
+    [
+      "Is The Last Mile (1932) safe to reuse in the US?",
+      "Not yet confirmed. The film is a 1932 work, so its status depends on whether its copyright was renewed. Our partial scan of the 1959 and 1960 renewal volumes found no renewal, but a full manual check of both volumes is still needed. The play it adapts has not been checked for renewal either."
+    ],
+    [
+      "Is the Internet Archive copy a clean source?",
+      "The Internet Archive item is a 70-minute copy tagged public domain, but that tag is not a rights clearance. Any added music, titles or other material on a modern copy, or on a disc release, could carry separate protection. Check the specific copy you use."
+    ]
+  ]
+}
