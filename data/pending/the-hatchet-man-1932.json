@@ -1,0 +1,91 @@
+{
+  "id": "the-hatchet-man-1932",
+  "title": "The Hatchet Man",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The Catalog of Copyright Entries, Motion Pictures, 1959 volume resolves, and its name index lists HATCHET MAN (R) under United Artists Associated. That index line is the only part of the renewal I confirmed myself. I did not locate the full renewal entry or its page in the volume. The number R235215, the renewal date 20 April 1959 and the registration details (© 28 January 1932) come from the row's script output. I did not see them independently. A later fetch attempt returned a model summary, not verbatim catalog text, so it does not count as confirmation. On the name-index confirmation, the renewal falls in the 28th year, so the 1932 film is still protected. Its term runs 95 years from publication and is due to expire at the end of 2027.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film. The recorded track shares the film's own status, which is renewed and still protected. The film uses variations on the 1916 song 'Poor Butterfly', which is a separate and older work. I did not verify the music credits.",
+          "source": "Wikipedia article on The Hatchet Man (background only, not a primary citation)",
+          "url": "https://en.wikipedia.org/wiki/The_Hatchet_Man"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the play 'The Honorable Mr. Wong' by David Belasco and Achmed Abdullah. I could not confirm the play's publication date or its copyright status, so this layer stays undetermined.",
+          "source": "Wikipedia article on The Hatchet Man",
+          "url": "https://en.wikipedia.org/wiki/The_Hatchet_Man"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Hatchet Man”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/HatchetMan",
+      "label": "The Hatchet Man (1932), 1:13:25, Internet Archive feature films collection",
+      "quality": "unknown; an Internet Archive upload, quality not assessed"
+    }
+  ],
+  "editorial": "The Hatchet Man is a Warner Bros. pre-Code drama from 1932, credited to First National Pictures. William A. Wellman directed Edward G. Robinson as Wong, a San Francisco tong executioner, and Loretta Young as Toya San. The play behind it is 'The Honorable Mr. Wong' by David Belasco and Achmed Abdullah. A creator might want it for Robinson's casting, for its period Chinatown setting, or for the pre-Code material.\n\nThe rights trap is the renewal. The 1959 Catalog of Copyright Entries name index lists HATCHET MAN (R) under United Artists Associated, so the film did not fall into the public domain through a missed renewal. That is confirmed from the name index only. The renewal number (R235215), the renewal date (20 April 1959) and the 28 January 1932 registration date come from the row's script output. They were not independently seen in the full catalog entry, and no page for the entry is recorded. The renewed term is due to run out at the end of 2027. An Internet Archive copy exists, but its presence there says nothing about the film's copyright status. Until the term expires, the picture and its recorded track should be treated as protected, and the play's status has not been confirmed.",
+  "faq": [
+    [
+      "Is The Hatchet Man (1932) public domain in the US?",
+      "Not yet. The name index of the 1959 Catalog of Copyright Entries lists a renewal for HATCHET MAN under United Artists Associated, so the 1932 film kept its protection. The renewal number and date come from script output and were not independently seen in the full entry. The 95-year term is due to end after 2027."
+    ],
+    [
+      "Can I use the Internet Archive copy in my own project?",
+      "Not safely. Being hosted on the Internet Archive does not clear the film. The renewed copyright still covers the picture and its soundtrack, and the underlying play's status is unconfirmed. Wait until the term expires, or get a licence."
+    ]
+  ]
+}
