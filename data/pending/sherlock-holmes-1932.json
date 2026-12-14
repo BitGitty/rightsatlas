@@ -1,0 +1,99 @@
+{
+  "id": "sherlock-holmes-1932",
+  "title": "Sherlock Holmes",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Our own script reported a 1960 renewal for this film in the Catalog of Copyright Entries motion-picture volume. That report is unconfirmed. In this session I fetched the OCR text of the archive.org volume (Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1960, Vol 14, 176 pages). The fetch tool returned only about 39,000 of roughly 913,000 characters (about 4%). The text it returned stopped in the alphabetical H titles and never reached the S titles. No \"SHERLOCK HOLMES\" entry was seen, but that proves nothing, because the part of the volume where it would appear was not read. I have not seen a registration number, renewal date or renewing party, so none is stated here. The renewal status is unresolved until the entry is seen and quoted from the catalog or from US Copyright Office records.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1960 (archive.org volume; only the first ~4% of the OCR text was read; entry not located)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "inference",
+          "note": "Inference, not a sourced finding: this is a sound film, so a recorded soundtrack would normally follow the status of the film itself. That status is unresolved because the print renewal is unconfirmed. No separate source for the soundtrack was checked.",
+          "source": "inference dependent on the print layer",
+          "url": null
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's article on the film says it is based on William Gillette's stage play Sherlock Holmes, which is in turn based on the stories by Arthur Conan Doyle. The Internet Archive uploader says the same.",
+          "source": "Wikipedia, Sherlock Holmes (1932 film)",
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes_(1932_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Gillette's play was first seen at the Star Theatre, Buffalo, on 23 October 1899 and opened at the Garrick Theatre, New York, on 6 November 1899. Wikipedia says it was published in book form by Doubleday, Doran & Company in 1935. A 1935 book edition means the play's US status is not settled by the 1899 production date alone, and I have not checked any registration or renewal for the play text. The play is therefore left open.",
+          "source": "Wikipedia, Sherlock Holmes (play)",
+          "url": "https://en.wikipedia.org/wiki/Sherlock_Holmes_(play)"
+        },
+        {
+          "type": "research_note",
+          "note": "Conan Doyle's last Holmes collection, The Case-Book of Sherlock Holmes, was first published in June 1927 in Britain by John Murray and in the US by George H. Doran Co. So the Holmes stories were all published in 1927 or earlier. Works first published in the US in 1927 or earlier are in the US public domain as of 2023. This is my application of that rule to the publication dates, not a quoted finding from the page.",
+          "source": "Wikipedia, The Case-Book of Sherlock Holmes",
+          "url": "https://en.wikipedia.org/wiki/The_Case-Book_of_Sherlock_Holmes"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Sherlock Holmes”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — 1960 Motion Pictures volume (renewal reported by script; not confirmed. Only the first ~4% of the OCR text was read in this session, so check the S titles yourself)",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/sherlock-holmes-1932-clive-brooks",
+      "label": "Sherlock Holmes (1932) Clive Brook — Internet Archive copy (B&W per uploader)",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "Sherlock Holmes (1932) is a talkie directed by William K. Howard, produced by Fox Film Corporation. The Internet Archive upload lists Clive Brook, Reginald Owen, Miriam Jordan, Ernest Torrence, Howard Leeds, Alan Mowbray and C. Montague Shaw in the cast. It is based on William Gillette's stage play, and the film is credited as \"Conan Doyle's Master Detective\".\n\nThe film's copyright status is unresolved. Our script reported a 1960 renewal in the Catalog of Copyright Entries. This session could read only about the first 4% of that volume's text, which stopped before the S titles, so the renewal is neither confirmed nor ruled out. If a renewal is confirmed, the film would still be under US copyright. If none exists, the film may have entered the public domain.\n\nOn the underlying works: Conan Doyle's Holmes stories were all published by 1927, so they are in the US public domain (my application of the publication dates). Gillette's play was first staged in 1899, but Wikipedia reports a 1935 book edition, so its US status is not confirmed. Do not rely on the Internet Archive copy as clearance. Check US Copyright Office records and the catalog entry itself before reuse.",
+  "faq": [
+    [
+      "Is the 1932 Sherlock Holmes with Clive Brook public domain?",
+      "Unresolved. Our script reported a renewal in the 1960 Catalog of Copyright Entries. This session read only the first ~4% of that volume's text, and it stopped before the S titles, so the entry was neither found nor ruled out. Confirm the entry or search US Copyright Office records before treating the film as either protected or public domain. A copy on the Internet Archive does not settle the question."
+    ],
+    [
+      "Can I use clips from it in my own project?",
+      "Do not assume you can until the film's status is confirmed. If the film is still protected, you would need a licence from the rights holder, or a case for fair use judged on its own facts. The Conan Doyle stories were published by 1927 and are in the US public domain. Gillette's play (staged 1899, book edition 1935) still needs its own check."
+    ]
+  ]
+}
