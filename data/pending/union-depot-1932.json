@@ -1,0 +1,75 @@
+{
+  "id": "union-depot-1932",
+  "title": "Union Depot",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The Name Index of the Catalog of Copyright Entries, Third Series, Vol. 13, Parts 12-13 (Motion Pictures and Filmstrips, Jan-Dec 1959) lists 'UNION DEPOT. (R)' under the claimant United Artists Associated, Inc. The '(R)' marks a renewal registration. Wikipedia's article on the film says the copyright was registered in 1932 and renewed in 1959, and cites 'R235205' with a link to page 45 of the same archive.org scan. We did not retrieve the full renewal entry in the catalog's renewal listings. The page of the entry, the original registration number, the renewal number as printed in the catalog and the exact dates are therefore unverified. A 1959 renewal falls in the renewal window for a work first published in 1932, which would be the 28th year of its first term. We did not confirm the original registration date. Treat the renewal as indicated by the Name Index '(R)' entry and by Wikipedia's citation, and check the entry itself before relying on it.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1959 (Name Index); Wikipedia, Union Depot (film)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A sound film from 1932. We did not search for a separately registered or renewed copyright in the music or score. We also did not check whether any music was published separately. The status of the score is therefore undetermined. Any score that was published or registered on its own would need its own search of the Catalog of Copyright Entries (music sections) and the renewals that follow.",
+          "source": "RightsAtlas research note",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia describes the source as an unpublished 1929 play by Joe Laurie Jr., Gene Fowler and Douglas Durkin. We did not confirm any registration or renewal for the play itself. To settle it, search the Catalog of Copyright Entries for 1929 unpublished dramatic compositions, then the matching renewals about 28 years later (1956-57).",
+          "source": "Wikipedia, Union Depot (film)",
+          "url": "https://en.wikipedia.org/wiki/Union_Depot_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1959 (Vol. 13): Name Index entry for Union Depot (R); Wikipedia links to page 45 of this scan",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Union Depot is a 1932 First National Pictures film, distributed by Warner Bros. and directed by Alfred E. Green. Douglas Fairbanks Jr. plays Chic Miller and Joan Blondell plays Ruth Collins, with Guy Kibbee, Alan Hale and Frank McHugh in the cast. It is based on an unpublished 1929 play by Joe Laurie Jr., Gene Fowler and Douglas Durkin. A creator would want it as a pre-Code railway-station ensemble piece with two well-known leads.\n\nThe rights trap is that this film appears not to be free to use today. The 1959 Catalog of Copyright Entries Name Index shows an '(R)' renewal entry for 'Union Depot' under United Artists Associated, Inc. Wikipedia says the copyright was renewed in 1959 and cites R235205. We did not retrieve the full renewal entry, so the registration and renewal details are unverified. If the renewal is valid, the term is 95 years counted from 1932 publication. Protection would then run to the end of 2027, and the film would enter the US public domain on 1 January 2028. Wikipedia gives the same date. We treat that as the working date, not as a ruling on the play, the score or any later additions.",
+  "faq": [
+    [
+      "Can I use Union Depot (1932) in my project today?",
+      "Not on the basis of public domain. The 1959 Catalog of Copyright Entries Name Index shows a renewal '(R)' entry for the film, and Wikipedia says the copyright was renewed in 1959. We did not retrieve the full renewal entry, so check it before you rely on it. If the renewal stands, the term is 95 years from 1932 publication. That runs to the end of 2027, so the film would enter the public domain on 1 January 2028. Before then you need a licence from the rights holder, or a fair-use analysis for a narrow use."
+    ]
+  ]
+}
