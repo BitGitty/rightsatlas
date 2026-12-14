@@ -1,0 +1,79 @@
+{
+  "id": "law-and-order-1932",
+  "title": "Law and Order",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959 (Vol 13, Nos 1-2), Renewal Registrations section, lists: LAW AND ORDER, a photoplay in seven reels by Universal Pictures Corp. © 20Jan32; LP2783. Universal Pictures Co., Inc. (PWH); 17Dec59; R248577. We did not record the page number. The entry is under L in the alphabetical renewal listing. Cross-check the renewal in the Copyright Office public records.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1959, archive.org",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "We did not research the music. We do not know whether the score or any songs are original or preexisting, or who owns them. Any music recorded in the film is protected at least as part of the renewed motion picture copyright (LP2783, renewed as R248577), but this is not a separate finding about the score.",
+          "source": "CCE 1959 renewal entry above",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the film is based on the 1930 novel 'Saint Johnson' by W.R. Burnett. We did not check the novel's renewal status. No renewal search for 'Saint Johnson' was done, so the novel's copyright status is unknown. The film's own copyright is covered in the print layer.",
+          "source": "Wikipedia, Law and Order (1932 film)",
+          "url": "https://en.wikipedia.org/wiki/Law_and_Order_(1932_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1959 (archive.org), renewal R248577",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      },
+      {
+        "label": "US Copyright Office public records",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Law and Order is a 1932 Universal Western directed by Edward L. Cahn, with Walter Huston as Frame Johnson, Harry Carey, Raymond Hatton and Andy Devine. Wikipedia says it is based on W.R. Burnett's 1930 novel 'Saint Johnson'. Universal registered the photoplay on 20 January 1932 (LP2783), and the film was released on 28 February 1932.\n\nThe rights trap is renewal. Universal Pictures Co., Inc. renewed the copyright on 17 December 1959 (R248577, listed as a work made for hire), so the film is still treated as under copyright and is not free to use on the basis of its age. We did not research restorations. URAA restoration applies to foreign works, so it does not apply to a US-origin film like this one. Do not treat a copy on a streaming or upload site as cleared.",
+  "faq": [
+    [
+      "Is the 1932 Law and Order in the public domain?",
+      "Not on the record we found. The Catalog of Copyright Entries for 1959 shows Universal renewed the film's copyright on 17 December 1959 (R248577), so it is treated as still protected. Check the Copyright Office records before any reuse."
+    ],
+    [
+      "Can I use clips or the story of Law and Order?",
+      "Clips are covered by the renewed film copyright, so you need permission. The source novel, Burnett's 'Saint Johnson', is a separate work. We did not check its copyright or renewal status, and we did not research the film's music."
+    ]
+  ]
+}

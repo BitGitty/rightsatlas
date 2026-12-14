@@ -1,0 +1,87 @@
+{
+  "id": "behind-the-mask-1932",
+  "title": "Behind the Mask",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Vol. 13, Parts 12-13 (Motion Pictures and Filmstrips, 1959), renewal registrations: \"BEHIND THE MASK, a photoplay in seven reels by Columbia Pictures Corp. © 5Feb32; LP2831. Columbia Pictures Corp. (PWH); 2Mar59; R232347.\" The 1932 registration was renewed in its 28th year, so the print's copyright runs its full renewed term.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol. 13, Parts 12-13, Motion Pictures and Filmstrips 1959 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film from Columbia Pictures. Its recorded track is part of the same renewed 1932 motion-picture copyright (LP2831, renewed as R232347), so the track shares the print's status and is not free separately. I did not research any separately published music rights.",
+          "source": "Catalog of Copyright Entries, 1959 motion pictures volume",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits the screenplay to a story, \"In the Secret Service\", by Jo Swerling. I could not confirm that source's publication date or its own copyright or renewal status, so the story layer is undetermined.",
+          "source": "Wikipedia, Behind the Mask (1932 film)",
+          "url": "https://en.wikipedia.org/wiki/Behind_the_Mask_(1932_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1959 Motion Pictures volume (archive.org) — renewal R232347, 2 Mar 1959",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      },
+      {
+        "label": "US Copyright Office public records (search “Behind the Mask”)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/behind-the-mask-1932",
+      "label": "Behind The Mask (1932) — Internet Archive upload (an upload is not a rights clearance)",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "Behind the Mask is a Columbia Pictures crime melodrama released in February 1932, directed by John Francis Dillon. Jack Holt plays an undercover agent, Constance Cummings plays Julie Arnold, and Boris Karloff plays Jim Henderson. Edward Van Sloan is in the cast too. Wikipedia credits the story to Jo Swerling. Karloff fans and early-sound crime-film collectors are the obvious audience, and an Internet Archive copy exists.\n\nThe rights trap is renewal. Columbia registered the film on 5 Feb 1932 (LP2831) and renewed it on 2 Mar 1959 (R232347), as the Catalog of Copyright Entries shows. The film therefore did not fall into the public domain at the end of its first term. The print and its sound track stay under copyright until the end of the renewed term. Having a copy on the Internet Archive does not clear it for reuse. The underlying story's status is unconfirmed, and no modern restoration or trademark has been checked.",
+  "faq": [
+    [
+      "Is Behind the Mask (1932) public domain in the US?",
+      "Not on the evidence found. Columbia Pictures renewed its 1932 copyright on 2 Mar 1959 as R232347, so the print and sound track remain protected. Do not reuse clips without a licence from the rights holder."
+    ],
+    [
+      "Can I use the Internet Archive copy in my project?",
+      "An Internet Archive upload does not clear rights. The film's renewal is recorded in the Catalog of Copyright Entries, so reuse needs permission from whoever now holds Columbia's rights. Check the Copyright Office public records for the current term and ownership before relying on the upload."
+    ]
+  ]
+}
