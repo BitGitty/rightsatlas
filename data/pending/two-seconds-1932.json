@@ -1,0 +1,81 @@
+{
+  "id": "two-seconds-1932",
+  "title": "Two Seconds",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips), Jan-Dec 1959, Jan-June renewal section: 'TWO SECONDS, a photoplay in eight reels by First National Pictures. (c) May 1932; L3017. United Artists Associated, Inc. (PWH); 14May59; R236483.' The film was renewed in its 28th year, so the 1932 copyright was extended and the print is still protected.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol. 13, Parts 12-13, 1959 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film from Warner Bros./First National. The recorded track is part of the film as released and shares the film's renewed copyright, not a separate status. No separate score clearance was found in the sources checked.",
+          "source": "Same renewal entry R236483",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts the 1931 Broadway play 'Two Seconds' by Elliott Lester, which ran in autumn 1931. The play's own copyright and renewal status was not checked, so the story layer is unresolved.",
+          "source": "Wikipedia, Two Seconds (film)",
+          "url": "https://en.wikipedia.org/wiki/Two_Seconds"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Two Seconds”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — 1959 motion pictures volume containing the Two Seconds renewal R236483",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Two Seconds (First National Pictures, released through Warner Bros., May 1932) is a Mervyn LeRoy picture starring Edward G. Robinson as John Allen, with Vivienne Osborne, Preston Foster, J. Carrol Naish and Guy Kibbee. It adapts Elliott Lester's 1931 Broadway play, and Foster repeated his stage role on screen. A creator would want it for its Robinson-era Warner Bros. look and for its electric-chair setting.\n\nThe rights trap is a renewal. The Catalog of Copyright Entries for 1959 lists the film's renewal as R236483, filed 14 May 1959 by United Artists Associated, Inc. That extended the 1932 copyright, so the print is not free to reuse today. We found no Internet Archive copy that we could verify, so there is no linked source copy yet. The film's own term under US law runs to the end of 2027. The play's separate status is unchecked.",
+  "faq": [
+    [
+      "Is Two Seconds (1932) in the public domain?",
+      "Not yet. The 1932 copyright was renewed on 14 May 1959 (R236483, United Artists Associated, Inc.), so the print is still protected. Do not treat any copy as free to reuse until the term runs out; the sound track shares the film's status."
+    ],
+    [
+      "Does the play it was based on matter for reuse?",
+      "Yes. The film adapts Elliott Lester's 1931 play, and the play has its own copyright. We did not check its renewal. Anyone planning a reuse after the film's own term ends should check the play separately."
+    ]
+  ]
+}
