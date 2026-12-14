@@ -1480,3 +1480,6 @@
 {"date": "2026-12-14", "id": "the-match-king-1932", "result": "blocked", "reasons": ["fact-check: renewal_search.renewal_years: The list includes 1961, and the diy_links label says to search 1959, 1960 and 1961. A film copyrighted in 1932 had to be renewed in its 28th year, which is 1960. The renewal window opened in 1959 (the 27th year). A 1961 filing would have been too late. -> Set renewal_years to [1959, 1960] and drop 1961 from the diy_links label."]}
 {"date": "2026-12-14", "id": "rebecca-of-sunnybrook-farm-1932", "result": "queued", "reasons": []}
 {"date": "2026-12-14", "id": "the-thirteenth-guest-1932", "result": "blocked", "reasons": ["print verified_pd but its evidence cites a renewal that exists — whether that renewal is invalid is a human call, not a verified fact"]}
+{"date": "2026-12-14", "id": "the-match-king-1932", "result": "queued", "reasons": []}
+{"date": "2026-12-14", "id": "the-thirteenth-guest-1932", "result": "blocked", "reasons": ["print verified_pd but its evidence cites a renewal that exists — whether that renewal is invalid is a human call, not a verified fact"]}
+{"date": "2026-12-14", "id": "tiger-shark-1932", "result": "queued", "reasons": []}

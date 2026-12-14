@@ -1,0 +1,79 @@
+{
+  "id": "tiger-shark-1932",
+  "title": "Tiger Shark",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The OCR text of the Renewal Registrations section (titles under T) of the Catalog of Copyright Entries, Third Series, Vol. 13, Parts 12-13 (Motion Pictures and Filmstrips), No. 2, July-Dec 1959, reads: 'TIGER SHARK, a photoplay in eight reels by First National Pictures.' Original copyright is given as 3 Sep 1932, registration L3228. The OCR garbles the date as '3S8ep32'. Renewal claimant is United Artists Associated, Inc. (PWH, proprietor of a work made for hire). Renewal received 22 Sep 1959, renewal number R242625. The neighbouring entry 'Life Begins' (First National, L3229) was renewed the same day by the same claimant as R242626. The volume's name index also lists 'Tiger Shark (R)' under United Artists Associated, Inc. The archive.org item bundles No. 1 (Jan-June 1959) and No. 2 (July-Dec 1959). The exact printed page number could not be confirmed because the OCR page numbers near the entry are garbled. Only part of the OCR file was read verbatim, and the entry was in a verbatim-read portion. Check a page image of the cited volume by hand before relying on this.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol. 13, Parts 12-13, Motion Pictures and Filmstrips, No. 2, July-Dec 1959, Renewal Registrations (T)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score is part of the sound film's recorded track. A score can also be a separate underlying work with its own registration and renewal. No separate music registration or renewal was searched, so its status is not determined. Wikipedia credits the music to Bernhard Kaun.",
+          "source": "Wikipedia, Tiger Shark (film)",
+          "url": "https://en.wikipedia.org/wiki/Tiger_Shark_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits the story to Houston Branch and the screenplay to Wells Root. The AFI Catalog page for this film (https://catalog.afi.com/Film/1017-TIGER-SHARK) returned HTTP 403 and could not be read, so no source claim from AFI is made here. The copyright status of the underlying story has not been determined. It is a separate question from the film's renewal.",
+          "source": "Wikipedia, Tiger Shark (film)",
+          "url": "https://en.wikipedia.org/wiki/Tiger_Shark_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959
+    ],
+    "negative_result": "Not a negative result. A renewal entry was found in the July-Dec 1959 volume (R242625, received 22 Sep 1959). The 1960 and 1961 volumes were not searched. The Jan-June 1959 half of the same archive.org file was only partly read verbatim.",
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, July-Dec 1959 (Renewal Registrations, titles under T; exact page not confirmed)",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      },
+      {
+        "label": "US Copyright Office public records (renewals filed 1978 or later; not needed here)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Tiger Shark is a 1932 First National Pictures melodrama, a Warner Bros. unit, directed by Howard Hawks. Edward G. Robinson plays a one-handed tuna fisherman in a love triangle with Richard Arlen and Zita Johann. Wikipedia lists the release as 22 September 1932, with a 77-minute running time. Wikipedia credits the music to Bernhard Kaun and the photography to Tony Gaudio.\n\nThe rights trap is the renewal. The OCR text of the July-Dec 1959 Catalog of Copyright Entries lists a renewal for the film, R242625, received 22 September 1959 by United Artists Associated, Inc. The printed page number is not confirmed, so check the page image by hand. If the renewal is confirmed, the 1932 film is protected through 2027 and enters the US public domain on 1 January 2028. The score has not been checked separately, since music can be its own underlying work, and its status is undetermined. The story layer is also separate and undetermined. Until you confirm these, do not treat any online copy as free to reuse.",
+  "faq": [
+    [
+      "Can I use Tiger Shark (1932) in my project today?",
+      "Probably not. The 1959 catalog OCR shows a renewal (R242625). If a page image confirms it, the 1932 film is protected through 2027 and enters the US public domain on 1 January 2028. Until then, assume it is still protected."
+    ],
+    [
+      "Does the soundtrack have a separate status from the picture?",
+      "Not determined. The recorded track is part of the sound film. A score can also be a separate underlying work with its own registration and renewal, and that has not been checked."
+    ]
+  ]
+}
