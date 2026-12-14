@@ -3,7 +3,7 @@
   "title": "The Last Man on Earth",
   "year": 1964,
   "country": "IT",
-  "last_verified": "2026-11-30",
+  "last_verified": "2026-12-15",
   "byline": "Bit Git — RightsAtlas research (AI-assisted, human-reviewed)",
   "layers": {
     "print": {
@@ -11,9 +11,15 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The Internet Archive item TheLastManOnEarth_72 carries a CC0 1.0 license label and the usage-rights text 'In the Public Domain'. Both come from the uploader and are not rights determinations. The film was released in 1964 (US 6 May 1964, Italy 19 August 1964). Cornell's public domain guide lists works published 1964-1977 with proper notice as protected for 95 years from publication, with no renewal step needed. A missed renewal therefore cannot by itself have put a 1964 US film into the public domain. Any public domain status would have to rest on a failure of the copyright notice. No search of the Copyright Office catalog or the Catalog of Copyright Entries was performed for this dossier, so the notice question is unresolved. Wikipedia says the film entered the public domain in the 1980s, but this was not tied to a primary record here.",
+          "note": "The Internet Archive item TheLastManOnEarth_72 carries a CC0 1.0 license label and the usage-rights text 'In the Public Domain'. Both come from the uploader and are not rights determinations. The film was released in 1964 (US 6 May 1964, Italy 19 August 1964). Cornell's public domain guide lists works published 1964-1977 with proper notice as protected for 95 years from publication, with no renewal step needed. A missed renewal therefore cannot by itself have put a 1964 US film into the public domain. Any public domain status would have to rest on a failure of the copyright notice. The Copyright Office public catalog and the Catalog of Copyright Entries were not searched for this dossier, so the notice question is unresolved.",
           "source": "Cornell University Library — Copyright & Fair Use: Public Domain",
           "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia states: \"In the 1980s, the film entered the public domain.\" It gives no reason (no notice or renewal detail) and this claim was not tied to a primary record here.",
+          "source": "Wikipedia — The Last Man on Earth (1964 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Last_Man_on_Earth_(1964_film)"
         },
         {
           "type": "uraa_analysis",
@@ -87,15 +93,15 @@
       "quality": "unknown"
     }
   ],
-  "editorial": "The Last Man on Earth (1964) is a horror film starring Vincent Price as the only healthy survivor of a plague that has turned the rest of humanity into night-dwelling creatures. Ubaldo Ragona directed the Italian version and Sidney Salkow the US English version. The production companies were Associated Producers (Robert L. Lippert) and Produzioni La Regina. It is based on Richard Matheson's novel \"I Am Legend\"; Matheson's screenplay credit uses the pseudonym Logan Swanson. The Internet Archive item TheLastManOnEarth_72 hosts it with a CC0 1.0 label.\n\nThe rights trap has two parts. First, the print's free status is unconfirmed. The Archive label is an uploader designation. Works published from 1964 to 1977 with proper notice are protected for 95 years without renewal, so the popular explanation that the film lapsed through a missed renewal does not hold up. Any public domain claim would have to rest on a notice failure that this research did not document. The Italian-American co-production origin also leaves a possible URAA restoration question open. Second, Matheson's novel is a separate work whose registration and renewal were not checked. If it is still protected, a new commercial adaptation or reuse of the story would need clearance from its rights holder even if the print itself were free.",
+  "editorial": "The Last Man on Earth (1964) is a horror film starring Vincent Price as the only healthy survivor of a plague that has turned the rest of humanity into night-dwelling creatures. Ubaldo Ragona directed the Italian version and Sidney Salkow the US English version. The production companies were Associated Producers Inc. and Produzioni La Regina. It is based on Richard Matheson's 1954 novel \"I Am Legend\"; Matheson's screenplay credit uses the pseudonym Logan Swanson. The Internet Archive item TheLastManOnEarth_72 hosts it with a CC0 1.0 label.\n\nThe rights trap has two parts. First, the print's free status is unconfirmed. The Archive label is an uploader designation. Works published from 1964 to 1977 with notice are protected for 95 years without renewal, so the popular explanation that the film lapsed through a missed renewal does not hold up. Any public domain claim would have to rest on a notice failure that this research did not document. The Italian-American co-production origin also leaves a possible URAA restoration question open. Second, Matheson's novel is a separate work whose registration and renewal were not checked, so its status is undetermined. If it is still protected, a new commercial adaptation or reuse of the story could need clearance from its rights holder even if the print itself were free.",
   "faq": [
     [
       "The film is hosted everywhere as public domain. Is that confirmed?",
-      "No. The Internet Archive's CC0 label is an uploader designation. Works published 1964–1977 with notice are protected for 95 years without a renewal filing, so a missed renewal is not a route to public domain here. Only a failure of the copyright notice could be, and this research did not search for a record showing that. The Italian-American co-production origin also leaves a URAA restoration claim unresolved."
+      "No. The Internet Archive's CC0 label is an uploader designation. Works published 1964–1977 with notice are protected for 95 years without a renewal filing, so a missed renewal is not a route to public domain here. Only a failure of the copyright notice could be, and this research did not find a record showing that. The Italian-American co-production origin also leaves a URAA restoration claim unresolved."
     ],
     [
       "Can I make a new adaptation based on this film?",
-      "Only after clearing the underlying novel if it is still protected. Richard Matheson's I Am Legend is a separate work, and its registration and renewal status was not verified here. If it is protected, its rights holder can restrict a new adaptation even if the film print is free to use."
+      "Check the underlying novel first. Richard Matheson's I Am Legend is a separate work, and its registration and renewal status was not verified here. If it is still protected, its rights holder can restrict a new adaptation even if the film print is free to use."
     ]
   ]
 }

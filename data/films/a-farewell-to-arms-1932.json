@@ -3,7 +3,7 @@
   "title": "A Farewell to Arms",
   "year": 1932,
   "country": "US",
-  "last_verified": "2026-11-30",
+  "last_verified": "2026-12-15",
   "byline": "Paramount, 1932, dir. Frank Borzage",
   "layers": {
     "print": {
@@ -11,7 +11,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia's article on the film says: \"In 1960, the film entered the public domain in the United States because the last claimant, David O. Selznick, did not renew its copyright registration in the 28th year after publication.\" This is a secondary claim. I have not verified it against the Catalog of Copyright Entries or Copyright Office records, and I did not locate the original 1932 registration (date and number). Do not treat the print as cleared until the registration and renewal records are checked by hand.",
+          "note": "Wikipedia's article on the film says: \"In 1960, the film entered the public domain in the United States because the last claimant, David O. Selznick, did not renew its copyright registration in the 28th year after publication.\" This is a secondary claim. A check of the Catalog of Copyright Entries Motion Pictures volumes for 1959, 1960 and 1961 was started but did not finish: the fetched text was only partly read, so the renewal sections were not searched. That is not a confirmed absence. I did not locate the original 1932 registration (date and number). Do not treat the print as cleared until the registration and renewal records are checked by hand.",
           "source": "Wikipedia, A Farewell to Arms (1932 film) (secondary, unverified)",
           "url": "https://en.wikipedia.org/wiki/A_Farewell_to_Arms_(1932_film)"
         }
@@ -48,7 +48,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia says a nitrate print was located in the David O. Selznick vaults and the uncut film was released on DVD in 1999 by Image Entertainment. The page does not call this a restoration. The Film Foundation's preserved-films list names the film under its Golden Globe Foundation program, with no restorer, year, archive or source materials given. I could not find a Film Foundation 'Out of the Vaults' page or a UCLA Film & Television Archive page for this film. Who restored the film, when, and from what source is unconfirmed. I cannot say whether any restoration added protectable material such as new titles or a new score. Status stays undetermined.",
+          "note": "Wikipedia says: \"a nitrate print was located in the David O. Selznick vaults and the uncut film was released on DVD in 1999 by Image Entertainment.\" This is a secondary claim that I have not confirmed from a primary source. The page does not call this a restoration. The Film Foundation's preserved-films page lists the film as \"Farewell To Arms, A\", with no restorer, year, archive or source materials given. Who restored the film, when, and from what source is unconfirmed. I cannot say whether any restoration added protectable material such as new titles or a new score. Status stays undetermined.",
           "source": "Wikipedia, A Farewell to Arms (1932 film); Film Foundation preserved-films list",
           "url": "https://www.film-foundation.org/preserved-film"
         }
@@ -84,11 +84,11 @@
   "watch": [
     {
       "url": "https://archive.org/details/a-farewell-to-arms-1932",
-      "label": "A Farewell to Arms (1932), Internet Archive (uploaded by RetroFlixUploads; carries a Public Domain Mark 1.0, which is the uploader's label only)",
+      "label": "A Farewell to Arms (1932), Internet Archive (uploaded by RetroFlix; carries a Public Domain Mark 1.0, which is the uploader's label only)",
       "quality": "unknown"
     }
   ],
-  "editorial": "A Farewell to Arms (1932) is Paramount's film of Hemingway's World War I novel, directed by Frank Borzage. Wikipedia says the screenplay is by Oliver H. P. Garrett and Benjamin Glazer, and its infobox also lists Laurence Stallings's 1930 stage play as a source.\n\nThe rights question on the film itself is still open. Wikipedia says the last claimant, David O. Selznick, did not renew in the 28th year, and that the film passed to Associated Artists Productions in 1956 and then to United Artists. That is a secondary claim. I did not confirm it in the Catalog of Copyright Entries or the Copyright Office records. The film also exists in more than one cut. Wikipedia says a 1938 reissue was cut to 78 minutes and that the original, longer version was long believed lost. It also says there are multiple versions with different endings. The Internet Archive copy's Public Domain Mark is the uploader's assertion, not evidence. The novel is a separate matter: it was published in 1929 and entered the US public domain on 1 January 2025. That frees the novel, not the 1932 film. The status of Stallings's 1930 play is undetermined.",
+  "editorial": "A Farewell to Arms (1932) is Paramount's film of Hemingway's World War I novel, directed by Frank Borzage. Wikipedia's infobox also lists Laurence Stallings's 1930 stage play as a source.\n\nThe rights question on the film itself is still open. Wikipedia says the last claimant, David O. Selznick, did not renew in the 28th year. That is a secondary claim. A check of the 1959-1961 Catalog of Copyright Entries volumes was not completed, so non-renewal is unconfirmed. The film also exists in more than one cut. The Internet Archive copy's Public Domain Mark is the uploader's assertion, not evidence. The novel is a separate matter: it was published in 1929 and entered the US public domain on 1 January 2025. That frees the novel, not the 1932 film.\n\nStallings's 1930 play was not checked. Whether it was published in 1930 or only registered as an unpublished dramatic composition is unknown, as is whether it was renewed. If it was published with notice and not renewed, its term ended and it is free. If it was renewed, its 95-year term ran to the end of 2025 and it entered the public domain on 1 January 2026. If it was never published, different term rules apply. Duke's Public Domain Day 2026 page does not mention the play. The Catalog of Copyright Entries dramatic compositions volumes for 1930 and 1957-58 were not checked.",
   "faq": [
     [
       "Is the 1932 film of A Farewell to Arms free to reuse in the US?",
@@ -96,7 +96,7 @@
     ],
     [
       "Can I adapt Hemingway's novel itself?",
-      "The novel itself, yes. It was published in 1929 and entered the US public domain on 1 January 2025, according to Duke's Public Domain Day list. This does not clear the 1932 film, Laurence Stallings's 1930 stage adaptation (status undetermined) or other later material."
+      "The novel itself, yes. It was published in 1929 and entered the US public domain on 1 January 2025, according to Duke's Public Domain Day list. This does not clear the 1932 film or other later material. Laurence Stallings's 1930 stage adaptation was not checked: whether it was published in 1930 and whether it was renewed is unknown. Duke's 2026 list does not mention it. Check the CCE dramatic compositions volumes for 1930 and 1957-58."
     ]
   ]
 }
