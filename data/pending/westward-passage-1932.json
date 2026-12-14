@@ -1,0 +1,81 @@
+{
+  "id": "westward-passage-1932",
+  "title": "Westward Passage",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The OCR full text of the archive.org item (djvu.txt) has a renewal entry reading: 'WESTWARD PASSAGE, a photoplay in eight reels by RKO Pathe Pictures. © 4Jun32; LP3090. RKO Radio Pictures, a division of RKO Teleradio Pictures, Inc. (PWH); l4Sep59; R242091.' The OCR reads the date as 'l4Sep59', which I take to be 14Sep59, and the renewal number as R242091. I found this entry in the text file only. I did not locate its page number, and I did not check it against a page image or a Copyright Office record. This is the only source for the renewal. Treat it as unconfirmed until someone checks the page scan or a Copyright Office record.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1959 (archive.org OCR full text)",
+          "url": "https://archive.org/stream/catalogofcopyrig3131213li/catalogofcopyrig3131213li_djvu.txt"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film has a recorded soundtrack. I did not search any music copyright database or renewal year, so I make no claim about the music's copyright status or registration. The film's renewal entry, if confirmed, covers the photoplay.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1959 (renewal entry for the photoplay only)",
+          "url": "https://archive.org/stream/catalogofcopyrig3131213li/catalogofcopyrig3131213li_djvu.txt"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Margaret Ayer Barnes's 1931 novel 'Westward Passage'. I did not check whether the novel's copyright was renewed.",
+          "source": "Wikipedia, Westward Passage (film)",
+          "url": "https://en.wikipedia.org/wiki/Westward_Passage"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Westward Passage”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Westward Passage is a 1932 RKO Radio Pictures drama, released on 27 May 1932. Robert Milton directed it and David O. Selznick produced it. It stars Ann Harding and Laurence Olivier, with ZaSu Pitts and Irving Pichel in the cast. It adapts Margaret Ayer Barnes's 1931 novel.\n\nThe film appears to still be under US copyright. The 1959 Catalog of Copyright Entries, in its archive.org OCR text, lists a renewal of the 4 June 1932 registration LP3090. The claimant is RKO Radio Pictures, a division of RKO Teleradio Pictures, Inc., as proprietor of a work made for hire. The OCR shows renewal number R242091 and a date of 'l4Sep59'. I have not checked this against a page image or a Copyright Office record. If the renewal holds, a 1932 film is protected for 95 years from publication, so it would not be free to reuse in the US until the start of 2028. The 2028 date is my own calculation. I did not find a source that states it. Until then, a reuser would need a licence from the rights holder.",
+  "faq": [
+    [
+      "Is Westward Passage (1932) in the public domain in the US?",
+      "Probably not. The 1959 Catalog of Copyright Entries OCR text lists a renewal of the film's 1932 registration (LP3090), with renewal number R242091. I have not verified that entry against a page image or a Copyright Office record. If it holds, a 1932 film is protected for 95 years from publication, so it would not be free to use in the US until the start of 2028. That date is my calculation, not a sourced fact."
+    ],
+    [
+      "Does the novel's status change anything?",
+      "Not for the film, if the film's own renewal holds. The film is based on Margaret Ayer Barnes's 1931 novel. I did not check the novel's renewal status."
+    ]
+  ]
+}
