@@ -1,0 +1,78 @@
+{
+  "id": "prosperity-1932",
+  "title": "Prosperity",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-14",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures 1959 volume lists the renewal: PROSPERITY, a photoplay in nine reels by Metro-Goldwyn-Mayer Distributing Corp., registered November 1932 as L3414. Renewed by Loew's, Inc. (proprietor of work made for hire) on 17 Nov 1959 as R246099. The renewal falls inside the 28th-year window, so the 1932 print is still under copyright.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film. The recorded track shares the film's status, so it is covered by the same renewed copyright (R246099). The 1959 catalog entry is for the whole photoplay. I did not check whether any separate music registration exists.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Prosperity”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Prosperity is a 1932 Metro-Goldwyn-Mayer sound feature, nine reels long. Its copyright was registered in November 1932 as L3414. Loew's, Inc. renewed it on 17 November 1959 as R246099, which is recorded in that year's Catalog of Copyright Entries for motion pictures.\n\nThe renewal is the rights trap. A 1932 film is only free in the US if its renewal was missed, and here it was filed on time. The print is therefore still protected, and the soundtrack goes with it. Nobody should treat the film as free to reuse just because it is old. Wait for the term to expire, or get a licence from the current rights holder. I did not research the underlying story or any trademarks, so those layers are marked undetermined.",
+  "faq": [
+    [
+      "Is Prosperity (1932) in the public domain in the US?",
+      "No. Loew's, Inc. renewed the copyright on 17 November 1959 (R246099), so the film is still protected. It is expected to enter the public domain by term expiry on 1 January 2028, when 1932 works expire."
+    ],
+    [
+      "Can I use clips or the soundtrack from Prosperity now?",
+      "Not without permission. The renewal covers the whole photoplay, so the recorded soundtrack is protected along with the images. Wait until the term ends, or clear the rights with the current owner of the MGM library."
+    ]
+  ]
+}
