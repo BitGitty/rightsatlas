@@ -1,0 +1,74 @@
+{
+  "id": "going-my-way-1944",
+  "title": "Going My Way",
+  "year": 1944,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "UNVERIFIED. A catalog search hit reported a renewal of this film in the 1971 Catalog of Copyright Entries (Motion Pictures volume). I could not find the 'GOING MY WAY' line on the page, so the renewal date, renewal number, claimant and film details are not stated here. To confirm, open the volume linked below, find the 'GOING MY WAY' entry in the motion pictures section, and record the page and the exact line. Or search the Copyright Office public records for the renewal.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1971 (entry not located on the page)",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Any copyright in the recorded film soundtrack would follow the film's status, which is itself unconfirmed (see print layer). The separately registered songs and score (for example 'Swinging on a Star') were not checked and may have their own status.",
+          "source": "Print layer note; no separate source for the songs or score was checked",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1971,
+      1972,
+      1973
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Going My Way”, ~1971, 1972, 1973)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — 1971 Motion Pictures volume; look for the 'GOING MY WAY' entry",
+        "url": "https://archive.org/details/catalogofc19713251213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Going My Way is a 1944 Paramount Pictures release. A catalog search hit suggested that its copyright was renewed in 1971, but I have not confirmed this against the Catalog of Copyright Entries page, so the renewal details are not given here.\n\nUntil the renewal is checked, do not assume the film is public domain. It is often assumed to be free because it is old and widely shown, but that is not evidence of clearance. A reuser should not treat any print, clip, soundtrack or poster of this film as public domain without checking the renewal record or getting a licence. Copies on streaming and video sites are not evidence of clearance. The songs and score are separately registered works and were not checked.",
+  "faq": [
+    [
+      "Is Going My Way in the public domain in the US?",
+      "Not confirmed either way. A catalog search hit suggested a 1971 renewal, but I have not verified it against the catalog page. Do not assume it is public domain. Check the renewal record or get permission from the rights holder."
+    ],
+    [
+      "Can I use clips from an online copy?",
+      "Not on the basis of a copy being online. Clip use needs a licence, or a fair-use analysis for the specific use. The separately registered songs and score were not checked."
+    ]
+  ]
+}

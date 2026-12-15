@@ -1,0 +1,87 @@
+{
+  "id": "lawrence-of-arabia-1962",
+  "title": "Lawrence of Arabia",
+  "year": 1962,
+  "country": "UK",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "public_records_renewal_entry",
+          "note": "I could not confirm a renewal for the 1962 film. The US Copyright Office public records system (renewals filed 1978 or later) loaded in this session, but it is a JavaScript app and returned only its page title, so no record could be read. I did not open any entry. An earlier draft stated a renewal number, a date and a claimant. None of that is confirmed, so it has been removed. The film's US status is therefore not verified here. Search 'Lawrence of Arabia' in the public records for renewals filed 1989 to 1990 (year 27/28 of a 1962 publication) to settle it. A late filing in 1991 would not have saved the term.",
+          "source": "US Copyright Office public records (search page; no record could be opened)",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the score was composed by Maurice Jarre and won the Academy Award for Music Score - Substantially Original. It says nothing about copyright. The musical composition and any soundtrack recording are separate works from the film. Their status does not follow from the film's, and no source for a composition renewal or sound-recording status was checked. Status is undetermined.",
+          "source": "Wikipedia: Lawrence of Arabia (film)",
+          "url": "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits the screenplay to Robert Bolt and Michael Wilson, and says almost all of the finished dialogue was Bolt's. The film draws on T. E. Lawrence's Seven Pillars of Wisdom. Wikipedia's account of the book: a few Oxford Text proof copies in 1922 that were not legally 'published'; a Subscribers' Edition of about 200 copies in London in late 1926; and a longer posthumous trade edition issued in 1935 by Jonathan Cape (London) and Doubleday, Doran (Garden City, New York). It also says the book was first published for the US market in 1927 as Revolt in the Desert. That page makes no copyright statement. The US status of the 1926 and 1935 texts, and of the screenplay, was not confirmed from any source.",
+          "source": "Wikipedia: Lawrence of Arabia (film); Wikipedia: Seven Pillars of Wisdom",
+          "url": "https://en.wikipedia.org/wiki/Seven_Pillars_of_Wisdom"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's summary says a restored version was completed by Robert A. Harris and Jim Painten under David Lean's supervision, at 216 minutes plus overture, intermission and exit music. I could not read the full restoration section, and this rests on Wikipedia alone. Wikipedia also says Sony Pictures made an 8K scan and 4K digital restoration for the film's 50th anniversary, released on Blu-ray and in theatres (2012). This list is not exhaustive. A restoration does not by itself change the copyright status of the underlying film.",
+          "source": "Wikipedia: Lawrence of Arabia (film)",
+          "url": "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1989,
+      1990
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Lawrence of Arabia”, renewals filed 1989 to 1990, year 27/28 of a 1962 publication)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Lawrence of Arabia is David Lean's 1962 epic, produced by Horizon Pictures, distributed by Columbia Pictures and scored by Maurice Jarre. The screenplay is credited to Robert Bolt and Michael Wilson. It is based on T. E. Lawrence's book Seven Pillars of Wisdom.\n\nThis dossier does not confirm the film's US copyright status. The Copyright Office public records could not be read in this session, so no renewal record was verified. The score (composition and recording), the screenplay and the book's several editions (1926 Subscribers' Edition, 1927 US Revolt in the Desert, 1935 trade editions) each need their own check. The film has been restored more than once, including a restoration supervised by David Lean and a 2012 Sony 4K restoration, and a restoration does not by itself change the underlying copyright. Do not assume any layer is free to use until you have checked it. Search the Copyright Office public records yourself or license the material.",
+  "faq": [
+    [
+      "Is Lawrence of Arabia (1962) in the public domain?",
+      "Not confirmed. This dossier could not open a Copyright Office renewal record, so the film's US status is undetermined. Do not treat it as free to use. Search the public records for renewals filed 1989 to 1990 (year 27/28 of a 1962 publication), or license it."
+    ],
+    [
+      "Can I reuse anything from it without a licence?",
+      "Not on the strength of this dossier. The score, the screenplay (by Robert Bolt and Michael Wilson) and each edition of Seven Pillars of Wisdom (1926, 1935) have separate statuses, and none was confirmed from a source on copyright. Check each one before reuse."
+    ]
+  ]
+}
