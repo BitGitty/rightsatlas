@@ -1,0 +1,67 @@
+{
+  "id": "an-american-in-paris-1951",
+  "title": "An American in Paris",
+  "year": 1951,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No renewal entry could be retrieved or ruled out. The Copyright Office public records site returned only a JavaScript shell. No 1979 or 1980 Catalog of Copyright Entries motion picture volume was found on archive.org. The Jan-June 1978 volumes (catalogofcopyrig14libr, catalogofcopyrig18libr) could only be read in part. The film's 28th-year renewal window falls in 1979, so those volumes probably do not cover it.",
+          "source": "Internet Archive Catalog of Copyright Entries, Fourth Series, 1978 volumes",
+          "url": "https://archive.org/details/catalogofcopyrig14libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1978,
+      1979,
+      1980
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “An American in Paris”, ~1978, 1979, 1980)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "An American in Paris is a 1951 MGM musical directed by Vincente Minnelli. It is often assumed to be free to use because of its age and how widely it circulates. This research could not confirm that. We found no renewal entry, but we also could not read the catalog volumes or the Copyright Office record where one would appear, so the absence is not a finding.\n\nThe practical trap is that a 1951 studio release is public domain only if its notice or renewal failed. Nothing retrieved shows a failure. The only Internet Archive item found for the title, vm988708192, is a trailer rather than the feature, so no verified watch copy is listed. Treat the print as protected until the 1979 renewal record is checked by hand. The score, the source material and any restoration are separate questions and are also unresolved here.",
+  "faq": [
+    [
+      "Is An American in Paris (1951) in the public domain?",
+      "Not established. We could not retrieve the renewal record, so the print stays undetermined. Check the Copyright Office public records for a renewal filed around 1979 before reusing any of it."
+    ],
+    [
+      "Does the lack of a catalog hit mean there was no renewal?",
+      "No. The relevant 1979 catalog volume was not found on archive.org, and the Copyright Office site could not be searched by script. Those are gaps in access, not evidence that no renewal exists."
+    ]
+  ]
+}
