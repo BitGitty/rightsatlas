@@ -1,0 +1,85 @@
+{
+  "id": "father-of-the-bride-1950",
+  "title": "Father of the Bride",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal hit from the script's scan of the Catalog of Copyright Entries, Motion Pictures 1977 volume (Vol 31 No 1-2): FATHER OF THE BRIDE, by Loew's, Inc., © 9May50, LP134; renewed by Metro-Goldwyn-Mayer, Inc. (PWH) 23May77, R661042. The title, claimant and 1950 date match this MGM film. I confirmed the volume exists on archive.org but could not page to the entry's line in the full text myself, so the entry wording comes from the script's hit.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, Jan-Dec 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a 1950 sound film. The recorded track was part of the renewed motion picture, so it shares the print's status. I did not research separate registrations for the score.",
+          "source": "Derived from the print-layer renewal",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts Edward Streeter's 1949 novel Father of the Bride (Simon and Schuster). I did not check the novel's copyright renewal. The film's own renewal protects the film regardless.",
+          "source": "Wikipedia, Father of the Bride (novel) (background only, not a primary citation)",
+          "url": "https://en.wikipedia.org/wiki/Father_of_the_Bride_(novel)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Father of the Bride”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Father of the Bride (1950) is a Metro-Goldwyn-Mayer comedy directed by Vincente Minnelli. Spencer Tracy plays Stanley T. Banks, Joan Bennett plays his wife Ellie, and Elizabeth Taylor plays their daughter Kay. It adapts Edward Streeter's 1949 novel. It is often assumed to be free to use because it is old and widely rebroadcast, and people ask about it for that reason.\n\nIt is not public domain. The script's scan of the 1977 Catalog of Copyright Entries found a renewal: the film was registered as LP134 by Loew's, Inc. on 9 May 1950, and Metro-Goldwyn-Mayer, Inc. renewed it on 23 May 1977 as R661042. The renewal was filed in time, so the copyright runs a full 95 years from publication in 1950. Any copy of the film, including a cheap budget-label transfer or an upload, is a copy of a protected work. Clips and the score need a license or a fair-use analysis.",
+  "faq": [
+    [
+      "Is the 1950 Father of the Bride in the public domain?",
+      "No. The script found a 1977 renewal by Metro-Goldwyn-Mayer, Inc. (R661042) for the film registered as LP134. The copyright is still in force, so you need a license or a valid fair-use basis to reuse the film."
+    ],
+    [
+      "Can I use clips from a copy I found online?",
+      "A copy being online does not change the film's copyright status. Because the 1950 copyright was renewed, an online copy is not a licensed one. Reuse needs permission from the rights holder or a defensible fair-use argument for a specific use."
+    ]
+  ]
+}
