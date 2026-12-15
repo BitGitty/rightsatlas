@@ -1,0 +1,88 @@
+{
+  "id": "the-big-heat-1953",
+  "title": "The Big Heat",
+  "year": 1953,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": "Columbia Pictures, directed by Fritz Lang, from William P. McGivern's novel",
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "UNCONFIRMED LEAD, not a finding. An earlier catalog script suggested a 1981 renewal numbered RE0000079871 for the film. No database, volume or record text was captured, and the Copyright Office record page shows no data when fetched because it loads by script. We do not state that a renewal exists. To confirm, open the record in the Copyright Office public records system, or search the Catalog of Copyright Entries, Renewals, Motion Pictures volume for 1981 and quote the entry. The film was released October 14, 1953 (Wikipedia), so a renewal would fall in the 1981 window.",
+          "source": "US Copyright Office public records (record page, details not displayed to fetch)",
+          "url": "https://publicrecords.copyright.gov/detail/RE0000079871"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's infobox lists the music as 'Music by: Henry Vars'. We have not checked this against the film's on-screen credits or another source, so the attribution is unconfirmed. The score's copyright status is undetermined. A film renewal does not necessarily cover a separately registered score, so the score needs its own renewal search. No score search was done.",
+          "source": "Wikipedia, The Big Heat (infobox)",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Heat"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the film was based on William P. McGivern's serialized fiction, which appeared in the Saturday Evening Post from December 1952 and was published as a novel in 1953. The serial and the 1953 book are separate works for renewal purposes. The serial would fall in the 1980 renewal window and the book in the 1981 window. An earlier catalog script suggested a 1981 renewal numbered RE0000098286 for the novel. This is an unconfirmed lead. No database or volume was captured, and the record page shows no data when fetched. No renewal for the serial has been searched or found. To confirm, search the 1980 and 1981 Catalog of Copyright Entries, Renewals volumes for each work separately and report each result on its own.",
+          "source": "Wikipedia, The Big Heat; US Copyright Office public records (details not displayed to fetch)",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Heat"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia states that the Academy Film Archive preserved the film in 1997 and that the Criterion Collection released it in 4K and standard Blu-ray in July 2025. We could not confirm either from the Academy Film Archive's holdings record or Criterion's own page (criterion.com returned HTTP 403), so both rest on Wikipedia alone. A preservation or home-media release does not by itself change copyright status.",
+          "source": "Wikipedia, The Big Heat",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Heat"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1980,
+      1981,
+      1982
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — unconfirmed lead: possible film renewal RE0000079871, The Big Heat",
+        "url": "https://publicrecords.copyright.gov/detail/RE0000079871"
+      },
+      {
+        "label": "US Copyright Office public records — unconfirmed lead: possible novel renewal RE0000098286, McGivern",
+        "url": "https://publicrecords.copyright.gov/detail/RE0000098286"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Big Heat is Fritz Lang's 1953 Columbia noir, with Glenn Ford as a detective fighting a crime syndicate, Gloria Grahame, and Lee Marvin. It was released October 14, 1953, from a Sydney Boehm screenplay based on William P. McGivern's Saturday Evening Post serial, which began in December 1952, and his 1953 novel. It was selected for the National Film Registry in December 2011 (per Wikipedia). Old age, wide circulation and registry selection do not by themselves make a film free to use.\n\nWhether its copyright was renewed is not confirmed. An earlier catalog script suggested possible 1981 renewals for the film (RE0000079871) and for McGivern's novel (RE0000098286). We could not read either record page, because its data loads by script, so these are unconfirmed leads. The serial and the book are separate works, and the serial has not been searched at all. The score also needs its own search. Until the renewals are checked in the Copyright Office record or the 1980 and 1981 Catalogs of Copyright Entries, Renewals, treat the film, its score and its source story as protected. Copies may circulate online; availability is not a rights clearance.",
+  "faq": [
+    [
+      "Is The Big Heat in the public domain in the US?",
+      "Unconfirmed, so assume not. An earlier catalog script suggested possible 1981 renewals for the film (RE0000079871) and for McGivern's novel (RE0000098286). We could not read the record pages to confirm either, and the Saturday Evening Post serial and the score have not been searched. Check the Copyright Office record or the 1980 and 1981 Catalogs of Copyright Entries, Renewals before relying on any public-domain claim."
+    ],
+    [
+      "Can I use clips from online copies of The Big Heat?",
+      "Treat them as unlicensed. Copies may circulate online, but availability is not a rights clearance. Clips for a commercial project need a license from the rights holder. Criticism or commentary may qualify as fair use, which is decided case by case."
+    ]
+  ]
+}
