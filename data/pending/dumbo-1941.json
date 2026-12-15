@@ -1,0 +1,89 @@
+{
+  "id": "dumbo-1941",
+  "title": "Dumbo",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Searched the 1969 Catalog of Copyright Entries motion-picture volume, titled 'Jan-Dec 1969, Vol 23 No 1-2' (Parts 12-13). The archive.org record gives the coverage as January-December 1969 and says only limited word searching is available. The earlier search was by text and found no Dumbo entry. The record of which parts (1 or 2) and which pages or sections were searched was not kept, so the extent of the search is unconfirmed. OCR may have missed an entry, and a missed match is not proof that no renewal exists. The 1941 registration date and number have not been found. The renewal year cannot be computed exactly without them, but a film released in late 1941 would normally have its 28th-year renewal window in 1969, so the 1969 volume is the main one to search. No primary record shows the print to be public domain, so treat it as protected.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1969, Vol 23 No 1-2 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Release facts: the Wikipedia infobox gives a New York City premiere on October 23, 1941, production by Walt Disney, and distribution by RKO Radio Pictures. These facts come from Wikipedia, not from the Catalog of Copyright Entries.",
+          "source": "Wikipedia, Dumbo (film)",
+          "url": "https://en.wikipedia.org/wiki/Dumbo"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Unsupported. No copyright record for the score or the music was checked, and no source is cited. The status is undetermined.",
+          "source": "none (nothing checked)",
+          "url": null
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Unsupported as to copyright status. Wikipedia says the film is based on a storyline by Helen Aberson and Harold Pearl, illustrated by Helen Durney for the prototype of a novelty toy, the 'Roll-a-Book'. Its article on the story dates the story to 1939. No Catalog of Copyright Entries record for the Roll-a-Book or the story was checked, so registration and renewal status are unconfirmed.",
+          "source": "Wikipedia, Dumbo (background only, not a copyright record)",
+          "url": "https://en.wikipedia.org/wiki/Dumbo"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1969
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “Dumbo” (renewal expected around 1969)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1969, Motion Pictures and Filmstrips (archive.org)",
+        "url": "https://archive.org/details/catalogofc19693231213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Dumbo is Walt Disney Productions' 1941 animated feature, released by RKO Radio Pictures with a New York premiere on October 23, 1941, according to Wikipedia. Wikipedia says it is based on a storyline by Helen Aberson and Harold Pearl, illustrated by Helen Durney, for a 'Roll-a-Book' novelty toy. People ask about it because it is old and widely seen, and they assume that means it is free to use.\n\nThe rights trap is that age alone does not clear it. A 1941 film is free only if its notice or its 28th-year renewal failed. A film released in late 1941 would normally have its renewal window in 1969. Our text search of the 1969 renewal volume found no Dumbo entry. We did not record which parts or pages were searched, and the OCR may have missed an entry. That is not proof that no renewal was filed. We have not found the 1941 registration date or number. Until a primary record shows a lapse, treat the film as protected and do not reuse the footage without a license.",
+  "faq": [
+    [
+      "Is Dumbo (1941) in the public domain?",
+      "No basis for that has been found. A text search of the 1969 Catalog of Copyright Entries volume did not locate a Dumbo entry. The extent of that search was not recorded, and the OCR may have missed one. A missed match does not make a film free. Check the Copyright Office public records before relying on any reuse."
+    ],
+    [
+      "Can I use clips of Dumbo in my own video?",
+      "Not safely. No primary record shows the print to be free. The source story and the score are separate layers whose copyright status has not been checked. Get a license, or rely on fair use for a specific purpose such as commentary, which is a legal judgment and not a rights clearance."
+    ]
+  ]
+}
