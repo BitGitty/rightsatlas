@@ -22,6 +22,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 MONEY = ROOT / "data" / "money.json"
 CREDS = Path(r"D:\shared-tools\alertmail\creds.json")
+SEEN = ROOT / "data" / "nan_seen.json"        # gitignored: Message-IDs of her mails already handled
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 SENDER = "nanwiin@gmail.com"
 KOFI_RE = re.compile(r"https?://(?:www\.)?ko-fi\.com/([A-Za-z0-9_]{3,40})\b")
 TAG_RE = re.compile(r"\b([a-z0-9][a-z0-9-]{1,40}-2[0-9])\b")
@@ -50,17 +52,50 @@ def body_text(msg) -> str:
 
 
 def fetch_replies() -> list:
+    """-> [(message_id, subject, body)] of every mail from Nan since 1 Dec."""
     c = json.loads(CREDS.read_text(encoding="utf-8"))
     m = imaplib.IMAP4_SSL("imap.gmail.com")
     m.login(c["user"], c["pass"])
     m.select("INBOX", readonly=True)
     _, ids = m.search(None, f'(FROM "{SENDER}" SINCE "01-Dec-2026")')
-    texts = []
+    out = []
     for i in ids[0].split():
         _, data = m.fetch(i, "(RFC822)")
-        texts.append(body_text(email.message_from_bytes(data[0][1])))
+        msg = email.message_from_bytes(data[0][1])
+        subj = str(email.header.make_header(email.header.decode_header(msg.get("Subject", ""))))
+        out.append((msg.get("Message-ID", "").strip(), subj, body_text(msg)))
     m.logout()
-    return texts
+    return out
+
+
+def own_text(text: str) -> str:
+    """Her words only: drop quoted lines and everything from the 'On ... wrote:' header."""
+    keep = "\n".join(l for l in text.splitlines() if not l.lstrip().startswith(">"))
+    return re.split(r"\nOn [^\n]+(?:\n[^\n]+)?wrote:", keep)[0].strip()
+
+
+def new_messages(msgs, seen):
+    """12-16 owner: 'make sure u get notified and act upon her request'. Her 12-14 reply sat unread 2 days
+    (only links were parsed, her PayPal problem was never seen). Every new RightsAtlas mail from her -> handled."""
+    return [(i, s, t) for i, s, t in msgs if i and i not in seen and "rightsatlas" in s.lower()]
+
+
+def handle_new(msgs):
+    seen = set(json.loads(SEEN.read_text(encoding="utf-8"))) if SEEN.exists() else set()
+    fresh = new_messages(msgs, seen)
+    for i, s, t in fresh:
+        words = own_text(t)
+        (ROOT / "logs").mkdir(exist_ok=True)
+        (ROOT / "logs" / "nan_latest.txt").write_text(f"Subject: {s}\n\n{words}\n", encoding="utf-8")
+        subprocess.run([sys.executable, r"D:\shared-tools\alertmail\alertmail.py", "--name", "RightsAtlas: Nan replied"],
+                       input=f"Nan replied ({s}). Claude is acting on it now; you get a second mail with what was done.\n\n{words}",
+                       text=True, encoding="utf-8")
+        import deploy_guard
+        deploy_guard.start_claude("Follow D:\\rightsatlas\\scripts\\NAN_REPLY.md exactly. Nan's new message is in "
+                                  "D:\\rightsatlas\\logs\\nan_latest.txt")
+        seen.add(i)
+        SEEN.write_text(json.dumps(sorted(seen)), encoding="utf-8")
+        break                                           # one handler at a time; the next run takes the next mail
 
 
 def kofi_ok(url: str) -> bool:
@@ -81,6 +116,9 @@ def check():
     assert parse("thanks!\n\n> Ko-fi: https://ko-fi.com/rightsatlas\n> Amazon: rightsatlas-20") == {}, "quoted text ignored"
     assert parse("my store is nanwin0a-20 ok") == {"amazon_tag": "nanwin0a-20"}
     assert parse("Ko-fi https://ko-fi.com/NanWin_RA") == {"kofi_url": "https://ko-fi.com/NanWin_RA"}
+    m = [("<a>", "Re: RightsAtlas: 2 accounts", "x"), ("<b>", "Re: Application for PM", "y"), ("<c>", "RE: RIGHTSATLAS", "z")]
+    assert [i for i, _, _ in new_messages(m, {"<c>"})] == ["<a>"], "new + RightsAtlas subject only"
+    assert own_text("PayPal error\n\nOn Sun, Dec 13, 2026 at 5:24 PM Bit Git <b@x> wrote:\n> Hi") == "PayPal error"
     print("money_inbox self-check passed")
 
 
@@ -88,8 +126,16 @@ def main() -> int:
     if "--check" in sys.argv:
         check()
         return 0
+    msgs = fetch_replies()
+    rc = links(msgs)
+    if "--dry" not in sys.argv:
+        handle_new(msgs)
+    return rc
+
+
+def links(msgs) -> int:
     found = {}
-    for t in fetch_replies():
+    for _, _, t in msgs:
         for k, v in parse(t).items():
             found.setdefault(k, v)
     cur = json.loads(MONEY.read_text(encoding="utf-8"))
@@ -109,7 +155,11 @@ def main() -> int:
     t = run(sys.executable, "tests/test_acceptance.py")
     if b.returncode or t.returncode:
         MONEY.write_text(json.dumps({**cur, **{k: "" for k in new}}, indent=1) + "\n", encoding="utf-8")
-        print(f"build/tests failed, money.json rolled back:\n{b.stderr[-500:]}{t.stdout[-500:]}")
+        msg = f"NEEDS YOU: Nan's money links {new} came in but build/tests failed, money.json rolled back:\n{b.stderr[-500:]}{t.stdout[-500:]}"
+        # 12-16: this rolled back silently 3 days (exit 1 only); a reply from Nan must never sit unseen
+        subprocess.run([sys.executable, r"D:\shared-tools\alertmail\alertmail.py", "--name", "RightsAtlas money"],
+                       input=msg, text=True)
+        print(msg)
         return 1
     d = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%S+0000")
     os.environ.update(GIT_COMMITTER_DATE=d, TZ="UTC")

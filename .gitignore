@@ -47,3 +47,4 @@ data/heartbeat.log
 data/pending/*.tmp
 data/films/*.tmp
 data/deploy_guard_state.json
+data/nan_seen.json

@@ -108,18 +108,24 @@ def main(dry=False):
 
 
 def launch(st, what):
-    task = ("Follow D:\\rightsatlas\\scripts\\DEPLOY_FIX.md exactly. A RightsAtlas job is failing; "
-            "the failing log is D:\\rightsatlas\\logs\\deploy_fail.log").replace("'", "''")
+    start_claude("Follow D:\\rightsatlas\\scripts\\DEPLOY_FIX.md exactly. A RightsAtlas job is failing; "
+                 "the failing log is D:\\rightsatlas\\logs\\deploy_fail.log")
+    st.update(last_fix=time.time(), fixers=st.get("fixers", 0) + 1)
+    STATE.write_text(json.dumps(st), encoding="utf-8")
+    log(f"FIXER STARTED for {what} (attempt {st['fixers']})")
+    return 0
+
+
+def start_claude(task):
+    """Headless Sonnet, detached, output appended to logs/deploy_guard.log. Also used by money_inbox (Nan's mails)."""
+    task = task.replace("'", "''")
     env = dict(os.environ, PROD_KICK="1")
     if os.path.exists(TOKEN):
         env["CLAUDE_CODE_OAUTH_TOKEN"] = open(TOKEN, encoding="utf-8").read().strip()
     cmd = f"& '{CLAUDE}' --model sonnet -p '{task}' --output-format json 2>&1 | Tee-Object -Append -FilePath '{LOG}'"
     subprocess.Popen(["powershell.exe", "-NoProfile", "-ExecutionPolicy", "Bypass", "-Command", cmd],
                      creationflags=0x08000000, env=env, cwd=str(Path.home()))  # home = signed-in profile
-    st.update(last_fix=time.time(), fixers=st.get("fixers", 0) + 1)
-    STATE.write_text(json.dumps(st), encoding="utf-8")
-    log(f"FIXER STARTED for {what} (attempt {st['fixers']})")
-    return 0
+    log(f"CLAUDE STARTED: {task[:80]}")
 
 
 def check():

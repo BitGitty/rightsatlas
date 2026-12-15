@@ -52,6 +52,8 @@ SUGGEST_URL = "https://github.com/BitGitty/rightsatlas/issues/new?template=film-
 MONEY = json.loads((ROOT / "data" / "money.json").read_text(encoding="utf-8"))
 AMAZON_TAG = MONEY["amazon_tag"]
 KOFI = MONEY["kofi_url"].rstrip("/")   # empty = no Support / priority-check buttons anywhere
+GUIDE = MONEY.get("guide_url", "")      # Ko-fi shop item: the US$12 Safe-Copy guide (12-16, from Nan)
+COMMISSIONS = KOFI and MONEY.get("commissions")   # priority check only once a commission offer is live on Ko-fi
 
 
 def buy_line(f):
@@ -191,7 +193,8 @@ def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="s
       <a href="{BASE}suggest/">Suggestions</a>
       <a href="{BASE}about/">About</a>
       <a href="{BASE}license-data/">Use our data</a>{f'''
-      <a href="{KOFI}" rel="noopener" target="_blank">Support the research</a>''' if KOFI else ''}
+      <a href="{KOFI}" rel="noopener" target="_blank">Support the research</a>''' if KOFI else ''}{f'''
+      <a href="{GUIDE}" rel="noopener" target="_blank">Safe-Copy Guide (PDF)</a>''' if GUIDE else ''}
     </nav>
   </div>
   <div class="footin follow"><span>Follow us:</span>
@@ -973,7 +976,7 @@ def suggest_page(backlog_count):
     body = f"""<h1>Suggestions</h1>
 <p class="lead">A film to research, a mistake to fix, or an idea for the site — tell us directly.
 No account needed.</p>
-{f'<p class="priority"><strong>Need an answer fast?</strong> A <a href="{KOFI}/commissions" rel="noopener" target="_blank">priority check</a> (US$29) puts your film at the front of the queue, with the evidence pack, within 7 days. Paying never changes the verdict. Free suggestions below still get researched, just in queue order.</p>' if KOFI else ''}
+{f'<p class="priority"><strong>Need an answer fast?</strong> A <a href="{KOFI}/commissions" rel="noopener" target="_blank">priority check</a> (US$29) puts your film at the front of the queue, with the evidence pack, within 7 days. Paying never changes the verdict. Free suggestions below still get researched, just in queue order.</p>' if COMMISSIONS else ''}
 
 <form id="sform" novalidate>
   <fieldset class="skindset">
