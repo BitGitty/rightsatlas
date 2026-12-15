@@ -1,0 +1,80 @@
+{
+  "id": "red-river-1948",
+  "title": "Red River",
+  "year": 1948,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Unverified and inconclusive. Wikipedia says the film was copyrighted in 1947 and widely released on 17 September 1948. It says nothing about renewal. For a 1947 copyright, the renewal window is 1974–1975, so the Catalog of Copyright Entries (CCE) volumes for 1974 and 1975 are the ones that matter. I searched only one volume, and only in part: the Internet Archive OCR text of \"Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, Jan-Dec 1975, Vol 29 No 1-2\". I read about 65% of that text directly (roughly 597,000 of 915,000 characters). The rest was checked only through automated summaries. The phrases \"Red River\" and \"R615342\" did not turn up in what was read. I did not search any 1974 volume. I did not check page images, and I did not check the Copyright Office public records. This is not a negative result. The renewal status is unknown.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures 1975 (archive.org), partial OCR text search; Wikipedia, Red River (1948 film)",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the screenplay by Borden Chase and Charles Schnee was based on a story by Chase that was serialized in The Saturday Evening Post in 1946. I did not check whether that serial was registered or renewed.",
+          "source": "Wikipedia, Red River (1948 film)",
+          "url": "https://en.wikipedia.org/wiki/Red_River_(1948_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Unverified; this rests on Wikipedia alone. Wikipedia says the Criterion Collection released the film on Blu-ray/DVD on 27 May 2014, with a 133-minute pre-release version and a 127-minute theatrical version. It says the original theatrical cut was reassembled by Janus Films, in co-operation with MGM, the parent company of United Artists, for that release. Separately, it says the film was rediscovered after a long search as a Cinémathèque Française 35 mm print. Wikipedia does not say which version came from that print, and I could not confirm this against Criterion's own notes (the Criterion page returned HTTP 403 earlier and was not re-checked). Whether any restored copy is free to reuse depends on the film's copyright status, which is unresolved.",
+          "source": "Wikipedia, Red River (1948 film)",
+          "url": "https://en.wikipedia.org/wiki/Red_River_(1948_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1974,
+      1975
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “Red River”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — Motion Pictures 1975 volume (partly searched, no entry found; the 1974 volume is not yet searched)",
+        "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Red River is Howard Hawks's 1948 cattle-drive western, made by Monterey Productions and released through United Artists. John Wayne plays Thomas Dunson and Montgomery Clift plays Matthew Garth. The screenplay by Borden Chase and Charles Schnee was based on a story by Chase serialized in The Saturday Evening Post in 1946. The film is often assumed to be public domain, and creators ask about it for that reason.\n\nWe have not confirmed its copyright status. Wikipedia says the film was copyrighted in 1947, which puts the renewal window at 1974–1975. A partial text search of the 1975 motion-picture renewal volume of the Catalog of Copyright Entries found no entry. That result is inconclusive: we did not read all of that volume, we did not search the 1974 volume, and we have not checked the Copyright Office public records. Until the renewal question is settled, do not treat the film as free to use. Free-looking copies online do not change that. Clear rights with the current owner before any reuse, and do not rely on a clip's availability.",
+  "faq": [
+    [
+      "Is Red River (1948) in the public domain?",
+      "Not confirmed. We could not verify whether the film's copyright was renewed, and our search so far is partial and inconclusive. Check the 1974 and 1975 Catalog of Copyright Entries volumes and the US Copyright Office public records before reuse, and do not assume the film is free."
+    ],
+    [
+      "Can I use clips from the Internet Archive copies of Red River?",
+      "Not on the strength of the upload. Our research has not shown the film to be in the public domain. You would need to confirm its status or get a license from the rights holder."
+    ]
+  ]
+}

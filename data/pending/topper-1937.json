@@ -1,0 +1,96 @@
+{
+  "id": "topper-1937",
+  "title": "Topper",
+  "year": 1937,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1964 Catalog of Copyright Entries (Motion Pictures and Filmstrips, Jan-Dec 1964) has a renewal entry for the film's 1937 registration. As extracted from the volume's full text, it reads: 'TOPPER, a photoplay in ten reels by Metro-Goldwyn-Mayer Corp. © 14Jul37; LP7315. Hal Roach Studios (PWH); 27Jul64; R341923.' The claimant is Hal Roach Studios, listed as proprietor of a work made for hire (PWH). I read this from the archive.org full-text version of the volume. I did not confirm the printed page number, so a reader should search the volume text for 'TOPPER' or 'R341923'. The US Copyright Office record was not checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1964 (archive.org full text)",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's recorded soundtrack is covered by the film's own registration and renewal (LP7315 / R341923). The renewal listing does not mention music. I did not research the underlying music compositions, their composers, cue sheets or music publishers, so the status of the compositions is undetermined.",
+          "source": "Catalog of Copyright Entries 1964 renewal listing (film entry only)",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Thorne Smith's novel 'Topper', published in 1926 (Wikipedia infobox: 'Based on Topper (1926 novel) by Thorne Smith'). A US work published in 1926 had a 95-year term that ended on 31 December 2021, so the novel has been in the US public domain by term since 1 January 2022, whether or not it was renewed. The film's own screenplay and new material remain protected under the renewal R341923, so the film's story treatment is not free even though the underlying novel is.",
+          "source": "Wikipedia, Topper (film); 17 U.S.C. § 304 (95-year term for works published in 1926)",
+          "url": "https://en.wikipedia.org/wiki/Topper_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says Topper was 'the first black-and-white film to be digitally colorized, re-released in 1985 by Hal Roach Studios, with color by Colorization, Inc.' That 'first' claim comes from Wikipedia and the studio's own promotion. I have not verified it against an independent contemporary source, so treat it as 'among the first films colorized with Colorization, Inc.'s process (1985)'. The 1985 release was by the later Hal Roach Studios, which is a different company from the original 1930s studio that produced the film. The colorized version adds new material. The underlying film is still under its renewed copyright, so this is not a path to a free copy.",
+          "source": "Wikipedia, Topper (film)",
+          "url": "https://en.wikipedia.org/wiki/Topper_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1964,
+      1965,
+      1966
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Topper”, ~1964, 1965, 1966)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Topper (released 16 July 1937) was produced by Hal Roach, distributed by Metro-Goldwyn-Mayer, and directed by Norman Z. McLeod. Cary Grant and Constance Bennett play George and Marion Kerby, a pair of ghosts. Roland Young plays the stuffy banker Cosmo Topper, and Billie Burke plays his wife Clara. It is adapted from Thorne Smith's 1926 novel. People often assume old Hollywood films like this are free to use.\n\nFor this film, that assumption is wrong. The 1964 Catalog of Copyright Entries has a renewal entry for the film's 1937 registration (LP7315, dated 14 July 1937). The renewal was made by Hal Roach Studios as a work made for hire on 27 July 1964 (R341923). The renewal means the film is not in the public domain. The 1926 novel itself is in the US public domain by term (since 1 January 2022), but the film's own screenplay and new material remain protected. The music compositions were not researched. The 1985 colorized release, by the later Hal Roach Studios with color by Colorization, Inc., is reported to be among the first films colorized with that process. It adds its own protected material on top of a film that was already protected.",
+  "faq": [
+    [
+      "Is the 1937 Topper in the public domain in the US?",
+      "No. The film was registered in 1937 as LP7315 and renewed on 27 July 1964 as R341923 by Hal Roach Studios. The 1964 Catalog of Copyright Entries lists the renewal. A copy on a free site does not change the film's status."
+    ],
+    [
+      "Is the Thorne Smith novel behind the film free to use?",
+      "Yes in the US. The novel was published in 1926, so its term ended on 31 December 2021 and it has been in the public domain since 1 January 2022. The 1937 film's own screenplay and new material stay protected under the renewal."
+    ],
+    [
+      "Does the 1985 colorized version change anything for reusers?",
+      "It makes things worse for a reuser. The colorized edition adds new protected material on top of a film whose copyright was already renewed. Neither the black-and-white nor the colorized version can be treated as free to reuse."
+    ]
+  ]
+}
