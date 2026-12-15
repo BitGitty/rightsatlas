@@ -39,6 +39,12 @@ def failing_tasks(rows, since=""):
                   if len(ex) >= 2 and ex[-1][1] != 0 and ex[-2][1] != 0 and ex[-1][0] >= since)
 
 
+def for_issue(st, key):
+    """12-16: ONE global fixer count let 2 failed Shorts fixes block every later deploy fix (deploys dead 12-14..12-16,
+    6 identical mails). Count fixers per issue: a new issue starts fresh."""
+    return st if st.get("issue") == key else {"issue": key}
+
+
 def log(msg):
     LOG.parent.mkdir(exist_ok=True)
     with open(LOG, "a", encoding="utf-8") as f:
@@ -58,6 +64,8 @@ def main(dry=False):
         return 1                                        # UNKNOWN, never "all clear"
     runs = [{"id": r["databaseId"], "conclusion": r["conclusion"]} for r in json.loads(out.stdout)]
     st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
+    if decide(runs, {}, time.time()) != "ok":
+        st = for_issue(st, "deploy")
     verdict = decide(runs, st, time.time())
     if verdict == "ok":
         rows = [json.loads(x) for x in open(EXITS, encoding="utf-8", errors="replace") if x.startswith("{") and x.rstrip().endswith("}")]
@@ -67,6 +75,7 @@ def main(dry=False):
                 log("all green again")
                 STATE.unlink()
             return 0
+        st = for_issue(st, "tasks:" + ",".join(bad))
         if time.time() - st.get("last_fix", 0) < GAP or dry:
             print("tasks failing:", bad)
             return 0
@@ -81,6 +90,9 @@ def main(dry=False):
         print(verdict)
         return 0
     if verdict == "mail":
+        if time.time() - st.get("mailed", 0) < 86400:      # one NEEDS YOU mail a day per issue, not every 6 h
+            return 0
+        st["mailed"] = time.time()
         mail("NEEDS YOU: a RightsAtlas job (site deploy or scheduled task) is still failing after 2 automatic fix "
              "attempts. Ask Claude to look at D:\\rightsatlas\\logs\\deploy_fail.log . "
              "Runs: https://github.com/BitGitty/rightsatlas/actions")
@@ -123,6 +135,9 @@ def check():
     assert failing_tasks(rows) == ["RightsAtlas-Shorts"], "2 fails in a row only, RightsAtlas tasks only"
     old = [{"task": "RightsAtlas-RedditWatch", "start": "2026-11-14T15:08", "exit": 1}] * 2
     assert failing_tasks(old, "2026-12-10") == [], "a task not run for days is retired, not failing"
+    st = {"issue": "tasks:RightsAtlas-Shorts", "fixers": 2, "last_fix": 0}
+    assert decide([F, F], for_issue(st, "deploy"), 1e9) == "fix", "used-up Shorts fixers must not block a deploy fix"
+    assert for_issue(st, "tasks:RightsAtlas-Shorts") is st
     print("deploy_guard check ok")
 
 
