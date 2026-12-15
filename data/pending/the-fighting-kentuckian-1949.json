@@ -1,0 +1,66 @@
+{
+  "id": "the-fighting-kentuckian-1949",
+  "title": "The Fighting Kentuckian",
+  "year": 1949,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Text search of the digitised Catalog of Copyright Entries, Third Series, Motion Pictures, Jan-Dec 1976 (Vol. 30, Nos. 1-2, Parts 12-13; the archive.org item page gives the date range as January-June 1976). Search terms: \"Fighting Kentuckian\" and \"Kentuckian\". Method: the item's archive.org plain-text file was read through a fetch tool that returns only part of a long document. About 46% of the roughly 915,000 characters were read, and no match was found in that portion. The rest of the volume was not read, so this is not a complete search. A text search of the 1977 volume (Vol. 31, Nos. 1-2, identifier 1977motionpictur3311213libr, which the item page describes as January-June 1977) also found no match, but only about 70% of its roughly 916,000 characters were read. The July-December 1976 and July-December 1977 parts were not searched. No renewal number, claimant or page is recorded here. The renewal status is unverified. It needs a full search of the 1976 and 1977 volumes, or a check of the Copyright Office records.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1976 (Vol. 30, Nos. 1-2)",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1976,
+      1977
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “The Fighting Kentuckian” (renewal years 1976 and 1977)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the 1976 and 1977 Motion Pictures volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Fighting Kentuckian is a 1949 film. Its US copyright status is not yet established. A 1949 film's renewal would normally be filed in 1976 or 1977. A partial text search of the 1976 and 1977 Catalog of Copyright Entries (Motion Pictures) volumes found no entry for it. In each volume only part of the text was read, and the second half-year of each year was not searched. The main outstanding check is a complete search of the 1976 and 1977 volumes, especially 1977. This page does not call the film public domain or renewed.\n\nBefore reusing clips or a full copy, check the renewal records in the Copyright Office public records and the full Catalog of Copyright Entries volumes, or clear the use with the current rights holder. The score and other underlying works have not been researched.",
+  "faq": [
+    [
+      "Is The Fighting Kentuckian public domain in the US?",
+      "Not established. A partial text search of the 1976 and 1977 Catalog of Copyright Entries volumes found no renewal entry. Neither volume was read in full, and the July-December parts were not searched. Check the Copyright Office records before relying on any status."
+    ],
+    [
+      "Can I use clips from it in my own project?",
+      "Do not assume public-domain status. Confirm the renewal record first, get a license from the rights holder, or rely on fair use for a specific use such as commentary or criticism. Fair use depends on the facts of each use."
+    ]
+  ]
+}
