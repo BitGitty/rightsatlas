@@ -1,0 +1,85 @@
+{
+  "id": "sleeping-beauty-1959",
+  "title": "Sleeping Beauty",
+  "year": 1959,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Catalog of Copyright Entries volume of 1959 motion-picture registrations is on archive.org. I did not read it for this film, and I could not find or read the renewal-year volumes or the Copyright Office renewal records in this session. The renewal status is therefore unconfirmed. The film is a Walt Disney Productions release and should be treated as protected until a renewal search shows otherwise.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score and songs are by George Bruns, based on Tchaikovsky's ballet. The ballet itself is old, but Bruns's adaptation is a separate work. The sound film's recorded track normally shares the film's own status, which is unresolved here.",
+          "source": "Wikipedia, Sleeping Beauty (1959 film)",
+          "url": "https://en.wikipedia.org/wiki/Sleeping_Beauty_(1959_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Charles Perrault's 1697 fairy tale. That source is old and free to reuse, but Disney's film-specific characters, designs and screenplay are not covered by that.",
+          "source": "Wikipedia, Sleeping Beauty (1959 film)",
+          "url": "https://en.wikipedia.org/wiki/Sleeping_Beauty_(1959_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Sleeping Beauty”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Sleeping Beauty is Walt Disney Productions' animated feature, released in theaters on January 29, 1959 through Buena Vista. It adapts Charles Perrault's 1697 fairy tale. George Bruns's score and songs are based on Tchaikovsky's ballet. Many people assume a film this old must be free to reuse. The film itself has not been confirmed as such.\n\nThe tale and the ballet music are old source material that anyone can draw on. The film's own print, Bruns's arrangements, and Disney's character designs are separate matters. This dossier found no renewal-absence evidence, so the print is undetermined and should be treated as protected until a Copyright Office renewal search says otherwise. Anyone who wants the story should adapt Perrault directly.",
+  "faq": [
+    [
+      "Can I use clips from Disney's 1959 Sleeping Beauty?",
+      "Treat it as protected. No evidence of a missing renewal or missing notice was found, and Disney's film is not confirmed as public domain. Use Perrault's tale or Tchaikovsky's ballet instead."
+    ],
+    [
+      "Is the story free to retell?",
+      "Perrault's 1697 tale is old and free to adapt. Disney's specific character designs, dialogue, songs and arrangements in the 1959 film are separate and not confirmed free."
+    ]
+  ]
+}
