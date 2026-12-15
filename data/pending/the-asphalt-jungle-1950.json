@@ -1,0 +1,85 @@
+{
+  "id": "the-asphalt-jungle-1950",
+  "title": "The Asphalt Jungle",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The alphabetical index at the start of the Catalog of Copyright Entries, Motion Pictures 1977 (Vol 31 No 1-2), lists \"The Asphalt jungle\" with renewal number R660303 (index page reference 0130). We did not read the full renewal entry in the body of the volume, so the claimant, the original registration and the renewal date are not confirmed here. To confirm them, look up R660303 in the US Copyright Office public records or in the renewal section of this volume. An indexed renewal number means the copyright was renewed, so it is treated as still in force.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures Jan-Dec 1977 (index), archive.org",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's film page credits the music to Miklós Rózsa. The dossier's own inference, not a sourced fact, is that the recorded score is part of the renewed sound film and shares its status. Any separate publication or recording of the music would need its own check.",
+          "source": "Wikipedia: The Asphalt Jungle (film page)",
+          "url": "https://en.wikipedia.org/wiki/The_Asphalt_Jungle"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's film page says the film is based on W. R. Burnett's 1949 novel of the same name. We did not verify whether the novel's copyright was renewed, so the story layer is unresolved.",
+          "source": "Wikipedia: The Asphalt Jungle (film page)",
+          "url": "https://en.wikipedia.org/wiki/The_Asphalt_Jungle"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Asphalt Jungle”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Asphalt Jungle is John Huston's 1950 heist picture, made by Metro-Goldwyn-Mayer (MGM) with a score by Miklós Rózsa, and adapted from W. R. Burnett's 1949 novel. It is often assumed to be free to use because it is old and widely circulated. That assumption is wrong.\n\nThe 1977 Catalog of Copyright Entries indexes a renewal for the film under number R660303. The renewal means the US copyright is still running. We have not read the full renewal entry, so check R660303 in the Copyright Office records for the claimant and dates. Copies on streaming sites and archive uploads do not change the film's status. Anyone wanting footage or the score should license it from the rights holder. The novel's own renewal status is a separate question we have not resolved.",
+  "faq": [
+    [
+      "Is The Asphalt Jungle (1950) in the public domain?",
+      "No. The 1977 Catalog of Copyright Entries indexes a renewal for the film (R660303), so its US copyright was renewed and is still in force. We have not read the full renewal entry itself."
+    ],
+    [
+      "Can I use the Rózsa score or clips from an archive.org upload?",
+      "No. Our inference is that the score is part of the renewed sound film and shares its status. An upload on archive.org does not give you a licence."
+    ]
+  ]
+}
