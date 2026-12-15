@@ -1,0 +1,93 @@
+{
+  "id": "killers-from-space-1954",
+  "title": "Killers from Space",
+  "year": 1954,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Not confirmed. No renewal search was completed for this title: I did not search the Copyright Office public records or the Catalog of Copyright Entries renewals, so renewal status is unknown. The AFI catalog page (https://catalog.afi.com/Film/51252-KILLERS-FROMSPACE) returned HTTP 403 when fetched, so no original registration number or date is confirmed here. Wikipedia states no copyright or renewal information; it only notes the film is available for free viewing and download at the Internet Archive, which is not proof of public domain status.",
+          "source": "Wikipedia: Killers from Space",
+          "url": "https://en.wikipedia.org/wiki/Killers_from_Space"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia lists the composer as Manuel Compinsky. Whether the music has a separate copyright registration or renewal was not checked.",
+          "source": "Wikipedia: Killers from Space",
+          "url": "https://en.wikipedia.org/wiki/Killers_from_Space"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits the screenplay to Myles Wilder and William Raynor. Story rights were not checked separately.",
+          "source": "Wikipedia: Killers from Space",
+          "url": "https://en.wikipedia.org/wiki/Killers_from_Space"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Internet Archive item description says this copy has the original green tinting used in many scenes, which is missing from other copies at IA. The item's license field shows CC0 1.0 Universal; the uploader (billbarstad, 24 Oct 2011) set it, and it is not a rights clearance. No commercial restoration with added material was identified.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/Killers_from_Space_1954"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1981,
+      1982
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Killers from Space”, ~1981, 1982)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures Jan-Dec 1954 (archive.org) — original registration",
+        "url": "https://archive.org/details/catalogofcopyrig381213lib"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/Killers_from_Space_1954",
+      "label": "Killers from Space (1954), with original green tinting",
+      "quality": "Full feature, h.264 and other derivatives"
+    }
+  ],
+  "editorial": "Killers from Space is a 1954 science-fiction feature produced and directed by W. Lee Wilder through his company Planet Filmplays, Inc., and released by RKO Radio Pictures on 23 January 1954. Peter Graves stars as Dr. Douglas Martin. The script is by Myles Wilder and William Raynor, the photography by William H. Clothier, and the music by Manuel Compinsky. In 2007 The Film Crew (Bill Corbett, Kevin Murphy and Michael J. Nelson of Mystery Science Theater 3000) mocked the film in full, and they revisited it in 2019 under the RiffTrax banner, so reusers ask about it.\n\nThe rights trap is that internet circulation is not a clearance. A 1954 film is public domain only if its notice was missing or its 28-year renewal was never filed, and no renewal search was completed for this dossier. Check the Copyright Office public catalog for a renewal around 1981–1982 before you rely on the print. Also check any tinted or re-scored version, and any added titles or music, as separate material.",
+  "faq": [
+    [
+      "Is Killers from Space in the public domain?",
+      "I could not confirm it. It is widely hosted as free to view, but no renewal search was completed, so the renewal status is unknown. Search the Copyright Office public catalog for a renewal filed around 1981–1982 before reusing the print commercially."
+    ],
+    [
+      "Does the Internet Archive copy prove it is free to reuse?",
+      "No. The Internet Archive item's license field shows CC0 1.0 Universal, but the uploader set that label and it shows no rights research. Treat it as a place to watch, not as a clearance."
+    ]
+  ]
+}
