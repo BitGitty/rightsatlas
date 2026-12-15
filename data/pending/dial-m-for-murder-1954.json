@@ -1,0 +1,83 @@
+{
+  "id": "dial-m-for-murder-1954",
+  "title": "Dial M for Murder",
+  "year": 1954,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Our catalog script reported a film renewal, RE0000131472, with title 'Dial M for murder' and claimant Warner Brothers, Inc. This is not verified. The Copyright Office record page returned only its header ('U.S. Copyright Office Public Records System') when fetched on 2026-12-16, so we have not seen the title, claimant, renewal date or original registration. To confirm, open the record on publicrecords.copyright.gov, or check the 1982 Catalog of Copyright Entries (Motion Pictures) renewal volume.",
+          "source": "US Copyright Office public records (record page did not load; claim unverified)",
+          "url": "https://publicrecords.copyright.gov/detail/RE0000131472"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits Dimitri Tiomkin with the music. We did not check any registration or renewal for the score, so its status is undetermined. It may follow the film's status, but that is not confirmed.",
+          "source": "Wikipedia, Dial M for Murder",
+          "url": "https://en.wikipedia.org/wiki/Dial_M_for_Murder"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the film adapts Frederick Knott's play, which premiered in 1952 on BBC Television, then on stage in London's West End (June 1952) and on Broadway (October 1952). Our catalog script reported possible renewals for the play, but we have not opened any record. We do not know which work each one covers (script, published edition or TV play), so we do not cite any renewal number. The play's renewal status is unconfirmed.",
+          "source": "Wikipedia, Dial M for Murder",
+          "url": "https://en.wikipedia.org/wiki/Dial_M_for_Murder"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Dial M for Murder”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Alfred Hitchcock's Dial M for Murder was released by Warner Bros. in the US on May 29, 1954, after a Philadelphia preview on May 18. It was meant for 3-D but played mostly in 2-D, with a score by Dimitri Tiomkin. Per Wikipedia, it was revived in 3-D in February 1980, re-released by Warner Bros. in February 1982, shown in 3-D in some UK and Italian cinemas in 2013, and issued on 3-D Blu-ray on October 9, 2012. Creators want it for the Hitchcock name, the single-set staging and the 3-D history.\n\nDo not assume it is free. Our catalog script reported a 1982 film renewal (RE0000131472, Warner Brothers, Inc.), but we could not open the record, so this is unconfirmed. The same goes for possible renewals of Frederick Knott's 1952 source play. Until you check the Copyright Office records or the Catalog of Copyright Entries yourself, treat the film, score and story as possibly protected, and get a licence from Warner Bros. before using clips, stills or the soundtrack.",
+  "faq": [
+    [
+      "Is Dial M for Murder in the public domain in the US?",
+      "We have not confirmed that. Our catalog script reported a 1982 renewal (RE0000131472, Warner Brothers, Inc.), but we could not open the record. The play's renewal status is also unconfirmed. Treat the film, score and story as possibly protected unless you get a licence or verify the records yourself."
+    ],
+    [
+      "Why do so many online copies exist if it is protected?",
+      "Hosting on a site does not clear rights. A copy found online, including a 3-D or Blu-ray rip, does not show the film is free to reuse. Ripping a protected disc can also raise a DMCA anti-circumvention issue (17 U.S.C. 1201)."
+    ]
+  ]
+}

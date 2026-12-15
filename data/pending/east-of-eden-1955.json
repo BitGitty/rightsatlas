@@ -1,0 +1,81 @@
+{
+  "id": "east-of-eden-1955",
+  "title": "East of Eden",
+  "year": 1955,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Bros. Pictures release of March 9, 1955. Any renewal would have fallen due in 1983 (28th year), which is after the Catalog of Copyright Entries series ended, so it can only be checked in the Copyright Office public records. I could not retrieve a renewal record, or a record showing none, from publicrecords.copyright.gov, which is an interactive site. The film is not shown to be public domain.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Leonard Rosenman's score is part of the film's recorded soundtrack. It most likely shares the film's status, but that status is unconfirmed. The score's own copyright, as a musical work, was not checked.",
+          "source": "Wikipedia film page (composer credit only)",
+          "url": "https://en.wikipedia.org/wiki/East_of_Eden_(1955_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts the second half of John Steinbeck's novel East of Eden, published in 1952. Paul Osborn wrote the screenplay. The novel's own renewal status was not checked. A 1952 book renewed in its 28th year would be protected for 95 years from publication.",
+          "source": "Wikipedia film page",
+          "url": "https://en.wikipedia.org/wiki/East_of_Eden_(1955_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “East of Eden”, ~1982, 1983, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "East of Eden is Elia Kazan's 1955 Warner Bros. adaptation of the second half of John Steinbeck's 1952 novel. Paul Osborn wrote the screenplay and Leonard Rosenman composed the score. People often ask whether it is public domain, but I found nothing that shows it is.\n\nThe trap is the 1955 date. A film from this period is free only if its copyright was never renewed, and any renewal would have been due in 1983. That year falls after the printed Catalog of Copyright Entries ended, so I could not find a record showing no renewal. The Steinbeck novel underneath it is a second, separate copyright. Treat the film as protected until a Copyright Office search for a 1982 to 1984 renewal comes back empty. Even then, the novel's status would still need to be cleared.",
+  "faq": [
+    [
+      "Is East of Eden (1955) in the public domain?",
+      "I could not confirm that it is. It is a 1955 Warner Bros. film, so it is free only if it was never renewed. I found no renewal record and no record showing none. Search the Copyright Office public records yourself before reusing it."
+    ],
+    [
+      "If the film were free, could I still use the Steinbeck story?",
+      "Not automatically. The film adapts Steinbeck's 1952 novel, which has its own copyright. That copyright would need to be cleared, or shown to have lapsed, separately."
+    ]
+  ]
+}

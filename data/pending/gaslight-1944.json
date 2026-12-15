@@ -1,0 +1,79 @@
+{
+  "id": "gaslight-1944",
+  "title": "Gaslight",
+  "year": 1944,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips), Vol 25 No 1, Jan-June 1971, has a renewal entry reading: \"GASLIGHT, a photoplay in 12 reels by Loew's. © 5May44; ... Metro-Goldwyn-Mayer, Inc. (PWH); 6May71; R505578.\" That gives the original copyright date of 5 May 1944, the renewal claimant Metro-Goldwyn-Mayer, Inc. as proprietor of a work made for hire, the renewal date of 6 May 1971, and renewal number R505578. A 1944 work renewed on time keeps protection for 95 years from publication under the 1909 Act as extended by the 1998 CTEA, so protection would run to 31 Dec 2039.",
+          "source": "Catalog of Copyright Entries 1971, Motion Pictures and Filmstrips, archive.org full text",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The renewal entry covers the photoplay. It does not mention the music, and no source fetched here shows who owned the score's copyright or that the score was covered by the film's registration and renewal. The score layer is unresolved.",
+          "source": "Catalog of Copyright Entries 1971, Motion Pictures and Filmstrips, archive.org full text",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Patrick Hamilton's 1938 play 'Gas Light'. I did not check the play's publication or renewal history, so the story layer is unresolved.",
+          "source": "Wikipedia, Gaslight (1944 film)",
+          "url": "https://en.wikipedia.org/wiki/Gaslight_(1944_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1971
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (renewals filed 1978 or later)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1971 Motion Pictures volume (archive.org); search the full text for GASLIGHT",
+        "url": "https://archive.org/details/catalogofc19713251213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Gaslight (1944) was made by Loew's / Metro-Goldwyn-Mayer and adapts Patrick Hamilton's 1938 play 'Gas Light'. People often assume a film this old and this widely circulated is free to use. It is a common request for that reason.\n\nThe film is very likely not free. The 1971 Catalog of Copyright Entries records a renewal of GASLIGHT, a photoplay, claimed by Metro-Goldwyn-Mayer, Inc. as proprietor of a work made for hire, dated 6 May 1971, number R505578. A renewed 1944 film is protected for 95 years from publication, to the end of 2039. Copies you find online are not licensed because they are online. Do not reuse the picture or clips without a license from the rights holder. The score's status and the play's status are separate questions, and this dossier has not resolved either.",
+  "faq": [
+    [
+      "Is the 1944 Gaslight film in the public domain in the US?",
+      "Almost certainly not. The 1971 Catalog of Copyright Entries records a renewal of the GASLIGHT photoplay by Metro-Goldwyn-Mayer, Inc. on 6 May 1971 (R505578). A renewed 1944 film is protected for 95 years from publication, to the end of 2039, so you need a license to reuse it."
+    ],
+    [
+      "Can I use clips of the film because copies are on the internet?",
+      "No. Online copies do not change the copyright status. The film is very likely renewed MGM material, so clips need permission from the rights holder. The score's own status has not been determined here."
+    ]
+  ]
+}
