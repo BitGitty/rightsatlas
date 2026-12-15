@@ -1,0 +1,89 @@
+{
+  "id": "the-bells-of-st-marys-1945",
+  "title": "The Bells of St. Mary's",
+  "year": 1945,
+  "country": "US",
+  "last_verified": "2026-12-15",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Not confirmed. The renewal window for a December 1945 release falls in 1972-1974. The Catalog of Copyright Entries volumes for those years are on archive.org (catalogofc19723261213libr, catalogofc19733271213libr, catalogofcopyrig3281213li). The renewal sections were not read in this session, so neither a renewal nor its absence is established.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1972-1974 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film with a recorded track. The track normally shares the film's own copyright status, so it follows the print layer, which is unresolved.",
+          "source": "RightsAtlas analysis",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The story is credited to Leo McCarey, the film's director and producer. The sources checked do not show it as an adaptation of an earlier published work. Whether the story was registered or renewed separately was not checked.",
+          "source": "Film credits as summarized on Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Bells_of_St._Mary%27s"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1972,
+      1973,
+      1974
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Bells of St. Mary's”, ~1972, 1973, 1974)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1973 (archive.org) — Motion Pictures renewal volume",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1972 (archive.org)",
+        "url": "https://archive.org/details/catalogofc19723261213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1974 (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyrig3281213li"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Bells of St. Mary's is a 1945 drama from Leo McCarey's Rainbow Productions, released by RKO Radio Pictures. It stars Bing Crosby and Ingrid Bergman, with a screenplay by Dudley Nichols. It was the highest-grossing film of 1945. Its fame is why people often assume it is free to use. Fame is not a rights status, and a December 1945 release is not old enough to be in the public domain by age alone.\n\nWhether the print is free depends on a missing notice or a missing renewal. The renewal would have been due 1972-1974. This dossier could not read those catalog entries, so it makes no claim either way. A reuser should check the Catalog of Copyright Entries and the Copyright Office records before treating any copy as free. The recorded track, the story and any later restoration or colorization each have their own status.",
+  "faq": [
+    [
+      "Is The Bells of St. Mary's in the public domain?",
+      "Not established. The film is from 1945, so it is free only if its notice was missing or its renewal was never filed. The renewal search for 1972-1974 is not confirmed here. Check the Catalog of Copyright Entries and the Copyright Office records first."
+    ],
+    [
+      "Can I use a copy from the Internet Archive or a streaming site?",
+      "Do not assume so. Being online does not show a film is free. Confirm the renewal status first. Any colorized or re-edited copy may also carry added protected material."
+    ]
+  ]
+}
