@@ -1,0 +1,77 @@
+{
+  "id": "detective-story-1951",
+  "title": "Detective Story",
+  "year": 1951,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Provisional, not verified. A user review ('Copr.', 2024-02-19) on an archive.org item quotes a Copyright Office renewal record: RE0000025391, dated 1979-04-05, renewing LP0000001309 (1951-11-01), title 'Detective story', claimant Paramount Pictures Corporation (PWH). I have not searched publicrecords.copyright.gov for this record, and I have not checked any Catalog of Copyright Entries volume. Both are not searched yet. Until the record is confirmed there, the print's status stays undetermined.",
+          "source": "Internet Archive item page (anonymous user review, not a primary source)",
+          "url": "https://archive.org/details/1951-detective-story-brigada-21-william-wyler-vose"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Not researched. I have not identified the film's music and have not checked the AFI Catalog or the film's on-screen credits for a music credit or for its absence. This layer stays undetermined until the music is identified and its rights status is sourced.",
+          "source": "None yet (AFI Catalog and on-screen credits not consulted)",
+          "url": "https://en.wikipedia.org/wiki/Detective_Story_(1951_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is understood to be based on Sidney Kingsley's 1949 play. Not searched: I have not checked the Catalog of Copyright Entries for the play's 1949 registration (Class D) or for its renewal in the 1976-1977 volumes, so the play's own term is unresearched and unconfirmed.",
+          "source": "Wikipedia article on the film (background only, not primary)",
+          "url": "https://en.wikipedia.org/wiki/Detective_Story_(1951_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1978,
+      1979,
+      1980
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records: search 'Detective story' to confirm renewal RE0000025391 (1979-04-05)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Detective Story is Paramount's 1951 film adaptation of Sidney Kingsley's play. Its rights status is not settled here.\n\nThe film is often assumed to be free, and copies turn up on Internet Archive uploads. A user review on one archive.org item quotes a Copyright Office renewal record, RE0000025391 dated 1979-04-05, renewing LP0000001309 (1951-11-01) in Paramount Pictures Corporation's name. I have not searched the Copyright Office catalog for that record, so treat it as unconfirmed. The play's renewal and the film's music have not been researched. Hosting on archive.org says nothing about rights status.",
+  "faq": [
+    [
+      "Is Detective Story (1951) in the public domain?",
+      "Undetermined. A renewal record (RE0000025391, 1979-04-05, claimant Paramount Pictures Corporation) is quoted in a user review on an archive.org item, but I have not checked it on the Copyright Office site. Verify it there first. Free copies online are uploads, not clearances."
+    ],
+    [
+      "Can I use clips from the Internet Archive copy?",
+      "Not on the strength of the upload alone. Hosting on archive.org is not a license. Unless the renewal fails verification, you would need permission from the rights holder or a fair use analysis for your specific use."
+    ]
+  ]
+}
