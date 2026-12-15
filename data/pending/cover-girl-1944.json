@@ -1,0 +1,80 @@
+{
+  "id": "cover-girl-1944",
+  "title": "Cover Girl",
+  "year": 1944,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The queue row for this dossier carried a catalog listing that reported a Columbia Pictures renewal of Cover Girl (renewal number R519964, dated 3 Jan 1972). I could not verify it. I opened the Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1972 (Vol. 26, Nos. 1-2) on archive.org. Its text file is about 913,000 characters long. The fetch returned only the first ~39,000 characters verbatim, which run alphabetically from 'A IS FOR ALPHABET' into the early A entries, and a model summary of the remainder. I saw no 'Cover Girl' entry and no R519964 in that material. That is not a complete search. The part of the volume where a 'Cover Girl' entry would fall was not read verbatim, and the 1971 volume was not searched at all. The queue row's original registration number was garbled, so I am not repeating it. The registration number, renewal number, renewal date and claimant are all unconfirmed. Until they are checked in the Catalog of Copyright Entries or the Copyright Office records, the film's renewal status is undetermined. It is not established as public domain either.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1972, Vol. 26 Nos. 1-2 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The songs are by Jerome Kern (music) and Ira Gershwin (lyrics), with E.Y. Harburg also credited on the lyrics of 'Make Way for Tomorrow' (per Wikipedia). The film's own renewal status is unverified (see print). The songs' separate publication and renewal status as stand-alone compositions was not checked.",
+          "source": "Wikipedia, Cover Girl (1944 film)",
+          "url": "https://en.wikipedia.org/wiki/Cover_Girl_(1944_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits the story to Erwin Gelsey, with a screenplay by Virginia Van Upp (adaptation by Marion Parsonnet and Paul Gangelin). I did not find an earlier published source work. The status of that story was not independently checked.",
+          "source": "Wikipedia, Cover Girl (1944 film)",
+          "url": "https://en.wikipedia.org/wiki/Cover_Girl_(1944_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1971,
+      1972
+    ],
+    "negative_result": "The search was incomplete. A 1944 publication could be renewed in 1971 (year 27) or 1972 (year 28). For 1972, I opened the Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1972 (Vol. 26 Nos. 1-2, archive.org). The fetch returned only the first ~39,000 of ~913,000 characters verbatim, covering the early alphabetical entries ('A IS FOR ALPHABET' onward). The rest came back only as a summary. Neither 'Cover Girl' nor R519964 appeared in what was returned, but the part of the volume where the entry would fall was not read verbatim. The 1971 volume was not searched, so the 1971 renewal window is untested. This result does not show that no renewal exists.",
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1972 (archive.org full text)",
+        "url": "https://archive.org/details/catalogofc19723261213libr"
+      },
+      {
+        "label": "US Copyright Office public records (search “Cover Girl”, renewal R519964)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Cover Girl (1944) is a Columbia Pictures musical directed by Charles Vidor. It stars Rita Hayworth, Gene Kelly, Lee Bowman and Phil Silvers, with music by Jerome Kern and lyrics by Ira Gershwin. It was released in the US on 6 April 1944. People often assume a wartime Technicolor musical like this has lapsed into the public domain. A creator would want it for the Hayworth and Kelly numbers.\n\nWe could not confirm its status. A catalog listing supplied with the queue row reported a Columbia renewal in January 1972 (R519964). Our check of the 1972 Catalog of Copyright Entries volume was only partial, and the 1971 volume was not checked, so the listing remains unverified. The Kern and Gershwin songs were not checked as stand-alone compositions. Until the renewal is confirmed or ruled out in the Catalog of Copyright Entries or Copyright Office records, do not treat the film as public domain. Get a licence from the rights holder, or rely on a documented fair-use analysis for short excerpts.",
+  "faq": [
+    [
+      "Is Cover Girl (1944) in the public domain in the US?",
+      "Not established. A listing supplied with the queue row reports a 1972 Columbia renewal (R519964). Our search of the 1972 Catalog of Copyright Entries was partial and the 1971 volume was not searched, so the listing is neither confirmed nor ruled out. Treat the film as protected until the renewal record is checked. Copies on video sites are not evidence of public domain status."
+    ],
+    [
+      "Can I use clips of Cover Girl in my own video?",
+      "Only with a licence from the rights holder, or under a fair-use argument for short, transformative excerpts, which is a case-by-case judgement. The film's renewal status is unverified. The Kern and Gershwin songs may have their own copyright and renewal records, and those were not checked."
+    ]
+  ]
+}
