@@ -502,7 +502,7 @@
    "kind": "watch"
   },
   "catalogofc19663201213libr": {
-   "ok": true,
+   "ok": false,
    "film": "manos-the-hands-of-fate-1966",
    "kind": "evidence"
   },
@@ -1087,7 +1087,14 @@
    "kind": "evidence"
   }
  },
- "repaired": [],
+ "repaired": [
+  {
+   "film": "manos-the-hands-of-fate-1966",
+   "was": "catalogofc19663201213libr",
+   "now": "turner_video_409",
+   "kind": "evidence"
+  }
+ ],
  "dropped": [],
  "unrepaired_evidence": []
 }
