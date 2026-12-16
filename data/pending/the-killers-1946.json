@@ -1,0 +1,85 @@
+{
+  "id": "the-killers-1946",
+  "title": "The Killers",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal R560650, 'The Killers', by Universal Pictures Company, Inc., 11 reels, claimant Universal Pictures (proprietor of a work made for hire), received 7 Sep 1973. The entry gives the original registration date as 21 Aug 1946 with the number printed as '1514' (the text layer shows no clear class prefix, so I do not state one). It is printed in the Renewal Registrations section of the Jul-Dec 1973 portion of the Catalog of Copyright Entries, Third Series, Motion Pictures, Vol 27. The title index of the same volume also lists 'Killers' under R560650.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, Jan-Dec 1973, Vol 27 No 1-2",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, and the recorded soundtrack shares the film's status. The renewal covers the motion picture as a whole, so I found no basis for treating the track as free.",
+          "source": "CCE 1973 renewal R560650",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts Hemingway's short story 'The Killers', first published in Scribner's Magazine in 1927. A work published in 1927 has passed the US term, so the source story itself is free to adapt. The film's own screenplay and expanded plot are part of the renewed motion picture and are not free.",
+          "source": "Wikisource, Men without Women / The Killers (headed 'First published in Scribner's Magazine in 1927')",
+          "url": "https://en.wikisource.org/wiki/Men_without_Women/The_Killers"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974,
+      1975
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "CCE Third Series, Motion Pictures Jan-Dec 1973 (renewal R560650 for The Killers)",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      },
+      {
+        "label": "CCE Third Series, Motion Pictures Jan-Dec 1974 (the following year's volume)",
+        "url": "https://archive.org/details/catalogofcopyrig3281213li"
+      },
+      {
+        "label": "US Copyright Office public records",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Killers (1946, Universal) was adapted from Hemingway's 1927 short story. It is often assumed to be free because it is a famous noir that circulates widely online, but that assumption is wrong. Universal renewed the copyright as renewal R560650, received 7 September 1973, in the Catalog of Copyright Entries.\n\nThe trap is that the film is still under copyright. Copies circulate online, but their presence says nothing about legal status. Only the Hemingway story, published in 1927, is free to adapt. If you want to reuse footage, treat the print, the soundtrack and the screenplay as owned by Universal and seek a licence.",
+  "faq": [
+    [
+      "Is the 1946 The Killers in the public domain?",
+      "No. Universal renewed the copyright as R560650, received 7 September 1973 and listed in the Catalog of Copyright Entries. The film remains protected, so copies found online are not a licence to reuse it."
+    ],
+    [
+      "Can I make my own adaptation of The Killers?",
+      "You can adapt Hemingway's short story, which was first published in 1927 and is past the US term. Do not copy the 1946 film's screenplay additions, characters or scenes, because those are part of the renewed film."
+    ]
+  ]
+}

@@ -1596,3 +1596,6 @@
 {"date": "2026-12-16", "id": "harvey-1950", "result": "queued", "reasons": []}
 {"date": "2026-12-16", "id": "the-hustler-1961", "result": "queued", "reasons": []}
 {"date": "2026-12-16", "id": "its-a-gift-1934", "result": "queued", "reasons": []}
+{"date": "2026-12-16", "id": "jailhouse-rock-1957", "result": "queued", "reasons": []}
+{"date": "2026-12-16", "id": "key-largo-1948", "result": "deferred", "reasons": ["crash KeyError: 'layers'"]}
+{"date": "2026-12-16", "id": "the-killers-1946", "result": "queued", "reasons": []}
