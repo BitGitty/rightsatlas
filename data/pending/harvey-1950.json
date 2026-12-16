@@ -1,0 +1,79 @@
+{
+  "id": "harvey-1950",
+  "title": "Harvey",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Not verified. An earlier automated catalog match suggested a renewal of HARVEY by Universal in the Catalog of Copyright Entries, but I did not open or read any entry, so I cannot confirm a renewal number, an original registration number, a renewal date or a claimant. For a film first published in 1950, the original 28-year term ran to the end of 1978, so the renewal year is 1978. Any renewal should therefore be looked for in the 1978 Motion Pictures volume (and the 1977 volume in case of an early filing). Until an entry is read and cited, the print's status is undetermined.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977 and 1978 volumes (not yet read)",
+          "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The recorded track in a sound film is normally part of the motion picture, so it would share the print's status. The print's status is undetermined, and I did not research any separate music registration or renewal, so the score is undetermined.",
+          "source": "Research note; no registration checked",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Mary Chase's stage play. I did not search any Catalog of Copyright Entries volume for the play's registration or renewal, so the play's status is undetermined.",
+          "source": "Research note; no catalog searched",
+          "url": "https://en.wikipedia.org/wiki/Harvey_(play)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1978
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “Harvey”; 1978+ renewals and assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the 1978 Motion Pictures volume (and 1977) and the Dramatic Compositions renewal volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Harvey is Universal's 1950 film adapted from Mary Chase's stage play. The film is often assumed to be free because it is old and widely circulated.\n\nThat assumption is not safe. I have not verified whether the film's copyright was renewed. For a 1950 film the renewal year was 1978, so the 1978 Catalog of Copyright Entries (Motion Pictures) is the place to check, along with the Copyright Office's public records. Until an entry is read and cited, the film's status is undetermined, and it should be treated as protected. The play it adapts is a separate work, and I have not searched for its registration or renewal, so its status is also undetermined. Do not treat a copy's presence online as a sign of public-domain status.",
+  "faq": [
+    [
+      "Is Harvey (1950) in the public domain?",
+      "Undetermined. I have not verified a renewal for the film, and I have not checked the play. A 1950 film's renewal year was 1978, so check the 1978 Catalog of Copyright Entries (Motion Pictures) and the Copyright Office records. Until then, treat it as protected. A copy being online does not change that."
+    ],
+    [
+      "Can I use clips from Harvey if I only use the film and not the play?",
+      "Do not assume so. The film's status is undetermined, so treat it as protected. The play it adapts is a separate work, and I have not checked its status. Short clips would need a fair-use analysis or a licence."
+    ]
+  ]
+}
