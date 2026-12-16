@@ -1,0 +1,85 @@
+{
+  "id": "key-largo-1948",
+  "title": "Key Largo",
+  "year": 1948,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, Jan-Dec 1975 (Vol. 29 Nos. 1-2) lists KEY LARGO, Warner Brothers Pictures, Inc., 10 reels, original registration LP 11750 dated 31 Jul 1948. The renewal was filed 13 Aug 1975 by United Artists Television, Inc. as proprietor of copyright in a work made for hire (PWH), renewal no. R611663. That filing falls in the 28th year after the 1948 registration, so the copyright was renewed on time.",
+          "source": "Catalog of Copyright Entries 1975 Motion Pictures, archive.org",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's score is credited to Max Steiner. The cited Wikipedia page confirms the credit but says nothing about copyright. I did not find a separate music registration or renewal for the Key Largo score, so whether the score is covered only by the sound film's registration or was also registered and renewed separately is unresolved.",
+          "source": "Wikipedia, Key Largo (film)",
+          "url": "https://en.wikipedia.org/wiki/Key_Largo_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film was adapted by Richard Brooks and John Huston from Maxwell Anderson's 1939 play Key Largo, which premiered 27 Nov 1939 at the Ethel Barrymore Theatre in New York. I did not find the play's renewal status, so this layer is unresolved. The play's term is separate from the film's.",
+          "source": "Wikipedia, Key Largo (play)",
+          "url": "https://en.wikipedia.org/wiki/Key_Largo_(play)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1975,
+      1976,
+      1977
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Key Largo”, ~1975, 1976, 1977)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Key Largo is the Warner Bros. noir directed by John Huston, released 16 July 1948. Max Steiner wrote the score, and Huston and Richard Brooks adapted Maxwell Anderson's 1939 verse play. People often ask about it because it is widely seen and easy to assume it has lapsed. It has not.\n\nThe studio registered it on 31 Jul 1948 as LP 11750. The 1975 Catalog of Copyright Entries lists renewal R611663, filed 13 Aug 1975 by United Artists Television, Inc. That is inside the renewal window, so the film's copyright was continued and the print is not in the public domain. The trap is that the film is old and often circulates online. The status of the Steiner score as a separate work is undetermined here, because no separate music registration or renewal was found. Anderson's play is a separate copyrighted work that is also still undetermined here.",
+  "faq": [
+    [
+      "Is Key Largo (1948) in the public domain in the US?",
+      "No. The 1975 Catalog of Copyright Entries lists renewal R611663 for Key Largo, filed 13 Aug 1975 by United Artists Television, Inc., so the film's copyright was renewed. Free copies online are not evidence of a lapse."
+    ],
+    [
+      "Can I use the Max Steiner score or the Maxwell Anderson story separately?",
+      "Not without clearing them. The status of the Steiner score as a separate work is undetermined here, because no separate music registration or renewal was found. The play the film is based on premiered in 1939, and its renewal status is unresolved here. Clear each separately before relying on it."
+    ]
+  ]
+}

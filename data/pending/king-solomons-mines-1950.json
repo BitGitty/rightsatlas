@@ -1,0 +1,85 @@
+{
+  "id": "king-solomons-mines-1950",
+  "title": "King Solomon's Mines",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures 1977, lists the renewal of KING SOLOMON'S MINES, by Loew's, Inc., © 20SEP50, LP348. The renewal claimant is Metro-Goldwyn-Mayer, Inc. (PWH), renewed 26SEP77 under K672525 / R672857. The Catalog of Copyright Entries volume was not read page by page here. The entry text comes from our script's catalog scan.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, Jan-Dec 1977 (Vol. 31, Nos. 1-2)",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score is part of the sound film as released. It shares the renewed MGM copyright, so it is not free to use separately from the print.",
+          "source": "Same renewal entry as the print",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The source novel is H. Rider Haggard's King Solomon's Mines, published in 1885. The underlying novel is older than the US term and is free to adapt. The 1950 screenplay and film are a separate, renewed work.",
+          "source": "Wikipedia, King Solomon's Mines (1950 film)",
+          "url": "https://en.wikipedia.org/wiki/King_Solomon%27s_Mines_(1950_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “King Solomon's Mines”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "King Solomon's Mines (1950) is MGM's Technicolor adaptation of H. Rider Haggard's 1885 adventure novel. Compton Bennett and Andrew Marton directed it, and it opened in the US in November 1950. Creators often assume a film this old is free to use. It is not.\n\nThe rights trap is the renewal. Loew's, Inc. registered the film on 20 September 1950 as LP348. Metro-Goldwyn-Mayer, Inc. renewed it on 26 September 1977 as R672857. That renewal keeps the print and its soundtrack under copyright. Only Haggard's novel is free to adapt, and the 1950 screenplay and film remain protected.",
+  "faq": [
+    [
+      "Is the 1950 King Solomon's Mines film public domain?",
+      "No. The Catalog of Copyright Entries for 1977 shows MGM renewing the 1950 copyright as R672857. The print and soundtrack remain protected."
+    ],
+    [
+      "Can I make my own film from Haggard's novel?",
+      "Yes. The novel was published in 1885, and the book itself is free to adapt. Do not copy the 1950 film's screenplay, characters as staged, or footage."
+    ]
+  ]
+}
