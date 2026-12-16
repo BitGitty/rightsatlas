@@ -1,0 +1,85 @@
+{
+  "id": "mildred-pierce-1945",
+  "title": "Mildred Pierce",
+  "year": 1945,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1973 volume (Parts 12-13, Vol 27 No 1-2) lists a renewal for MILDRED PIERCE, a photoplay in 12 reels by Warner Bros. Pictures, originally registered 20 Oct 1945 (L73). The renewal claimant is United Artists Television, Inc. (PWH), renewal dated 20 Dec 1972, number R543359. It was filed within the 28th-year window, so the 1945 copyright was renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures Jan-Dec 1973",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Max Steiner composed the score for this Warner Bros. film (per the film's Wikipedia article). The recorded track is part of the film and takes the film's status, so it is covered by the renewed copyright.",
+          "source": "Wikipedia, Mildred Pierce (film)",
+          "url": "https://en.wikipedia.org/wiki/Mildred_Pierce_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on James M. Cain's 1941 novel Mildred Pierce, published by Alfred A. Knopf. I did not check whether the novel's copyright was renewed, so the story layer is undetermined. The film's own renewal makes the point moot for reusing this film.",
+          "source": "Wikipedia, Mildred Pierce (novel)",
+          "url": "https://en.wikipedia.org/wiki/Mildred_Pierce_(novel)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1972,
+      1973,
+      1974
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Mildred Pierce”, ~1972, 1973, 1974)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Mildred Pierce is Michael Curtiz's 1945 Warner Bros. film of James M. Cain's 1941 novel, with a Max Steiner score. It was released in New York on 28 September 1945 and nationally on 20 October 1945. People often assume it is free to use because copies are everywhere online and because it is a famous mid-1940s studio picture. That assumption fails here.\n\nThe film was registered on 20 October 1945 and then renewed. The 1973 Catalog of Copyright Entries lists renewal R543359, dated 20 December 1972, with United Artists Television, Inc. as claimant. That renewal keeps the film, including its recorded score, under US copyright. The 1996 National Film Registry selection does not change that. Treat it as a rights-cleared-only title. Any copy circulating on the Internet Archive or elsewhere is unauthorized unless the rights holder licensed it.",
+  "faq": [
+    [
+      "Is Mildred Pierce (1945) in the public domain?",
+      "No. The 1973 Catalog of Copyright Entries lists a renewal, R543359, filed 20 December 1972 by United Artists Television, Inc. for the Warner Bros. film. The film is still under US copyright."
+    ],
+    [
+      "Can I use clips from the film or its Max Steiner score?",
+      "Not without a licence. The score is part of the film's recorded soundtrack and shares the film's renewed copyright. Fair use depends on your purpose and amount used, so ask the rights holder or a clearance professional for anything beyond brief commentary or criticism."
+    ]
+  ]
+}
