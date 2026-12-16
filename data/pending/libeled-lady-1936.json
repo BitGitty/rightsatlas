@@ -1,0 +1,70 @@
+{
+  "id": "libeled-lady-1936",
+  "title": "Libeled Lady",
+  "year": 1936,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No renewal record for Libeled Lady has been found in any source, and none is confirmed. On 2026-12-16 we tried the archive.org full text of the Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1963. The text is about 914,000 characters long. The fetch tool read only the first ~39,000 characters word for word, which cover titles from A to early B. It never reached the L section, so the volume was not searched for this title, and the scan was partial. Nothing in this check shows that an entry exists or that none exists. The 1964 Catalog of Copyright Entries, Motion Pictures volume has not been checked. Renewal status stays undetermined until the L entries are read in the 1963 and 1964 volumes or another Copyright Office record is checked.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips 1963 (archive.org) - only the A to early-B portion read; L section not reached",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1963,
+      1964
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips 1963 (archive.org) - read the L section for a Libeled Lady renewal entry",
+        "url": "https://archive.org/details/catalogofcopyr3171213libr"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) - browse the Motion Pictures volumes by hand, including the 1964 volumes",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Libeled Lady is a 1936 Metro-Goldwyn-Mayer comedy. Its US copyright status is not yet confirmed.\n\nNo renewal record has been found in any source. For a 1936 work, a renewal had to be filed in 1963 or 1964, the 27th and 28th years after publication. 1963 is the first year of that window. On 2026-12-16 we tried the 1963 Catalog of Copyright Entries volume on archive.org, but our read covered only the A to early-B titles. We never reached the L section, so that check does not show whether an entry exists. The 1964 volume has not been checked. Until the entries are read in the catalog or another Copyright Office record, treat the film as possibly still under copyright. Do not assume it is free to use. The score, story and any trailers or shorts would each need their own check.",
+  "faq": [
+    [
+      "Is Libeled Lady (1936) in the public domain in the US?",
+      "Not confirmed. No renewal record has been found, but the search is incomplete. Only part of the 1963 catalog volume was read, and the 1964 volume has not been checked. Do not treat the film as public domain until the renewal records have been checked directly."
+    ],
+    [
+      "Can I use clips from an Internet Archive copy?",
+      "Being hosted online does not make a film free to reuse. Unless the rights holder or a verified public-domain status says otherwise, assume you need a licence or a fair-use analysis for the specific clip."
+    ]
+  ]
+}

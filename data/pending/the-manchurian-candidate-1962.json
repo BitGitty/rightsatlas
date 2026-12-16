@@ -1,0 +1,77 @@
+{
+  "id": "the-manchurian-candidate-1962",
+  "title": "The Manchurian Candidate",
+  "year": 1962,
+  "country": "US",
+  "last_verified": "2026-12-16",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Our renewal script searched the US Copyright Office public records (renewals filed 1978 or later) for the title 'The Manchurian Candidate' in the years 1989-1991. It reported one registration number, RE0000463459, for a motion picture. UNVERIFIED: the record page loads, but its text is script-rendered and could not be read when we re-checked. The title, claimant and registration date are not confirmed here, so the film's status is undetermined. Confirm them in the Copyright Office public records (publicrecords.copyright.gov).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detail/RE0000463459"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The film is based on Richard Condon's 1959 novel. Our renewal script searched the US Copyright Office public records (renewals filed 1978 or later) for the novel's title and author in the years 1986-1988. It reported RE0000359011. UNVERIFIED: the record text is script-rendered and could not be read when we re-checked, so the title, claimant and date are not confirmed and the novel's status is undetermined. Confirm it in the Copyright Office public records (publicrecords.copyright.gov). The Stanford Copyright Renewal Database covers only renewals through 1977, so it is not the place to check this record.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detail/RE0000359011"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Per Wikipedia, Criterion Collection and Kino Lorber have each released the film on home video. Restoration credits were not confirmed from the publishers' pages. Home-video releases do not by themselves make a film free to reuse.",
+          "source": "Wikipedia, The Manchurian Candidate (1962 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Manchurian_Candidate_(1962_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1989,
+      1990,
+      1991
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Manchurian Candidate”, ~1989, 1990, 1991)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Manchurian Candidate was made by M.C. Productions and released through United Artists on 24 October 1962. David Amram wrote the score. The film is based on Richard Condon's 1959 novel.\n\nOur renewal search reported a motion-picture renewal number (RE0000463459) and a novel renewal number (RE0000359011). We could not read either record's text, so both are unverified and the status of the film and the novel is undetermined. Check both in the Copyright Office public records before relying on this page. We found no confirmed evidence that the film is free to reuse. Home-video editions are not free copies. Clearing a clip or the full film means going to the rights holders.",
+  "faq": [
+    [
+      "Is The Manchurian Candidate (1962) in the public domain?",
+      "Undetermined. Our search reported a renewal registration number, RE0000463459, but we could not read the record text, so the claimant and date are unverified. Copies on the Internet Archive or elsewhere are not licensed because they are online."
+    ],
+    [
+      "Can I use the novel's story or the score separately?",
+      "Not without permission. Richard Condon's 1959 novel may have been renewed (RE0000359011, unverified). We have not determined the status of David Amram's score or of any songs."
+    ]
+  ]
+}
