@@ -1,7 +1,7 @@
 """watchdog.py — runs on GitHub Actions, independent of the owner's PC.
 
 The PC runs research and the daily status report; if the PC is off or broken, that report
-never arrives and silence looks like "all fine". This checks the repo itself: if no research
+never arrives and silence looks like "all fine". This checks the repo itself: if
 no research run was logged for a full day, or nothing was published for 2+ days, it alerts on Telegram and fails.
 
   python scripts/watchdog.py           # check; alert via TELEGRAM_BOT_TOKEN/TELEGRAM_CHAT_ID env
