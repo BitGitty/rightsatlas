@@ -3,21 +3,34 @@
   "title": "The Maltese Falcon",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-10-27",
+  "last_verified": "2026-12-18",
   "byline": null,
   "layers": {
     "print": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "film_facts",
+          "note": "Wikipedia lists the 1931 film as a Warner Bros. Pictures production and release, directed by Roy Del Ruth, with Ricardo Cortez as Sam Spade and Bebe Daniels as Ruth Wonderly. Release date: June 13, 1931. Its renewal status has not been searched yet, so the print stays undetermined.",
+          "source": "Wikipedia, The Maltese Falcon (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1931_film)"
+        },
+        {
+          "type": "survival",
+          "note": "Wikipedia says 'A print has been held by the Library of Congress since the 1970s.' The film survives. Wikipedia gives no information on public availability or rights status.",
+          "source": "Wikipedia, The Maltese Falcon (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1931_film)"
+        }
+      ]
     },
     "score": {
       "status": "undetermined",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Sound film from Warner Bros.; the recorded track shares the film's own status, so it stays undetermined until the print's renewal status is settled. I could not fetch the CCE renewal volumes in this session, so no renewal search result is cited. (Stanford's renewal database would not help either, since it covers book renewals, not films.)",
-          "source": "Internet Archive item metadata",
-          "url": "https://archive.org/details/the-maltese-falcon-1931"
+          "type": "film_facts",
+          "note": "The film was produced by Warner Bros. Pictures. We did not find a source for who owns the soundtrack or score or whether they were separately registered, so this layer stays undetermined.",
+          "source": "Wikipedia, The Maltese Falcon (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1931_film)"
         }
       ]
     },
@@ -26,7 +39,7 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "The film is based on Dashiell Hammett's novel The Maltese Falcon, published in 1930. Works from 1930 entered the US public domain on January 1, 2026, and the Duke Center for the Study of the Public Domain Public Domain Day 2026 page lists the full book version of Hammett's novel among them.",
+          "note": "The Duke Center for the Study of the Public Domain's Public Domain Day 2026 page lists Dashiell Hammett's The Maltese Falcon (the full book version) among the books entering the US public domain on January 1, 2026.",
           "source": "Duke CSPD, Public Domain Day 2026",
           "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
         }
@@ -34,28 +47,38 @@
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "title_note",
+          "note": "Wikipedia says that for US television airings the film was retitled Dangerous Female to avoid confusion with the 1941 remake. We found no trademark information, so this layer stays undetermined.",
+          "source": "Wikipedia, The Maltese Falcon (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1931_film)"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "survival",
+          "note": "A print has been held by the Library of Congress since the 1970s, per Wikipedia. We found no information on restorations or on any restored version's copyright.",
+          "source": "Wikipedia, The Maltese Falcon (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Maltese_Falcon_(1931_film)"
+        }
+      ]
     }
   },
   "renewal_search": {
-    "renewal_years": [
-      1958,
-      1959,
-      1960
-    ],
+    "renewal_years": [],
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “The Maltese Falcon” (renewals ~1958, 1959, 1960)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959 (archive.org). A 1931 film's 28th-year renewal would most likely be filed in 1958 or 1959. Search the Renewal Registrations for Maltese Falcon and for renewals filed under Warner Bros. or Vitaphone. Not yet searched.",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1958 (archive.org). Search the Renewal Registrations here for the same names. Not yet searched.",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
         "label": "US Copyright Office public records (1978+ renewals/assignments)",
@@ -63,22 +86,16 @@
       }
     ]
   },
-  "watch": [
-    {
-      "url": "https://archive.org/details/the-maltese-falcon-1931",
-      "label": "The Maltese Falcon (1931), 78 min, uploaded November 2024",
-      "quality": "Uploader reports MKV and MP4 versions; the MKV is the higher-quality file"
-    }
-  ],
-  "editorial": "Warner Bros. released this first sound adaptation of Dashiell Hammett's novel on June 13, 1931. Roy Del Ruth directed, Ricardo Cortez played Sam Spade and Bebe Daniels played Ruth Wonderly. It is the pre-Code version, made a decade before the Humphrey Bogart film. A creator might want it for its frank content: the Wikipedia article on the film says the bathing scenes, strip-search sequence and homosexual subtext were censored in later versions. The Library of Congress has held a print since the 1970s.\n\nThe trap is the film's own copyright. It is a 1931 Warner Bros. release, so it was not public domain by term when this dossier was written. It could be public domain only if the 28-year renewal was missed, and I could not confirm that either way, so the print is marked undetermined. The underlying novel, published in 1930, is public domain by term as of January 1, 2026, and Duke's Public Domain Day page lists it. That frees the source story but not Warner's film. Check the Catalog of Copyright Entries yourself before reusing the film.",
+  "watch": [],
+  "editorial": "This dossier covers the 1931 Warner Bros. film of The Maltese Falcon and the Dashiell Hammett novel it is based on. The two have different status.\n\nThe novel is free. Duke's Public Domain Day 2026 page lists Hammett's The Maltese Falcon (the full book version) among the works that entered the US public domain on January 1, 2026. A creator can adapt the story.\n\nThe film's status is not settled. According to Wikipedia, it was directed by Roy Del Ruth, stars Ricardo Cortez and Bebe Daniels, and was released on June 13, 1931. It was later shown on US television as Dangerous Female. A print has been held by the Library of Congress since the 1970s, so the film survives. We have not yet searched the copyright renewal records. A renewal for a 1931 film would most likely appear in the 1958 or 1959 volumes of the Catalog of Copyright Entries, so those need checking, along with the original 1931 registration. Until then, treat the footage and soundtrack as unverified and do not reuse them.",
   "faq": [
     [
       "Is the 1931 Maltese Falcon film free to reuse?",
-      "Not confirmed. The film was published in 1931, so term expiry does not cover it. It would be free only if Warner Bros. failed to renew the copyright. I could not verify a renewal search, so treat the print as undetermined until you have checked the Catalog of Copyright Entries."
+      "We could not confirm that. We have not yet searched the copyright renewal records, which for a 1931 film would most likely be the 1958 and 1959 Catalog of Copyright Entries volumes. A print survives at the Library of Congress, but survival does not mean the film is free to reuse. Do not reuse footage or the soundtrack until the status is confirmed."
     ],
     [
       "Can I use Hammett's story or adapt the novel?",
-      "Yes for the 1930 novel. It was published in 1930 and entered the US public domain on January 1, 2026, and Duke's Public Domain Day 2026 page lists it. That does not free Warner's 1931 screenplay or the 1941 film. Check any character or franchise marks separately."
+      "Yes for the novel. Duke's Public Domain Day 2026 page lists The Maltese Falcon (the full book version) among the works that entered the US public domain on January 1, 2026. That does not settle the status of the 1931 film's footage or screenplay. Check any character or franchise marks separately."
     ]
   ]
 }
