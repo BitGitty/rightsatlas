@@ -1,0 +1,97 @@
+{
+  "id": "variety-1925",
+  "title": "Variety",
+  "year": 1925,
+  "country": "DE",
+  "last_verified": "2026-12-18",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released in Germany 16 November 1925. A work published in 1925 had its US term end after 95 years, on 31 December 2020. It entered the US public domain on 1 January 2021.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2021",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2021/"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "This is a German production. Any URAA restoration (17 U.S.C. 104A) in 1996 could last only as long as the US term for a 1925 work, which is 95 years from publication. That term ended 31 December 2020, so nothing remains restored.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2021",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2021/"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a silent film. The images are free, but any score on a modern copy is a separate recording and may be protected.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/details/variety-1925-by-ewald-andre-dupont"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts the novel 'Der Eid des Stephan Huller' by Felix Hollaender, published in 1912. A 1912 work has been in the US public domain by term for many years.",
+          "source": "Wikipedia, Variety (1925 film)",
+          "url": "https://en.wikipedia.org/wiki/Variety_(1925_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953,
+      1954
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Variety”, ~1952, 1953, 1954)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/variety-1925-by-ewald-andre-dupont",
+      "label": "Variety (1925), Internet Archive",
+      "quality": "Internet Archive item described as a 1080p restoration; the item's own description says public domain in USA."
+    }
+  ],
+  "editorial": "Variety (Varieté) is a silent drama directed by E. A. Dupont for UFA and released in Germany on 16 November 1925. Emil Jannings plays Boss Huller, with Lya De Putti, Maly Delschaft, Warwick Ward and Georg John in the cast. Karl W. Freund and Carl Hoffmann shot it. It is based on Felix Hollaender's 1912 novel. A reuser wants it for Jannings's performance and for Freund's moving camera.\n\nThe film is a German work of 1925, and its US term ended on 31 December 2020. That puts the print in the US public domain. The rights trap is the copy, not the film. Any score, intertitle translation or other material added to a modern release is a separate work and may still be protected. Check what a given copy adds before you reuse it, and prefer a plain scan of the film itself.",
+  "faq": [
+    [
+      "Can I use the 1925 film Variety in a US project?",
+      "The film itself is in the US public domain, because its US term ended on 31 December 2020. Check each source copy for added material, such as a modern score or new titles, which may be protected."
+    ],
+    [
+      "Does the German origin or the URAA affect Variety?",
+      "No. Any restored copyright could last only until 95 years after publication, which for a 1925 film was the end of 2020. This covers US use only. Rights in other countries follow their own terms."
+    ]
+  ]
+}
