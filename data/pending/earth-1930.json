@@ -1,0 +1,104 @@
+{
+  "id": "earth-1930",
+  "title": "Earth",
+  "year": 1930,
+  "country": "SU",
+  "last_verified": "2026-12-18",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Earth was released 8 April 1930. A US work first published in 1930 had its full term run out at the end of 2025, so the 1930 print is public domain in the US by term as of 2026.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2026 (works from 1930)",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Earth is a Soviet work, so URAA restoration (17 U.S.C. 104A) is the question to ask. Restoration only revives protection for the remainder of the normal US term. That term for a 1930 publication has now expired, so restoration leaves no protection on the 1930 print.",
+          "source": "US Copyright Office, Circular 38B: Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Earth is a silent film. The 1930 images are free. Wikipedia lists three scores: Levko Revutsky (original release), Vyacheslav Ovchinnikov (1971 restoration) and DakhaBrakha (2012 remaster). Any modern recording of a score on a circulating copy is a separate work with its own protection. Check which score is on your copy.",
+          "source": "Wikipedia, Earth (1930 film)",
+          "url": "https://en.wikipedia.org/wiki/Earth_(1930_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Dovzhenko wrote the screenplay himself. It was not adapted from a prior published work. It was published with the 1930 film, so its US term has expired like the print's.",
+          "source": "Wikipedia, Earth (1930 film); Duke CSPD Public Domain Day 2026",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia records a 1971 restoration with a score by Vyacheslav Ovchinnikov. It also records a 2012 restoration and remaster by the National Oleksandr Dovzhenko Film Center with music by DakhaBrakha, premiered at the 2012 Odesa International Film Festival. A faithful restoration adds no new US copyright in the 1930 images. The new music, and any added or translated titles, can be protected.",
+          "source": "Wikipedia, Earth (1930 film)",
+          "url": "https://en.wikipedia.org/wiki/Earth_(1930_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1957,
+      1958,
+      1959
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Earth”, ~1957, 1958, 1959)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/earth-1930",
+      "label": "Earth (1930) - Alexander Dovzhenko, Internet Archive",
+      "quality": "unverified print; silent film, check which score is on the copy"
+    }
+  ],
+  "editorial": "Earth (Zemlya) is Alexander Dovzhenko's 1930 silent film about collectivization in Ukraine and the hostility of kulak landowners. It was released on 8 April 1930, with Danylo Demutsky as cinematographer. It is the last part of Dovzhenko's Ukraine trilogy, after Zvenigora and Arsenal. Editors and teachers want it because it is a standard film-school text. The images can be cut into essays, compilations and documentaries.\n\nThe 1930 print has passed out of US term, and since the film is Soviet, URAA restoration leaves no remaining protection on it. The trap is the soundtrack. The film is silent, but the best-known copies carry later music. Wikipedia lists a 1971 restoration scored by Vyacheslav Ovchinnikov and a 2012 remaster scored by DakhaBrakha. Use a copy without those scores, or add your own music.",
+  "faq": [
+    [
+      "Can I use footage from Earth (1930) in my own video?",
+      "Yes for the 1930 images. Their US term has run out. Take them from a copy with no modern music, or from a source that states the music's status. A modern score, or newly added or translated titles, is not covered by the film's expiry."
+    ],
+    [
+      "Does the 2012 DakhaBrakha version count as free?",
+      "Not the music. The 2012 remaster paired the film with a new score by DakhaBrakha. A faithful restoration adds no new US copyright to the 1930 images, but the new music and any added material can be protected. Use a copy without that score."
+    ]
+  ]
+}
