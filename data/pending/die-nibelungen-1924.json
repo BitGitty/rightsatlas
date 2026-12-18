@@ -1,0 +1,108 @@
+{
+  "id": "die-nibelungen-1924",
+  "title": "Die Nibelungen",
+  "year": 1924,
+  "country": "DE",
+  "last_verified": "2026-12-18",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The dossier's own calculation: a work first published in 1924 has a 95-year term that ended on 31 December 2019, so the print has been in the US public domain since 1 January 2020. Duke CSPD's Public Domain Day 2020 page states that works from 1924 entered the public domain on 1 January 2020 and that the 1998 Copyright Term Extension Act gave works published from 1923 through 1977 a 95-year term. The page does not name this film.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2020",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2020/"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Decla-Bioscop made the film in the Weimar Republic. This is the dossier's own legal reasoning, not a finding from Duke: any US copyright would have come from URAA restoration, which would run no longer than 95 years from first publication. For a 1924 publication that ended on 31 December 2019, so restoration adds no live protection. The Duke page does not discuss foreign films or the URAA.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2020 (95-year term for 1924 works)",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2020/"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia gives the release dates of Part 1 (Siegfried) as 14 February 1924 and Part 2 (Kriemhild's Revenge) as 26 April 1924, and names Decla-Bioscop as the production company in the Weimar Republic. It says Siegfried was released in the United States on 23 August 1925 and Kriemhild's Revenge in the US in 1928. These dates rest on Wikipedia alone. An archive source such as filmportal.de or the Murnau Foundation has not been checked.",
+          "source": "Wikipedia, Die Nibelungen (1924 film)",
+          "url": "https://en.wikipedia.org/wiki/Die_Nibelungen_(1924_film)"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Gottfried Huppertz composed the original score. This is a silent film, so the images are free. A modern copy that carries a newly composed or newly recorded score has a separate recording, and that recording can be protected. Check who made the soundtrack on the specific copy before reusing it.",
+          "source": "Wikipedia, Die Nibelungen (1924 film)",
+          "url": "https://en.wikipedia.org/wiki/Die_Nibelungen_(1924_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the Nibelungenlied, an epic poem written around AD 1200. That source is far outside any copyright term.",
+          "source": "Wikipedia, Die Nibelungen (1924 film)",
+          "url": "https://en.wikipedia.org/wiki/Die_Nibelungen_(1924_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Die Nibelungen”, ~1951, 1952, 1953)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1924, Motion Pictures (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyrig2112libr"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/die-nibelungen-siegfried-1924-restored-movie-576p-sd",
+      "label": "Die Nibelungen: Siegfried (1924), Internet Archive",
+      "quality": "unverified"
+    },
+    {
+      "url": "https://archive.org/details/die-nibelungen-kriemhilds-revenge-1924",
+      "label": "Die Nibelungen: Kriemhild's Revenge (1924), Internet Archive",
+      "quality": "unverified"
+    }
+  ],
+  "editorial": "Fritz Lang's Die Nibelungen is a two-part silent epic made at Decla-Bioscop. Siegfried came out on 14 February 1924 and Kriemhild's Revenge on 26 April 1924. Both parts retell the Nibelungenlied, the poem written around AD 1200. Gottfried Huppertz composed the original score. A creator would want it for its heavily stylised sets and its dragon and hero imagery, and because it is one of the best-known German silent features.\n\nThe film was published in 1924, so the US term ran out at the end of 2019 and the picture itself is free to reuse in the US. Foreign status does not change that on our reasoning, because even a URAA-restored copyright would have lasted only until the same date. The trap is the soundtrack on a given copy. Most modern releases add a new score or recording, and new intertitles or translations are also a separate layer. Use a copy whose audio and titles you can trace.",
+  "faq": [
+    [
+      "Can I reuse footage from Die Nibelungen in a video?",
+      "In the US, yes for the 1924 images. Siegfried and Kriemhild's Revenge were both published in 1924, and their US term ended on 31 December 2019. Check the audio and any added titles on the copy you take footage from. A modern score or newly written titles can still be protected."
+    ],
+    [
+      "Is the Nibelungen story itself free to adapt?",
+      "Yes. The film is drawn from the Nibelungenlied, a poem from around AD 1200. The 1924 film's own images are also in the US public domain. Modern retellings, scores and restorations you build on may carry their own rights."
+    ]
+  ]
+}
