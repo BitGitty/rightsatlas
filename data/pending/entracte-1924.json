@@ -1,0 +1,100 @@
+{
+  "id": "entracte-1924",
+  "title": "Entr'acte",
+  "year": 1924,
+  "country": "FR",
+  "last_verified": "2026-12-18",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Entr'acte is a French film, so its US status turns on 17 U.S.C. §104A (URAA restoration) and not on renewal. Under §104A, a foreign work still protected in its source country on 1 January 1996, and in the US public domain only because of a formality failure, had US copyright restored. A restored copyright lasts for the remainder of the term the work would have had in the US. For a work first published in 1924 that term is 95 years from publication, which would end on 31 December 2019. Two premises are not confirmed here. First, this dossier has no source showing the film was still protected in France on 1 January 1996, so restoration is expected under §104A but unverified for this film. Second, the 1924 first-publication date is not independently confirmed. The Internet Archive record gives the date as 1924-12 and carries a Public Domain Mark, but that is the uploader's label and not proof of expiry. A Paris stage premiere is not necessarily publication or release of the film. A French release or distribution record would settle the date.",
+          "source": "17 U.S.C. §104A (Cornell LII text)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "General rule only: the 1996 URAA restoration revived foreign works that were still protected in their home country and had lost US protection through missed formalities. This circular does not address Entr'acte specifically.",
+          "source": "US Copyright Office, Circular 38B (URAA restored copyrights)",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Erik Satie composed the music for the film, per the Internet Archive description. Modern releases often replace or re-record the music, and that new recording or arrangement can be protected separately.",
+          "source": "Internet Archive item record",
+          "url": "https://archive.org/details/entr-acte-1924-rene-clair"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is credited to Francis Picabia and René Clair and appears to be an original work, not an adaptation. As a foreign work dated 1924 it would fall under the same §104A analysis as the print, with the same unverified premises: French protection on 1 January 1996 and the 1924 first-publication date. If both hold, any restored US copyright would have ended on 31 December 2019.",
+          "source": "17 U.S.C. §104A (Cornell LII text)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Internet Archive metadata credits Fondazione Cineteca Italiana. This is credited by the uploader and is unverified. No restoration year or primary archival source was found. As general guidance, a faithful photographic restoration is usually thought to add no new copyright in the images. Any new score, new or translated intertitles, or added material in a given release can be protected.",
+          "source": "Internet Archive item record",
+          "url": "https://archive.org/details/entr-acte-1924-rene-clair"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — Motion Pictures, renewals, 1951–1953 volumes (printed catalogs, browse by hand). A missing renewal would not matter for a URAA-restored foreign film.",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ records only; does not cover 1951–53 renewals)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/entr-acte-1924-rene-clair",
+      "label": "Entr'Acte (Interlude) - 1924 - René Clair",
+      "quality": "restored copy (credited by the uploader, unverified)"
+    }
+  ],
+  "editorial": "Entr'acte is a short French film directed by René Clair from an idea by Francis Picabia. It is dated 1924 and was shown in Paris as the interlude of the Ballets Suédois production Relâche. Erik Satie composed the music, per the Internet Archive description. Creators like it as a Dada-era short that can be sampled, scored anew or screened.\n\nIts US status is not settled in this dossier. As a foreign film dated 1924, it is expected to fall under the URAA restoration rule in 17 U.S.C. §104A. If it was still protected in France on 1 January 1996 and was first published in 1924, any restored US copyright would have ended on 31 December 2019. We have not confirmed either point. Check French protection in 1996 and the film's first release date before relying on the images being free. The rights trap is also in the copy you pick. The Internet Archive metadata credits a Fondazione Cineteca Italiana restoration, but that is unverified. A release with a new score, new intertitles or added material can carry protection for those additions. Take the film from a copy whose music and titles you can clear, or add your own.",
+  "faq": [
+    [
+      "Can I use Entr'acte in my own video or screening in the US?",
+      "Probably for the images, but this is not verified. If the film was published in 1924 and was protected in France on 1 January 1996, any restored US copyright would have ended on 31 December 2019. Neither point is confirmed here. Check the music and any added titles on the specific copy you use."
+    ],
+    [
+      "Is Satie's music free to use with the film?",
+      "Satie composed the original score, but a modern recording of it is a separate work that can be protected. Many releases also use a different, newer score. Use a recording you have cleared, or record your own."
+    ]
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "spies-1928",
+  "title": "Spies",
+  "year": 1928,
+  "country": "DE",
+  "last_verified": "2026-12-18",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released 22 March 1928. A work published in 1928 reached the end of its US term on 31 December 2023, so the 1928 print has been in the US public domain since 1 January 2024. Duke CSPD's Public Domain Day 2024 page covers works from 1928.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2024",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Spione is a German production, so the question is whether URAA restoration still protects it. It does not. A restored foreign work gets the remainder of a US term of 95 years from publication, and for a 1928 publication that ended on 31 December 2023. No restored copyright is left in the print.",
+          "source": "Duke CSPD, Public Domain Day 2024 (1928 works)",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. Werner R. Heymann is credited as its composer. The 1928 print is free, but any score on a modern copy is a separate recording or arrangement and may be protected. Use a copy with no score, or one with a score you have cleared.",
+          "source": "Wikipedia, Spione (infobox)",
+          "url": "https://en.wikipedia.org/wiki/Spione"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Thea von Harbou and Fritz Lang are credited as the film's writers. The page does not describe the film as based on an earlier novel. Harbou's novel of the same name followed the film. The screenplay was published as the 1928 film, so its US term ended 31 December 2023.",
+          "source": "Duke CSPD, Public Domain Day 2024 (1928 works); Wikipedia, Spione",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Friedrich Wilhelm Murnau Foundation restored the film in 2003-2004 to 143 minutes. It built the restoration from a Prague nitrate print completed with other archive copies, and it recreated the lost opening credits from censorship cards. A faithful restoration adds no new US copyright. The recreated credits and any new titles or music on the Kino International DVD and Blu-ray are added material that may be protected.",
+          "source": "Wikipedia, Spione",
+          "url": "https://en.wikipedia.org/wiki/Spione"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1955,
+      1956,
+      1957
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Spies”, ~1955, 1956, 1957)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/spione-1928-1080p",
+      "label": "Spione (1928), UFA, 1080p, about 150 min",
+      "quality": "HD"
+    },
+    {
+      "url": "https://archive.org/details/spies.-1928engsub",
+      "label": "Spies (1928), English subtitles, about 150 min",
+      "quality": "HD"
+    }
+  ],
+  "editorial": "Spies (Spione) was released on 22 March 1928 as the first film from Fritz Lang's own company, Fritz Lang-Film GmbH. UFA distributed it, Erich Pommer produced it, and Lang wrote it with Thea von Harbou. It is a silent spy thriller with an original score by Werner R. Heymann. A creator would want it for the 1928 Weimar spy-thriller imagery and for Lang's pacing. The Internet Archive holds 1080p copies of about 150 minutes.\n\nThe print is the free part. The film is a German work from 1928, and its US term ran out on 31 December 2023, so the URAA left no restored copyright in it. The traps are in the copies. The Murnau Foundation restored it in 2003-2004 from a Prague nitrate print and recreated the lost opening credits from censorship cards. The Kino International disc may carry added material, and a modern score is a separate recording. Take the picture from a clean source and check what the copy adds before reusing it.",
+  "faq": [
+    [
+      "Can I reuse footage from Spies (1928) in a US project?",
+      "Yes for the 1928 picture. Its US term ended on 31 December 2023. Check what your copy adds: a modern score, recreated credits or new titles can still be protected."
+    ],
+    [
+      "Does the Murnau Foundation restoration have its own copyright?",
+      "A faithful restoration adds no new US copyright. Material it adds, such as recreated credits, new titles or a new score, can be protected, so reuse only the unaltered 1928 picture."
+    ]
+  ]
+}
