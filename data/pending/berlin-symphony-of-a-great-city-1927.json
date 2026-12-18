@@ -1,0 +1,109 @@
+{
+  "id": "berlin-symphony-of-a-great-city-1927",
+  "title": "Berlin: Symphony of a Great City",
+  "year": 1927,
+  "country": "DE",
+  "last_verified": "2026-12-18",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Duke CSPD states that copyrighted works from 1927 entered the US public domain on 1 January 2023 under the 95-year term. This is a general statement about the 1927 cohort. The page does not list this film. Wikipedia gives the film's release as 23 September 1927 in Germany and 13 May 1928 in the US. A renewal, if one was ever filed, could only have affected the 95-year term, which ended on 31 Dec 2022. The film became public domain in the US on 1 Jan 2023 either way. No renewal search result is recorded here.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023 (general term statement); Wikipedia for release dates (secondary)",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "This is a German-origin work, so URAA restoration (17 U.S.C. 104A) is the only route to US protection. Any restored US copyright runs only for the remainder of the normal US term, which is 95 years from 1927 publication and ended in 2022. Restoration therefore cannot keep the 1927 print protected today.",
+          "source": "17 U.S.C. 104A(a)(1)(B) and (a)(2)",
+          "url": "https://www.copyright.gov/circs/circ18.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent and Edmund Meisel composed its original score. The 1927 score's US term has also expired. Wikipedia reports that DJ Spooky re-scored the film at Tate Modern in 2006. I have not checked this against a primary source such as the Tate listing, so treat the year and venue as unverified. Any modern recording or new score is a separate work or recording. Check the rights in whichever copy you use.",
+          "source": "Wikipedia article on the film (secondary, not primary)",
+          "url": "https://en.wikipedia.org/wiki/Berlin:_Symphony_of_a_Great_City"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is a non-fiction city portrait. The Wikipedia article does not state any underlying literary source, but I have not found a source that confirms there is none. The Duke page does not cover this question. The film's own 1927 term has expired in the US.",
+          "source": "Wikipedia article on the film (secondary; silent on a literary source)",
+          "url": "https://en.wikipedia.org/wiki/Berlin:_Symphony_of_a_Great_City"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says a restored version was shown in 2007 with live orchestral accompaniment by the Rundfunk-Sinfonieorchester Berlin. I could not confirm this from a primary source. I could not confirm whether it was a restored film print or a performance of a reconstructed score, or which archive or restorer was involved. I also could not confirm whether any commercial release carries new titles or a new score.",
+          "source": "Wikipedia article on the film (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Berlin:_Symphony_of_a_Great_City"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Berlin: Symphony of a Great City”, ~1954, 1955, 1956)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/berlin-symphony-of-a-great-city-1927-tmdb222",
+      "label": "Berlin: Symphony of a Great City (1927), Internet Archive",
+      "quality": "unverified copy; check the score and picture quality yourself"
+    },
+    {
+      "url": "https://archive.org/details/BerlinSymphonyofaGreatCity",
+      "label": "Berlin: Symphony of a Great City, Internet Archive (alternate upload)",
+      "quality": "unverified copy; user upload"
+    }
+  ],
+  "editorial": "Walter Ruttmann's Berlin: Symphony of a Great City is a silent city-portrait film that follows one day in Berlin, with Edmund Meisel's score. It premiered in Germany on 23 September 1927 and reached the US on 13 May 1928, according to Wikipedia. Wikipedia lists Fox Europa as its European distributor. Because it was published in 1927, the picture is free of US copyright by term. The original 1927 footage and any original titles are free to reuse and remix. Titles added in later restorations or re-releases may be separately protected.\n\nThe trap is the version you use. The picture is free, but a modern soundtrack is a separate work. Examples are a re-scoring such as the one Wikipedia reports DJ Spooky made for Tate Modern in 2006, an orchestral recording, or a new electronic dub. A restored or re-released copy may also add new titles or music. Check which copy you are using and use a clean, silent source or your own score. Foreign origin does not change this, because any URAA restoration could last only to the end of the US term.",
+  "faq": [
+    [
+      "Can I upload Berlin: Symphony of a Great City to YouTube or sell it?",
+      "You can use the 1927 picture freely in the US. Use a copy without a modern soundtrack, or add your own music. A re-scored or restored edition may carry separate rights in its added music or titles, so avoid those unless you have a licence."
+    ],
+    [
+      "Does the German origin bring back US copyright under the URAA?",
+      "No. URAA restoration applies only for the remainder of the US term, and a 1927 film's 95-year term ended in 2022. The film is free in the US, but other countries have their own terms."
+    ]
+  ]
+}
