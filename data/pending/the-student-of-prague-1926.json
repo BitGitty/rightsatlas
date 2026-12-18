@@ -1,0 +1,105 @@
+{
+  "id": "the-student-of-prague-1926",
+  "title": "The Student of Prague",
+  "year": 1926,
+  "country": "DE",
+  "last_verified": "2026-12-18",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Filmportal.de lists the film as a German feature film of 1926 with its premiere (Uraufführung) on 25 October 1926 at the Capitol in Berlin. Wikipedia gives the same date. Duke CSPD's Public Domain Day 2022 page confirms the general rule that works first published in 1926 entered the US public domain on 1 January 2022 (95-year term). Duke's page is cited only for that general rule, not for this film.",
+          "source": "Filmportal.de, Der Student von Prag (1926); Duke Center for the Study of the Public Domain, Public Domain Day 2022",
+          "url": "https://www.filmportal.de/en/movie/der-student-von-prag_ea43d4a711285006e03053d50b37753d"
+        },
+        {
+          "type": "term_expiry",
+          "note": "General US term rule only: Duke's page states that works from 1926 entered the US public domain on 1 January 2022. It does not name this film.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2022",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2022/"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "This is a German-origin film. URAA section 104A restoration gives a restored work only the remainder of the US term it would otherwise have had, and the 1926 term has already run out. Restoration therefore adds no protection to the 1926 print. This follows from the general 1926-to-2022 rule on Duke's page; Duke does not name this film. No US renewal search has been run for this dossier.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2022",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2022/"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. Filmportal.de credits Willy Schmidt-Gentner with \"Kino-Musik\" (cinema music), and Wikipedia's infobox also credits him with music. I did not verify that this was the original 1926 score or that it survives. The images are free, but any score on a modern copy is a separate recording, and a newer score may still be protected.",
+          "source": "Filmportal.de, Der Student von Prag (1926); Wikipedia, The Student of Prague (1926 film)",
+          "url": "https://www.filmportal.de/en/movie/der-student-von-prag_ea43d4a711285006e03053d50b37753d"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Hanns Heinz Ewers and Henrik Galeen are credited with the screenplay (Filmportal.de and Wikipedia). Wikipedia says the film had previously been made as The Student of Prague (1913). I did not confirm the publication dates or authors of the underlying literary sources, so the story layer is left open.",
+          "source": "Filmportal.de, Der Student von Prag (1926); Wikipedia, The Student of Prague (1926 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Student_of_Prague_(1926_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia states: \"The Munich Film Archive released a 113 minute restored version in 1999, featuring new music and tinting.\" It also gives 91 minutes as the original runtime. I found no label or archive page, and no composer credit, for the new music. New music or other added material in a restoration may be protectable. A faithful restoration of the images adds no new US copyright.",
+          "source": "Wikipedia, The Student of Prague (1926 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Student_of_Prague_(1926_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1953,
+      1954
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Student of Prague”, ~1953, 1954)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/1926-the-student-of-prague",
+      "label": "1926 The Student of Prague (Internet Archive, MP4, about 91 min)",
+      "quality": "Unverified. I did not re-fetch this page, so the format, resolution, runtime and source of this copy are unconfirmed. I did not confirm the film's survival or completeness, or whether this copy is the original cut or a restoration."
+    }
+  ],
+  "editorial": "Der Student von Prag (1926) is Henrik Galeen's remake of the 1913 German film of the same name. Galeen and Hanns Heinz Ewers are credited with the screenplay (Filmportal.de, Wikipedia). It premiered in Berlin on 25 October 1926 (Filmportal.de, Wikipedia). For a creator it is a German Expressionist-era story of a bargain, a double and a duel.\n\nThe 1926 print is in the US public domain by term, since works from 1926 entered the public domain on 1 January 2022. No US renewal search has been run for this dossier. The trap is the version you pick up. Per Wikipedia, the Munich Film Archive released a 113-minute restored version in 1999 with new music and tinting. I found no label page or composer credit for that music. Added material in a modern release may be protected even though the underlying images are free. Use a copy with no modern score, or pair it with a score you have cleared. Willy Schmidt-Gentner is credited with the music (Filmportal.de, Wikipedia), and I did not verify that the original score survives. I could not confirm the original literary sources, so the story layer stays open.",
+  "faq": [
+    [
+      "Can I upload The Student of Prague (1926) to YouTube or use clips in my own film?",
+      "The 1926 images are in the US public domain by term, so the print itself can be used. Check the copy you use. Per Wikipedia, the 1999 Munich Film Archive restoration has new music and tinting, which may be protected. Use a source copy without a modern score, or clear the score."
+    ],
+    [
+      "Does the 1996 URAA restoration of foreign films affect this German film?",
+      "No. URAA restoration only gives a restored work the remainder of the US term it would otherwise have had. For a 1926 film that term has already expired. Duke's page confirms the general rule that 1926 works entered the US public domain on 1 January 2022."
+    ]
+  ]
+}
