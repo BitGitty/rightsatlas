@@ -341,11 +341,6 @@
    "film": "doa-1950",
    "kind": "evidence"
   },
-  "1926-faust": {
-   "ok": false,
-   "film": "faust-1926",
-   "kind": "watch"
-  },
   "ecatma-FLASH_GORDON_1936_BUSTER_CRABBE_-_The_Old_Time_TV_Show-uihx2p909ac": {
    "ok": true,
    "film": "flash-gordon-1936",
@@ -1098,11 +1093,6 @@
   }
  },
  "repaired": [],
- "dropped": [
-  {
-   "film": "faust-1926",
-   "was": "1926-faust"
-  }
- ],
+ "dropped": [],
  "unrepaired_evidence": []
 }
