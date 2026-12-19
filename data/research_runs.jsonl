@@ -1699,3 +1699,6 @@
 {"date": "2026-12-20", "id": "triumph-of-the-will-1935", "result": "blocked", "reasons": ["not_pd/restored claim without a renewal-registration citation"]}
 {"date": "2026-12-20", "id": "dracula-1958", "result": "blocked", "reasons": ["not_pd/restored claim without a renewal-registration citation"]}
 {"date": "2026-12-20", "id": "north-by-northwest-1959", "result": "deferred", "reasons": ["machine: That background task was a no-op. It returned \"OK\" and has no effect on the dossier.\n\nClosed: no browser, servers or temp files were opened. The JSON above stands as my answer."]}
+{"date": "2026-12-20", "id": "north-by-northwest-1959", "result": "blocked", "reasons": ["not_pd/restored claim without a renewal-registration citation"]}
+{"date": "2026-12-20", "id": "the-marx-brothers-monkey-business-1931", "result": "blocked", "reasons": ["title/year does not match the queue row"]}
+{"date": "2026-12-20", "id": "dr-strangelove-1964", "result": "blocked", "reasons": ["not_pd/restored claim without a renewal-registration citation"]}
