@@ -2,7 +2,7 @@
  "checked": "2026-12-19",
  "items": {
   "catalogofcopyrig391213lib": {
-   "ok": true,
+   "ok": false,
    "film": "4-devils-1928",
    "kind": "evidence"
   },
@@ -1094,5 +1094,10 @@
  },
  "repaired": [],
  "dropped": [],
- "unrepaired_evidence": []
+ "unrepaired_evidence": [
+  {
+   "film": "4-devils-1928",
+   "was": "catalogofcopyrig391213lib"
+  }
+ ]
 }
