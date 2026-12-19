@@ -3,7 +3,7 @@
   "title": "The Great Rupert",
   "year": 1950,
   "country": "US",
-  "last_verified": "2026-12-05",
+  "last_verified": "2026-12-20",
   "byline": null,
   "layers": {
     "print": {
@@ -11,7 +11,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia and the Internet Archive item description both say the film entered the public domain in 1978 when its 28-year copyright term lapsed without renewal. Both are secondary claims. Two Catalog of Copyright Entries motion-picture volumes were searched for \"Great Rupert\" in the OCR text available and returned no hit: the 1977 volume (Third Series, Parts 12-13, Jan-Dec 1977) and the Jan-June 1978 volume (Fourth Series, Part 4). Partial OCR coverage is not excluded. The July-December 1978 and 1979 volumes were not checked, and the Copyright Office public catalog was not searched. A text search of OCR scans is not proof of absence, so non-renewal is not established. Stanford's renewal database covers books only and is not a source for a film. The Internet Archive Public Domain Mark is an uploader label, not a rights record.",
+          "note": "Wikipedia and the Internet Archive item description both say the film entered the public domain \"in 1978\" when its 28-year copyright term lapsed without renewal. Both are secondary claims, and the date needs correcting. For a film published on March 1, 1950, the first 28-year term ran to Dec 31, 1978. The renewal window was calendar 1978 only. If no renewal was filed, the film would be in the public domain from Jan 1, 1979, not in 1978. The only Catalog of Copyright Entries volume checked that falls in the renewal window is the Jan-June 1978 motion-picture volume (Fourth Series, Part 4). A text fetch of its OCR file found no \"Great Rupert\", but only part of the file was read before the fetch was truncated. That empty result is not evidence of non-renewal. The 1977 volume (Third Series, Parts 12-13) is outside the renewal window and says nothing about renewal. The July-December 1978 and 1979 volumes were not checked, and the Copyright Office public catalog was not searched. Non-renewal is not established. Stanford's renewal database covers books only and is not a source for a film. The Internet Archive Public Domain Mark is an uploader label, not a rights record.",
           "source": "Wikipedia, The Great Rupert; Internet Archive metadata for the-great-rupert_202601",
           "url": "https://en.wikipedia.org/wiki/The_Great_Rupert"
         }
@@ -33,7 +33,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia says the film is based on a story by Ted Allan that was published as a children's book, Willie the Squowse. The article gives no publication date for the book, and no renewal of its copyright was checked.",
+          "note": "Wikipedia says the film is based on a story by Ted Allan, purchased by George Pal in June 1948, that has also been published as a children's book, Willie the Squowse. The article gives no publication date for the book, and no renewal of its copyright was checked.",
           "source": "Wikipedia, The Great Rupert",
           "url": "https://en.wikipedia.org/wiki/The_Great_Rupert"
         }
@@ -48,8 +48,8 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "A colorized DVD of the film was released in 2003 under the title A Christmas Wish. Wikipedia credits 20th Century Fox and Legend Films with that release, but this dossier could not confirm who did the colorization. A separate Legend Films colorized and restored edition has been reported, but its date and details were not confirmed, so none is given here. Colorization can carry its own copyright. A faithful copy of the black-and-white original adds none.",
-          "source": "Wikipedia, The Great Rupert",
+          "note": "Wikipedia says that in 2003 20th Century Fox and Legend Films released a colorized version of the film on DVD under the title A Christmas Wish, with an audio commentary by Terry Moore. Colorization can carry its own copyright, and so can the commentary track. A faithful copy of the black-and-white original adds none. The Internet Archive item description says \"remastered audio and picture to 4k\". This dossier did not examine that file or confirm who made it.",
+          "source": "Wikipedia, The Great Rupert; Internet Archive metadata for the-great-rupert_202601",
           "url": "https://en.wikipedia.org/wiki/The_Great_Rupert"
         }
       ]
@@ -57,17 +57,12 @@
   },
   "renewal_search": {
     "renewal_years": [
-      1977,
       1978
     ],
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures Jan-Dec 1977 (archive.org) — search for The Great Rupert",
-        "url": "https://archive.org/details/1977motionpictur3311213libr"
-      },
-      {
-        "label": "Catalog of Copyright Entries, Motion Pictures & Filmstrips Jan-June 1978 (archive.org)",
+        "label": "Catalog of Copyright Entries, Motion Pictures & Filmstrips Jan-June 1978 (archive.org) — in the renewal window; search for The Great Rupert",
         "url": "https://archive.org/details/catalogofcopyrig14libr"
       },
       {
@@ -80,18 +75,18 @@
     {
       "url": "https://archive.org/details/the-great-rupert_202601",
       "label": "The Great Rupert (1950) on the Internet Archive (full-length upload)",
-      "quality": "Internet Archive item credited to George Pal Productions, with a Public Domain Mark 1.0 tag. Picture quality not viewed."
+      "quality": "Internet Archive item credited to George Pal Productions, dated 1950-03-01, with a Public Domain Mark 1.0 license tag. The description says remastered audio and picture to 4k. Picture quality not viewed."
     }
   ],
-  "editorial": "The Great Rupert (1950) is an American family comedy produced by George Pal and directed by Irving Pichel, with Jimmy Durante, Tom Drake and Terry Moore. Rupert is an animated squirrel. Eagle-Lion Films distributed it, and it was released in the United States in March 1950. It is based on a story by Ted Allan that was also published as the children's book Willie the Squowse.\n\nWikipedia and the Internet Archive uploader both say the film entered the public domain in 1978, when its 28-year term lapsed without renewal. This dossier could not confirm that. Searches of two catalog volumes found no renewal, but they did not cover the whole renewal window, and the Copyright Office records were not searched. Treat the print as unverified. The Willie the Squowse book and the score are also unchecked. A colorized DVD released in 2003 as A Christmas Wish may be protected separately, so use a black-and-white print.",
+  "editorial": "The Great Rupert (1950) is an American family comedy directed by Irving Pichel, with Jimmy Durante, Tom Drake and Terry Moore. Rupert is an animated squirrel. Eagle-Lion Films distributed it, and it was released in the United States on March 1, 1950. It is based on a story by Ted Allan that has also been published as the children's book Willie the Squowse.\n\nWikipedia and the Internet Archive uploader both say the film entered the public domain \"in 1978\", when its 28-year term lapsed without renewal. This dossier could not confirm that, and the date looks off. The first term of a March 1950 film ran to Dec 31, 1978, so non-renewal would mean public domain from Jan 1, 1979. Only part of the Jan-June 1978 catalog volume's text was searched, and the July-December 1978 and 1979 volumes and the Copyright Office records were not. Treat the print as unverified. The Willie the Squowse book and the score are also unchecked. The colorized 2003 DVD released as A Christmas Wish, and its commentary track, may be protected separately, so use a black-and-white print.",
   "faq": [
     [
       "Is The Great Rupert free to use?",
-      "It is reported as public domain since 1978, but this dossier did not verify that. Two catalog volumes showed no renewal, but the Copyright Office records were not searched. The Willie the Squowse book and the score are also unchecked. For a March 1950 publication, renewals were due in 1977 or 1978. Check those years, and note that the July-December 1978 and 1979 CCE volumes may list filings made late in 1978."
+      "It is reported as public domain \"from 1978\", but this dossier did not verify that. The first copyright term ran to Dec 31, 1978, so if no renewal was filed, the film would be public domain from Jan 1, 1979. The renewal window was calendar 1978 only. Only the Jan-June 1978 catalog volume has been searched, and only partly, so no renewal has been ruled out. Any 1978 filing could appear in the Jan-June 1978, July-December 1978 or 1979 CCE volumes, and in the Copyright Office online records. The Willie the Squowse book and the score are also unchecked."
     ],
     [
       "Can I use the colorized A Christmas Wish version?",
-      "Not safely. The colorized DVD released in 2003 as A Christmas Wish may carry its own copyright. Use a black-and-white copy of the original instead."
+      "Not safely. The colorized DVD released in 2003 as A Christmas Wish, with a Terry Moore commentary track, may carry its own copyright. Use a black-and-white copy of the original instead."
     ]
   ]
 }
