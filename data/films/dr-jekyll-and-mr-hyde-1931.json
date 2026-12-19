@@ -3,16 +3,22 @@
   "title": "Dr. Jekyll and Mr. Hyde",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-10-22",
+  "last_verified": "2026-12-19",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures 1959 volume, Renewal Registrations section, 'D' entries (about page 40 of the archive.org full-text file of the volume): 'DR. JEKYLL AND MR. HYDE, a photoplay in eleven reels by Paramount Publix Corp. © 5Jan32; L2738. Loew's, Inc. (PWH); 6Jan59; R228894.' The registration is dated 5 January 1932 and the renewal was filed 6 January 1959, so the copyright was renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
           "type": "research_note",
-          "note": "Released Dec 24, 1931 (Los Angeles) and Jan 3, 1932 (US wide). I could not retrieve the Catalog of Copyright Entries renewal volumes, so I could not confirm whether a renewal was filed in the 1959 window. Wikipedia's film article says it enters the US public domain on January 1, 2027, which implies the copyright was kept up. Do not treat it as free before then unless a renewal search proves absence.",
-          "source": "Wikipedia, Dr. Jekyll and Mr. Hyde (1931 film)",
+          "note": "Under 17 U.S.C. §304 a renewed work is protected for 95 years from publication. Wikipedia says the film premiered in Los Angeles on 24 December 1931, opened in New York City on 31 December 1931, and had a general US release on 3 January 1932, citing a 1934 newspaper column. It also says the film enters the US public domain on 1 January 2027. This dossier does not rely on that date. Under the 1909 Act a premiere may not count as publication, and no primary source (such as a release record or trade review) fixing the publication date has been confirmed. The copyright registration is dated 5 January 1932. If the film was published in 1931 it would be free on 1 January 2027. If it was published in 1932 it would be free on 1 January 2028. Treat the film as protected until the publication date is confirmed. Using 1 January 2028 is the safer assumption.",
+          "source": "Wikipedia, Dr. Jekyll and Mr. Hyde (1931 film); 17 U.S.C. §304",
           "url": "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(1931_film)"
         }
       ]
@@ -22,18 +28,18 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The opening credits use Bach's Toccata and Fugue in D minor, BWV 565. The recorded track is part of the film and would share the film's own copyright status. Not independently verified.",
+          "note": "Wikipedia says the opening credits music is Bach's Toccata and Fugue in D minor, BWV 565, and its infobox credits Bach (uncredited) and Herman Hand (adaptor, uncredited). Bach's composition is public domain. The film's recorded soundtrack is part of the film, which has a renewed copyright. The status of any original underscore is not determined here.",
           "source": "Wikipedia, Dr. Jekyll and Mr. Hyde (1931 film)",
           "url": "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(1931_film)"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "partially_protected",
       "evidence": [
         {
           "type": "research_note",
-          "note": "Based on Robert Louis Stevenson's 1886 novella. The novella's term has long expired. Paramount still bought the sound rights from Stevenson's estate. I did not confirm the 1931 film's own screenplay or dialogue status from a primary source.",
+          "note": "Based on Robert Louis Stevenson's 1886 novella, whose term has long expired, so the underlying story is free to adapt. The 1931 film's own screenplay and dialogue are covered by the renewed film copyright.",
           "source": "Wikipedia, Dr. Jekyll and Mr. Hyde (1931 film)",
           "url": "https://en.wikipedia.org/wiki/Dr._Jekyll_and_Mr._Hyde_(1931_film)"
         }
@@ -64,12 +70,8 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “Dr. Jekyll and Mr. Hyde” (renewals ~1958, 1959, 1960)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries 1959 motion pictures volume (archive.org), where the renewal R228894 is listed",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
         "label": "US Copyright Office public records (1978+ renewals/assignments)",
@@ -78,15 +80,15 @@
     ]
   },
   "watch": [],
-  "editorial": "Rouben Mamoulian's Paramount film, with Fredric March as both Jekyll and Hyde and Karl Struss behind the camera, opened in Los Angeles on December 24, 1931. It is a pre-Code horror landmark, and a creator would want it for the transformation sequences and for Bach's Toccata and Fugue in D minor over the opening credits. Warner Archive released it on DVD in 2018 and on Blu-ray in 2022.\n\nThe rights trap is the film's own copyright. Stevenson's 1886 novella is long expired, but the 1931 film is a separate work. I could not confirm a renewal or its absence from a primary source, and Wikipedia says the film enters the US public domain on January 1, 2027. MGM bought the negative and rights in 1941 for its own remake, so the chain of title runs through a studio that actively controlled the film. Check the renewal record before reusing it.",
+  "editorial": "This Paramount pre-Code horror film premiered in Los Angeles on 24 December 1931 and in New York on 31 December 1931, with general release on 3 January 1932, according to Wikipedia, which cites a 1934 newspaper column. A creator would want it for the transformation sequences and for Bach's Toccata and Fugue in D minor over the opening credits.\n\nThe rights trap is that the film's copyright was renewed. The Catalog of Copyright Entries for 1959 lists the film as registered on 5 January 1932 (L2738) and renewed by Loew's, Inc. on 6 January 1959 (R228894). Stevenson's 1886 novella and Bach's composition are free, but the film's footage, screenplay and recorded soundtrack are not free through the renewal route. The film is still protected today. The public domain date depends on the publication date, which is unresolved. A premiere may not count as publication under the 1909 Act. Wikipedia says 1 January 2027, but no primary source confirms a 1931 publication. If the film was published in 1932, it is free on 1 January 2028. Treat 1 January 2028 as the safer date, and confirm the publication date before you reuse any of it.",
   "faq": [
     [
       "Can I use clips from the 1931 Dr. Jekyll and Mr. Hyde today?",
-      "Not safely yet. I could not confirm a renewal or its absence from a primary source. The film is reported to enter the US public domain on January 1, 2027, so waiting is the safe path unless you search the renewal records yourself."
+      "Not safely. The film's copyright was renewed in January 1959 (R228894), so it is still protected by term. Wikipedia says it enters the US public domain on 1 January 2027, but the publication date is unconfirmed. If it was published in 1932, the date is 1 January 2028. Treat it as protected, and confirm the publication date first."
     ],
     [
       "Does the Stevenson novella being public domain free the film?",
-      "No. The 1886 novella is free to adapt, but the 1931 film is a separate copyrighted work, and Paramount also bought sound rights from Stevenson's estate. Only the story source is free, not the film's own footage or track."
+      "No. The 1886 novella is free to adapt, but the 1931 film is a separate work with its own renewed copyright. Only the story source is free, not the film's footage or screenplay."
     ]
   ]
 }
