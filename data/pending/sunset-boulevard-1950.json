@@ -1,0 +1,88 @@
+{
+  "id": "sunset-boulevard-1950",
+  "title": "Sunset Boulevard",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-20",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1977 (vol. 31) lists the renewal of Sunset Boulevard: original registration LP260, 4 Aug 1950, Paramount Pictures Corporation (PWH). Renewed 9 Sep 1977 as R8671460. The title, original date and claimant match this film. Renewal extends the term to 95 years from publication, so US protection runs through 2045.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1977, Library of Congress Copyright Office",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Sound film. The recorded soundtrack and Franz Waxman's score ship in the film and share the renewed copyright of the picture. No separate public-domain status for the score was found.",
+          "source": "Wikipedia film page (composer credit only); renewal entry in the 1977 CCE volume",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay is credited to Charles Brackett, Billy Wilder and D. M. Marshman Jr. It was produced and registered as part of the Paramount film, and that registration was renewed in 1977 (R8671460). No separate public-domain source was identified.",
+          "source": "1977 CCE Motion Pictures volume; Wikipedia film page for credits",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Paramount completed a digital restoration and has released it on DVD (2002), Blu-ray (2012) and 4K Ultra HD Blu-ray (5 Aug 2025). The underlying film is itself still under renewed copyright, so these releases are not free-to-reuse copies.",
+          "source": "Wikipedia film page",
+          "url": "https://en.wikipedia.org/wiki/Sunset_Boulevard_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search \"Sunset Boulevard\", renewal R8671460)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1977 Motion Pictures volume (archive.org)",
+        "url": "https://archive.org/details/1977motionpictur3311213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Sunset Boulevard is Billy Wilder's 1950 Paramount film, written by Charles Brackett, Billy Wilder and D. M. Marshman Jr., with a score by Franz Waxman. A creator would want its clips for film-history essays, noir compilations and Hollywood-on-Hollywood material. It was inducted into the National Film Registry in 1989.\n\nThe film is not in the public domain. Paramount registered it on 4 Aug 1950 (LP260) and renewed it on 9 Sep 1977 (R8671460), so it is protected for 95 years from publication, through 2045. Registry listing and Paramount's restored releases do not change that. Reuse needs a licence, or a fair-use analysis for short clips in commentary or criticism.",
+  "faq": [
+    [
+      "Is Sunset Boulevard in the public domain in the US?",
+      "No. The 1950 registration (LP260) was renewed in 1977 as R8671460, so US copyright runs through 2045."
+    ],
+    [
+      "Can I use clips from the Paramount Blu-ray or 4K release?",
+      "Not freely. The film itself is protected, and Paramount's restoration is a separate release of that protected work. Short clips for criticism or commentary may qualify as fair use, which is decided case by case. Ripping a copy-protected disc can also break 17 U.S.C. 1201."
+    ]
+  ]
+}
