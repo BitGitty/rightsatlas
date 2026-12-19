@@ -706,9 +706,9 @@
    "film": "the-big-parade-1925",
    "kind": "watch"
   },
-  "catalogofcopyrig361213lib": {
+  "the-big-parade-1925-by-king-vidor": {
    "ok": true,
-   "film": "the-pilgrims-1924",
+   "film": "the-big-parade-1925",
    "kind": "evidence"
   },
   "the-big-trail_1930": {
@@ -830,6 +830,11 @@
    "ok": true,
    "film": "the-gold-rush-1925",
    "kind": "watch"
+  },
+  "catalogofcopyrig361213lib": {
+   "ok": true,
+   "film": "the-pilgrims-1924",
+   "kind": "evidence"
   },
   "TheGolem_893": {
    "ok": true,
@@ -1092,14 +1097,7 @@
    "kind": "evidence"
   }
  },
- "repaired": [
-  {
-   "film": "the-big-parade-1925",
-   "was": "catalogofcopyrig361213lib",
-   "now": "the-big-parade-1925-by-king-vidor",
-   "kind": "evidence"
-  }
- ],
+ "repaired": [],
  "dropped": [],
  "unrepaired_evidence": []
 }
