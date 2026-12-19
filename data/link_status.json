@@ -342,7 +342,7 @@
    "kind": "evidence"
   },
   "1926-faust": {
-   "ok": true,
+   "ok": false,
    "film": "faust-1926",
    "kind": "watch"
   },
@@ -1098,6 +1098,11 @@
   }
  },
  "repaired": [],
- "dropped": [],
+ "dropped": [
+  {
+   "film": "faust-1926",
+   "was": "1926-faust"
+  }
+ ],
  "unrepaired_evidence": []
 }
