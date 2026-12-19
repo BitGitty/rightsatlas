@@ -1092,7 +1092,14 @@
    "kind": "evidence"
   }
  },
- "repaired": [],
+ "repaired": [
+  {
+   "film": "the-big-parade-1925",
+   "was": "catalogofcopyrig361213lib",
+   "now": "the-big-parade-1925-by-king-vidor",
+   "kind": "evidence"
+  }
+ ],
  "dropped": [],
  "unrepaired_evidence": []
 }
