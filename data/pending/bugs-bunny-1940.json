@@ -1,0 +1,71 @@
+{
+  "id": "bugs-bunny-1940",
+  "title": "Bugs Bunny",
+  "year": 1940,
+  "country": "US",
+  "last_verified": "2026-12-21",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The name index of the Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1968 volume lists \"A Wild Hare (R)\" under Vitaphone Corp. The (R) mark means a renewal registration. The full renewal entry (registration number, claimant, dates) could not be read in the text checked, so those details are not stated here.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1968 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries 1968, Motion Pictures (archive.org) — name index, A Wild Hare (R)",
+        "url": "https://archive.org/details/catalogofc19683221213libr"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/a-wild-hare-1940",
+      "label": "Merrie Melodies - A Wild Hare (1940), user upload on Internet Archive. The CC0 tag is the uploader's own setting and does not change the copyright status.",
+      "quality": "fair"
+    }
+  ],
+  "editorial": "Bugs Bunny has no single copyright, and this entry covers the cartoon often cited as his debut, A Wild Hare. Tex Avery directed it as a Warner Bros. Merrie Melodies short. The Internet Archive upload lists a 27 July 1940 date, which is the uploader's metadata and not a confirmed registration or release date.\n\nThe rights trap is that the film is not free to use. The name index of the 1968 Catalog of Copyright Entries lists \"A Wild Hare (R)\" under Vitaphone Corp. The (R) marks a renewal, so the film appears to have stayed under copyright. The full renewal entry was not read, so the claimant, renewal date and registration numbers are not confirmed here. Copies on the Internet Archive that carry a CC0 tag reflect the uploader's own setting, not a ruling on the film. Check the full catalog entry and ask the current rightsholder for a licence before reuse. The music in the soundtrack has not been researched separately.",
+  "faq": [
+    [
+      "Is A Wild Hare (Bugs Bunny, 1940) in the public domain?",
+      "Probably not. The 1968 Catalog of Copyright Entries name index lists \"A Wild Hare (R)\" under Vitaphone Corp., and (R) marks a renewal. The full renewal entry was not read, so check it before relying on this. The music has not been researched separately."
+    ],
+    [
+      "Can I use it because it is on the Internet Archive marked CC0?",
+      "No. The CC0 tag is the uploader's own setting. An upload does not change the copyright, and reusing the clip still needs permission from the rightsholder. The upload's description reads \"All reserved by Warner Bros.\""
+    ]
+  ]
+}

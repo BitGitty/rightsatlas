@@ -1,0 +1,84 @@
+{
+  "id": "rashomon-1950",
+  "title": "Rashomon",
+  "year": 1950,
+  "country": "JP",
+  "last_verified": "2026-12-21",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "UNVERIFIED. A search hit for a US Copyright Office renewal record, RE0000053960, was supplied with the queue row. It would show a renewal for 'Rashomon' with RKO Radio Pictures as the work and Daiei as claimant. I could not confirm this. The record page returned only its header text, 'U.S. Copyright Office Public Records System'. I also could not retrieve any Catalog of Copyright Entries volume that quotes the renewal. The record's date (1980) is unconfirmed, and I do not know whether it is a registration date or a filing date. Wikipedia gives the US release by RKO as December 26, 1951. The status stays undetermined until the record or a CCE Motion Pictures volume is read directly.",
+          "source": "US Copyright Office public records (page fetched, no record text returned)",
+          "url": "https://publicrecords.copyright.gov/detail/RE0000053960"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Fumio Hayasaka composed the score (Wikipedia: 'The film was scored by Fumio Hayasaka'). Inference, not sourced: the score is part of the sound film, so its US status would follow the film's. That status is unverified (see the print layer), so this layer stays undetermined.",
+          "source": "Wikipedia, Rashomon (film)",
+          "url": "https://en.wikipedia.org/wiki/Rashomon_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Ryūnosuke Akutagawa's 'In a Grove', with the title and framing story taken from his 'Rashōmon'. I did not confirm the stories' publication dates or their US status, so this layer stays undetermined.",
+          "source": "Wikipedia, Rashomon (film)",
+          "url": "https://en.wikipedia.org/wiki/Rashomon_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the film was restored by the Academy Film Archive, the National Film Center of the National Museum of Modern Art, Tokyo, and Kadokawa Pictures, Inc. Kadokawa released it on DVD in May 2008 and Blu-ray in February 2009. The Criterion Collection later issued a Blu-ray and DVD edition based on the 2008 restoration, with additional features. Wikipedia gives no year for the Criterion release. General legal commentary, not from this source: a restoration or added material such as subtitles or extras may carry its own protection, separate from the underlying film.",
+          "source": "Wikipedia, Rashomon (film)",
+          "url": "https://en.wikipedia.org/wiki/Rashomon_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records, candidate renewal RE0000053960 (unverified; page returned header text only)",
+        "url": "https://publicrecords.copyright.gov/detail/RE0000053960"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org), Motion Pictures volumes",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Rashomon is Akira Kurosawa's 1950 Daiei film. It premiered at the Imperial Theatre in Tokyo on August 25, 1950, and RKO Radio Pictures released it in the US on December 26, 1951. Its score is by Fumio Hayasaka. It won the Golden Lion at the 1951 Venice Film Festival. It also received an Academy Honorary Award at the ceremony of March 20, 1952, for the most outstanding foreign-language film released in the US in 1951. A creator would want it for the four conflicting accounts of one murder, which is one of the most cited structures in film.\n\nThe US copyright status is unconfirmed. A renewal record, RE0000053960, was supplied with the queue row. It would name RKO Radio Pictures as the work and Daiei as claimant. I could not read the record or any Catalog of Copyright Entries volume that confirms it. Until someone does, treat the film as protected and do not assume it is public domain. The 2008 restoration by the Academy Film Archive, the National Film Center and Kadokawa, and the Criterion edition based on it, are separate from the underlying film's status. I left the film off the watch list.",
+  "faq": [
+    [
+      "Can I upload Rashomon to YouTube or use clips commercially?",
+      "Do not assume it is public domain. A renewal record (RE0000053960) was reported for this film, but I could not read it, so the status is unverified. Check the record or the Catalog of Copyright Entries, or get a license from the rights holder."
+    ],
+    [
+      "Does an Internet Archive copy of Rashomon mean it is free to use?",
+      "No. A copy being hosted does not make a film public domain. The US status of Rashomon is unverified, so do not rely on a hosted copy."
+    ]
+  ]
+}
