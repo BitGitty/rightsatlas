@@ -3,7 +3,7 @@
   "title": "Scrooge (A Christmas Carol)",
   "year": 1951,
   "country": "UK",
-  "last_verified": "2026-12-06",
+  "last_verified": "2026-12-21",
   "byline": null,
   "layers": {
     "print": {
@@ -11,13 +11,13 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "A Catalog of Copyright Entries listing for July-December 1951 (motion pictures) reportedly shows 'A Christmas Carol' under Renown Film Productions, Ltd., with a registration numbered LP1341 dated 30 Nov 1951. This came from a summarized fetch, not verbatim page text, so the number, date and claimant are unverified. No US registration is confirmed, so no renewal obligation is established. No renewal search was completed, and no renewal-absence finding is claimed. publicrecords.copyright.gov returned only a JavaScript shell with no search results.",
-          "source": "Catalog of Copyright Entries, Motion Pictures, 1951 (archive.org)",
+          "note": "No US copyright registration for the film has been confirmed. The cited archive.org item is the Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips), 1951 volume. An attempt on 2026-12-21 to find a listing for the film in that volume did not locate one in the portion read. The extent of the volume read and the search method used were not recorded, so this is not a finding that no listing exists. The 1952 volume was not checked, although a film released in late November 1951 could have been registered in 1952. The number, date and claimant are therefore not stated here. No renewal search was completed, and no renewal-absence finding is claimed. publicrecords.copyright.gov returned only a JavaScript shell with no search results. Even if a US renewal turned out to be missing, that alone would not make a 1951 UK film free in the US. The URAA restoration test (17 U.S.C. 104A) would also have to be applied. It asks whether the film was still protected in the UK on 1 Jan 1996 and whether its US protection had lapsed for failure to meet US formalities. It also depends on eligibility facts, including how the film was first published. That test has not been done here, so the film should not be treated as restored or as free.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1951 (archive.org)",
           "url": "https://archive.org/details/catalogofcopyri351213libr"
         },
         {
           "type": "research_note",
-          "note": "The film's Wikipedia page states a UK release date of 22 November 1951 at the Odeon Marble Arch, with Renown Pictures as distributor. It also states a New York release date of 28 November 1951, that the film was released as 'A Christmas Carol' in the United States, and that United Artists handled the US release under that title. These are release facts only. They do not establish copyright status. The Wikipedia page was fetched on 2026-12-06 and was not cross-checked against a contemporary newspaper or trade listing.",
+          "note": "The film's Wikipedia page states a UK release date of 22 November 1951 at the Odeon Marble Arch, with Renown Pictures as distributor. It also states a New York release date of 28 November 1951, that the film was released as 'A Christmas Carol' in the United States, and that United Artists handled the US release under that title. These are release facts only. They do not establish copyright status. The page does not discuss US copyright status. It was fetched on 2026-12-21 and was not cross-checked against a contemporary newspaper or trade listing.",
           "source": "Wikipedia, Scrooge (1951 film)",
           "url": "https://en.wikipedia.org/wiki/Scrooge_(1951_film)"
         }
@@ -28,9 +28,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Not researched. The composer (Wikipedia's film page names Richard Addinsell), the score's publication date and its copyright status are open questions.",
-          "source": null,
-          "url": null
+          "note": "Wikipedia's film page credits the score to Richard Addinsell. The score's publication date, any separate registration or renewal, and its copyright status were not researched.",
+          "source": "Wikipedia, Scrooge (1951 film)",
+          "url": "https://en.wikipedia.org/wiki/Scrooge_(1951_film)"
         }
       ]
     },
@@ -66,7 +66,7 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "US Copyright Office public records (1978+): search 'A Christmas Carol' and 'Scrooge', claimant Renown Film Productions (a registration reportedly numbered LP1341 is unverified)",
+        "label": "US Copyright Office public records (1978+): search by title, 'A Christmas Carol' and 'Scrooge'",
         "url": "https://publicrecords.copyright.gov/"
       },
       {
@@ -75,16 +75,22 @@
       }
     ]
   },
-  "watch": [],
-  "editorial": "Scrooge (1951) is the British Dickens adaptation. Per its Wikipedia page, it opened at the Odeon Marble Arch on 22 November 1951, with Renown Pictures as UK distributor. It reached New York on 28 November 1951 as 'A Christmas Carol', released by United Artists. These release details rest on Wikipedia alone. A reuser has to search US records under that title as well as 'Scrooge'.\n\nThe story layer is clear, because Dickens published the novella in 1843. The print is the open question. A Catalog of Copyright Entries listing reportedly shows a US registration (LP1341, 30 Nov 1951), but that is unverified, and no renewal search has been completed. Check the US Copyright Office public records under both titles before treating the print as free. The score and the VCI edition details were not verified.",
+  "watch": [
+    {
+      "url": "https://archive.org/details/a-christmas-carol-scrooge-1951-full-movie",
+      "label": "A Christmas Carol (Scrooge, 1951), Alastair Sim, ~87 min, user upload",
+      "quality": "unknown; user-uploaded copy, source and transfer not checked"
+    }
+  ],
+  "editorial": "Scrooge (1951) is the British Dickens adaptation directed by Brian Desmond Hurst, with Alastair Sim in the lead and a score credited to Richard Addinsell. Per its Wikipedia page, it opened at the Odeon Marble Arch on 22 November 1951, with Renown Pictures as UK distributor. It reached New York on 28 November 1951 as 'A Christmas Carol', released by United Artists. These release details rest on Wikipedia alone.\n\nThe story layer is clear, because Dickens published the novella in 1843. The print is the open question. No US registration has been confirmed, and no renewal search has been completed. Search the US Copyright Office records under both titles, 'Scrooge' and 'A Christmas Carol'. Even a missing renewal would not by itself free a 1951 UK film in the US. The URAA restoration test would also have to be applied, and it has not been. Do not treat the print as free until both steps are done. The score and any home-video release's added material were not verified.",
   "faq": [
     [
       "Is the 1951 Scrooge in the public domain in the US?",
-      "Not confirmed. Dickens' 1843 story is free. For the film, a US registration reportedly numbered LP1341 (30 Nov 1951, unverified) may exist, but it is unconfirmed, and no renewal search was completed. Search Copyright Office records under both titles yourself before relying on it."
+      "Not confirmed. Dickens' 1843 story is free. For the film, no US registration or renewal has been confirmed. A missing renewal would not by itself make a 1951 UK film free in the US, because URAA restoration would also have to be ruled out. That test has not been done. Search Copyright Office records under both 'Scrooge' and 'A Christmas Carol' yourself before relying on it."
     ],
     [
-      "Can I use the VCI Blu-ray transfer?",
-      "Not determined. The VCI releases include bonus features and other added material, and whether those are protected was not checked. Copying a copy-protected disc can also violate 17 U.S.C. 1201, so use an uploaded source copy instead."
+      "Can I use a modern Blu-ray or DVD transfer?",
+      "Not determined. Whether any home-video release adds protectable new material, such as new titles, commentary or a new score, was not checked. Without that check, treat any such release as possibly protected and prefer a source copy whose status you can establish."
     ]
   ]
 }
