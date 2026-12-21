@@ -77,7 +77,7 @@
    "kind": "watch"
   },
   "1976motionpictur3301213libr": {
-   "ok": true,
+   "ok": false,
    "film": "africa-screams-1949",
    "kind": "evidence"
   },
@@ -101,8 +101,8 @@
    "film": "america-1924",
    "kind": "watch"
   },
-  "animal-crackers_202309": {
-   "ok": false,
+  "animal-crackers-pnm": {
+   "ok": true,
    "film": "animal-crackers-1930",
    "kind": "watch"
   },
@@ -621,8 +621,8 @@
    "film": "safety-last-1923",
    "kind": "watch"
   },
-  "SantaClausConquersTheMartians1964_201712": {
-   "ok": false,
+  "santa-claus-conquers-the-martians-1964_202512": {
+   "ok": true,
    "film": "santa-claus-conquers-the-martians-1964",
    "kind": "watch"
   },
@@ -751,10 +751,10 @@
    "film": "the-crowd-1928",
    "kind": "evidence"
   },
-  "FlightCommander1930AkaTheDawnPatrolDouglasFairbanksJrHowardHawks": {
-   "ok": false,
+  "the-dawn-patrol_1930": {
+   "ok": true,
    "film": "the-dawn-patrol-1930",
-   "kind": "watch"
+   "kind": "evidence"
   },
   "Motionpict19591960librrich0008": {
    "ok": true,
@@ -764,11 +764,6 @@
   "catalogofcopyrig3111213li": {
    "ok": true,
    "film": "the-divorcee-1930",
-   "kind": "evidence"
-  },
-  "the-dawn-patrol_1930": {
-   "ok": true,
-   "film": "the-dawn-patrol-1930",
    "kind": "evidence"
   },
   "Devil_Bat_movie": {
@@ -1107,31 +1102,12 @@
    "kind": "evidence"
   }
  },
- "repaired": [
-  {
-   "film": "animal-crackers-1930",
-   "was": "animal-crackers_202309",
-   "now": "animal-crackers-pnm",
-   "kind": "watch"
-  },
-  {
-   "film": "santa-claus-conquers-the-martians-1964",
-   "was": "SantaClausConquersTheMartians1964_201712",
-   "now": "santa-claus-conquers-the-martians-1964_202512",
-   "kind": "watch"
-  },
-  {
-   "film": "the-dawn-patrol-1930",
-   "was": "FlightCommander1930AkaTheDawnPatrolDouglasFairbanksJrHowardHawks",
-   "now": "the-dawn-patrol_1930",
-   "kind": "watch"
-  }
- ],
+ "repaired": [],
  "dropped": [],
  "unrepaired_evidence": [
   {
-   "film": "dracula-1931",
-   "was": "catalogofcopyrig3121213li"
+   "film": "africa-screams-1949",
+   "was": "1976motionpictur3301213libr"
   }
  ]
 }
