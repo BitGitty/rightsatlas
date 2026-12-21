@@ -947,7 +947,7 @@
    "kind": "watch"
   },
   "silent-the-night-before-christmas": {
-   "ok": true,
+   "ok": false,
    "film": "the-night-before-christmas-1905",
    "kind": "watch"
   },
@@ -1103,6 +1103,11 @@
   }
  },
  "repaired": [],
- "dropped": [],
+ "dropped": [
+  {
+   "film": "the-night-before-christmas-1905",
+   "was": "silent-the-night-before-christmas"
+  }
+ ],
  "unrepaired_evidence": []
 }
