@@ -637,7 +637,7 @@
    "kind": "watch"
   },
   "catalogofcopyri351213libr": {
-   "ok": false,
+   "ok": true,
    "film": "the-ten-commandments-1923",
    "kind": "evidence"
   },
@@ -1036,8 +1036,8 @@
    "film": "the-son-of-the-sheik-1926",
    "kind": "watch"
   },
-  "TheTenCommandments1923NR_201503": {
-   "ok": false,
+  "12-0_20250609": {
+   "ok": true,
    "film": "the-ten-commandments-1923",
    "kind": "evidence"
   },
@@ -1102,24 +1102,7 @@
    "kind": "evidence"
   }
  },
- "repaired": [
-  {
-   "film": "the-ten-commandments-1923",
-   "was": "TheTenCommandments1923NR_201503",
-   "now": "12-0_20250609",
-   "kind": "evidence"
-  }
- ],
- "dropped": [
-  {
-   "film": "the-ten-commandments-1923",
-   "was": "TheTenCommandments1923NR_201503"
-  }
- ],
- "unrepaired_evidence": [
-  {
-   "film": "the-ten-commandments-1923",
-   "was": "catalogofcopyri351213libr"
-  }
- ]
+ "repaired": [],
+ "dropped": [],
+ "unrepaired_evidence": []
 }
