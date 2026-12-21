@@ -3,7 +3,7 @@
   "title": "Beyond Tomorrow",
   "year": 1940,
   "country": "US",
-  "last_verified": "2026-12-07",
+  "last_verified": "2026-12-22",
   "byline": null,
   "layers": {
     "print": {
@@ -11,7 +11,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a 1940 US film distributed by RKO Radio Pictures. It is free in the US only if its notice was missing or its copyright was not renewed. I could not confirm either from a primary record. I tried to search the January-June 1967, 1968 and 1969 Catalog of Copyright Entries motion-picture volumes, but the full text was too large to search completely, so the check was inconclusive. It is not a confirmed absence of renewal. Those volumes cover only half of each year, so the renewal could also sit in a July-December volume. The Internet Archive uploader says they believe the item is in the public domain and owns no rights. That is the uploader's belief, not a rights record.",
+          "note": "This is a 1940 US film, so it is free in the US only if its notice was missing or its copyright was not renewed. I could not confirm either from a primary record. The 1967, 1968 and 1969 Catalog of Copyright Entries motion-picture volumes on archive.org each cover January to December, and they resolve. I did not complete a full-text check of them for a renewal, so the check is inconclusive and is not a confirmed absence of renewal. The Internet Archive item metadata says the original print was digitally remastered and preserved by the National Film Museum. It gives no rights record.",
           "source": "Internet Archive metadata",
           "url": "https://archive.org/details/Beyond-Tomorrow-1940-CHRISTMAS"
         }
@@ -22,7 +22,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a sound film, so the recorded track normally shares the film's own copyright status, which is undetermined for the same reason as the print. The Internet Archive description credits the song 'It's Raining Dreams' to Harold Spina and Charles Newman. I did not check whether that song was registered or renewed separately.",
+          "note": "This is a sound film, so the recorded track normally shares the film's own copyright status. That status is undetermined for the same reason as the print. I did not check whether any music in the film was registered or renewed separately.",
           "source": "Internet Archive metadata",
           "url": "https://archive.org/details/Beyond-Tomorrow-1940-CHRISTMAS"
         }
@@ -64,10 +64,6 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “Beyond Tomorrow” (renewals ~1967, 1968, 1969)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
         "label": "CCE Motion Pictures 1968 (archive.org)",
         "url": "https://archive.org/details/catalogofc19683221213libr"
       },
@@ -85,12 +81,18 @@
       }
     ]
   },
-  "watch": [],
-  "editorial": "Beyond Tomorrow, also released as And So Goodbye, is a 1940 black-and-white US fantasy feature distributed by RKO Radio Pictures. A. Edward Sutherland directed it, and the cinematographer Lee Garmes produced it. The ghosts of three elderly industrialists killed in an airplane crash return to help reunite a young couple. The cast includes Charles Winninger, Maria Ouspenskaya, C. Aubrey Smith, Harry Carey, Richard Carlson and Jean Parker. The story runs through the Christmas season, which suits seasonal programming. The archive copy runs about 84 minutes.\n\nI could not confirm the print's status from a primary record. A 1940 film is free in the US only if its notice was missing or its copyright was not renewed, and I verified neither. The print, score, story and trademark layers therefore stay undetermined. The rights trap is the renewal question itself. The Internet Archive uploader says they believe the film is public domain, but that is a belief and not a record. Check the renewal catalogs, including the July-December volumes, before reusing the film. Also avoid the 2004 colorized release by Legend Films, Beyond Christmas, which can carry its own protection.",
+  "watch": [
+    {
+      "url": "https://archive.org/details/Beyond-Tomorrow-1940-CHRISTMAS",
+      "label": "Beyond Tomorrow (1940) on the Internet Archive",
+      "quality": "remastered copy, per uploader"
+    }
+  ],
+  "editorial": "Beyond Tomorrow is a 1940 American fantasy film directed by A. Edward Sutherland, with an original story credited to Mildred Cram and Adele Comandini. The ghosts of three elderly industrialists killed in an airplane crash return to Earth to help reunite a young couple. The Internet Archive lists a 10 May 1940 release date and calls it a Christmas-themed film, which suits seasonal programming.\n\nI could not confirm the print's status from a primary record. A 1940 film is free in the US only if its notice was missing or its copyright was not renewed, and I verified neither. The print, score, story and trademark layers therefore stay undetermined. The rights trap is the renewal question itself. The 1967, 1968 and 1969 motion-picture renewal catalogs are linked for checking, and my own check of them was incomplete. The story credit is a second open question, because a separately published story could have its own term.",
   "faq": [
     [
       "Is Beyond Tomorrow (1940) free to use?",
-      "Not confirmed. It is a 1940 film, so it is free only if its notice was missing or its copyright was not renewed. I could not verify either from a primary record. The Internet Archive uploader believes it is public domain, but that is not a rights record. Check the renewal catalogs using the links in the dossier before reusing it."
+      "Not confirmed. It is a 1940 film, so it is free only if its notice was missing or its copyright was not renewed. I could not verify either from a primary record. Check the renewal catalogs using the links in the dossier before reusing it."
     ],
     [
       "Does the story have a separate copyright?",
