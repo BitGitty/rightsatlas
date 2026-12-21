@@ -89,11 +89,6 @@
   "popeye-meets-aladdin": {
    "ok": true,
    "film": "aladdin-and-his-wonderful-lamp-1939",
-   "kind": "watch"
-  },
-  "catalogofc19673211213libr": {
-   "ok": false,
-   "film": "the-devil-bat-1940",
    "kind": "evidence"
   },
   "All.Quiet.on.the.Western.Front.1930_201605": {
@@ -136,8 +131,8 @@
    "film": "beat-the-devil-1953",
    "kind": "watch"
   },
-  "becky-sharp-1935-by-rouben-mamoulian": {
-   "ok": false,
+  "turner_video_17736": {
+   "ok": true,
    "film": "becky-sharp-1935",
    "kind": "watch"
   },
@@ -147,12 +142,12 @@
    "kind": "evidence"
   },
   "catalogofcopyr3171213libr": {
-   "ok": false,
+   "ok": true,
    "film": "the-terror-1963",
    "kind": "evidence"
   },
   "catalogofc19643181213libr": {
-   "ok": false,
+   "ok": true,
    "film": "the-terror-1963",
    "kind": "evidence"
   },
@@ -167,7 +162,7 @@
    "kind": "watch"
   },
   "Motionpict19401949librrich0010": {
-   "ok": true,
+   "ok": false,
    "film": "nanook-of-the-north-1922",
    "kind": "evidence"
   },
@@ -281,16 +276,6 @@
    "film": "cimarron-1931",
    "kind": "watch"
   },
-  "civilization_1916": {
-   "ok": false,
-   "film": "civilization-1915",
-   "kind": "watch"
-  },
-  "silent-civilization": {
-   "ok": false,
-   "film": "civilization-1915",
-   "kind": "watch"
-  },
   "Cyrano_DeBergerac": {
    "ok": true,
    "film": "cyrano-de-bergerac-1950",
@@ -327,7 +312,7 @@
    "kind": "watch"
   },
   "catalogofcopyrig3281213li": {
-   "ok": true,
+   "ok": false,
    "film": "detour-1945",
    "kind": "evidence"
   },
@@ -354,6 +339,11 @@
   "flash_gordon1": {
    "ok": true,
    "film": "flash-gordon-conquers-the-universe-1940",
+   "kind": "evidence"
+  },
+  "catalogofc19673211213libr": {
+   "ok": true,
+   "film": "manos-the-hands-of-fate-1966",
    "kind": "evidence"
   },
   "catalogofc19683221213libr": {
@@ -396,13 +386,8 @@
    "film": "go-west-1925",
    "kind": "evidence"
   },
-  "hallelujah1929originaltheatricalprintrecreation": {
-   "ok": false,
-   "film": "hallelujah-1929",
-   "kind": "watch"
-  },
   "hallelujah_1929": {
-   "ok": false,
+   "ok": true,
    "film": "hallelujah-1929",
    "kind": "evidence"
   },
@@ -411,8 +396,8 @@
    "film": "haxan-1922",
    "kind": "evidence"
   },
-  "he-who-gets-slapped-1924_202006": {
-   "ok": false,
+  "he-who-gets-slapped-1924-corrected-frame-rate": {
+   "ok": true,
    "film": "he-who-gets-slapped-1924",
    "kind": "watch"
   },
@@ -722,12 +707,12 @@
    "kind": "evidence"
   },
   "the-big-trail_1930": {
-   "ok": true,
+   "ok": false,
    "film": "the-big-trail-1930",
    "kind": "watch"
   },
   "TheBlackPirate1926DouglasFairbanksSRAndy": {
-   "ok": true,
+   "ok": false,
    "film": "the-black-pirate-1926",
    "kind": "watch"
   },
@@ -786,6 +771,11 @@
    "film": "the-devil-bat-1940",
    "kind": "watch"
   },
+  "the-devil-bat-1940_202403": {
+   "ok": true,
+   "film": "the-devil-bat-1940",
+   "kind": "evidence"
+  },
   "the-divorcee_1930": {
    "ok": true,
    "film": "the-divorcee-1930",
@@ -804,11 +794,6 @@
   "silent-the-dragon-painter": {
    "ok": true,
    "film": "the-dragon-painter-1919",
-   "kind": "watch"
-  },
-  "silent-the-eagle": {
-   "ok": false,
-   "film": "the-eagle-1925",
    "kind": "watch"
   },
   "TheEagle": {
@@ -946,8 +931,8 @@
    "film": "the-monster-1925",
    "kind": "watch"
   },
-  "catalogofcopyrig371213lib": {
-   "ok": false,
+  "TheMonster1925": {
+   "ok": true,
    "film": "the-monster-1925",
    "kind": "evidence"
   },
@@ -1119,82 +1104,40 @@
  },
  "repaired": [
   {
-   "film": "aladdin-and-his-wonderful-lamp-1939",
-   "was": "catalogofc19673211213libr",
-   "now": "popeye-meets-aladdin",
+   "film": "detour-1945",
+   "was": "catalogofcopyrig3281213li",
+   "now": "detour_ipod",
    "kind": "evidence"
   },
   {
-   "film": "becky-sharp-1935",
-   "was": "becky-sharp-1935-by-rouben-mamoulian",
-   "now": "turner_video_17736",
+   "film": "nanook-of-the-north-1922",
+   "was": "Motionpict19401949librrich0010",
+   "now": "NanookOfTheNorth",
+   "kind": "evidence"
+  },
+  {
+   "film": "steamboat-willie-1928",
+   "was": "catalogofcopyrig3101213li",
+   "now": "steamboat-willie-1928",
+   "kind": "evidence"
+  },
+  {
+   "film": "the-black-pirate-1926",
+   "was": "TheBlackPirate1926DouglasFairbanksSRAndy",
+   "now": "TheBlackPirate720p1926",
    "kind": "watch"
-  },
-  {
-   "film": "he-who-gets-slapped-1924",
-   "was": "he-who-gets-slapped-1924_202006",
-   "now": "he-who-gets-slapped-1924-corrected-frame-rate",
-   "kind": "watch"
-  },
-  {
-   "film": "the-devil-bat-1940",
-   "was": "catalogofc19673211213libr",
-   "now": "the-devil-bat-1940_202403",
-   "kind": "evidence"
-  },
-  {
-   "film": "the-monster-1925",
-   "was": "catalogofcopyrig371213lib",
-   "now": "TheMonster1925",
-   "kind": "evidence"
   }
  ],
  "dropped": [
   {
-   "film": "a-bucket-of-blood-1959",
-   "was": "BucketOfBlood720p1959"
-  },
-  {
-   "film": "beyond-tomorrow-1940",
-   "was": "Beyond-Tomorrow-1940-CHRISTMAS"
-  },
-  {
-   "film": "civilization-1915",
-   "was": "civilization_1916"
-  },
-  {
-   "film": "civilization-1915",
-   "was": "silent-civilization"
-  },
-  {
-   "film": "hallelujah-1929",
-   "was": "hallelujah1929originaltheatricalprintrecreation"
-  },
-  {
-   "film": "the-eagle-1925",
-   "was": "silent-the-eagle"
+   "film": "the-big-trail-1930",
+   "was": "the-big-trail_1930"
   }
  ],
  "unrepaired_evidence": [
   {
-   "film": "beyond-the-rocks-1922",
-   "was": "Motionpict19401949librrich0010"
-  },
-  {
-   "film": "city-lights-1931",
-   "was": "catalogofcopyrig3121213li"
-  },
-  {
-   "film": "hallelujah-1929",
-   "was": "hallelujah_1929"
-  },
-  {
-   "film": "the-terror-1963",
-   "was": "catalogofcopyr3171213libr"
-  },
-  {
-   "film": "the-terror-1963",
-   "was": "catalogofc19643181213libr"
+   "film": "detour-1945",
+   "was": "catalogofc19733271213libr"
   }
  ]
 }
