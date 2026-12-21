@@ -3,7 +3,7 @@
   "title": "The Front Page",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-18",
+  "last_verified": "2026-12-21",
   "byline": null,
   "layers": {
     "print": {
@@ -11,19 +11,33 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Not confirmed. A 1931 film is public domain only if it lacked a notice or its renewal was missed. I searched the first 100,000 characters of the 1959 Catalog of Copyright Entries motion-picture volume (about 800,000 characters in total) and found no renewal for The Front Page. That is partial coverage, not a full check. The 1958 and 1960 volumes and the Copyright Office catalog were not searched.",
-          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, Jan-Dec 1959 (archive.org)",
+          "note": "Not confirmed. A 1931 film is public domain only if it lacked a notice or its renewal was missed. I read parts of the Catalog of Copyright Entries motion-picture volumes for 1958, 1959 and 1960 and found no renewal for The Front Page. In the 1959 Jul-Dec renewal section the F titles run FRANKENSTEIN, FROM BETHLEHEM TO JERUSALEM and on, with no FRONT PAGE. In the 1958 Jul-Dec renewal section the F titles run THE FRENCH LINE, FRIED CHICKEN, THE FROG, again with no FRONT PAGE. The same volumes show other Caddo Co. films renewed by Hughes Tool Co.: Hell's Angels (R214716, 15May58) and The Age for Love (R244148, 9Oct59). This is partial coverage, not a full check. Not read: the 1958 Jan-Jun F renewals, the 1959 Jan-Jun renewal section, and most of 1960. The 1931 registration entry was not located, and the Copyright Office public catalog was not searched.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1958, 1959 and 1960 volumes (archive.org)",
           "url": "https://archive.org/details/catalogofcopyrig3131213li"
         }
       ]
     },
     "score": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a 1931 sound film, so the recorded track normally shares the film's own status. That status is not yet confirmed (see the print layer). Whether any separately renewed music exists was not checked.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1959 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
     },
     "story": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the 1928 play by Ben Hecht and Charles MacArthur. The play's publication and renewal history was not found, so the story layer is unconfirmed. Check the Catalog of Copyright Entries book and drama renewals for the play, due around 1956. If the play's copyright was renewed, the underlying story can stay protected even if the film print is free.",
+          "source": "Wikipedia, The Front Page (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Front_Page_(1931_film)"
+        }
+      ]
     },
     "trademark": {
       "status": "undetermined",
@@ -31,7 +45,14 @@
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia states the film was preserved by the Academy Film Archive in 2016, and that two versions (domestic and international) exist on home video. What a given restoration or release adds, such as new titles, a new score or colorization, was not checked. A faithful restoration adds no new US copyright, but any added material can be protected. An item on the Internet Archive is titled 'colorized'. Colorization is the kind of addition that can carry its own protection.",
+          "source": "Wikipedia, The Front Page (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Front_Page_(1931_film)"
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -43,12 +64,16 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “The Front Page” (renewals ~1958, 1959, 1960)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries (archive.org) — 1959 motion-picture volume (renewals) — search the text for “FRONT PAGE”",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries (archive.org) — 1958 motion-picture volume (renewals)",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — 1960 motion-picture volume (renewals)",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
       },
       {
         "label": "US Copyright Office public records (1978+ renewals/assignments)",
@@ -59,7 +84,7 @@
   "watch": [
     {
       "url": "https://archive.org/details/the-front-page-1931_20250709",
-      "label": "The Front Page (1931), Internet Archive copy, about 101 min",
+      "label": "The Front Page (1931), Internet Archive copy, about 101 min, uploaded by valvefan",
       "quality": "unknown"
     },
     {
@@ -68,15 +93,15 @@
       "quality": "unknown"
     }
   ],
-  "editorial": "The Front Page (1931) is Lewis Milestone's film of the Ben Hecht and Charles MacArthur play. Howard Hughes produced it. Adolphe Menjou plays the editor, who uses every tactic to keep his star reporter, played by Pat O'Brien, from quitting journalism to marry. The film earned three Academy Award nominations. Many Internet Archive copies circulate, and that is why creators ask about it.\n\nThe rights trap is that a film from 1931 is not free by default. The 1931 print is free only if its renewal was missed, and this dossier has not confirmed that. Only part of one 1959 renewal volume was read, and no renewal turned up in that part. The story layer also needs the play's own publication and renewal history checked. Until those checks are done, treat reuse as unverified rather than cleared.",
+  "editorial": "The Front Page (1931) is Lewis Milestone's film of the 1928 Ben Hecht and Charles MacArthur play, released by United Artists on April 4, 1931 and made by Howard Hughes's Caddo Company. Adolphe Menjou plays editor Walter Burns and Pat O'Brien plays reporter Hildy Johnson. It was nominated for Best Picture, Best Director (Milestone) and Best Actor (Menjou) at the 4th Academy Awards, and it was selected for the National Film Registry in 2010. Several copies circulate on the Internet Archive, which is why creators ask about it.\n\nThe rights trap is that a 1931 film is not free by default. The print is free only if its copyright was never renewed, and this dossier has not confirmed that. Partial searches of the 1958 to 1960 renewal volumes found no Front Page entry, but they did find that Hughes Tool Co. renewed other Caddo films, including Hell's Angels in 1958 and The Age for Love in 1959. The play's own renewal history was not found either, so the story layer stays open. Treat reuse as unverified until the full renewal volumes and the Copyright Office records are checked.",
   "faq": [
     [
       "Is the 1931 Front Page free to reuse?",
-      "Not confirmed. Its status depends on whether the 1931 film's copyright was renewed in its 28th year, around 1958 to 1960. The partial search found no renewal, but the check is incomplete. Search the full Catalog of Copyright Entries renewal volumes before relying on it."
+      "Not confirmed. It depends on whether the 1931 film's copyright was renewed in its 28th year, around 1958 to 1960. Partial searches of the Catalog of Copyright Entries found no renewal, but large parts of those volumes were not read. Other Caddo Co. films from the same period were renewed by Hughes Tool Co., so a missed renewal is not a safe assumption. Search the full renewal volumes before relying on it."
     ],
     [
-      "Does the Internet Archive listing prove the film is free?",
-      "No. Uploaders label items as public domain without proof. The Archive hosts several copies of this film, but a listing is not a copyright record."
+      "Does an Internet Archive public-domain label prove the film is free?",
+      "No. Uploaders add labels such as the Public Domain Mark without citing a copyright record. One Internet Archive copy of this film carries that mark, and several others circulate. A listing is not a renewal search, and the 1928 play behind the film has its own copyright to check."
     ]
   ]
 }
