@@ -77,7 +77,7 @@
    "kind": "watch"
   },
   "1976motionpictur3301213libr": {
-   "ok": false,
+   "ok": true,
    "film": "africa-screams-1949",
    "kind": "evidence"
   },
@@ -1104,10 +1104,5 @@
  },
  "repaired": [],
  "dropped": [],
- "unrepaired_evidence": [
-  {
-   "film": "africa-screams-1949",
-   "was": "1976motionpictur3301213libr"
-  }
- ]
+ "unrepaired_evidence": []
 }
