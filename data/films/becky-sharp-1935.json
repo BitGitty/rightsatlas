@@ -3,29 +3,23 @@
   "title": "Becky Sharp",
   "year": 1935,
   "country": "US",
-  "last_verified": "2026-12-10",
+  "last_verified": "2026-12-23",
   "byline": null,
   "layers": {
     "print": {
       "status": "undetermined",
       "evidence": [
         {
-          "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Third Series, Vol. 16, Parts 12-13, Number 1: Motion Pictures and Filmstrips, January-June 1962. We searched the OCR text we could read for 'Becky Sharp', 'Becky Shar' and 'Pioneer Pictures'. No match. The fetch tool reads only part of a long volume, so this is not a confirmed scan of the whole volume. This covers only the January-June issue, so it does not settle the question.",
-          "source": "Internet Archive, Catalog of Copyright Entries (OCR text)",
+          "type": "research_note",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips), 1962 renewal volume. An earlier partial search for 'Becky Sharp' and 'Pioneer Pictures' found no renewal. How much of the volume was searched (which parts or issues, and whether by archive.org full-text search or by reading pages) was not recorded. Treat this as a provisional, unverified negative result.",
+          "source": "Catalog of Copyright Entries 1962 Motion Pictures, archive.org",
           "url": "https://archive.org/details/catalogofcopyr3161213libr"
         },
         {
-          "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Third Series, Vol. 17, Parts 12-13, Number 1: Motion Pictures and Filmstrips, January-June 1963. We searched the OCR text we could read for the same terms. No match. The fetch tool reads only part of a long volume, so this is not a confirmed scan of the whole volume. This covers only the January-June issue.",
-          "source": "Internet Archive, Catalog of Copyright Entries (OCR text)",
+          "type": "research_note",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips), 1963 renewal volume. An earlier partial search for 'Becky Sharp' and 'Pioneer Pictures' found no renewal. The scope was not recorded, so this is also provisional. Not yet checked: the 1964 motion-picture volume (a renewal filed late in 1963 could be printed there), and entries under RKO Radio Pictures or any other successor claimant. The 1935 registration entry (number and date) was not confirmed from a source.",
+          "source": "Catalog of Copyright Entries 1963 Motion Pictures, archive.org",
           "url": "https://archive.org/details/catalogofcopyr3171213libr"
-        },
-        {
-          "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Third Series, Vol. 18, Parts 12-13, Number 1: Motion Pictures and Filmstrips, January-June 1964. We searched the OCR text we could read for the same terms. No match. The fetch tool reads only part of a long volume, so this is not a confirmed scan of the whole volume. This covers only the January-June issue.",
-          "source": "Internet Archive, Catalog of Copyright Entries (OCR text)",
-          "url": "https://archive.org/details/catalogofc19643181213libr"
         }
       ]
     },
@@ -34,9 +28,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Sound film. Wikipedia credits music to Roy Webb (William Faversham is also credited). We did not check whether the underlying music compositions were renewed, so this layer stays open. The recorded track would normally share the film's own status, which is itself undetermined.",
-          "source": "Wikipedia, Becky Sharp (film)",
-          "url": "https://en.wikipedia.org/wiki/Becky_Sharp_(film)"
+          "note": "A sound film's recorded track normally shares the film's status, but any separately registered or renewed music compositions were not checked here. Treat the score as unconfirmed until the cue sheets are checked.",
+          "source": "Editorial note",
+          "url": "https://archive.org/details/Becky_Sharp_"
         }
       ]
     },
@@ -45,9 +39,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia states the film is based on Langdon Mitchell's 1899 play of the same name, which was based on Thackeray's 1848 novel Vanity Fair. We did not pull a primary record for the play's publication. The film's own screenplay adaptation is also a separate layer that we have not cleared. This layer stays undetermined.",
-          "source": "Wikipedia, Becky Sharp (film)",
-          "url": "https://en.wikipedia.org/wiki/Becky_Sharp_(film)"
+          "note": "The Internet Archive item description says the film is based on Langdon Mitchell's play of the same name, which in turn is based on Thackeray's novel Vanity Fair. Thackeray's novel (1847-48) is a pre-1923 work and is public domain in the US. Mitchell's play was staged on Broadway in 1899 (per Wikipedia's article on Langdon Mitchell), which makes it a pre-1923 work, so any renewal question does not arise for a pre-1923 publication. The exact date of the play's first publication was not confirmed from a source here, so the story layer is left undetermined until that date is confirmed.",
+          "source": "Internet Archive item metadata for Becky Sharp (Pioneer Pictures, 1935); Wikipedia, Langdon Elwyn Mitchell",
+          "url": "https://archive.org/details/Becky_Sharp_"
         }
       ]
     },
@@ -57,58 +51,43 @@
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": [
-        {
-          "type": "research_note",
-          "note": "Wikipedia states that, beginning in the 1980s, the UCLA Film and Television Archive restored the film under archivist Robert Gitt, in stages: stage 1 completed in 1984, stage 2 around 1988 (Italian print elements), stage 3 completed in 2002 (a Dutch print improving picture and sound). We did not confirm any added material that would carry its own copyright.",
-          "source": "Wikipedia, Becky Sharp (film)",
-          "url": "https://en.wikipedia.org/wiki/Becky_Sharp_(film)"
-        }
-      ]
+      "evidence": []
     }
   },
   "renewal_search": {
-    "renewal_years": [
-      1962,
-      1963,
-      1964
-    ],
-    "negative_result": "Not established. We searched the OCR text we could read of three Catalog of Copyright Entries motion-picture volumes for 'Becky Sharp' and 'Pioneer Pictures' with no match: Vol. 16 (January-June 1962), Vol. 17 (January-June 1963) and Vol. 18 (January-June 1964). The fetch tool reads only part of a long volume, so we did not confirm a scan of each whole volume. These are the January-June issues only. The July-December issues for those years were not searched, and neither was the Copyright Office public catalog. A renewal filed in the second half of any of those years, or in an unread part of these volumes, would not appear in what was read, so absence of a renewal is unconfirmed. Use the DIY links to check the full volumes and the remaining issues.",
+    "renewal_years": [],
+    "negative_result": "Provisional only. An earlier partial search of the 1962 and 1963 Catalog of Copyright Entries motion-picture renewal volumes for 'Becky Sharp' and 'Pioneer Pictures' found no renewal entry, but its scope (which parts or issues, and whether full-text search or page reading) was not recorded. Not checked: the 1964 motion-picture volume, and renewals indexed under RKO Radio Pictures or other successor claimants.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries 1962, Motion Pictures and Filmstrips, Jan-Jun (archive.org)",
+        "label": "Catalog of Copyright Entries 1962, Motion Pictures (archive.org)",
         "url": "https://archive.org/details/catalogofcopyr3161213libr"
       },
       {
-        "label": "Catalog of Copyright Entries 1963, Motion Pictures and Filmstrips, Jan-Jun (archive.org)",
+        "label": "Catalog of Copyright Entries 1963, Motion Pictures (archive.org)",
         "url": "https://archive.org/details/catalogofcopyr3171213libr"
       },
       {
-        "label": "Catalog of Copyright Entries 1964, Motion Pictures and Filmstrips, Jan-Jun (archive.org)",
-        "url": "https://archive.org/details/catalogofc19643181213libr"
-      },
-      {
-        "label": "US Copyright Office public records",
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
   },
   "watch": [
     {
-      "url": "https://archive.org/details/turner_video_17736",
-      "label": "Becky Sharp (1935), full feature",
-      "quality": "1080p MP4 upload"
+      "url": "https://archive.org/details/Becky_Sharp_",
+      "label": "Becky Sharp (1935), Pioneer Pictures, dir. Rouben Mamoulian",
+      "quality": "Internet Archive copy; verify print quality before reuse"
     }
   ],
-  "editorial": "Becky Sharp (1935) is described by Wikipedia as the first feature film to use three-strip Technicolor throughout. Rouben Mamoulian directed it for Pioneer Pictures, and RKO Radio Pictures released it on June 13, 1935. It is based on Langdon Mitchell's 1899 play, which was based on Thackeray's 1848 novel Vanity Fair. A creator would want it as a landmark of colour cinema.\n\nThe rights question is the renewal, and it is not settled. A US film from 1935 would have needed renewing around its 28th year. We searched the OCR text we could read of the January-June issues of the Catalog of Copyright Entries motion-picture volumes for 1962, 1963 and 1964 and found no entry. We did not confirm a scan of each whole volume. The July-December issues and the Copyright Office catalog were not searched, so a renewal could still exist. The Internet Archive upload's description says \"PD due to lack of copyright renewal\", but that is the uploader's claim, not our finding. The score's underlying compositions and any added material in UCLA's staged restoration (1980s to 2002) are separate layers we have not cleared. Check which copy you are using and what it adds beyond the 1935 film.",
+  "editorial": "Becky Sharp (1935) was directed by Rouben Mamoulian, and the Internet Archive lists Pioneer Pictures as publisher. The Internet Archive item description says it is based on Langdon Mitchell's play of the same name, which in turn is based on Thackeray's Vanity Fair. Pioneer Pictures made La Cucaracha (1934), a short, before this film. Wikipedia describes Becky Sharp as the first feature-length film in full colour (three-strip Technicolor).\n\nThe source works are old. Thackeray's novel (1847-48) is public domain in the US. Mitchell's play was staged in 1899, so it is also a pre-1923 work, but its exact first publication date was not confirmed here. No renewal question arises for a work published before 1923.\n\nThe copyright status of the film print is not settled. No renewal was found in the 1962 and 1963 renewal volumes in an earlier partial search, but how far that search went was not recorded. The 1964 volume and renewals under RKO Radio Pictures or other successor claimants were not checked. Until those checks are done and shown, treat the print's status as undetermined, not as public domain. The music was also not cleared here, and a modern restoration or re-scored copy can carry its own added material. Check what a given copy adds before you reuse it.",
   "faq": [
     [
-      "Is Becky Sharp (1935) free to reuse?",
-      "Not confirmed. We searched the OCR text we could read of the January-June 1962, 1963 and 1964 renewal volumes and found no entry. We did not confirm a scan of each whole volume. The July-December issues and the Copyright Office catalog were not searched, so the print's status is undetermined. The score's underlying compositions, the restoration's added material and any character or title marks are separate layers we have not cleared. Check the full volumes and the remaining issues yourself before a commercial release."
+      "Was the copyright on Becky Sharp (1935) renewed?",
+      "Not settled. No renewal turned up in an earlier partial search of the 1962 and 1963 Catalog of Copyright Entries renewal volumes, but the scope of that search was not recorded. The 1964 volume and renewals under RKO Radio Pictures or other successor claimants were not checked. Do not treat the print as public domain until those checks are done."
     ],
     [
-      "Can I use the UCLA restoration?",
-      "A faithful restoration of a public-domain film adds no new US copyright. Anything the restorers added, such as new titles, new music or colour work beyond the original, could be protected. We did not confirm what UCLA's restoration adds, so compare it against an unrestored copy first."
+      "Can I use the Internet Archive copy of Becky Sharp in my own video?",
+      "Not safely yet. The print's renewal status is undetermined, and the music rights are not confirmed. The underlying works are old: Thackeray's novel is public domain, and Mitchell's play dates from 1899. Also check whether your particular copy has added titles, new music or other new material."
     ]
   ]
 }
