@@ -149,6 +149,12 @@ def research_quality():
             m = re.search(r"accuracy[^0-9]{0,40}(\d{1,3}(?:\.\d)?)\s*%", Path(audits[-1]).read_text(encoding="utf-8"), re.I)
             if m:
                 line += f" · last quality audit: {m.group(1)}% correct ({Path(audits[-1]).parent.name})"
+        # 12-23: one gate reason blocked 57 runs in 2 weeks unnoticed (the gate itself was wrong for foreign and
+        # 1964+ films). A reason that repeats 10+ times in 7 days is a pattern to look at, not bad luck.
+        from collections import Counter
+        top = Counter(str((r.get("reasons") or ["?"])[0])[:80] for r in rows if r["result"] == "blocked").most_common(1)
+        if top and top[0][1] >= 10:
+            line += f"\nWARN same block reason {top[0][1]}x in 7 days: {top[0][0]} (gate or prompt problem?)"
         return line
     except Exception:
         return None
