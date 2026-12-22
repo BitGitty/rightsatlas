@@ -1,0 +1,92 @@
+{
+  "id": "godzilla-1954",
+  "title": "Godzilla",
+  "year": 1954,
+  "country": "JP",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Godzilla (Gojira) is a Toho production from Japan, released there on 3 November 1954. Japan is a Berne member. Japan's film term before the 2004 amendment was 50 years, later extended to 70 years for cinematographic works, so the film's Japanese term ran well past 1 January 1996 and it was still protected in its source country on the URAA restoration date. I found no sign that it was in the US public domain before 1996. Under 17 U.S.C. 104A, US copyright was restored on 1 January 1996, so there is no US renewal to cite. The URAA circular is cited for the restoration regime in general, not for this film.",
+          "source": "Wikipedia, Copyright law of Japan (film term 50 years before 2004, 70 years after); U.S. Copyright Office, Circular 38B (URAA restored copyrights, general background)",
+          "url": "https://en.wikipedia.org/wiki/Copyright_law_of_Japan"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score is by Akira Ifukube and was recorded as part of the Japanese film. It shares the film's restored status.",
+          "source": "Wikipedia, Godzilla (1954 film), used for background only",
+          "url": "https://en.wikipedia.org/wiki/Godzilla_(1954_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The story is by Shigeru Kayama, with a screenplay by Takeo Murata and Ishirō Honda. These are Japanese works. I did not confirm Kayama's publication details, so this layer is treated as likely restored.",
+          "source": "Wikipedia, Godzilla (1954 film), used for background only",
+          "url": "https://en.wikipedia.org/wiki/Godzilla_(1954_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Rialto Pictures gave the Japanese original, with English subtitles, a limited traveling art-house release in the US from 7 May 2004. Earlier, from 1955, it played in US theaters serving Japanese-American audiences. Criterion released a remastered version on DVD and Blu-ray in 2012, and Criterion's 2019 Shōwa-era Godzilla set was announced that year. I did not confirm any 4K or UHD release or restoration details. Subtitles, commentary and other added material can carry their own protection.",
+          "source": "Wikipedia, Godzilla (1954 film), used for background only",
+          "url": "https://en.wikipedia.org/wiki/Godzilla_(1954_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1981,
+      1982,
+      1983
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Godzilla”, ~1981, 1982, 1983)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Gojira is Toho's 1954 monster film, directed by Ishirō Honda from a story by Shigeru Kayama, with a score by Akira Ifukube. It opened in Japan on 3 November 1954. From 1955 it played in US theaters serving Japanese-American communities. Rialto Pictures gave the Japanese original, with English subtitles, a limited art-house release across the US in 2004. Toho produced the film and is the likely rights holder. Criterion released it on DVD and Blu-ray in 2012.\n\nThe trap is that this is a foreign film, not a lapsed US one. Its US copyright was most likely restored on 1 January 1996 under the URAA, so the many Internet Archive uploads of the Japanese cut are not a licence to reuse it. I did not check how those copies are licensed. The 1956 US version, Godzilla, King of the Monsters!, was released by Trans World Releasing after Joseph E. Levine acquired the US rights, and it added new footage with Raymond Burr. It is a separate work, and I did not check its renewal status. Clear the Japanese original and the US version separately with Toho, and treat the Godzilla name and character as a separate trademark question.",
+  "faq": [
+    [
+      "Can I upload the 1954 Japanese Godzilla to YouTube or use clips commercially?",
+      "Assume not. The film is a Japanese work whose US copyright was most likely restored in 1996, and Toho is the producer and likely rights holder. I did not check the licensing of the Internet Archive copies. Get permission from Toho or rely on a narrow fair-use analysis for short clips."
+    ],
+    [
+      "Is Godzilla, King of the Monsters! (1956) free to use instead?",
+      "Do not assume so. It is a separate US release with new Raymond Burr footage, and it still contains the restored Japanese material. I did not confirm its renewal status, so check the Copyright Office records before relying on it."
+    ]
+  ]
+}
