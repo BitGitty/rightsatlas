@@ -1,0 +1,102 @@
+{
+  "id": "the-lady-vanishes-1938",
+  "title": "The Lady Vanishes",
+  "year": 1938,
+  "country": "UK",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country is the UK (Gainsborough Pictures / Gaumont-British Picture Corporation). Wikipedia gives a London premiere on 7 October 1938 and a US release on 1 November 1938. No renewal search was done for this dossier. I did not search the Catalog of Copyright Entries Motion Pictures volumes for 1965 or 1966, and I did not search the Copyright Office records. A US copyright renewal may or may not exist. If one exists, the film is protected by that renewal. If none exists, protection depends on URAA restoration (17 U.S.C. 104A). Restoration needs the film to have been still protected in the UK on 1 January 1996. The page I fetched gives no death dates or UK term details, so I could not confirm that. Either way, a 1938 work has a 95-year US term that runs to the end of 2033 if it was renewed or restored. Treat it as probably protected unless a renewal search and a UK-status check show otherwise. Wikipedia says Hitchcock's British films were public domain in the US for a while, so its US status before 1996 may have been different. This is an inference from the rule and the dates, not a Copyright Office record for this film.",
+          "source": "Wikipedia: The Lady Vanishes (production, release and credits)",
+          "url": "https://en.wikipedia.org/wiki/The_Lady_Vanishes"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Sound film. Wikipedia credits the music to Louis Levy and Charles Williams, both marked uncredited. Whether the score has the same US status as the print is not stated on the page. It depends on the composers' own status and on how the score was published. I did not find a separate score registration.",
+          "source": "Wikipedia: The Lady Vanishes",
+          "url": "https://en.wikipedia.org/wiki/The_Lady_Vanishes"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the 1936 novel The Wheel Spins by Ethel Lina White, published by Collins Crime Club and also issued as The Lady Vanishes. The Wikipedia page for the novel does not give the author's death date, and I did not source one. I could not confirm the novel's UK status on 1 January 1996, so URAA restoration is uncertain. The page does not mention a US edition, so I could not check for a US publication or renewal.",
+          "source": "Wikipedia: The Wheel Spins",
+          "url": "https://en.wikipedia.org/wiki/The_Wheel_Spins"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia lists a Criterion Collection LaserDisc in 1989, a DVD in 1998, a 2007 DVD with a new restoration, and a Blu-ray in 2011. I have no restoration credits or technical details. A faithful restoration adds no new copyright. Added material such as new subtitles, commentary or extras may be protected.",
+          "source": "Wikipedia: The Lady Vanishes",
+          "url": "https://en.wikipedia.org/wiki/The_Lady_Vanishes"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1965,
+      1966
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Lady Vanishes”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures volumes for 1965 and 1966 by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/the-lady-vanishes-1938-restored-movie-720p-hd",
+      "label": "The Lady Vanishes (1938), Internet Archive upload titled 'restored', 720p",
+      "quality": "720p, user upload, about 95 min"
+    },
+    {
+      "url": "https://archive.org/details/the-lady-vanishes-1938-alfred-hitchcock",
+      "label": "The Lady Vanishes (1938), Internet Archive upload",
+      "quality": "user upload, about 96 min"
+    }
+  ],
+  "editorial": "The Lady Vanishes is Alfred Hitchcock's 1938 British thriller, made by Gainsborough Pictures and Gaumont-British. Sidney Gilliat and Frank Launder wrote it from Ethel Lina White's 1936 novel The Wheel Spins, and it premiered in London on 7 October 1938. Its Internet Archive copies are easy to find. Wikipedia says Hitchcock's British films were public domain in the US for a while and have been heavily bootlegged on home video. That history makes the film look free to use.\n\nThe rights trap is that the film is probably protected in the US either way. If its US copyright was renewed, the renewal protects it. If it was not renewed, the URAA may have restored it, but only if the film was still protected in the UK on 1 January 1996, and I could not confirm that. No renewal search was done. A 1938 work has a 95-year US term that runs to the end of 2033 if it was renewed or restored. The 1936 novel it adapts is a separate question, and I could not confirm its status. Criterion's 2007 restoration adds a further question about any new material. Treat the Internet Archive uploads as evidence that the film circulates, not as proof that it is free to reuse. Clear the film, the novel and any restoration additions before commercial use.",
+  "faq": [
+    [
+      "Is The Lady Vanishes (1938) public domain in the US?",
+      "Probably not. It is a 1938 UK film. It is likely protected in the US either by a renewal or by URAA restoration, but I did not search the renewal records and could not confirm the UK status needed for restoration. Free copies on the Internet Archive do not change that. Get legal clearance before commercial use."
+    ],
+    [
+      "Can I use the Criterion restoration?",
+      "Not without checking. A faithful restoration adds no new copyright, but Criterion's added material, such as subtitles, extras and commentary, may be protected. The underlying film is probably still protected in the US."
+    ]
+  ]
+}
