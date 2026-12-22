@@ -1,0 +1,102 @@
+{
+  "id": "vampyr-1932",
+  "title": "Vampyr",
+  "year": 1932,
+  "country": "DE",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "German-French production (Carl Theodor Dreyer-Filmproduktion and Tobis-Filmkunst), released in Germany on 6 May 1932. A 1932 work was still inside its full US term in 1996, so it was not already public domain in the US by term expiry. It was almost certainly still protected in its source country on 1 January 1996 (this was not checked against a source-country term calculation), so US copyright was probably restored by URAA. A US renewal is not needed for a restored work.",
+          "source": "Wikipedia, Vampyr (1932 film), fetched for production and release facts",
+          "url": "https://en.wikipedia.org/wiki/Vampyr_(1932_film)"
+        },
+        {
+          "type": "cce_entry",
+          "note": "CCE Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1959 (archive.org ID catalogofcopyrig3131213li), searched by script for the string 'Vampyr'; no hit found. OCR coverage was not verified, so absence is not conclusive.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "CCE Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1960 (archive.org ID catalogofcopyr3141213libr), searched by script for the string 'Vampyr'; no hit found. OCR coverage was not verified, so absence is not conclusive. A missing renewal does not matter if URAA restored the work.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wolfgang Zeller composed the music. The film is a sound production, so the recorded track normally shares the film's status and is likely restored along with the print.",
+          "source": "Wikipedia, Vampyr (1932 film)",
+          "url": "https://en.wikipedia.org/wiki/Vampyr_(1932_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film draws on Sheridan Le Fanu's Carmilla and The Room in the Dragon Volant, from the collection In a Glass Darkly, first published in 1872. Works published in 1872 are long out of US copyright.",
+          "source": "Wikipedia, Vampyr (1932 film)",
+          "url": "https://en.wikipedia.org/wiki/Vampyr_(1932_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960
+    ],
+    "negative_result": "CCE 1959 and 1960 Motion Pictures and Filmstrips volumes (archive.org IDs catalogofcopyrig3131213li and catalogofcopyr3141213libr) were searched by script for the string 'Vampyr'; no hit found. OCR coverage was not verified, so absence is not conclusive. This is moot if URAA restored the work.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Vampyr”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/WampirVampyrDerTraumDesAllanGrey1932",
+      "label": "Wampir (Vampyr, 1932), Carl Theodor Dreyer",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "Vampyr is Carl Theodor Dreyer's first sound film. Dreyer shot it in France and post-synchronised it in Berlin in German and French. The producers were Carl Theodor Dreyer-Filmproduktion and Tobis-Filmkunst, and Baron Nicolas de Gunzburg financed it. It premiered on 6 May 1932 and reached Paris in September. In the US it played with English subtitles as Not Against the Flesh. A severely cut, English-dubbed version, Castle of Doom, later toured the roadshow circuit. It draws on Le Fanu's Carmilla and The Room in the Dragon Volant, with a score by Wolfgang Zeller. A creator would want it for its drifting, dreamlike images.\n\nThe trap is the print. It is a German-French work from 1932, so US copyright was probably restored by URAA on 1 January 1996, even though a scripted search of the 1959 and 1960 Copyright Catalog volumes found no renewal. A missing renewal does not help a restored foreign film. Le Fanu's 1872 stories are free. The film itself should be treated as protected in the US until a clearance source says otherwise. Many online copies exist, but their upload does not clear the film.",
+  "faq": [
+    [
+      "Is Vampyr (1932) public domain in the US?",
+      "Probably not. The print was a German-French work still protected in its source country in 1996, so URAA likely restored its US copyright. A scripted search of the 1959 and 1960 catalog volumes found no renewal, but that search was not verified as complete and does not matter for a restored foreign film. Only the Le Fanu source stories are clearly free."
+    ],
+    [
+      "Can I use the Internet Archive copies of Vampyr?",
+      "Streaming or watching them is a different matter from reusing them. An upload does not clear the rights. Before reusing the film, treat the print and soundtrack as likely restored and protected, and check any subtitles or added material on the specific copy."
+    ]
+  ]
+}
