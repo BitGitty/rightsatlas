@@ -580,7 +580,8 @@ def films_index(films):
     dec_links = " · ".join(f'<a href="{BASE}films/{d}s/">{d}s</a>' for d in decades)
     body = f"""<h1>All films we have checked</h1>
 <p class="decnav">Browse by decade: {dec_links}</p>
-<p class="decnav">Still protected? See <a href="{BASE}public-domain-calendar/">when each film becomes free</a>.</p>
+<p class="decnav">Still protected? See <a href="{BASE}public-domain-calendar/">when each film becomes free</a>.
+Surprises: <a href="{BASE}already-free/">famous films that are already free</a>. Making videos? <a href="{BASE}free-footage/">Free footage to download</a>.</p>
 <p><label class="inclq"><input type="checkbox" id="onlywatch"> Show only the {n_watch} films you can watch free here</label></p>
 <p class="sorthint">Click a column heading to sort.</p>
 <div class="tablewrap"><table class="listing" id="filmtable">
@@ -666,6 +667,72 @@ remakes can stay protected after the date. Jump to: {years}</p>
                 f"When does a classic film become public domain? {len(waiting)} checked films by the year their US "
                 f"copyright ends, from {min(by_year) if by_year else ''} on: King Kong, Freaks, Scarface and more, "
                 f"with sources.", body, nav="films", path="public-domain-calendar/")
+
+
+_WHY_FREE = {"cce_entry": "its copyright was never renewed (no renewal in the Catalog of Copyright Entries)",
+             "renewal_absence_search": "its copyright was never renewed (official renewal search came back empty)",
+             "notice_failure": "it was published without a valid copyright notice",
+             "notice_failure_doc": "it was published without a valid copyright notice"}
+
+
+def _layer_label(f, layer):
+    return engine.public_label(f["layers"].get(layer, {}).get("status", "undetermined"))[0]
+
+
+def already_free_page(films):
+    """12-23 owner idea #3: famous films people assume are protected but are free. Only post-1930 films whose print is
+    verified_pd in our own dossiers; the reason comes from the evidence type, the music layer is shown beside it."""
+    fs = sorted((f for f in films if f["year"] >= 1931 and f["layers"]["print"]["status"] == "verified_pd"),
+                key=lambda f: f["year"])
+    items = "".join(
+        f'<li><h3><a href="{BASE}film/{f["id"]}/">{e(f["title"])}</a> ({f["year"]})</h3>'
+        f'<p>Free because {e(_WHY_FREE.get((f["layers"]["print"]["evidence"] or [{}])[0].get("type"), "our dossier shows the record"))}. '
+        f'Music on it: <strong>{e(_layer_label(f, "score"))}</strong>.</p></li>' for f in fs)
+    body = f"""<article class="dossier">
+<h1>{len(fs)} famous films you probably thought were protected, but are public domain</h1>
+<p class="lead">Most US films from after 1930 are still under copyright. These are not: each one fell into the public
+domain early, because a studio forgot to renew it or left off the copyright notice. Every entry links to our dossier with
+the record we checked.</p>
+<p class="meta">The film print is free; check the music line before you reuse a copy, since a score or a modern
+soundtrack can still be protected. US status only. Not legal advice.</p>
+<ol class="freelist">{items}</ol>
+<p>Looking for footage to use? See <a href="{BASE}free-footage/">free public domain footage for video creators</a>.
+Waiting for a film? See the <a href="{BASE}public-domain-calendar/">public domain calendar</a>.</p>
+</article>"""
+    return page(f"{len(fs)} famous films that are already public domain (and why) · RightsAtlas",
+                f"{', '.join(f['title'] for f in fs[:4])} and more: famous post-1930 films that fell into the US public "
+                f"domain early. The record behind each one, and what about the music.", body, nav="films",
+                path="already-free/")
+
+
+def footage_page(films, coll_of, coll_title):
+    """12-23 owner idea #5: video creators need free clips. Every film whose print is verified_pd and that has an
+    archive.org copy, by theme (our collections) then decade, with the music status beside it."""
+    fs = [f for f in films if f["layers"]["print"]["status"] == "verified_pd"
+          and any("archive.org/details/" in w.get("url", "") for w in f.get("watch", []))]
+    groups = {}
+    for f in sorted(fs, key=lambda f: (f["year"], f["title"])):
+        slugs = sorted(coll_of.get(f["id"], set()) & set(coll_title))
+        groups.setdefault(coll_title[slugs[0]] if slugs else f"{f['year'] // 10 * 10}s films", []).append(f)
+    def row(f):
+        url = next(w["url"] for w in f["watch"] if "archive.org/details/" in w.get("url", ""))
+        return (f'<li><a href="{BASE}film/{f["id"]}/">{e(f["title"])}</a> ({f["year"]}) · '
+                f'<a href="{e(url)}" rel="noopener">download at the Internet Archive</a> · music: {e(_layer_label(f, "score"))}</li>')
+    order = sorted(groups, key=lambda g: (bool(re.fullmatch(r"\d{4}s films", g)), g.lower()))
+    sections = "".join(f'<h2>{e(g)}</h2><ul class="footage">{"".join(row(f) for f in groups[g])}</ul>' for g in order)
+    body = f"""<article class="dossier">
+<h1>Free public domain film footage for video creators</h1>
+<p class="lead">{len(fs)} classic films whose film print we have verified as public domain in the US, each with a free
+copy to download at the Internet Archive. Use them in videos, edits, essays and remixes.</p>
+<p class="meta">Before you publish: the <strong>music</strong> on a copy can be protected even when the images are free (see the
+music line), and YouTube's Content ID can still claim a free film; our dossier gives you the record to dispute it.
+US status only. Not legal advice.</p>
+{sections}
+<p>Also see the <a href="{BASE}already-free/">famous films that are already free</a>.</p>
+</article>"""
+    return page("Free public domain film footage for YouTube and video creators · RightsAtlas",
+                f"{len(fs)} classic films verified public domain in the US, with free downloads: horror, Christmas, "
+                f"silent comedy and more, with the music status of each.", body, nav="films", path="free-footage/")
 
 
 def queue_page(backlog):
@@ -1326,7 +1393,7 @@ def build():
     # same collection first, then the closest release years.
     coll_of = {}
     for c in seasons.load():
-        for fid in c.get("films", []):
+        for fid in c.get("films", []) + c.get("research", []):   # research ids are members once published
             coll_of.setdefault(fid, set()).add(c["slug"])
     def related(f, n=6):
         mine = coll_of.get(f["id"], set())
@@ -1466,13 +1533,21 @@ def build():
     (OUT / "tools" / "index.html").write_text(tools_page(), encoding="utf-8")
     (OUT / "public-domain-calendar").mkdir(parents=True, exist_ok=True)
     (OUT / "public-domain-calendar" / "index.html").write_text(calendar_page(films), encoding="utf-8")
+    # short theme names for headings: "Public domain Christmas films" -> "Christmas films"
+    coll_title = {c["slug"]: (lambda t: t[:1].upper() + t[1:])(re.sub(r"^Public domain ", "", c.get("h1") or c["title"]).strip())
+                  for c in seasons.load() if not c["slug"].startswith("class-of-")}
+    for slug, html_ in (("already-free", already_free_page(films)),
+                        ("free-footage", footage_page(films, coll_of, coll_title))):
+        (OUT / slug).mkdir(parents=True, exist_ok=True)
+        (OUT / slug / "index.html").write_text(html_, encoding="utf-8")
 
     urls = ([f"{BASE}", f"{BASE}films/", f"{BASE}suggest/"]
             + [f"{BASE}films/{d}s/" for d in sorted(decades)]
             + [f"{BASE}film/{f['id']}/" for f in films  # 11-22: thin (noindex) pages stay out of the sitemap
                if not (f["layers"]["print"]["status"] == "undetermined"
                        and sum(len(L.get("evidence", [])) for L in f["layers"].values()) <= 2)]
-            + [f"{BASE}{x}/" for x in extras + ["corrections", "collections", "tools", "public-domain-calendar"]]
+            + [f"{BASE}{x}/" for x in extras + ["corrections", "collections", "tools", "public-domain-calendar",
+                                         "already-free", "free-footage"]]
             + [f"{BASE}collections/{c['slug']}/" for c in collections]
             + [f"{BASE}blog/"] + [f"{BASE}blog/{p['slug']}/" for p in posts]
             + ([f"{BASE}songs/"] + [f"{BASE}song/{s['id']}/" for s in songs] if songs else []))
