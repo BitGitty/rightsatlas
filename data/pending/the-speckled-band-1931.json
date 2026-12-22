@@ -1,0 +1,98 @@
+{
+  "id": "the-speckled-band-1931",
+  "title": "The Speckled Band",
+  "year": 1931,
+  "country": "UK",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "British film (British & Dominions Film Corporation, directed by Jack Raymond, released 5 March 1931). US term: a 1931 work is protected for 95 years, so US protection for this film, whether renewed or restored, ends on 31 December 2026. The film is free in the US from 1 January 2027. Until then, treat it as possibly still protected. No US renewal was found in the volumes listed below, but that search is partial. Whether the UK copyright still existed on 1 January 1996, which URAA restoration would need, was not verified. UK status is unverified and nothing here shows the film was restored.",
+          "source": "Wikipedia film page, used only for production facts; the US-term rule comes from the Cornell copyright term chart; UK status not checked",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries renewal volume labelled 1958 on archive.org. The title was searched in the volume's OCR text next to a 1931 date and a renewal number. No renewal was found. The page, section and entry range for Motion Pictures were not recorded, so coverage of that section is not confirmed.",
+          "source": "Catalog of Copyright Entries, 1958 renewals, archive.org",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries renewal volume labelled 1959 on archive.org. The title was searched in the volume's OCR text next to a 1931 date and a renewal number. No renewal was found. The page, section and entry range for Motion Pictures were not recorded, so coverage of that section is not confirmed.",
+          "source": "Catalog of Copyright Entries, 1959 renewals, archive.org",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film. The recorded track is part of the film and probably shares the print's status, which is itself undetermined. Underlying music was not identified or checked. Nothing here supports a rights status for the score.",
+          "source": "Editor's analysis",
+          "url": "https://archive.org/metadata/SpeckledBand"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source short story 'The Adventure of the Speckled Band' by Arthur Conan Doyle was published in The Strand Magazine in February 1892, and in the collection The Adventures of Sherlock Holmes in October 1892. Works published in 1930 or earlier are public domain in the US by term as of 2026; 1931 works follow on 1 January 2027. This covers the 1892 story. The 1910 stage play that Doyle adapted from it was not separately checked for its publication history.",
+          "source": "Cornell copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1958,
+      1959
+    ],
+    "negative_result": "The OCR text of the volumes labelled as the 1958 and 1959 Catalog of Copyright Entries renewals was searched for 'The Speckled Band' next to a 1931 date and a renewal number. No renewal entry was found. The Motion Pictures section, page and entry range were not recorded, so this is a partial check, not proof that no renewal exists. Renewal volumes from the 1930s or earlier and the 1960 volume were not searched. Whether the film was renewed or restored matters only until 31 December 2026, when US protection ends in any case.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Speckled Band”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/SpeckledBand",
+      "label": "The Speckled Band (1931) on the Internet Archive",
+      "quality": "Internet Archive MP4 of the Jack Raymond film. The archive item lists '50 mins', and the MP4 runs about 49 min 48 s. Wikipedia gives the film's running time as 90 minutes. This copy is much shorter than that, so it is probably an abridged or partial print, not the complete film. The archive item does not say why."
+    }
+  ],
+  "editorial": "The Speckled Band is the 1931 British sound film of Conan Doyle's Sherlock Holmes story. British & Dominions Film Corporation made it, Jack Raymond directed, and it was released on 5 March 1931. Raymond Massey plays Holmes, Lyn Harding plays Dr. Grimesby Rylott, and Angela Baddeley plays Helen Stonor. It adapts both the 1892 story and the 1910 stage play Doyle made from it. A creator might want it as an early talking Holmes, with Massey in the part.\n\nThe 1892 story is public domain in the US by term. For the film, US protection for a 1931 work runs out at the end of 2026, so it is free in the US from 1 January 2027. Until then, treat it as possibly protected. Our search of the 1958 and 1959 renewal volumes was partial and found no US renewal. We did not verify UK status or URAA restoration. The Internet Archive copy runs about 50 minutes against a listed 90-minute original, so it is likely a cut. Any trademark claims on Holmes and any modern restoration have not been determined.",
+  "faq": [
+    [
+      "Can I use clips from the 1931 Speckled Band in a video?",
+      "US protection for a 1931 film, renewed or restored, ends on 31 December 2026, and the film is free in the US from 1 January 2027. Before that date, treat it as possibly protected and get a licence or have a clear fair-use case. The story it adapts is free to use. Rights outside the US were not checked."
+    ],
+    [
+      "Is the Internet Archive copy a sign that it is public domain?",
+      "No. Uploads there do not settle the rights question. The item is a viewing copy of about 50 minutes, while the film's commonly listed running time is 90 minutes, so it is probably an abridged or partial print."
+    ]
+  ]
+}
