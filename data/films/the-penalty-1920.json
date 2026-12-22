@@ -3,7 +3,7 @@
   "title": "The Penalty",
   "year": 1920,
   "country": "US",
-  "last_verified": "2026-10-15",
+  "last_verified": "2026-12-23",
   "byline": null,
   "layers": {
     "print": {
@@ -11,9 +11,15 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "Published 1920. Duke CSPD explains that no published work entered the US public domain in 2016, and that the longer modern term applies only to works published from 1923 onward, with 1923 works first entering on January 1, 2019. A 1920 work predates that range: it instead carried a flat maximum US copyright term of 75 years and was already in the public domain by 1 January 1996, so the film print is public domain in the US.",
-          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2016",
-          "url": "https://cspd.law.duke.edu/publicdomainday/2016/"
+          "note": "Goldwyn Pictures released the film in 1920; Wikipedia gives the release date as 8 August 1920. A US work published before 1923 had at most 75 years of protection, so it was free by 1 January 1996 at the latest. Cornell's chart lists 'Before 1931' as public domain due to copyright expiration. No renewal search is needed for a work this old.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States (term rule); Wikipedia, The Penalty (1920 film) (release date, secondary source)",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia gives the release date as August 8, 1920, by Goldwyn Pictures. This is a secondary source for the publication date.",
+          "source": "Wikipedia, The Penalty (1920 film) (secondary source, not a primary citation)",
+          "url": "https://en.wikipedia.org/wiki/The_Penalty_(1920_film)"
         }
       ]
     },
@@ -22,7 +28,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The film is silent. The images are free, but any music on a modern copy is a separate work or recording with its own rights. Check the rights in the specific score or recording before reusing a copy that has music."
+          "note": "The film is silent, so its images carry no soundtrack copyright. Any music on a modern copy is separate. The Hippodrome Silent Film Festival's 2018 page says its screening of The Penalty was accompanied by a new commission from Graeme Stephen, with Graeme Stephen (guitar) and Pete Harvey (cello) performing live. The festival ran 21 to 25 March 2018 in Bo'ness. Recordings of that score or of any other modern score are protected on their own terms.",
+          "source": "Hippodrome Silent Film Festival 2018, Hippodrome Cinema, Bo'ness",
+          "url": "https://www.hippodromecinema.co.uk/hippfest/previous-festivals/silent-film-festival-2018/"
         }
       ]
     },
@@ -30,10 +38,10 @@
       "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "The film is based on Gouverneur Morris's novel of the same name. Project Gutenberg offers the novel and marks it public domain in the USA. I did not confirm the novel's original publication year.",
-          "source": "Project Gutenberg ebook 12557",
-          "url": "https://www.gutenberg.org/ebooks/12557"
+          "type": "term_expiry",
+          "note": "The film is based on Gouverneur Morris's novel The Penalty, published in 1913 by C. Scribner's Sons (New York), per the Internet Archive record. A work published before 1923 had at most 75 years of protection, so the source novel is also public domain in the US.",
+          "source": "Internet Archive scan of the 1913 Scribner's edition; Cornell University Library public domain chart",
+          "url": "https://archive.org/details/thepenalty00morriala"
         }
       ]
     },
@@ -42,31 +50,38 @@
       "evidence": []
     },
     "restorations": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No specific restoration of this film has been confirmed here. As a general rule, a faithful transfer of the public-domain print adds no new US copyright. New material added in a modern release, such as a commissioned score or new intertitles, can be protected.",
+          "source": "General reasoning; no restoration identified (no source cited)",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [],
-    "negative_result": null,
+    "negative_result": "Not applicable. The film was published in 1920, so US copyright expired by term (75 years at most) and no renewal question arises.",
     "diy_links": []
   },
   "watch": [
     {
-      "url": "https://archive.org/details/the-penalty-1920-tmdb27509",
-      "label": "The Penalty (Internet Archive, 87 min, Lon Chaney; metadata dates it 1921)",
-      "quality": "unknown"
+      "url": "https://archive.org/details/the-penalty-wallace-worsley-1920-720p-w",
+      "label": "The Penalty (Wallace Worsley, 1920) 720p — Internet Archive community upload (SaraDigital, 2025); listed runtime 1hr 30mins; the item also lists separate audio files and title-card images, so it may carry added audio or redrawn titles that are not covered by the film's public-domain status",
+      "quality": "720p"
     }
   ],
-  "editorial": "The Penalty is a 1920 silent crime melodrama directed by Wallace Worsley for Goldwyn Pictures. It stars Lon Chaney as Blizzard, a legless San Francisco crime boss bent on revenge against the surgeon whose error cost him his legs. It is a good source of period footage and one of the films that established Chaney before The Hunchback of Notre Dame and The Phantom of the Opera. The film was based on Gouverneur Morris's novel, which Project Gutenberg lists as public domain in the USA.\n\nThe film print is in the US public domain because a 1920 publication predates 1923: it carried the earlier flat maximum term of 75 years instead of the longer term that began with 1923 publications. The rights trap is the soundtrack. Any score on a modern copy is a separate work or recording, so check the specific copy before you reuse its audio.",
+  "editorial": "The Penalty is a 1920 Goldwyn Pictures production directed by Wallace Worsley. Lon Chaney plays Blizzard, a legless crime boss of San Francisco's Barbary Coast underworld. Charles Clary, Claire Adams, Ethel Grey Terry and Kenneth Harlan are also in the cast. It is based on Gouverneur Morris's 1913 novel. The film was released on 8 August 1920. Because that is before 1923, its US copyright ran at most 75 years and has expired, and the 1913 novel it adapts is free on the same basis.\n\nThe film's images are free to reuse. The trap is the sound that comes with a modern copy. The film is silent, so any music you hear was added later. One example is the score by Graeme Stephen for guitar and cello, performed live with Pete Harvey on cello at the Hippodrome Silent Film Festival in Bo'ness in March 2018. Recordings of that score, and any new titles or other additions in a modern release, are protected separately. Use the bare print, or pair it with a score you have cleared or composed yourself.",
   "faq": [
     [
-      "Can I reuse footage from The Penalty?",
-      "The 1920 film print is public domain in the US, so the images are free to reuse. Take them from a copy without music, or clear the music separately."
+      "Can I use The Penalty (1920) in my own video or release?",
+      "The images, meaning the 1920 print itself, are public domain in the US. It was published before 1923, so its term has expired and no renewal check is needed. Do not copy the music, restored titles or other additions from a modern release unless that release is itself free of rights."
     ],
     [
-      "Does the Gouverneur Morris novel block use of the film?",
-      "No. Project Gutenberg marks the novel public domain in the USA, so the source story does not block use of the film in the US."
+      "Is the music on a modern version of The Penalty free to use?",
+      "Not automatically. The film is silent, so any soundtrack was added later, and a newly composed score such as Graeme Stephen's for guitar and cello is protected separately from the film. Use the picture with music you have cleared or written, or with a score that is itself public domain."
     ]
   ]
 }
