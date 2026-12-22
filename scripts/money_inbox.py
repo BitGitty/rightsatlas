@@ -40,6 +40,10 @@ def parse(text: str) -> dict:
     t = [m for m in TAG_RE.findall(own.lower()) if not m.startswith("rightsatlas-20") or "rightsatlas-20" in own.lower()]
     if t:
         out["amazon_tag"] = t[0]
+    # 12-23: her AdSense publisher id ("pub-" + 16 digits, also written "ca-pub-...")
+    a = re.findall(r"\b(?:ca-)?(pub-\d{16})\b", own)
+    if a:
+        out["adsense_pub"] = a[0]
     return out
 
 
@@ -116,6 +120,8 @@ def check():
     assert parse("thanks!\n\n> Ko-fi: https://ko-fi.com/rightsatlas\n> Amazon: rightsatlas-20") == {}, "quoted text ignored"
     assert parse("my store is nanwin0a-20 ok") == {"amazon_tag": "nanwin0a-20"}
     assert parse("Ko-fi https://ko-fi.com/NanWin_RA") == {"kofi_url": "https://ko-fi.com/NanWin_RA"}
+    assert parse("my adsense is ca-pub-1234567890123456") == {"adsense_pub": "pub-1234567890123456"}
+    assert parse("pub-123 is too short") == {}
     m = [("<a>", "Re: RightsAtlas: 2 accounts", "x"), ("<b>", "Re: Application for PM", "y"), ("<c>", "RE: RIGHTSATLAS", "z")]
     assert [i for i, _, _ in new_messages(m, {"<c>"})] == ["<a>"], "new + RightsAtlas subject only"
     assert own_text("PayPal error\n\nOn Sun, Dec 13, 2026 at 5:24 PM Bit Git <b@x> wrote:\n> Hi") == "PayPal error"

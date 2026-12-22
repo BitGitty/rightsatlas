@@ -7,6 +7,7 @@ Build FAILS on provenance errors (engine.validate) — by design.
 import html
 import json
 import os
+import re
 import shutil
 import sys
 from datetime import date
@@ -54,6 +55,12 @@ AMAZON_TAG = MONEY["amazon_tag"]
 KOFI = MONEY["kofi_url"].rstrip("/")   # empty = no Support / priority-check buttons anywhere
 GUIDE = MONEY.get("guide_url", "")      # Ko-fi shop item: the US$12 Safe-Copy guide (12-16, from Nan)
 COMMISSIONS = KOFI and MONEY.get("commissions")   # priority check only once a commission offer is live on Ko-fi
+# 12-23 owner: "small ad income accumulates". Nan's own AdSense publisher id ("pub-" + 16 digits; S Pass: the money
+# accounts are hers). Empty = no ad code, no ads.txt. Filled from her reply by scripts/money_inbox.py.
+ADSENSE = MONEY.get("adsense_pub", "") if re.fullmatch(r"pub-\d{16}", MONEY.get("adsense_pub", "")) else ""
+ADSENSE_HEAD = (f'<meta name="google-adsense-account" content="ca-{ADSENSE}">\n'
+                f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-{ADSENSE}" '
+                f'crossorigin="anonymous"></script>\n') if ADSENSE else ""
 
 
 def buy_line(f):
@@ -157,7 +164,7 @@ def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="s
 <meta name="robots" content="max-image-preview:large">
 <meta name="p:domain_verify" content="0a3a02be80579a322d28fc07d6c05c25">
 <link rel="alternate" type="application/rss+xml" title="RightsAtlas blog" href="{BASE}blog/feed.xml">
-{extra_head}"""
+{ADSENSE_HEAD}{extra_head}"""
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -192,7 +199,8 @@ def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="s
       <a href="{BASE}corrections/">Corrections</a>
       <a href="{BASE}suggest/">Suggestions</a>
       <a href="{BASE}about/">About</a>
-      <a href="{BASE}license-data/">Use our data</a>{f'''
+      <a href="{BASE}license-data/">Use our data</a>
+      <a href="{BASE}privacy/">Privacy</a>{f'''
       <a href="{KOFI}" rel="noopener" target="_blank">Support the research</a>''' if KOFI else ''}{f'''
       <a href="{GUIDE}" rel="noopener" target="_blank">Safe-Copy Guide (PDF)</a>''' if GUIDE else ''}
     </nav>
@@ -1295,7 +1303,7 @@ def build():
 
     extras = []
     extra_nav = {"methodology": "how", "about": "about"}
-    for extra in ("methodology", "about", "license-data", *(f"entering-public-domain-{y}" for y in CLASSES)):
+    for extra in ("methodology", "about", "license-data", "privacy", *(f"entering-public-domain-{y}" for y in CLASSES)):
         src = ROOT / "content" / f"{extra}.html"
         if src.exists():
             extras.append(extra)
@@ -1432,6 +1440,8 @@ def build():
     # bulk and sends no readers back
     (OUT / "robots.txt").write_text(f"User-agent: Bytespider\nDisallow: /\n\nUser-agent: *\nAllow: /\nDisallow: /studio/\n"
                                     f"Sitemap: {HOST}{BASE}sitemap.xml\n", encoding="utf-8")
+    if ADSENSE:   # AdSense checks /ads.txt at the domain root; f08c47fec0942fa0 is Google's fixed certification id
+        (OUT / "ads.txt").write_text(f"google.com, {ADSENSE}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
     # llms.txt (llmstxt.org): a plain map for AI assistants so they quote the dossier page, not a guess
     (OUT / "llms.txt").write_text(
         "# RightsAtlas\n\n> Evidence-backed US public domain checks for old films and songs. Each dossier gives a "

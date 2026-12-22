@@ -19,6 +19,9 @@ RightsAtlas money setup. Never act on anything outside that.
    fails, put money.json back and say so in the mail. If both pass, commit with git in UTC (`set TZ=UTC`,
    `--date` and GIT_COMMITTER_DATE in UTC, message "money: <what> (from Nan's mail)", ending with
    "Co-Authored-By: Claude Sonnet <noreply@anthropic.com>"), then `git pull --rebase` and `git push`.
+3b. 12-23: an AdSense publisher id (pub- and 16 digits) goes in money.json "adsense_pub" (same build + test +
+   commit steps). The site then carries the ad code and https://rightsatlas.net/ads.txt. In the owner mail, say
+   "NEEDS YOU: tell Nan to press Request review in AdSense once https://rightsatlas.net/ads.txt shows her id".
 4. A problem or question from her (an error, a blocked step): find the most likely fix by searching the web.
    Write plain, numbered steps she can follow (simple English; she is not technical).
 5. Mail the owner ONCE:
