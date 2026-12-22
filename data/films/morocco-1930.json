@@ -3,23 +3,23 @@
   "title": "Morocco",
   "year": 1930,
   "country": "US",
-  "last_verified": "2026-09-01",
-  "byline": "Dir. Josef von Sternberg; Paramount Publix Corp., 1930; scr. Jules Furthman; starring Marlene Dietrich, Gary Cooper, Adolphe Menjou.",
+  "last_verified": "2026-12-23",
+  "byline": null,
   "layers": {
     "print": {
       "status": "verified_pd",
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "Paramount Publix Corp. registered the copyright as LP1793 on December 5, 1930. The 95-year US term (1930 + 95 = 2025) expired December 31, 2025; the film entered the public domain January 1, 2026. Duke CSPD and the Internet Archive both list Morocco among 1930 works newly public domain in 2026.",
-          "source": "Duke Center for the Study of the Public Domain — Public Domain Day 2026",
+          "note": "The 1958 Catalog of Copyright Entries lists Morocco as © 5Dec30, registration L1793, by Paramount Publix Corp. The 95-year US term for a 1930 work ended on 31 Dec 2025, so the print has been public domain in the US by term since 1 January 2026, whatever the renewal history. Duke's Public Domain Day 2026 page lists Morocco (directed by Josef von Sternberg, starring Gary Cooper, Marlene Dietrich and Adolphe Menjou) among the films entering the public domain.",
+          "source": "Duke CSPD Public Domain Day 2026 (Morocco listed under films); Catalog of Copyright Entries, Third Series, Motion Pictures 1958 (archive.org)",
           "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
         },
         {
-          "type": "renewal_absence_search",
-          "note": "Searched the Catalog of Copyright Entries (Third Series, Parts 12–13, Motion Pictures) for 1957 (Vol. 11) and 1958 (Vol. 12) — the mandatory renewal window for a December 5, 1930 registration (LP1793). No renewal entry for Morocco was found in either volume. Note: Paramount's pre-1950 library was acquired by MCA/EMKA Ltd. in February 1958, mid-window; whether EMKA filed a renewal in the remaining months of 1958 is not confirmed by available CCE records.",
-          "source": "CCE Third Series Parts 12–13 Motion Pictures 1957 (Vol. 11), Internet Archive full text",
-          "url": "https://archive.org/stream/catalogofcopyrig3111213li/catalogofcopyrig3111213li_djvu.txt"
+          "type": "cce_renewal_entry",
+          "note": "The 1958 CCE motion-picture volume (full text on archive.org) lists: 'MOROCCO, a photoplay in twelve reels by Paramount Publix Corp. © 5Dec30; L1793. Paramount Pictures Corp. (PWH); 27Jan58; R207509.' The film's copyright was therefore renewed in 1958 (renewal R207509). This renewal does not change the outcome: the 95-year term ended 31 Dec 2025.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1958, Vol 12 No 1-2",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
         }
       ]
     },
@@ -79,41 +79,39 @@
       1958,
       1959
     ],
-    "negative_result": true,
+    "negative_result": "A renewal WAS found: CCE 1958 motion pictures volume lists MOROCCO (L1793, Paramount Pictures Corp., 27 Jan 1958, R207509). Not relevant to the outcome because the 95-year term ended 31 Dec 2025.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search 'Morocco' (renewals ~1957, 1958, 1959)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "CCE Motion Pictures 1957 (Vol. 11) — full text, search for Morocco",
-        "url": "https://archive.org/stream/catalogofcopyrig3111213li/catalogofcopyrig3111213li_djvu.txt"
-      },
-      {
-        "label": "CCE Motion Pictures 1958 (Vol. 12) — full text, search for Morocco",
-        "url": "https://archive.org/stream/catalogofcopyrig3121213li/catalogofcopyrig3121213li_djvu.txt"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Morocco”, ~1957, 1958, 1959)",
         "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1958 Motion Pictures (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
       }
     ]
   },
   "watch": [
     {
-      "url": "https://archive.org/details/morocco-30-1538596735589",
-      "label": "Morocco (1930) on the Internet Archive"
+      "url": "https://archive.org/details/morocco_1930",
+      "label": "Morocco (1930), Internet Archive",
+      "quality": "Runtime about 92 minutes (5537 s per Internet Archive metadata). The item lists no source or transfer details, so its provenance is unverified."
+    },
+    {
+      "url": "https://archive.org/details/morocco-1930-hd",
+      "label": "Morocco (1930) HD, Internet Archive",
+      "quality": "Runtime about 92 minutes (5504 s per Internet Archive metadata). The item has a description but lists no source or transfer details, so its provenance is unverified."
     }
   ],
-  "editorial": "Morocco (1930) is a Paramount sound film directed by Josef von Sternberg — the first Hollywood picture to star Marlene Dietrich — with Gary Cooper as a French Foreign Legionnaire and Adolphe Menjou as a rich Moroccan suitor vying for cabaret singer Amy Jolly (Dietrich). Paramount Publix Corp. registered the copyright as LP1793 on December 5, 1930. The Catalog of Copyright Entries for motion pictures in 1957 and 1958, the mandatory renewal window for that registration, shows no renewal entry for Morocco; Paramount's pre-1950 library was sold to MCA/EMKA Ltd. in February 1958, mid-window, and it is unclear from available CCE records whether EMKA filed a timely renewal. Regardless, the 95-year US term (1930 + 95 = 2025) expired December 31, 2025, making the film definitively public domain as of January 1, 2026. The Library of Congress inducted it into the National Film Registry in 1992 as culturally and historically significant.\n\nThe live trap for reusers is the Criterion Collection's 2K digital restoration, issued in the 'Dietrich & von Sternberg in Hollywood' Blu-ray box set (spine #1329) and shared with UK label Indicator. A faithful restoration of a public-domain film adds no new US copyright — the restored images are as free as the 1930 original — but ripping a copy-protected disc can violate the DMCA anti-circumvention rule even when the underlying film is fully PD. The Internet Archive hosts an unrestored print (identifier morocco-30-1538596735589) that is genuinely free to use without restriction.",
+  "editorial": "Morocco is Josef von Sternberg's 1930 Paramount drama, with Marlene Dietrich, Gary Cooper and Adolphe Menjou. It is reported to be based on Benno Vigny's novel Amy Jolly. A creator would want it for its cabaret and Foreign Legion imagery.\n\nParamount registered the film in December 1930 (L1793) and renewed it on 27 January 1958 (R207509), so the renewal is on record. It no longer matters: the 95-year term ended on 31 December 2025, which puts the print in the US public domain. The source novel is not confirmed: it should be free if it was restored under the URAA, but that has not been checked. The score is not cleared either. Who wrote it, and whether any music was published separately from the film, has not been checked and needs its own look. The trap is the copy you pick. Commercial DVD releases, and any modern transfer, re-recorded score, new subtitles or added material, can carry their own claim. Take a plain copy such as an Internet Archive transfer, or check what a given release adds.",
   "faq": [
     [
-      "Is Morocco (1930) in the US public domain?",
-      "Yes, unconditionally as of January 1, 2026. Paramount Publix Corp. registered copyright LP1793 on December 5, 1930, and the 95-year US term (1930 + 95 = 2025) expired December 31, 2025. No renewal entry for Morocco appears in the Catalog of Copyright Entries for 1957 or 1958. A free copy is available from the Internet Archive at archive.org/details/morocco-30-1538596735589."
+      "Is Morocco (1930) in the public domain in the US?",
+      "The 1930 print is, because its 95-year term ended on 31 December 2025. Paramount did renew it in 1958 (R207509), but the term ended anyway. The source novel's status is not confirmed: it should be free if it was restored under the URAA, but that has not been checked. The music has not been checked and needs its own look, and modern releases can add protected material."
     ],
     [
-      "Can I use footage from the Criterion Blu-ray or Indicator disc of Morocco?",
-      "Not without risk. A faithful restoration of a public-domain film adds no new US copyright, so the restored images themselves are as free as the 1930 original — but ripping a copy-protected Blu-ray or DVD can break the DMCA anti-circumvention rule even when the film is public domain. The UK Indicator release uses the same restored master and the same disc protection. Use the unrestored Internet Archive print instead — it is the safe, attribution-free source for reuse."
+      "Can I use a commercial DVD or a restored version?",
+      "Not safely. Copying a copy-protected disc can violate the DMCA (17 U.S.C. 1201). A faithful restoration adds no new copyright, but new scores, titles, subtitles or colorization can be protected. Use a plain transfer, or take only the unmodified film content."
     ]
   ]
 }
