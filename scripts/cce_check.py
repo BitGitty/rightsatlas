@@ -28,7 +28,9 @@ VOLS = {1958: "catalogofcopyrig3121213li", 1959: "catalogofcopyrig3131213li", 19
         1967: "catalogofc19673211213libr", 1968: "catalogofc19683221213libr", 1969: "catalogofc19693231213libr",
         1970: "catalogofc19703241213libr", 1971: "catalogofc19713251213libr", 1972: "catalogofc19723261213libr",
         1973: "catalogofc19733271213libr", 1974: "catalogofcopyrig3281213li", 1975: "catalogofcopyrig3291213libr",
-        1976: "1976motionpictur3301213libr", 1977: "1977motionpictur3311213libr"}
+        1976: "1976motionpictur3301213libr", 1977: "1977motionpictur3311213libr",
+        # 12-23 audit (D.O.A. 1950): Fourth Series Part 8 Renewals, Jan-June 1978 only (Jul-Dec 1978 on: online records)
+        1978: "catalogofcopyrig18libr"}
 PD_CLAIMS = ("verified_pd", "likely_pd")
 
 
@@ -62,7 +64,8 @@ def renewal_hits(title: str, year: int) -> list[str]:
         for m in pat.finditer(t):
             win = t[m.start():m.start() + 320]
             # an entry for THIS film: (c) date in its publication year, then a renewal number
-            if re.search(rf"\d{{1,2}}\s?[A-Z0-9]{{3}}\s?{yy};", win) and re.search(r"\bR\s?\d{5,6}\b", win):
+            # renewal numbers: R123456 (Third Series), RE 9-280 / RE0000009280 (Fourth Series, 1978+)
+            if re.search(rf"\d{{1,2}}\s?[A-Z0-9]{{3}}\s?{yy};", win) and re.search(r"\bR\s?\d{5,6}\b|\bRE\s?\d{1,3}-\d{3}\b|\bRE\d{7,10}\b", win):
                 hits.append(f"{ident}: {win[:200]}")
     return hits
 

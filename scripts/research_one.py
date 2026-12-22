@@ -74,6 +74,14 @@ Evidence rules (the gate enforces these, a violation wastes the run):
   record or an authority page (copyright.gov, Duke CSPD, Library of Congress, a Catalog of
   Copyright Entries volume on archive.org), not a search result. The Stanford renewal database
   covers BOOKS only: never use it for a film's renewal.
+- If the row has "catalog_search_done", our script has ALREADY searched the full text of those renewal volumes and found
+  no renewal. Never write that a volume was read only in part or that a tool could not read it. Use it: for each volume,
+  one evidence entry of type "cce_entry" with that archive.org URL and a note saying the full volume text was searched for
+  the title and no renewal is listed (then also check the original registration, and for renewals due from mid-1978 the
+  Copyright Office records). Do not stop at "undetermined" just because a page was long.
+- Dates come from the record, not memory: a film registered in December of the year before its release uses the
+  REGISTRATION year for its term (Cimarron: registered 1930, public domain since 1 January 2026). A work published before
+  1923 had at most 75 years: free by 1 January of year + 76, never "entered the public domain in 20xx".
 - If the row has "renewal_hits_already_found", those are renewal entries our script already found in the
   catalog volumes or Copyright Office records for this title: check that each really is this film, and
   if so the print is renewed (cite it as cce_renewal_entry with the archive.org volume or record). Every cited URL is fetched by the script;
@@ -338,6 +346,16 @@ def ask_claude(row: dict, skeleton: dict | None = None) -> dict:
     hits = catalog_hits(row["title"], row["year"])
     if hits:
         row = {**row, "renewal_hits_already_found": hits}
+    else:
+        # 12-23 audit (50% twice): with no hit the researcher was told nothing, wrote "the tool reads only part of a long
+        # volume" and stopped at undetermined, while our script had searched the FULL text. Give it that negative result.
+        vols = [(vy, cce_check.VOLS[vy]) for vy in (row["year"] + 27, row["year"] + 28) if vy in cce_check.VOLS]
+        if vols:
+            row = {**row, "catalog_search_done": (
+                "Our script downloaded the FULL OCR text (every page, Jan-Dec) of the Catalog of Copyright Entries "
+                "renewal volume(s) " + ", ".join(f"{vy}: https://archive.org/details/{i}" for vy, i in vols)
+                + f" and searched it for the title words of '{row['title']}' next to a {row['year']} copyright date "
+                "and a renewal number: no renewal entry found.")}
     return _json(_claude(PROMPT.format(row=json.dumps(row, ensure_ascii=False),
                                        skeleton=json.dumps(skeleton, ensure_ascii=False),
                                        today=date.today().isoformat(),
@@ -438,7 +456,11 @@ def research(row: dict, old: dict | None = None):
     cand = None
     try:  # one bad title must not sink the batch; recently_blocked() skips repeat failures
         skeleton = None
-        if old:
+        if old and row.get("audit_fix"):   # 12-23: --refresh-ids with an independent audit's finding
+            row = {**row, "refresh_note": "Already published. An independent audit found these problems on this page; "
+                   "check each against the primary source yourself and fix it (do not just copy the audit): "
+                   + row["audit_fix"]}
+        elif old:
             row = {**row, "refresh_note": "Already published, but most layers were never researched "
                    "(status undetermined). Research every layer now; keep existing evidence that is correct."}
             skeleton = {k: v for k, v in old.items() if not k.startswith("_")}
@@ -588,7 +610,15 @@ def main() -> int:
         print(f"auto mode: {'refresh thin pages' if refresh else 'new titles'}")
     elif refresh:
         n = int(args[args.index("--refresh") + 1])
-    if refresh:
+    if "--refresh-ids" in args:
+        # 12-23: re-research named published pages, e.g. an audit's WRONG list; --notes <json> maps id -> finding
+        ids = args[args.index("--refresh-ids") + 1].split(",")
+        notes = (json.loads(Path(args[args.index("--notes") + 1]).read_text(encoding="utf-8"))
+                 if "--notes" in args else {})
+        olds = [json.loads((FILMS / f"{i}.json").read_text(encoding="utf-8")) for i in ids if (FILMS / f"{i}.json").exists()]
+        jobs = [({"id": d["id"], "title": d["title"], "year": d["year"], "country": d.get("country", "US"),
+                  **({"audit_fix": notes[d["id"]]} if notes.get(d["id"]) else {})}, d) for d in olds]
+    elif refresh:
         jobs = [({"id": d["id"], "title": d["title"], "year": d["year"],
                   "country": d.get("country", "US")}, d) for d in thin_films(n)]
     else:
