@@ -682,7 +682,8 @@ def _layer_label(f, layer):
 def already_free_page(films):
     """12-23 owner idea #3: famous films people assume are protected but are free. Only post-1930 films whose print is
     verified_pd in our own dossiers; the reason comes from the evidence type, the music layer is shown beside it."""
-    fs = sorted((f for f in films if f["year"] >= 1931 and f["layers"]["print"]["status"] == "verified_pd"),
+    # year > CUTOFF: a film free by plain term expiry (the Class of 1931 from 2027) is not a surprise
+    fs = sorted((f for f in films if f["year"] > CUTOFF and f["layers"]["print"]["status"] == "verified_pd"),
                 key=lambda f: f["year"])
     items = "".join(
         f'<li><h3><a href="{BASE}film/{f["id"]}/">{e(f["title"])}</a> ({f["year"]})</h3>'
@@ -1343,7 +1344,7 @@ def build():
     for p in sorted((ROOT / "data" / "films").glob("*.json")):
         f = json.loads(p.read_text(encoding="utf-8"))
         errors += engine.validate(f)
-        films.append(engine.apply_auto_rules(f))
+        films.append(engine.apply_term_expiry(engine.apply_auto_rules(f)))
     if errors:
         print("PROVENANCE ERRORS — build refused:")
         for err in errors:

@@ -244,6 +244,22 @@ def t18_buy_line_unpaid_until_tag_and_skips_lost_films():
         build.AMAZON_TAG = live
 
 
+def t_term_expiry_flips_on_pd_day():
+    """12-23: on 1 Jan 2027 the Class of 1931 must read "public domain", not "No, still protected" (the build's own
+    "Not yet: free on" line switches off that day). Print layer only; never earlier; never a later class."""
+    from datetime import date as _d
+    def film(y, st):
+        return {"id": f"x-{y}", "title": "X", "year": y,
+                "layers": {k: {"status": st if k == "print" else "not_pd", "evidence": []} for k, _ in engine.LAYERS}}
+    assert engine.apply_term_expiry(film(1931, "not_pd"), _d(2026, 12, 31))["layers"]["print"]["status"] == "not_pd"
+    f = engine.apply_term_expiry(film(1931, "not_pd"), _d(2027, 1, 1))
+    assert f["layers"]["print"]["status"] == "verified_pd" and f["layers"]["print"]["evidence"][0]["type"] == "term_expiry"
+    assert f["layers"]["score"]["status"] == "not_pd", "music keeps its own status"
+    assert engine.apply_term_expiry(film(1932, "not_pd"), _d(2027, 1, 1))["layers"]["print"]["status"] == "not_pd"
+    assert engine.apply_term_expiry(film(1931, "likely_restored"), _d(2027, 1, 1))["layers"]["print"]["status"] == "verified_pd"
+    assert not engine.validate(f), engine.validate(f)
+
+
 TESTS = [v for k, v in sorted(globals().items()) if k.startswith(("t0", "t1", "t_"))]
 
 

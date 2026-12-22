@@ -19,6 +19,7 @@ most twice; still failing -> blocked, never published. Each title's outcome is a
 data/research_runs.jsonl, which research_status.py reads to prove the run happened.
 """
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -285,7 +286,10 @@ def _claude(prompt: str, model: str = MODEL, timeout: int = 1200) -> str:
                                  "--allowedTools", "WebSearch,WebFetch",
                                  "--disallowedTools", "Write,Edit,MultiEdit,NotebookEdit,Bash"],
                                 stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE,
-                                text=True, encoding="utf-8", cwd=sandbox)
+                                text=True, encoding="utf-8", cwd=sandbox,
+                                # owner chat-rule hooks must never rewrite the JSON answer, whoever launches us
+                                # (12-23: a launch from VS Code leaked them and Cimarron came back as a chat reply)
+                                env={**os.environ, "OWNER_RULES_OFF": "1"})
         try:
             out = proc.communicate(prompt, timeout=timeout)[0]
         except subprocess.TimeoutExpired:

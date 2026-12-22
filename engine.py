@@ -143,6 +143,26 @@ def validate(film: dict) -> list:
     return errors
 
 
+def apply_term_expiry(film: dict, today: date | None = None) -> dict:
+    """12-23: the one rule that makes a page MORE open, because it is bright-line law, not judgment: once the 95-year
+    term of a work published in `year` has ended (year <= cutoff), its film print is public domain in the US whatever
+    the renewal or URAA history. Without this, on 1 January 2027 the Class of 1931 (Dracula, City Lights) would have
+    been titled "No, still protected" on Public Domain Day itself. Print layer only; music, story, trademark and
+    restorations keep their own status."""
+    cutoff = pd_cutoff_year(today)
+    p = film["layers"]["print"]
+    y = film.get("year") or 9999
+    if 1923 <= y <= cutoff and p["status"] in ("not_pd", "likely_restored", "undetermined"):
+        p["status"] = "verified_pd"
+        p["evidence"] = [{"type": "term_expiry",
+                          "note": f"Published {y}: the longest possible US term, 95 years, ended on 31 December {y + 95}. "
+                                  f"The film print has been public domain in the US since 1 January {y + 96}, whether "
+                                  f"or not it was renewed. (The notes below were written before that date.)",
+                          "source": "17 U.S.C. 304(b); Cornell University Library public domain chart",
+                          "url": "https://guides.library.cornell.edu/copyright/publicdomain"}] + list(p.get("evidence") or [])
+    return film
+
+
 def apply_auto_rules(film: dict, today: date | None = None) -> dict:
     """Rules may only make claims MORE cautious, never more optimistic."""
     cutoff = pd_cutoff_year(today)
