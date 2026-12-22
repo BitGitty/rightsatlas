@@ -1,0 +1,85 @@
+{
+  "id": "dr-no-1962",
+  "title": "Dr. No",
+  "year": 1962,
+  "country": "UK",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country is the UK (Eon Productions Limited), first released there on 5 October 1962. A 1962 British film was still protected in the UK on 1 January 1996, so US copyright was restored under the URAA. The film was not already public domain in the US by expiry of its full term. The URAA restores foreign works that were in US public domain only for failure to meet US formalities and that were still in copyright in the country of origin. US renewal records do not decide this film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Music is credited to Monty Norman, who is credited with writing the James Bond Theme. The score is part of the 1962 UK soundtrack and shares the film's restored status.",
+          "source": "Wikipedia, Dr. No (film)",
+          "url": "https://en.wikipedia.org/wiki/Dr._No_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts Ian Fleming's novel Dr. No, published in 1958. Fleming's heirs and Bond rights holders still control the character and story. Nothing in the source supports a public-domain claim.",
+          "source": "Wikipedia, Dr. No (film)",
+          "url": "https://en.wikipedia.org/wiki/Dr._No_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1989,
+      1990,
+      1991
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Dr. No”, ~1989, 1990, 1991)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Dr. No (1962) is the first Eon Productions Bond film. Terence Young directed it, and Monty Norman is credited with the score, including the James Bond Theme. It adapts Ian Fleming's 1958 novel. The film is a staple of 1960s spy-film clip work, which is why people search for its copyright status.\n\nThe rights trap is the URAA. It was made in the UK and released there on 5 October 1962, so its US copyright was restored on 1 January 1996, when it was still protected in the UK. The score and the Fleming story are separately protected. Do not treat any online upload as cleared.",
+  "faq": [
+    [
+      "Is Dr. No (1962) in the public domain in the US?",
+      "No. It is a British film whose US copyright was restored under the URAA, because it was still protected in the UK on 1 January 1996. Treat the print, score and story as protected."
+    ],
+    [
+      "Can I use clips from Dr. No or the James Bond Theme?",
+      "Not without a licence. The film is restored, the score by Monty Norman is protected with it, and the Bond character comes from Fleming's protected novel. Short uses would have to rest on fair use, which is a case-by-case defence."
+    ]
+  ]
+}

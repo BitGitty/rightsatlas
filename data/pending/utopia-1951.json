@@ -1,0 +1,88 @@
+{
+  "id": "utopia-1951",
+  "title": "Utopia",
+  "year": 1951,
+  "country": "FR",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country is France (Franco-Italian co-production). A foreign film cannot rely on a missing US notice or renewal. Under 17 U.S.C. 104A, URAA restored US copyright from 1 January 1996 for a work that meets two tests: (1) it was still protected in its source country on that date, and (2) it had lost US protection through formalities and its US term had not otherwise run out. The second test is probably met, but the first is not shown. No French term rule or co-author death dates were checked or cited, so restoration is unsupported and the status is undetermined. A rights check is needed.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Per Wikipedia (unverified, secondary source, not a primary rights record): France release 17 October 1951, Italy 25 October 1951, US December 1954 (as Utopia). Léo Joannon is credited as director, with uncredited co-direction by John Berry. Not checked against the CNC, Cinecittà or AFI catalogs.",
+          "source": "Wikipedia, Atoll K",
+          "url": "https://en.wikipedia.org/wiki/Atoll_K"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia states: 'No U.S. copyright was filed for Utopia, and the English-dialogue version lapsed into the public domain, resulting in inferior film reprints and video versions.' This is an unverified secondary claim and was not checked against Copyright Office records. It does not settle the question, because URAA restoration does not depend on a US filing.",
+          "source": "Wikipedia, Atoll K",
+          "url": "https://en.wikipedia.org/wiki/Atoll_K"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Per Wikipedia (unverified): the screenplay is credited to John D. Klorer, Frederick Kohner, Piero Tellini and René Wheeler, and the plot is described as 'Inspired by Robinson Crusoe'. This does not show the story's rights status. Robinson Crusoe is a public-domain source work, so the film's own screenplay is what needs clearing, and that is unsupported here.",
+          "source": "Wikipedia, Atoll K",
+          "url": "https://en.wikipedia.org/wiki/Atoll_K"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": "No valid renewal search was done. The copyright date is not established: it could be 1951 (French release, renewal in 1979) or December 1954 (US release, renewal in 1982 or 1983). An earlier partial read of a Jan-June 1978 renewals volume does not match either case and is not evidence. No renewal is ruled in or out. URAA restoration applies to foreign films regardless of renewal, so this search would not settle the status alone.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “Utopia” and “Atoll K” (renewals for 1979, 1982 and 1983)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal volumes for 1979, 1982 and 1983 by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/utopia-1951-hd-stan-laurel-oliver-hardy-suzy-delair",
+      "label": "Utopia (1951) HD, Stan Laurel, Oliver Hardy, Suzy Delair — Internet Archive",
+      "quality": "HD upload"
+    }
+  ],
+  "editorial": "Utopia is the US title of Atoll K, a Franco-Italian co-production starring Stan Laurel and Oliver Hardy. Per Wikipedia (not checked against a primary catalog), Léo Joannon is the director, with uncredited co-direction by John Berry. Wikipedia lists release dates of 17 October 1951 in France, 25 October 1951 in Italy and December 1954 in the US. It credits the screenplay to John D. Klorer, Frederick Kohner, Piero Tellini and René Wheeler. Creators want it as a Laurel and Hardy title that circulates online.\n\nThe trap is the common claim, repeated on Wikipedia, that it is US public domain because no US copyright was filed and the English-dialogue version lapsed. We did not verify that filing history. It also ignores the URAA. A French-origin film that lost US protection through formalities regains it if it was still protected in France on 1 January 1996. We did not check the French term rule or the co-authors' death dates, so we cannot say whether that test is met. No valid renewal search was done, and the film's copyright date (1951 or 1954) is not established. The US status is undetermined. Do not assume it is public domain, and clear the rights before commercial use. Cuts may differ, so check which version you are using.",
+  "faq": [
+    [
+      "Is Utopia (1951) public domain in the US?",
+      "Unknown. Wikipedia says no US copyright was filed, but we did not verify that, and we did not complete a renewal search. As a French-Italian film it may have been restored by the URAA in 1996, but we could not confirm that. Treat it as protected until a rights holder or lawyer confirms otherwise."
+    ],
+    [
+      "Can I use the Internet Archive copy?",
+      "Hosting on the Internet Archive does not clear the rights. The listed copy is an HD upload. Treat it as a viewing reference, not as a licence."
+    ]
+  ]
+}
