@@ -3,35 +3,23 @@
   "title": "Carnival of Souls",
   "year": 1962,
   "country": "US",
-  "last_verified": "2026-12-09",
-  "byline": "Bit Git — RightsAtlas research (AI-assisted, human-reviewed)",
+  "last_verified": "2026-12-23",
+  "byline": null,
   "layers": {
     "print": {
       "status": "undetermined",
       "evidence": [
         {
           "type": "research_note",
-          "note": "The archive.org item for the 1962 Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1962 (Vol 16), resolves. An earlier partial scan found no entry for 'Carnival of Souls'. The scan did not cover the whole volume, and the pages read are not recorded. Not finding an entry is not proof that no registration exists.",
-          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1962 (archive.org)",
-          "url": "https://archive.org/details/catalogofcopyr3161213libr"
-        },
-        {
-          "type": "research_note",
-          "note": "The archive.org item for the 1963 Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1963 (Vol 17), resolves. An earlier partial scan found no entry for 'Carnival of Souls'. The scan did not cover the whole volume, and the pages read are not recorded. Not finding an entry is not proof that no registration exists.",
-          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1963 (archive.org)",
-          "url": "https://archive.org/details/catalogofcopyr3171213libr"
-        },
-        {
-          "type": "research_note",
-          "note": "Wikipedia says the US release failed to include a copyright on the prints, automatically placing them in the public domain. No document showing the missing notice was examined. The Copyright Office public catalog was not searched for a renewal (a 1962 film's renewal window fell in 1990), and a search for a 1990 renewal catalog volume on archive.org returned nothing. The print therefore stays undetermined.",
-          "source": "Wikipedia: Carnival of Souls",
+          "note": "Wikipedia (secondary, not primary) says the US release prints lacked a copyright notice and cites a 2014 New York Times piece and a 2013 book, but also tags the claim 'citation needed'. It says the foreign release marketed by Walter Manley carried a copyright card. I could not load the NYT, Criterion, Library of Congress or Copyright Office pages. I did not complete a full-volume search of the 1962 or 1963 Catalog of Copyright Entries motion-picture volumes, or of the Copyright Office renewal records. Until a primary source shows the missing notice, or a complete registration and renewal search is documented, the print stays undetermined.",
+          "source": "Wikipedia, Carnival of Souls, Release and Rights sections",
           "url": "https://en.wikipedia.org/wiki/Carnival_of_Souls"
         },
         {
           "type": "research_note",
-          "note": "The Internet Archive item CarnivalofSouls (runtime 01:22:59) lists creator Herk Harvey and year 1962. It carries the Creative Commons public-domain license URL http://creativecommons.org/licenses/publicdomain/. This is the uploader's tag, not a rights determination.",
-          "source": "Internet Archive metadata",
-          "url": "https://archive.org/metadata/CarnivalofSouls"
+          "note": "The Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1962, is on archive.org. The 1963 volume is catalogofcopyr3171213libr. I did not complete a search of either volume, so this dossier makes no claim about whether the film appears in them.",
+          "source": "Internet Archive, CCE 1962 motion pictures volume",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
         }
       ]
     },
@@ -40,74 +28,69 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia says the film features an original organ score by organist and composer Gene Moore. A score on the film's own track would normally share the print's status, which is unconfirmed by a primary record. No separate registration or renewal was checked. A separately released soundtrack recording would be a different work.",
-          "source": "Wikipedia: Carnival of Souls",
+          "note": "The original organ score is credited to Gene Moore. No separate registration or renewal was found, and the notice status of the film's own soundtrack is unresolved, so the score follows the print's undetermined status.",
+          "source": "Wikipedia, Carnival of Souls",
           "url": "https://en.wikipedia.org/wiki/Carnival_of_Souls"
         }
       ]
     },
     "story": {
       "status": "undetermined",
-      "evidence": [
-        {
-          "type": "research_note",
-          "note": "Wikipedia says the screenplay was written by John Clifford. No pre-existing underlying work was identified in the source fetched, and no primary record was checked.",
-          "source": "Wikipedia: Carnival of Souls",
-          "url": "https://en.wikipedia.org/wiki/Carnival_of_Souls"
-        }
-      ]
+      "evidence": []
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": [
-        {
-          "type": "research_note",
-          "note": "No active mark was identified, but no trademark database was searched. The 1998 remake, 'Wes Craven Presents Carnival of Souls', is a separate work.",
-          "source": "Wikipedia: Carnival of Souls",
-          "url": "https://en.wikipedia.org/wiki/Carnival_of_Souls"
-        }
-      ]
+      "evidence": []
     },
     "restorations": {
       "status": "partially_protected",
       "evidence": [
         {
           "type": "research_note",
-          "note": "A faithful restoration of a public-domain film adds no new US copyright. Slavish copying of public-domain works without originality is not protected (Bridgeman Art Library v. Corel Corp., 36 F. Supp. 2d 191, S.D.N.Y. 1999, following Feist v. Rural, 1991). Original additions such as a new score, new titles or subtitles, commentary or other original material can be protected.",
-          "source": "Bridgeman Art Library v. Corel Corp. (summary)",
-          "url": "https://en.wikipedia.org/wiki/Bridgeman_Art_Library_v._Corel_Corp."
-        },
-        {
-          "type": "research_note",
-          "note": "17 U.S.C. 1201 - Circumvention of copyright protection systems. Ripping a copy-protected Blu-ray or DVD can break this rule even when the film itself is public domain.",
-          "source": "Cornell LII - 17 U.S. Code 1201",
-          "url": "https://www.law.cornell.edu/uscode/text/17/1201"
-        },
-        {
-          "type": "research_note",
-          "note": "Wikipedia says the Criterion Collection issued a 2-disc DVD set in 2000 with a 78-minute theatrical version and an extended 84-minute director's cut, then reissued the film on DVD and Blu-ray in 2016. Any added commentary, subtitles or other original material on those discs may be protected.",
-          "source": "Wikipedia: Carnival of Souls",
+          "note": "Wikipedia reports a 2000 Criterion two-disc DVD with a 78-minute theatrical cut and an 84-minute director's cut, and a 2016 Criterion DVD and Blu-ray with a new restoration. It also reports that in 1997 Peter Soby and Matthew Irvine of Chicago West Entertainment bought the negative, surviving prints and outtakes and made a director's cut to copyright the next year. It says Criterion maintains the film is protected by copyright. A faithful restoration adds no new US copyright, but added or re-edited material (the director's cut) may be protected. Wikipedia also reports a 2012 Academy Film Archive restoration with Soby and Irvine. I could not load the Academy or Criterion pages to confirm.",
+          "source": "Wikipedia, Carnival of Souls, Release and Rights sections",
           "url": "https://en.wikipedia.org/wiki/Carnival_of_Souls"
         }
       ]
     }
   },
+  "renewal_search": {
+    "renewal_years": [
+      1989,
+      1990
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Carnival of Souls”, ~1989, 1990)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1962, Motion Pictures and Filmstrips (archive.org) — check by hand for Harcourt Productions / Herts-Lion",
+        "url": "https://archive.org/details/catalogofcopyr3161213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries 1963, Motion Pictures and Filmstrips (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyr3171213libr"
+      }
+    ]
+  },
   "watch": [
     {
-      "url": "https://archive.org/details/CarnivalofSouls",
-      "label": "Carnival of Souls (1962) on the Internet Archive",
-      "quality": "Internet Archive item credited to Herk Harvey, 1962; runtime about 83 minutes; uploader's public-domain license tag"
+      "url": "https://archive.org/details/carnival-of-souls-1962_202312",
+      "label": "Carnival of Souls (1962), uploaded with a Public Domain Mark by the uploader",
+      "quality": "the uploader's copyright claim is not verified; runtime and cut not confirmed"
     }
   ],
-  "editorial": "Carnival of Souls was made for about $33,000 and shot in Douglas County, Kansas and Salt Lake City. Herk Harvey directed it from a John Clifford screenplay, with an original organ score by Gene Moore. It premiered on September 26, 1962, with Herts-Lion International Corp. as distributor. A reuser wants it because Wikipedia reports the US prints carried no copyright notice, which would put the US release in the public domain, and the Internet Archive hosts a copy tagged public domain.\n\nThe rights trap is that this rests on a no-notice report, not on a document. A partial scan of the 1962 and 1963 Catalog of Copyright Entries volumes found no registration entry, but the whole volumes were not read. No notice-failure document was examined, and the Copyright Office catalog was not searched for a 1990 renewal. Score, story and trademark were not checked against primary records. Criterion's 2000 DVD set and 2016 release may carry protectable additions, and ripping a copy-protected disc can raise a DMCA issue. The Internet Archive copy is the safer source.",
+  "editorial": "Carnival of Souls is a low-budget horror film directed by Herk Harvey, who worked at the Centron Corporation in Lawrence, Kansas. Harcourt Productions made it, and Herts-Lion International distributed it. It had its world premiere at the Granada Theatre in Lawrence on 26 September 1962. Harvey shot in and around the abandoned Saltair Pavilion near Salt Lake City, and the film has an original organ score by Gene Moore. The film is on the Internet Archive, which is why creators want to use it.\n\nThe rights trap is that the film's public-domain status rests on a secondary claim that US prints carried no copyright notice, and that claim is tagged 'citation needed' on Wikipedia. Criterion says the film is protected, and a 1997 purchase of the negative led to a copyrighted director's cut. The foreign release is reported to have carried a copyright card. Use a clean copy of the theatrical cut rather than a Criterion or director's-cut transfer, and do not treat any single upload as proof.",
   "faq": [
     [
-      "Can I upload or reuse Carnival of Souls?",
-      "The print may be usable in the US, but it is not confirmed. Wikipedia reports the US release lacked a copyright notice, and a partial scan of the 1962 and 1963 Catalog of Copyright Entries volumes found no registration entry. That scan is not proof, and no renewal search was run. Use the Internet Archive copy and avoid ripping Criterion discs, which may include protected additions and copy protection."
+      "Is Carnival of Souls in the public domain in the US?",
+      "Not proven here. Secondary sources say US prints lacked a copyright notice, which would put the print in the public domain. I could not confirm that against a primary source, and Criterion says the film is protected. Check the Copyright Office records yourself before relying on it."
     ],
     [
-      "Is the 1998 remake also public domain?",
-      "Nothing here shows that. The 1998 remake, 'Wes Craven Presents Carnival of Souls', is a separate work, and its status was not researched."
+      "Can I use the Criterion restoration or the director's cut?",
+      "Treat them as off limits. A faithful restoration adds no new US copyright, but the 84-minute director's cut was made and copyrighted in the late 1990s and may add protected material. Start from a plain copy of the 78-minute theatrical cut instead."
     ]
   ]
 }
