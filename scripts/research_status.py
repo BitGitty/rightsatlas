@@ -389,6 +389,13 @@ def main() -> int:
         check()
         return 0
     verdict, lines = evaluate(gather())
+    # 12-23: send the e-mails our sign-up boxes promise (Public Domain Day list, "tell me when <film> is free")
+    if "--no-send" not in sys.argv:
+        try:
+            import notify_subscribers
+            lines.append(notify_subscribers.run())
+        except Exception as ex:
+            lines.append(f"WARN reader e-mails failed: {type(ex).__name__}: {str(ex)[:120]}")
     report = "\n".join([f"RightsAtlas daily — {verdict}"] + lines)
     print(report)
     if "--no-send" not in sys.argv:
