@@ -1,0 +1,103 @@
+{
+  "id": "the-triumph-of-sherlock-holmes-1935",
+  "title": "The Triumph of Sherlock Holmes",
+  "year": 1935,
+  "country": "UK",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "cce_entry",
+          "note": "The 1962 Motion Pictures and Filmstrips renewal volume was searched for the title; no entry found.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1962",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The 1963 Motion Pictures and Filmstrips renewal volume was searched for the title; no entry found.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "This is a British production first released in 1935. A missing US renewal does not settle its US status. The URAA restored US copyright in foreign works only if the work was still protected in its source country on 1 January 1996 and its US term had not already run out. The UK term of this film has not been determined. Wikipedia gives the director Leslie S. Hiscott's death year as 1968 and the screenwriter H. Fowler Mear's as 1985, which are leads for a UK-term check. No UK term source has been applied, so the print stays undetermined.",
+          "source": "Wikipedia: Leslie S. Hiscott; H. Fowler Mear",
+          "url": "https://en.wikipedia.org/wiki/Leslie_S._Hiscott"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score is credited to W.L. Trytel. I did not confirm the composer's death date or any separate music rights, so the score stays undetermined.",
+          "source": "Wikipedia film page (credits only)",
+          "url": "https://en.wikipedia.org/wiki/The_Triumph_of_Sherlock_Holmes"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is based on Arthur Conan Doyle's novel The Valley of Fear, published in 1915. A work published in 1915 is out of US copyright by term, so the underlying story is free in the US. The film's screenplay and any added dialogue are covered by the print layer, not this one.",
+          "source": "Cornell Copyright Information Center, Copyright Term and the Public Domain chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962,
+      1963
+    ],
+    "negative_result": "The 1962 and 1963 Catalog of Copyright Entries motion-picture renewal volumes were searched for the title; no entry found. This does not settle the film's US status, because it is a British work and URAA restoration may apply.",
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — renewals filed in 1962 and 1963 appear only in these volumes; browse the Motion Pictures volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records — covers records from 1978 onward, only for any later records",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/The_Triumph_of_Sherlock_Holmes",
+      "label": "The Triumph of Sherlock Holmes (1935), Internet Archive",
+      "quality": "unknown"
+    },
+    {
+      "url": "https://archive.org/details/TriumphOfSherlockHolmes720p1935",
+      "label": "The Triumph of Sherlock Holmes (1935), 720p upload, Internet Archive",
+      "quality": "720p"
+    }
+  ],
+  "editorial": "The Triumph of Sherlock Holmes (1935) is a British Sherlock Holmes feature. Julius Hagen produced it and Leslie S. Hiscott directed. Arthur Wontner plays Sherlock Holmes and Lyn Harding plays Professor Moriarty. It adapts Conan Doyle's The Valley of Fear, published in 1915, and the music is credited to W.L. Trytel.\n\nThe trap is the print's US status, not the story. The Doyle novel is out of US copyright by term. The 1962 and 1963 renewal volumes were searched for the title and no entry was found. But this is a British production, and the URAA restored US copyright in foreign works that were still protected at home on 1 January 1996 and whose US term had not already run out. The film's UK term has not been determined, so the print is not cleared. The Holmes name and characters can also carry separate trademark claims, and I did not check for them.",
+  "faq": [
+    [
+      "Does the missing US renewal make this film free to use?",
+      "Not by itself. A search of the 1962 and 1963 renewal volumes found no entry for the title, but this is a British film. If it was still protected in the UK on 1 January 1996, the URAA may have restored its US copyright. Check the UK term before you rely on the print."
+    ],
+    [
+      "Can I adapt the story freely?",
+      "The underlying novel, The Valley of Fear (1915), is out of US copyright by term, so you can adapt it. The film's own screenplay, dialogue changes and score are separate and follow the print's status, so work from Doyle's text rather than the film's script."
+    ]
+  ]
+}

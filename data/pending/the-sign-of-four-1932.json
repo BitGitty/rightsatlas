@@ -1,0 +1,86 @@
+{
+  "id": "the-sign-of-four-1932",
+  "title": "The Sign of Four",
+  "year": 1932,
+  "country": "UK",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "British production (Associated Talking Pictures, 1932). A missing US renewal does not decide the matter for a foreign work, because 17 U.S.C. 104A can restore US copyright that lapsed through non-renewal. Restoration turns on whether the film was still protected in the UK on 1 January 1996. That UK fact is unverified: the cited Cornell chart covers US terms only and does not show UK film terms. Check the UK term under the Copyright, Designs and Patents Act 1988 transitional rules or UK IPO guidance before relying on this.",
+          "source": "17 U.S.C. 104A; Cornell Copyright Term and the Public Domain chart (US terms only)",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, so the recorded track normally shares the print's status. The print's status is unverified, so the track's is too.",
+          "source": "RightsAtlas analysis",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts Arthur Conan Doyle's novel The Sign of the Four, first published in Lippincott's Monthly Magazine in February 1890. A work published that early is public domain in the US by term.",
+          "source": "Cornell Copyright Term and the Public Domain chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960
+    ],
+    "negative_result": "No renewal search is confirmed in this dossier. The Catalog of Copyright Entries motion-picture renewal volumes for 1959 and 1960 have not been checked by a full OCR-text search for 'Sign of Four', so no result is claimed. Even a missing renewal would not make the print free, because 17 U.S.C. 104A can restore US copyright for a British film.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Sign of Four”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volumes (1959, 1960) by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/sherlock-holmes-the-sign-of-four-arthur-wontner-ian-hunter-1932",
+      "label": "Sherlock Holmes The Sign Of Four (1932) (Internet Archive; page describes it as a public domain Sherlock Holmes movie, MPEG4 file; runtime and print completeness not stated on the page)",
+      "quality": "unknown"
+    }
+  ],
+  "editorial": "The Sign of Four is a 1932 British Sherlock Holmes feature directed by Graham Cutts for Associated Talking Pictures. Arthur Wontner plays Holmes and Ian Hunter plays Watson. It adapts Conan Doyle's 1890 novel. A copy is on the Internet Archive. A creator might want it as an early sound-era Holmes with a recognisable cast, for clips, commentary or a Holmes compilation.\n\nThe rights trap is the print. It is a British film, so a missing US renewal does not settle anything, because a UK film can have its US copyright restored under the URAA. The Doyle novel is free, because it was published in 1890. The film's status is unverified: check its UK term before relying on it. The Internet Archive page calls it public domain, which is not a primary source.",
+  "faq": [
+    [
+      "Is the 1932 Sign of Four free to use in the US?",
+      "The 1890 Doyle story is free. The film is a British production, and its US status is unverified. A British film's US copyright may have been restored under the URAA, so confirm its UK term before treating the print as free."
+    ],
+    [
+      "Does a missing renewal mean the film is public domain?",
+      "Not for a foreign film. Restoration under the URAA does not depend on renewal. The question is whether the film was still protected in the UK on 1 January 1996."
+    ]
+  ]
+}
