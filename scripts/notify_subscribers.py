@@ -6,7 +6,7 @@ page: "Get the full 1 January <year> list"), but nothing ever sent them. This do
   topic "<film-id>"     -> when that film's print is public domain (term ran out, or the dossier says verified_pd)
                            ponytail: an "undetermined" film that turns out protected sends nothing yet; the topic
                            does not say which box they used. Add a topic suffix in build.py if that matters.
-  no topic (news)       -> not sent here yet (a monthly digest is a separate job)
+  no topic (news)       -> from the 1st of each month: the films we published last month (drip_state.json log)
 Sent ones are kept in D:\\rightsatlas-private\\notify_sent.json (private, not the public repo). At most 40 per run.
 Mail goes from the AlertMail Gmail account as "RightsAtlas". Every mail says how to stop them.
 
@@ -59,6 +59,21 @@ def due(topic: str, film: dict | None, today: date):
     return None
 
 
+def digest(today: date, log: list, titles: dict):
+    """(key suffix, subject, body) for the monthly news e-mail: last month's releases. None if there were none."""
+    first = today.replace(day=1)
+    prev = (first.replace(year=first.year - 1, month=12) if first.month == 1 else first.replace(month=first.month - 1))
+    ym = prev.strftime("%Y-%m")
+    ids = [r["film"] for r in log if r.get("date", "").startswith(ym) and r.get("film") in titles]
+    if not ids:
+        return None
+    lines = "\n".join(f"- {titles[i]}: {SITE}/film/{i}/?utm_source=email" for i in ids[:40])
+    return (ym, f"RightsAtlas: {len(ids)} new film checks from {prev.strftime('%B %Y')}",
+            f"Here is what we checked last month, each with the copyright records:\n\n{lines}\n\n"
+            f"Coming up: {SITE}/public-domain-calendar/?utm_source=email\n"
+            f"Free footage for your videos: {SITE}/free-footage/?utm_source=email\n")
+
+
 def subscribers() -> list:
     sql = ("select email, coalesce(topic,'') from subscribers where site='rightsatlas' and not unsubscribed "
            "order by created")
@@ -85,7 +100,14 @@ def run(dry: bool = False, today: date | None = None) -> str:
     today = today or date.today()
     sent = json.loads(SENT.read_text(encoding="utf-8")) if SENT.exists() else {}
     todo = []
+    titles = {p.stem: json.loads(p.read_text(encoding="utf-8"))["title"] for p in FILMS.glob("*.json")}
+    log = json.loads((ROOT / "data" / "drip_state.json").read_text(encoding="utf-8")).get("log", [])
+    news = digest(today, log, titles)
     for email, topic in subscribers():
+        if not topic:   # monthly news: one per address per month
+            if news and f"{email}|news|{news[0]}" not in sent:
+                todo.append((f"{email}|news|{news[0]}", email, news[1], news[2]))
+            continue
         key = f"{email}|{topic}"
         if key in sent:
             continue
@@ -121,6 +143,10 @@ def check() -> None:
     wz = {"id": "white-zombie-1932", "title": "White Zombie", "year": 1932, "layers": {"print": {"status": "verified_pd"}}}
     assert due("white-zombie-1932", wz, date(2026, 12, 23)), "an already-free film is due at once"
     assert due("unknown-film", None, d) is None and due("", None, d) is None
+    lg = [{"date": "2026-12-05", "film": "a-1920"}, {"date": "2026-11-30", "film": "b-1921"}]
+    dg = digest(date(2027, 1, 1), lg, {"a-1920": "A", "b-1921": "B"})
+    assert dg[0] == "2026-12" and "/film/a-1920/" in dg[2] and "b-1921" not in dg[2], dg
+    assert digest(date(2027, 3, 1), lg, {"a-1920": "A"}) is None
     print("notify_subscribers self-check passed")
 
 
