@@ -108,7 +108,7 @@
   },
   "catalogofcopyrig3121213li": {
    "ok": true,
-   "film": "plan-9-from-outer-space-1957",
+   "film": "the-champ-1931",
    "kind": "evidence"
   },
   "catalogofcopyrig3131213li": {
@@ -1097,7 +1097,14 @@
    "kind": "evidence"
   }
  },
- "repaired": [],
+ "repaired": [
+  {
+   "film": "a-bucket-of-blood-1959",
+   "was": "a-bucket-of-blood-1959",
+   "now": "turner_video_267",
+   "kind": "evidence"
+  }
+ ],
  "dropped": [],
  "unrepaired_evidence": []
 }
