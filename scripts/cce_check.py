@@ -53,7 +53,10 @@ def renewal_hits(title: str, year: int) -> list[str]:
     if not words:
         return []
     # \W* (not \W+): the catalog prints some titles joined, e.g. "BLOCKHEADS" for Block-Heads (audit R4, 11-21)
-    pat = re.compile(r"\b" + r"\W*".join(map(re.escape, words)) + r"\b")
+    # a very short title must END where the catalog entry's title ends (12-23: "D.O.A." matched
+    # "DO A SQUARE DANCE"); longer titles keep the loose match so OCR noise cannot hide a renewal
+    end = r"(?=\W*(?:[.,;:(©]|$))" if len("".join(words)) <= 4 else ""
+    pat = re.compile(r"\b" + r"\W*".join(map(re.escape, words)) + r"\b" + end)
     yy = str(year)[2:]
     hits = []
     for vy in (year + 27, year + 28):
@@ -139,6 +142,7 @@ def check() -> None:
     assert reasons({"year": 1932, "title": "The Old Dark House", "layers": {"print": {"status": "verified_pd"}}})
     assert not reasons({"year": 1925, "title": "The Old Dark House", "layers": {"print": {"status": "verified_pd"}}}), \
         "pre-1931 films are free by term: no lookup"
+    assert not any("SQUARE DANCE" in h for h in renewal_hits("D.O.A.", 1950)), "D.O.A. must not match DO A SQUARE DANCE"
     plan9 = online_hits("Plan 9 from Outer Space", 1957)
     assert any("RE0000279707" in h and h.startswith("[film]") for h in plan9), f"must find the 1986 Plan 9 renewal online, got {plan9}"
     print("cce_check self-check passed (Old Dark House R258433 in print, Plan 9 RE0000279707 online)")

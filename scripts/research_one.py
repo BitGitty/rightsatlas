@@ -88,6 +88,9 @@ Evidence rules (the gate enforces these, a violation wastes the run):
   if so the print is renewed (cite it as cce_renewal_entry with the archive.org volume or record). Every cited URL is fetched by the script;
   a dead or invented address blocks the run. Duke CSPD Public Domain Day pages live at
   https://web.law.duke.edu/cspd/publicdomainday/<year>/ (there is no copyright.duke.edu).
+- A "term_expiry" entry must cite a primary or library source as its url (the Cornell chart
+  https://guides.library.cornell.edu/copyright/publicdomain, the statute, a CCE volume or the Copyright Office),
+  never Wikipedia: the gate rejects a Wikipedia url as non-primary.
 - A non-US work claiming a PD print also needs an evidence entry of type "uraa_analysis".
 - A non-US work whose US copyright was restored by URAA (print "likely_restored") has no US renewal to cite:
   give it an evidence entry of type "uraa_analysis" whose note states the source country, that the work was
@@ -500,7 +503,8 @@ def research(row: dict, old: dict | None = None):
                 cand["layers"][k] = L
         if old["layers"]["print"]["status"] == "verified_pd" and cand["layers"]["print"]["status"] != "verified_pd":
             reasons = ["refresh would downgrade a verified print verdict"]
-        elif _evidence(cand) < _evidence(old):
+        # an audit fix is ALLOWED to drop wrong citations (12-23: 4 of 12 audit fixes blocked by this)
+        elif _evidence(cand) < _evidence(old) and not row.get("audit_fix"):
             reasons = [f"refresh has less evidence ({_evidence(cand)}) than the live page ({_evidence(old)})"]
     if reasons:
         if cand and cand.get("id"):
