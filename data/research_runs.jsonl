@@ -1823,3 +1823,4 @@
 {"date": "2026-12-23", "id": "the-wizard-of-oz-1939", "result": "blocked", "reasons": ["not_pd/restored claim without a renewal-registration citation"]}
 {"date": "2026-12-23", "id": "cimarron-1931", "result": "refreshed", "reasons": ["now Clear: print", "now Clear: story"]}
 {"date": "2026-12-23", "id": "scrooge-1913", "result": "refreshed", "reasons": []}
+{"date": "2026-12-23", "id": "outside-the-law-1920", "result": "blocked", "reasons": ["pre-1923 work mentions a 95-year term (tests t16 would block every deploy): drop the phrase"]}
