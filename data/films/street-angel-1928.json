@@ -3,17 +3,23 @@
   "title": "Street Angel",
   "year": 1928,
   "country": "US",
-  "last_verified": "2026-09-01",
-  "byline": "Dir. Frank Borzage; Fox Film Corporation, 1928; starring Janet Gaynor, Charles Farrell",
+  "last_verified": "2026-12-23",
+  "byline": null,
   "layers": {
     "print": {
       "status": "verified_pd",
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "US publication April 9, 1928 by Fox Film Corporation. The 95-year statutory term (28+28 renewal maximum, extended by Sonny Bono Act) expired December 31, 2023; the film entered US public domain January 1, 2024. Bright-line: all works published 1928 or earlier are PD in the US as of 2026 regardless of renewal history.",
-          "source": "US Copyright Office — Copyright Duration FAQ",
-          "url": "https://www.copyright.gov/help/faq/faq-duration.html"
+          "note": "The film was released in 1928. Works from 1928 entered the US public domain on 1 January 2024, when their 95-year term ended. Duke CSPD's Public Domain Day 2024 page names Street Angel (directed by Frank Borzage; Janet Gaynor won the first Academy Award for Best Actress) among them.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2024",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Cornell's copyright term chart for 1928 publication: protected for 95 years from publication, so free from 1 January 2024.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
@@ -21,16 +27,10 @@
       "status": "partially_protected",
       "evidence": [
         {
-          "type": "term_expiry",
-          "note": "Fox released the film via the Movietone sound-on-film process with a synchronized orchestral score and sound effects, all originating in 1928. That original Movietone track shares the film's publication date and is PD by the same 95-year term.",
-          "source": "US Copyright Office — Copyright Duration FAQ",
-          "url": "https://www.copyright.gov/help/faq/faq-duration.html"
-        },
-        {
           "type": "research_note",
-          "note": "MoMA's 2019 4K restoration and the UCLA Film & Television Archive 35mm restoration both incorporate new synchronized musical elements prepared for those restoration prints. Those newly created scores and recorded performances are independently copyrighted new works. Any copy sourced from the MoMA or UCLA distribution carries protected audio that cannot be used without clearance.",
-          "source": "Columbia University Women Film Pioneers Project — Fox Film Corporation restoration series announcement, February 2019",
-          "url": "https://wfpp.columbia.edu/2019/02/22/film-series-william-fox-presents-more-restorations-and-rediscoveries-from-the-fox-film-corporation-moma-march-1-26-2019"
+          "note": "The 1928 print is free by term. Any music on a modern copy may be a separate, newer recording or arrangement with its own copyright. Check the credits of the specific copy you reuse.",
+          "source": "RightsAtlas analysis",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
         }
       ]
     },
@@ -74,42 +74,40 @@
     }
   },
   "renewal_search": {
-    "renewal_years": [
-      1955,
-      1956,
-      1957
-    ],
-    "negative_result": null,
+    "renewal_years": [],
+    "negative_result": "Not applicable. The film was published in 1928, so its 95-year US term ended on 1 January 2024 and renewal is irrelevant to the print's status.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search 'Street Angel' (renewals ~1955, 1956, 1957)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Duke CSPD Public Domain Day 2024 (lists Street Angel)",
+        "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
-        "url": "https://publicrecords.copyright.gov/"
+        "label": "Cornell copyright term chart",
+        "url": "https://guides.library.cornell.edu/copyright/publicdomain"
       }
     ]
   },
   "watch": [
     {
-      "url": "https://archive.org/details/street-angel_1928",
-      "label": "Street Angel (1928) on the Internet Archive"
+      "url": "https://archive.org/details/street-angel-frank-borzage-1928",
+      "label": "Street Angel (Frank Borzage, 1928), Internet Archive",
+      "quality": "unknown"
+    },
+    {
+      "url": "https://archive.org/details/street-angel-1928-by-frank-borzage",
+      "label": "Street Angel (1928) by Frank Borzage, Internet Archive",
+      "quality": "unknown"
     }
   ],
-  "editorial": "Street Angel (1928) is a Fox Film Corporation melodrama directed by Frank Borzage, starring Janet Gaynor and Charles Farrell, released April 9, 1928. The film follows Angelina, a destitute Neapolitan woman who flees arrest for solicitation, hides with a traveling circus, and falls in love with an itinerant painter named Gino — a performance for which Gaynor shared the first Academy Award for Best Actress (alongside her roles in Seventh Heaven and Sunrise). Fox released the film through its Movietone sound-on-film process, pairing it with a synchronized orchestral score and ambient effects rather than recorded dialogue, making it a transitional production between silent and sound eras. The underlying play, Monckton Hoffe's 'Cristilinda' (New York premiere December 1922), is also freely available: its 95-year term lapsed on January 1, 2018. The 1928 film itself entered US public domain on January 1, 2024.\n\nThe rights trap that actually applies: MoMA completed a 4K digital restoration in 2019, drawing on Fox's surviving nitrate holdings, with Twentieth Century Fox (now Disney) as a direct funder — and UCLA Film & Television Archive holds a separately restored 35mm synchronized print with AFI/NEA backing. A faithful photographic restoration of the film creates no new copyright, but any original element a restoration adds — a newly recorded score, colorization, or freshly written titles — may be protected independently of the 1928 original. A filmmaker ripping a copy-protected Blu-ray faces a separate issue: the DMCA's anti-circumvention rules apply even when the underlying film is public domain. The clean path is to pull directly from the unrestored Archive.org copies, which derive from pre-restoration source elements and carry no new intellectual-property layer.",
+  "editorial": "Street Angel is Frank Borzage's 1928 film. Janet Gaynor won the first Academy Award for Best Actress, and the Duke Center for the Study of the Public Domain lists the film among the works that entered the US public domain on 1 January 2024. A creator can use the picture itself freely, in clips, remixes, essays or a new release. The Internet Archive metadata describes a woman on the run from the law whose past catches up with her just as she nears true happiness.\n\nThe rights trap is everything that is not the 1928 picture. Any music on a modern copy may be a newer recording or arrangement with its own copyright. A restoration's added score, new titles or other new material can also be protected, though a faithful restoration of the film itself adds no US copyright. The underlying story source and any active trademarks were not confirmed in this research, so check them before a commercial release. Take the picture from a copy whose credits you have read.",
   "faq": [
     [
-      "Can I use this film freely without clearing any rights?",
-      "The 1928 print is in US public domain as of January 1, 2024, so yes — with two caveats. Restored images carry no new copyright, but any original element a restoration adds — a newly recorded score, colorization, new titles — may be protected; avoid lifting those additions without clearance. Ripping a copy-protected Blu-ray can also violate DMCA anti-circumvention rules even when the film is public domain. Pull from the unrestored Archive.org copies to sidestep both."
+      "Can I reuse Street Angel (1928) in my own project?",
+      "The 1928 picture is in the US public domain by term. Duke CSPD lists it among 1928 works freed on 1 January 2024. Check any music on the specific copy you use, because a modern score or restoration additions can be separately protected."
     ],
     [
-      "Is the source story also free to use for new adaptations?",
-      "Yes. The film is based on Monckton Hoffe's 1922 New York stage play 'Cristilinda.' That play's 95-year US term expired December 31, 2017; it has been freely adaptable since January 1, 2018. The characters, plot, and setting of the original play can be used without permission or royalty."
+      "Do I need to check for a copyright renewal?",
+      "No. A work published in 1928 has a 95-year term that ended on 1 January 2024, so renewal does not matter for the print."
     ]
   ]
 }
