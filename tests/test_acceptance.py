@@ -197,7 +197,8 @@ def t_all_live_films_validate():
 def t16_pre1923_no_95_year_term():
     """2026-11-21 (audit N3): works published before 1923 had a 75-year maximum US term (free by 1998 at the
     latest). Dossier prose claimed '95-year term ... expired 2014/2015' 69 times. No pre-1923 film may say that."""
-    bad = re.compile(r"95[- ]year|95 years|\+ ?95\b", re.I)
+    # 12-23: also "Y + 96" (the 1923+ rule): 15 pre-1923 song posts stated it (the song job flagged them)
+    bad = re.compile(r"95[- ]year|95 years|\+ ?9[56]\b", re.I)
     for d in ("films", "pending"):
         for p in sorted((ROOT / "data" / d).glob("*.json")):
             f = json.loads(p.read_text(encoding="utf-8"))
