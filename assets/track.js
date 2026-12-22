@@ -73,6 +73,17 @@
           if (res === "ok") { i.value = ""; window.raEvent("signup", f.getAttribute("data-topic") || "news"); }
         }).catch(function () { if (msg) msg.textContent = "Please try again in a few minutes."; });
     }, true);
+    // 2026-12-23 owner: count clicks on links that leave the site, money links first (Ko-fi, guide, Amazon,
+    // prints), so we learn which offer people want. Label = "money:<name>" or the other site's host name.
+    document.addEventListener("click", function (ev) {
+      var a = ev.target && ev.target.closest ? ev.target.closest("a[href]") : null;
+      if (!a || !a.href || a.host === location.host || !/^https?:/.test(a.href)) return;
+      var h = a.host.replace(/^www\./, ""), m = null;
+      if (/ko-fi\.com$/.test(h)) m = /\/s\//.test(a.pathname) ? "guide" : "ko-fi";
+      else if (/(^|\.)amazon\.|amzn\.to$/.test(h)) m = "amazon";
+      else if (/redbubble\.com$|etsy\.com$/.test(h)) m = "prints";
+      window.raEvent("outbound", m ? "money:" + m : h);
+    }, true);
     // play clicks: our own audio players; the archive.org film player is an iframe (a click on it blurs the page)
     document.addEventListener("play", function (ev) { if (ev.target && ev.target.tagName === "AUDIO") window.raEvent("play_song"); }, true);
     addEventListener("blur", function () {

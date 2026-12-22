@@ -80,6 +80,12 @@ Evidence rules (the gate enforces these, a violation wastes the run):
   a dead or invented address blocks the run. Duke CSPD Public Domain Day pages live at
   https://web.law.duke.edu/cspd/publicdomainday/<year>/ (there is no copyright.duke.edu).
 - A non-US work claiming a PD print also needs an evidence entry of type "uraa_analysis".
+- A non-US work whose US copyright was restored by URAA (print "likely_restored") has no US renewal to cite:
+  give it an evidence entry of type "uraa_analysis" whose note states the source country, that the work was
+  still protected there on 1 January 1996, and that it was not already PD in the US by expiry of its full term.
+- A US work published in 1964 or later that is still protected has no renewal to cite (1964-1977 renewal was
+  automatic; 1978+ needs none): give the print an evidence entry of type "term_math" whose note states the
+  publication year, that it carried a copyright notice, and the year its 95-year term ends.
 - For a film published after {cutoff}, public domain rests on a missing notice or a missing
   renewal, and the gate needs TWO primary citations. For non-renewal cite each source you
   checked as its own entry: (a) the Catalog of Copyright Entries renewal volume(s) for the
@@ -146,7 +152,11 @@ def recently_blocked(days=14, times=2) -> set:
     since, n = (date.today() - timedelta(days=days)).isoformat(), {}
     for line in RUNS.read_text(encoding="utf-8").splitlines():
         r = json.loads(line)
-        if r["date"] >= since and r["result"] == "blocked" and not INFRA.search(" ".join(map(str, r.get("reasons") or []))):
+        why = " ".join(map(str, r.get("reasons") or []))
+        # 12-23 gate fix (foreign URAA + US 1964+): blocks for this reason before the fix do not count
+        if r["date"] < "2026-12-23" and "renewal-registration citation" in why:
+            continue
+        if r["date"] >= since and r["result"] == "blocked" and not INFRA.search(why):
             # a timeout says the title is slow, not wrong: it counts half (skip after 4)
             w = 0.5 if str((r.get("reasons") or [""])[0]).startswith("TimeoutExpired") else 1
             n[_key(r["id"])] = n.get(_key(r["id"]), 0) + w
@@ -492,7 +502,8 @@ def research(row: dict, old: dict | None = None):
 def check() -> None:
     done = {_key(p.stem) for p in [*FILMS.glob("*.json"), *PENDING.glob("*.json")]}
     rows = next_rows(40)
-    assert rows and all(_key(r["id"]) not in done for r in rows), \
+    # 12-23: "rows and" made the self-check fail whenever the live queue was used up (0 rows left)
+    assert all(_key(r["id"]) not in done for r in rows), \
         "selection must skip already-published or already-queued titles"
     assert _key("jaccuse-1919") == _key("j-accuse-1919"), "slug variants must match"
     assert _key("the-cabinet-of-dr-caligari-1920") == _key("cabinet-of-dr-caligari-1920"), "leading 'the'"

@@ -187,10 +187,20 @@ def traffic():
                  + (f" · tagged sources: {tags}" if tags.strip() else ""))
     except Exception:
         pass
+    # 12-23 owner: count clicks on the money links (assets/track.js sends outbound "money:<name>")
+    sql3 = ("select coalesce(string_agg(label || ' ' || n, ', ' order by n desc), '') from (select label, count(*) n "
+            "from site_events where site='rightsatlas' and kind='outbound' and label like 'money:%' "
+            "and ts > now() - interval '7 days' group by label) t")
+    try:
+        out = subprocess.run([sys.executable, "D:/roomkaki/backend/run_sql.py", "-c", sql3], capture_output=True,
+                             text=True, encoding="utf-8", errors="replace", timeout=60).stdout.splitlines()
+        line += f"\nMoney-link clicks (7 days): {out[2].strip() or 'none yet'}"
+    except Exception:
+        pass
     return line
 
 
-SHORTS = Path("D:/viral-shorts-factory/extras/rightsatlas_shorts")
+SHORTS =Path("D:/viral-shorts-factory/extras/rightsatlas_shorts")
 REDDIT_LOG = Path("D:/rightsatlas-private/logs/reddit_watch.log")
 
 

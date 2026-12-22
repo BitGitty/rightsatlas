@@ -57,7 +57,23 @@ def gate(cand: dict) -> list:
         if row and row.get("demand_score", 0) >= HIGH_DEMAND and len(primary) < 2 and not bright_line:
             reasons.append(f"high-demand title needs >=2 primary citations (has {len(primary)})")
     # symmetric: a 'renewed/not_pd' claim also needs a renewal registration
-    if print_layer.get("status") in ("not_pd", "likely_restored"):
+    # 2026-12-23: a FOREIGN work restored by URAA never has a US renewal (restoration replaced renewal), so
+    # "likely_restored" rests on a uraa_analysis entry instead. Before this, M (1931) and The Speckled Band
+    # (1931) were blocked on every run: the engine itself downgrades foreign works to likely_restored.
+    uraa_restored = (country not in ("US", "USA") and print_layer.get("status") == "likely_restored"
+                     and any(ev.get("type") == "uraa_analysis" and (ev.get("note") or "").strip()
+                             for ev in print_layer.get("evidence", [])))
+    # Same day: a US work published 1964 or later has no renewal registration to cite either. 1964-1977 terms
+    # were renewed AUTOMATICALLY (Copyright Renewal Act 1992) and 1978+ works never needed renewal, so their
+    # not_pd rests on term math. Blocked before: A Charlie Brown Christmas, the Grinch, Texas Chain Saw Massacre.
+    try:
+        yr = int(cand.get("year") or 0)
+    except (TypeError, ValueError):
+        yr = 0
+    no_renewal_era = (country in ("US", "USA") and yr >= 1964 and print_layer.get("status") == "not_pd"
+                      and any(ev.get("type") == "term_math" and (ev.get("note") or "").strip()
+                              for ev in print_layer.get("evidence", [])))
+    if print_layer.get("status") in ("not_pd", "likely_restored") and not uraa_restored and not no_renewal_era:
         if not any(ev.get("type") in engine.PRIMARY_RENEWED_EVIDENCE and engine.is_primary(ev)
                    for ev in print_layer.get("evidence", [])):
             reasons.append("not_pd/restored claim without a renewal-registration citation")
@@ -127,6 +143,25 @@ def check() -> None:
         {"type": "renewal_absence_search", "note": "no renewal 1962-64",
          "url": "https://exhibits.stanford.edu/copyrightrenewals"}]}
     assert gate(good) == [], f"clean candidate should pass, got {gate(good)}"
+    # foreign URAA-restored work: uraa_analysis replaces the renewal; a US work still needs the renewal
+    restored = json.loads(json.dumps(base))
+    restored["country"] = "DE"
+    restored["layers"]["print"] = {"status": "likely_restored", "evidence": [
+        {"type": "uraa_analysis", "note": "German 1931 film, protected in Germany on 1 Jan 1996 -> restored"}]}
+    assert not any("renewal-registration" in r for r in gate(restored)), gate(restored)
+    restored["country"] = "US"
+    assert any("renewal-registration" in r for r in gate(restored)), "US restored claim still needs a renewal"
+    restored["country"] = "DE"
+    restored["layers"]["print"]["evidence"] = [{"type": "research_note", "note": "restored"}]
+    assert any("renewal-registration" in r for r in gate(restored)), "a plain note is not a URAA analysis"
+    # US 1964+: term math is enough for not_pd (automatic renewal); 1963 still needs the renewal record
+    late = json.loads(json.dumps(base))
+    late["year"] = 1965
+    late["layers"]["print"] = {"status": "not_pd", "evidence": [
+        {"type": "term_math", "note": "published 1965 with notice; renewal automatic; 95 years -> 2061"}]}
+    assert not any("renewal-registration" in r for r in gate(late)), gate(late)
+    late["year"] = 1963
+    assert any("renewal-registration" in r for r in gate(late)), "1963 still needs a renewal registration"
     print("promote_candidate self-check passed")
 
 
