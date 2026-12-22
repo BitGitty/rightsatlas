@@ -3,7 +3,7 @@
   "title": "Outside the Law",
   "year": 1920,
   "country": "US",
-  "last_verified": "2026-10-16",
+  "last_verified": "2026-12-23",
   "byline": null,
   "layers": {
     "print": {
@@ -11,9 +11,9 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "Released December 26, 1920 (Los Angeles premiere) and January 6, 1921 (general release) by Universal. Works first published in 1920 entered the US public domain by term expiry on January 1, 2016.",
-          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2016",
-          "url": "https://web.law.duke.edu/cspd/publicdomainday/2016/"
+          "note": "First shown in Los Angeles on 26 December 1920 and generally released 6 January 1921. A work published in 1920 had at most 75 years of protection, so it was free in the US by 1 January 1996. The Cornell chart lists works published before 1931 as public domain by copyright expiration, with no conditions. No renewal question applies.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States, 'Before 1931' row",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
@@ -22,7 +22,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The film is silent. A score by Dr. Edward Kilenyi is reported for the 1926 reissue. Any music on a modern copy (for example the original score by Edward Rolf Boensnes on one Internet Archive upload) is a separate work with its own rights."
+          "note": "The 1920 film is silent. The surviving print is the 1926 reissue, for which Dr. Edward Kilenyi prepared a score. That 1926 score is old enough to be free by term, but modern copies and DVDs often carry newer scores or re-recorded music. Those are separate works and may be protected. Check the music on any copy you plan to reuse.",
+          "source": "Internet Archive item description for Outside The Law",
+          "url": "https://archive.org/details/OutsideTheLaw"
         }
       ]
     },
@@ -31,9 +33,9 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "The screenplay and story are credited to Tod Browning and Lucien Hubbard, with subtitles by Gardner Bradford. They were written for the film and published with it in 1920-21, so they share the film's term expiry. No outside source work was identified.",
-          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2016",
-          "url": "https://web.law.duke.edu/cspd/publicdomainday/2016/"
+          "note": "The film credits Tod Browning, Lucien Hubbard and Gardner Bradford (subtitles) as writers. The page checked names no novel, play or other source. The story was first published with the 1920 film, so it falls under the same pre-1931 expiry as the print.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
@@ -42,11 +44,13 @@
       "evidence": []
     },
     "restorations": {
-      "status": "undetermined",
+      "status": "partially_protected",
       "evidence": [
         {
           "type": "research_note",
-          "note": "The surviving print is reported to be the 1926 re-release, with some of Chaney's Ah Wing scenes trimmed, found as a nitrate print in a Minnesota barn in the 1970s and donated to the American Film Institute. A faithful copy adds no new US copyright, but a modern DVD or upload may add new scores or titles. No specific modern restoration was confirmed."
+          "note": "The surviving print is the 1926 reissue, which was lightly re-edited: a few of Chaney's Ah Wing scenes were cut. It is available on DVD from the Film Preservation Associates collection. The Internet Archive also hosts a colorized upload. A faithful copy of the print adds no new US copyright, but colorization, added scores, new titles and other additions in later editions can be protected. No formal restoration project was found.",
+          "source": "Wikipedia; Internet Archive item OutsideTheLaw_colorized upload (outside-the-law-1920-colorized-movie-576p-sd)",
+          "url": "https://archive.org/details/outside-the-law-1920-colorized-movie-576p-sd"
         }
       ]
     }
@@ -57,18 +61,14 @@
       1948,
       1949
     ],
-    "negative_result": null,
+    "negative_result": "No renewal question applies. The film was published in 1920 and its term had expired by 1 January 1996, so no renewal could extend it.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “Outside the Law” (renewals ~1947, 1948, 1949)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Cornell: Copyright Term and the Public Domain in the United States",
+        "url": "https://guides.library.cornell.edu/copyright/publicdomain"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
@@ -76,18 +76,19 @@
   "watch": [
     {
       "url": "https://archive.org/details/OutsideTheLaw",
-      "label": "Outside the Law (1920) on the Internet Archive"
+      "label": "Outside the Law (1920), silent, 75 min, 1926 reissue print",
+      "quality": "good"
     }
   ],
-  "editorial": "Outside the Law is a 1920 Universal crime film directed by Tod Browning. Priscilla Dean plays a reformed thief, and Lon Chaney has a dual role that includes the gangster Black Mike Sylva and Ah Wing. Browning and Lucien Hubbard wrote it, with subtitles by Gardner Bradford. It premiered in Los Angeles on December 26, 1920 and went into general release on January 6, 1921. The picture was first published in 1920, so its US term has expired and the print is free to use. The screenplay was written for the film and shares that status.\n\nThe trap is in the copies, not the print. The surviving print is reported to be the 1926 re-release, with some of Chaney's Ah Wing scenes trimmed. A score by Edward Kilenyi is reported for that reissue. Internet Archive uploads carry modern music, such as the Boensnes score on one copy, and that music is separately protected. Take the image track and add your own score or titles. The 36-minute upload looks abridged, so check it against a full-length copy before relying on it.",
+  "editorial": "Outside the Law is a 1920 Universal crime melodrama directed by Tod Browning, who also co-wrote it with Lucien Hubbard and Gardner Bradford. Priscilla Dean stars as Molly Madden, called Silky Moll. Wheeler Oakman plays Dapper Bill Ballard, and Lon Chaney plays two roles, Black Mike Sylva and Ah Wing. Parts were shot in San Francisco's Nob Hill and Chinatown. Anna May Wong appears uncredited. It opened in Los Angeles on 26 December 1920 and went into general release on 6 January 1921. Browning remade it in 1930 with Edward G. Robinson in Chaney's gang-leader role. A creator would want it for the Chaney double role, the Browning-era underworld setting and the Chinatown locations.\n\nThe print is free: a work published in 1920 had at most 75 years of protection, so its term expired long ago, and the film was first published with no source work that could extend it. The trap is in the copy you take. The surviving print is the 1926 reissue, re-edited with a few Ah Wing scenes cut, and it carried a Kilenyi score. Many modern copies add newer music, and colorized versions add new material. Take the images from a plain copy, and clear or replace any soundtrack. The 1930 remake is a separate film and is not covered by this page.",
   "faq": [
     [
-      "Can I reuse footage from Outside the Law in my own project?",
-      "Yes for the picture itself. The film was first published in 1920 and its US term has expired, so the print is public domain in the US. Check each copy for added music, titles or other new material, because that material has its own rights."
+      "Can I use Outside the Law (1920) in my own video or release?",
+      "Yes for the picture itself. It was published in 1920, its US term has expired, and no renewal question applies. Use a plain copy, such as the Internet Archive print, and check that any score or colorization on a particular copy is not a newer protected addition."
     ],
     [
-      "Can I use the music on the Internet Archive copies?",
-      "Not automatically. The film is silent, and any score on a modern upload, such as the Boensnes score, is a separate work. Use a score you made or one you have licensed, or one that is clearly public domain."
+      "Is the music on the Internet Archive copy free to reuse?",
+      "Not automatically. The 1926 reissue score by Dr. Edward Kilenyi is old, but other uploads and DVDs may carry newer recordings or re-recorded music. Treat the soundtrack of each copy as a separate question, or use your own score."
     ]
   ]
 }
