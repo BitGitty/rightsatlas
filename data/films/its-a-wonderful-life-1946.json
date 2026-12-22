@@ -3,16 +3,40 @@
   "title": "It's a Wonderful Life",
   "year": 1946,
   "country": "US",
-  "last_verified": "2026-10-07",
+  "last_verified": "2026-12-23",
   "byline": null,
   "layers": {
     "print": {
       "status": "undetermined",
       "evidence": [
         {
+          "type": "registration",
+          "note": "The Catalog of Copyright Entries, Third Series, Vol 1, Parts 12-13, No 1, Motion Pictures, Jan-June 1947, lists the film. The text was read through an extracted summary of a very large file, not a clean verbatim page, so treat the wording as approximate: 'IT'S A WONDERFUL LIFE. Liberty Films, Inc., 1947. 129 min., sd., b&w., 35mm. Based on a story by Philip Van Doren Stern. Credits: Producer and director, Frank Capra; ... screenplay, Frances Goodrich, Albert Hackett and Frank Capra; writer and director of musical score, Dimitri Tiomkin. ... © Liberty Films, Inc., Los Angeles; 6Feb47; LP833'. The registration date is 6 Feb 1947. The entry text we read shows no publication date, and we have not seen the film's notice or a print, so the notice year is unconfirmed. Wikipedia says the film premiered at the Globe Theatre in New York on 20 Dec 1946 and went into general release on 7 Jan 1947. A premiere is not necessarily 'publication' under the 1909 Act. The publication date is therefore unconfirmed. Assumption (HYP): publication in 1946, which gives a renewal year of calendar 1974. If publication was in 1947, the renewal year would be 1975.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, Jan-June 1947; Wikipedia, It's a Wonderful Life",
+          "url": "https://archive.org/details/catalogofcopyrig31121libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "CCE Third Series, Motion Pictures, Jan-Dec 1974. Under the 1909 Act the first 28-year term runs to 31 Dec of its 28th calendar year, so the renewal year is the last calendar year of the term. On the assumption of 1946 publication, that is 1 Jan to 31 Dec 1974. The Archive.org full-text file was searched for 'WONDERFUL LIFE' and 'LP833'. Only the first part of the file was read, mostly front matter and index. No hit was seen in the part read. The rest of the volume was not reached, so this search is incomplete and no renewal was found in the part read. The absence of a renewal in this volume is not confirmed.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, Jan-Dec 1974",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "CCE Third Series, Motion Pictures, Jan-Dec 1975. This is the renewal-year volume if the film was published in 1947 (renewal year calendar 1975). It also covers filings after the 1974 renewal year on the 1946 assumption. The Archive.org full-text file was searched for 'WONDERFUL LIFE' and 'LP833'. Only the first part was read, and no hit was seen in it. The rest of the volume was not reached, so this search is incomplete.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, Jan-Dec 1975",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "CCE Third Series, Motion Pictures, Jan-Dec 1973. This volume is relevant only to a renewal filed early, before the renewal year began. The Archive.org full-text file was searched for 'WONDERFUL LIFE' and 'LP833'. Only the first part was read, and no hit was seen in it. The rest of the volume was not reached, so this search is incomplete.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, Jan-Dec 1973",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
           "type": "research_note",
-          "note": "Wikipedia says a clerical error at NTA prevented the film's copyright from being renewed properly in 1974. PlagiarismToday says the film lapsed into the public domain in 1974. I could not confirm this from the Catalog of Copyright Entries. The 1974 motion-picture volume exists (archive.org/details/catalogofcopyrig3281213li) but I could not read the whole volume, so I cannot cite an absence. A primary-source check is still needed.",
-          "source": "Wikipedia, It's a Wonderful Life; PlagiarismToday, 'It's a Wonderful (Copyright) Life'",
+          "note": "Wikipedia's lead says: 'After its U.S. copyright expired in 1974, however, it entered the public domain and could be broadcast without licensing or royalty fees.' This is a claim from a secondary source. It is not confirmed by our CCE search, which is incomplete. The article has an 'Ownership and copyright issues' subsection, but we could not read its text verbatim. Any account of who held the film's rights, the underlying story and score claims, or Stewart v. Abend is unverified. Do not treat the film as cleared, because the story and score rights are unresolved.",
+          "source": "Wikipedia, It's a Wonderful Life",
           "url": "https://en.wikipedia.org/wiki/It%27s_a_Wonderful_Life"
         }
       ]
@@ -57,19 +81,26 @@
   },
   "renewal_search": {
     "renewal_years": [
-      1973,
       1974,
       1975
     ],
-    "negative_result": null,
+    "negative_result": "The Archive.org full-text files of the CCE Motion Pictures volumes for 1973, 1974 and 1975 were searched for 'WONDERFUL LIFE' and 'LP833'. Only the first part of each file could be read, and no hit was seen in it. The rest of each volume was not reached. No renewal was found in the part read. This is an incomplete search, so the absence of a renewal is not confirmed. The original registration is LP833, 6 Feb 1947, Liberty Films, Inc. The publication date is unconfirmed: the New York premiere was 20 Dec 1946 and general release was 7 Jan 1947. On a 1946 publication the renewal year is calendar 1974. On a 1947 publication it is 1975. The 1973 volume matters only for early renewals. The story and score renewals have not been searched.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “It's a Wonderful Life” (renewals ~1973, 1974, 1975)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "CCE Motion Pictures 1947 (original registration LP833)",
+        "url": "https://archive.org/details/catalogofcopyrig31121libr"
       },
       {
-        "label": "Catalog of Copyright Entries 1974 Motion Pictures (archive.org) — check the renewal section by hand",
+        "label": "CCE Motion Pictures 1973 (early renewals only)",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      },
+      {
+        "label": "CCE Motion Pictures 1974 (renewal volume)",
         "url": "https://archive.org/details/catalogofcopyrig3281213li"
+      },
+      {
+        "label": "CCE Motion Pictures 1975 (renewal volume)",
+        "url": "https://archive.org/details/catalogofcopyrig3291213libr"
       },
       {
         "label": "US Copyright Office public records (1978+ renewals/assignments)",
@@ -78,15 +109,15 @@
     ]
   },
   "watch": [],
-  "editorial": "Frank Capra's 1946 film stars James Stewart as George Bailey. Secondary sources say its copyright was not properly renewed in 1974, which would leave the filmed images free of copyright. I could not confirm that from the Catalog of Copyright Entries, so the print layer is marked undetermined here.\n\nThe film is a layered rights problem. It adapts Philip Van Doren Stern's story 'The Greatest Gift', first circulated at Christmas 1943, which Wikipedia says Stern renewed in 1971. PlagiarismToday says Republic Pictures held the music rights to the film. In 1993 Republic relied on Stewart v. Abend (1990), a Supreme Court ruling about Rear Window, to enforce its copyright claim. A reuser should check the story and the score even if the print is free. Colorized versions and the 2021 abridged version may add their own layers.",
+  "editorial": "Frank Capra's It's a Wonderful Life premiered in New York on 20 Dec 1946 and went into general release on 7 Jan 1947, according to Wikipedia. Liberty Films, Inc. of Los Angeles registered it on 6 Feb 1947 as LP833. The entry lists a 129-minute sound black-and-white film, with Capra as producer and director, Frances Goodrich, Albert Hackett and Capra on the screenplay, and Dimitri Tiomkin on the score. The publication date is not confirmed. If it was 1946, the renewal year was calendar 1974. If it was 1947, the renewal year was calendar 1975. We searched the Archive.org text of the CCE motion-picture volumes for 1973, 1974 and 1975 for the title and LP833. We saw no hit in the part we could read, but we could read only the first part of each volume. So the absence of a renewal is not confirmed. Wikipedia's lead says the film's US copyright expired in 1974. That is a secondary-source claim that our search does not confirm.\n\nThe film is not cleared for use. It is based on a story by Philip Van Doren Stern and carries Tiomkin's score. Each is a separate work and can have its own copyright and renewal. Neither has been cleared here. Wikipedia has a section on ownership and copyright issues, but we could not read it verbatim, so any account of who has held the film's rights is unverified. Newer restorations, colorized versions, and any new music or titles on a modern copy can carry their own rights. Check the story and the score before building anything on this film.",
   "faq": [
     [
-      "Can I post the full film online if its copyright lapsed?",
-      "Not safely. Even if the print's renewal lapsed, the story's copyright was renewed in 1971, and Republic Pictures has used underlying rights since 1993 to enforce its claim. The score may also be separately held. Check the story and score rights before posting."
+      "Is the film It's a Wonderful Life out of copyright in the US?",
+      "Not established. Wikipedia's lead says the film's US copyright expired in 1974, but that is a secondary-source claim and our CCE search does not confirm it. The film premiered in New York on 20 Dec 1946, went into general release on 7 Jan 1947, and was registered as LP833 on 6 Feb 1947. The publication date is unconfirmed. We found no renewal in the part of the 1973, 1974 and 1975 CCE motion-picture volumes that we could read, but we did not read all of them. Its use also depends on the story by Philip Van Doren Stern and the Tiomkin score. Those layers have not been cleared and may still be protected."
     ],
     [
-      "Is a colorized copy free to reuse?",
-      "Not necessarily. The 1986, 1989 and 2007 colorizations are separate versions. Colorization is added material that can carry its own copyright. Legend Films released an abridged cut in 2021 that omits the Pottersville sequence. Wikipedia reports the stated aim as a rights-free version, and press and legal commentators describe the cut as a likely workaround for the 'The Greatest Gift' story copyright, since the Pottersville sequence is the part most directly drawn from the story. The cut is not shown to clear the story or score rights. Check each version yourself."
+      "Can I use a clip from a modern restoration or colorized copy?",
+      "Not safely. A faithful restoration adds no new US copyright, but anything it adds can be protected, such as colorization, new music, or new titles. Check what the specific copy adds. Also check the story and the score, because a possible lapse of the film's own copyright does not clear them."
     ]
   ]
 }
