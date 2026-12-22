@@ -234,7 +234,7 @@ def evidence_list(evidence):
     return f'<ul class="ev">{"".join(items)}</ul>'
 
 
-def film_page(f, post=None):
+def film_page(f, post=None, related=()):
     g = engine.guidance(f)
     decade = (f["year"] // 10) * 10
     breadcrumb = (f'<nav class="breadcrumb" aria-label="Breadcrumb">'
@@ -358,6 +358,7 @@ answers are wrong so often.</p>
 {"".join(f"<p>{e(p)}</p>" for p in f.get("editorial", "").split(chr(10) * 2) if p.strip())}
 
 {f'<h2>Common questions</h2>{faq_html}' if faq_html else ''}
+{('<h2>More films to check</h2><ul class="related">' + "".join(f'<li><a href="{BASE}film/{o["id"]}/">{e(o["title"])}</a> ({o["year"]}) · {e(engine.public_label(o["layers"]["print"]["status"])[0])}</li>' for o in related) + '</ul>') if related else ''}
 {f'<p class="readpost">When do other classics become free? See the <a href="{BASE}public-domain-calendar/">public domain calendar</a>.</p>' if f["year"] >= NEXT_CLASS and f["layers"]["print"]["status"] != "verified_pd" else ''}
 {embed}
 </article>
@@ -1321,10 +1322,21 @@ def build():
         (d / "index.html").write_text(decade_hub(dec, fs), encoding="utf-8")
     # a film spotlight post's hero image is "<film-id>.jpg": only LIVE posts are linked from film pages
     post_by_film = {p["hero"][:-4]: p for p in reversed(blog_posts()) if p["hero"].endswith(".jpg")}
+    # 12-23: a reader who finished a dossier had nowhere to go next (no film-to-film links). 6 related films:
+    # same collection first, then the closest release years.
+    coll_of = {}
+    for c in seasons.load():
+        for fid in c.get("films", []):
+            coll_of.setdefault(fid, set()).add(c["slug"])
+    def related(f, n=6):
+        mine = coll_of.get(f["id"], set())
+        others = [o for o in films if o["id"] != f["id"]]
+        return sorted(others, key=lambda o: (not (coll_of.get(o["id"], set()) & mine), abs(o["year"] - f["year"]),
+                                             o["title"]))[:n]
     for f in films:
         d = OUT / "film" / f["id"]
         d.mkdir(parents=True)
-        (d / "index.html").write_text(film_page(f, post_by_film.get(f["id"])), encoding="utf-8")
+        (d / "index.html").write_text(film_page(f, post_by_film.get(f["id"]), related(f)), encoding="utf-8")
 
     by_id = {f["id"]: f for f in films}
     collections = [c for c in seasons.load() if len(seasons.published(c, set(by_id))) >= seasons.MIN_FILMS]
