@@ -26,7 +26,7 @@ QUEUE = ROOT / "data" / "queues" / "research_queue_500.json"
 STATIC = ROOT / "static"
 SITE = "https://rightsatlas.net"
 FIELDS = ["id", "title", "year", "country", "us_public_domain_date", "print_status",
-          "trademark_watch", "uraa_note", "score_note", "dossier_url"]
+          "trademark_watch", "uraa_note", "score_note", "dossier_url", "dossier_live"]
 
 
 def row_to_record(row: dict, today: date | None = None) -> dict:
@@ -52,9 +52,20 @@ def row_to_record(row: dict, today: date | None = None) -> dict:
     }
 
 
+def with_dossier(rec: dict, films_dir: Path = ROOT / "data" / "films") -> dict:
+    """12-23: the queue alone said White Zombie (1932) is protected until 2028, but our published dossier proves it
+    is already free (copyright not renewed). A published verified_pd dossier wins; dossier_live says if the URL works."""
+    p = films_dir / f"{rec['id']}.json"
+    rec["dossier_live"] = p.exists()
+    if p.exists() and json.loads(p.read_text(encoding="utf-8"))["layers"]["print"]["status"] == "verified_pd":
+        rec["print_status"] = "public_domain_us_early"   # free before term expiry: see the dossier for why
+        rec["us_public_domain_date"] = ""
+    return rec
+
+
 def export(year: int = 1931) -> list:
     rows = [r for r in json.loads(QUEUE.read_text(encoding="utf-8")) if r["year"] == year]
-    recs = sorted((row_to_record(r) for r in rows), key=lambda r: -len(r["title"]))
+    recs = sorted((with_dossier(row_to_record(r)) for r in rows), key=lambda r: -len(r["title"]))
     recs.sort(key=lambda r: r["title"])
     STATIC.mkdir(exist_ok=True)
     (STATIC / f"class-{year}.json").write_text(json.dumps({
@@ -87,6 +98,13 @@ def check() -> None:
     old = row_to_record({"id": "the-general-1926", "title": "The General", "year": 1926,
                          "country": "US"}, date(2026, 9, 1))
     assert old["print_status"] == "public_domain_us", "1926 is free as of 2026"
+    import tempfile
+    d = Path(tempfile.mkdtemp())
+    (d / "wz-1932.json").write_text(json.dumps({"layers": {"print": {"status": "verified_pd"}}}), encoding="utf-8")
+    wz = with_dossier(row_to_record({"id": "wz-1932", "title": "WZ", "year": 1932}, date(2026, 9, 1)), d)
+    assert wz["print_status"] == "public_domain_us_early" and wz["dossier_live"], wz
+    no = with_dossier(row_to_record({"id": "zz-1932", "title": "ZZ", "year": 1932}, date(2026, 9, 1)), d)
+    assert no["print_status"].startswith("protected_until") and not no["dossier_live"], no
     print("class_export self-check passed")
 
 

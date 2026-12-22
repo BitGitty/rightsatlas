@@ -28,8 +28,8 @@ jobs:
         run: python scripts/drip_publish.py
       - name: Research packets for every dossier (the drip adds new ones daily)
         run: python scripts/export_evidence.py --all
-      - name: Public Domain Day dataset (class of 1931)
-        run: python scripts/class_export.py 1931
+      - name: Public Domain Day datasets (this class + next; 12-23 the 2028 page is live early)
+        run: python scripts/class_export.py && python scripts/class_export.py $(( $(date -u +%Y) - 94 ))   # next class + the one after; older files stay committed
       - name: Build site
         env:
           # 2026-11-17: own domain (Cloudflare DNS -> GitHub Pages); bitgitty.github.io/rightsatlas/* redirects here

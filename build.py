@@ -358,6 +358,7 @@ answers are wrong so often.</p>
 {"".join(f"<p>{e(p)}</p>" for p in f.get("editorial", "").split(chr(10) * 2) if p.strip())}
 
 {f'<h2>Common questions</h2>{faq_html}' if faq_html else ''}
+{f'<p class="readpost">When do other classics become free? See the <a href="{BASE}public-domain-calendar/">public domain calendar</a>.</p>' if f["year"] >= NEXT_CLASS and f["layers"]["print"]["status"] != "verified_pd" else ''}
 {embed}
 </article>
 <script type="application/ld+json">{json.dumps(ld)}</script>"""
@@ -578,6 +579,7 @@ def films_index(films):
     dec_links = " · ".join(f'<a href="{BASE}films/{d}s/">{d}s</a>' for d in decades)
     body = f"""<h1>All films we have checked</h1>
 <p class="decnav">Browse by decade: {dec_links}</p>
+<p class="decnav">Still protected? See <a href="{BASE}public-domain-calendar/">when each film becomes free</a>.</p>
 <p><label class="inclq"><input type="checkbox" id="onlywatch"> Show only the {n_watch} films you can watch free here</label></p>
 <p class="sorthint">Click a column heading to sort.</p>
 <div class="tablewrap"><table class="listing" id="filmtable">
@@ -631,6 +633,38 @@ protected. Always check the music and story layers before reuse.</p>
                 f"US copyright status of {decade}s films — layer-by-layer, evidence-backed, "
                 f"with renewal records and watch links. A research list, not a PD list.", body,
                 nav="films", path=f"films/{decade}s/")
+
+
+def calendar_page(films):
+    """12-23: our top Google queries are "when will King Kong be public domain". One page answers it for every
+    checked film that is still protected: grouped by the 1 January its 95-year US term ends (publication year + 96).
+    Only dossiers whose print is not already free; the date is the latest possible one (the dossier says if sooner)."""
+    waiting = [f for f in films if f["year"] >= NEXT_CLASS and f["layers"]["print"]["status"] != "verified_pd"]
+    by_year = {}
+    for f in sorted(waiting, key=lambda f: (f["year"], f["title"])):
+        by_year.setdefault(f["year"] + 96, []).append(f)
+    sections = ""
+    for y in sorted(by_year):
+        items = "".join(f'<li><a href="{BASE}film/{f["id"]}/">{e(f["title"])}</a> ({f["year"]})</li>'
+                        for f in by_year[y])
+        cls = (f' (<a href="{BASE}entering-public-domain-{y}/">the full Class of {y - 96}</a>)' if y in CLASSES else "")
+        sections += f'<h2 id="y{y}">Free on 1 January {y}{cls}</h2>\n<ul class="cal">{items}</ul>\n'
+    years = " · ".join(f'<a href="#y{y}">{y}</a>' for y in sorted(by_year))
+    body = f"""<article class="dossier">
+<h1>Public domain calendar: when classic films become free</h1>
+<p class="lead">In the United States a film published from 1931 to 1977 stays protected for 95 years: it becomes public
+domain on 1 January of the 96th year after it came out. Here is every film we have checked that is still protected,
+by the day it becomes free.</p>
+<p class="meta">This is the <strong>latest</strong> possible date. A film whose copyright was never renewed may already be
+free (like <a href="{BASE}film/white-zombie-1932/">White Zombie</a>): each dossier shows the records. Trademarks, music and
+remakes can stay protected after the date. Jump to: {years}</p>
+{sections}
+<p class="backlink"><a href="{BASE}films/">← all researched films</a></p>
+</article>"""
+    return page("Public domain calendar: when classic films enter the public domain (US) · RightsAtlas",
+                f"When does a classic film become public domain? {len(waiting)} checked films by the year their US "
+                f"copyright ends, from {min(by_year) if by_year else ''} on: King Kong, Freaks, Scarface and more, "
+                f"with sources.", body, nav="films", path="public-domain-calendar/")
 
 
 def queue_page(backlog):
@@ -1418,13 +1452,15 @@ def build():
     (OUT / "assets" / "tools.json").write_text(json.dumps(tools_idx), encoding="utf-8")
     (OUT / "tools").mkdir(parents=True, exist_ok=True)
     (OUT / "tools" / "index.html").write_text(tools_page(), encoding="utf-8")
+    (OUT / "public-domain-calendar").mkdir(parents=True, exist_ok=True)
+    (OUT / "public-domain-calendar" / "index.html").write_text(calendar_page(films), encoding="utf-8")
 
     urls = ([f"{BASE}", f"{BASE}films/", f"{BASE}suggest/"]
             + [f"{BASE}films/{d}s/" for d in sorted(decades)]
             + [f"{BASE}film/{f['id']}/" for f in films  # 11-22: thin (noindex) pages stay out of the sitemap
                if not (f["layers"]["print"]["status"] == "undetermined"
                        and sum(len(L.get("evidence", [])) for L in f["layers"].values()) <= 2)]
-            + [f"{BASE}{x}/" for x in extras + ["corrections", "collections", "tools"]]
+            + [f"{BASE}{x}/" for x in extras + ["corrections", "collections", "tools", "public-domain-calendar"]]
             + [f"{BASE}collections/{c['slug']}/" for c in collections]
             + [f"{BASE}blog/"] + [f"{BASE}blog/{p['slug']}/" for p in posts]
             + ([f"{BASE}songs/"] + [f"{BASE}song/{s['id']}/" for s in songs] if songs else []))
