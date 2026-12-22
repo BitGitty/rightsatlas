@@ -3,23 +3,35 @@
   "title": "Scrooge",
   "year": 1913,
   "country": "GB",
-  "last_verified": "2026-10-08",
+  "last_verified": "2026-12-23",
   "byline": null,
   "layers": {
     "print": {
       "status": "verified_pd",
       "evidence": [
         {
+          "type": "research_note",
+          "note": "Wikipedia gives a British release in September 1913 by the Zenith Film Company and a US release in 1926 under the title Old Scrooge. The 1913 British publication is before 1923, so the US term was at most 75 years and ended by 1988. The film was free in the US from 1989.",
+          "source": "Wikipedia, Scrooge (1913 film)",
+          "url": "https://en.wikipedia.org/wiki/Scrooge_(1913_film)"
+        },
+        {
           "type": "term_expiry",
-          "note": "Released September 1913, so US copyright ran out by term; works from 1928 entered the US public domain on 1 January 2024, so a 1913 release is well past that point.",
-          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2024",
-          "url": "https://cspd.law.duke.edu/publicdomainday/2024/"
+          "note": "The Cornell chart lists works published before 1931 with no conditions as 'None. In the public domain due to copyright expiration'. The 1926 US release (Old Scrooge) is a reissue of the same 1913 film and adds no new protection for it. Any new material added to a later release, such as a new score or titles, is separate.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         },
         {
           "type": "uraa_analysis",
-          "note": "A British film from 1913. The URAA only restored foreign works still protected in their home country on 1 January 1996, and a 1913 film was already past any term in the UK by then. It was also already in the US public domain by term, so there was nothing to restore. This rests on general reasoning about the dates; I did not fetch a UK-law source.",
-          "source": "Duke Center for the Study of the Public Domain",
-          "url": "https://cspd.law.duke.edu/publicdomainday/2024/"
+          "note": "British-made film. The US term for a 1913 work had already ended before the URAA restoration date of 1 January 1996, so the film was already public domain in the US and was not eligible for restoration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Survival: the Silent Era database lists the survival status as 'Print exists'. Reports that the only known copy is held by the BFI National Archive and lacks its ending could not be confirmed from a page fetched for this check. Treat the surviving print as possibly incomplete and check how much of the film your copy contains.",
+          "source": "Silent Era, Scrooge (1913)",
+          "url": "http://www.silentera.com/PSFL/data/S/Scrooge1913.html"
         }
       ]
     },
@@ -28,9 +40,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The 1913 film is silent. Any music on a modern copy is a separate recording or composition, and the print's status does not cover it.",
-          "source": "RightsAtlas analysis",
-          "url": ""
+          "note": "Silent film. The film's own score or music cues are not a separate surviving right. Any music on a modern copy or restoration is a separate work and may be protected, so check the credits of the specific copy you use.",
+          "source": "Wikipedia, Scrooge (1913 film)",
+          "url": "https://en.wikipedia.org/wiki/Scrooge_(1913_film)"
         }
       ]
     },
@@ -39,9 +51,9 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "Based on Charles Dickens's A Christmas Carol, published in 1843. It is far older than the 1928 publication year of works that entered the US public domain in 2024.",
-          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2024",
-          "url": "https://cspd.law.duke.edu/publicdomainday/2024/"
+          "note": "Based on Charles Dickens's 1843 novella A Christmas Carol. A work published in 1843 is public domain in the US under the pre-1931 rule on the Cornell chart.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
@@ -51,7 +63,14 @@
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No modern restoration of this film was confirmed from a fetched source. The Wikipedia page notes only that some scenes in the 35mm black-and-white film were colour toned. If you use a restored copy, check what it adds, such as a new score, titles or colour work, because those additions can be protected even though the film is not.",
+          "source": "Wikipedia, Scrooge (1913 film)",
+          "url": "https://en.wikipedia.org/wiki/Scrooge_(1913_film)"
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -60,15 +79,15 @@
     "diy_links": []
   },
   "watch": [],
-  "editorial": "Scrooge (1913) is a three-reel British silent from Zenith Film Company, directed by Leedham Bantock. Seymour Hicks, who had played Scrooge on stage since 1901, stars in his first screen outing in the role. It was released in the US in 1926 as Old Scrooge. It is a short, early Dickens adaptation, useful for anyone assembling a history of A Christmas Carol on screen.\n\nThe print is free to use because it was published in 1913, which puts it past US term, and the Dickens source dates from 1843. The rights problem is in the copies. Any music on a modern upload belongs to whoever recorded it, and a version with new intertitles or added material can carry its own claims. I found no Internet Archive copy of this film that I could confirm, so source a print from an archive or distributor and check what it adds before you reuse it.",
+  "editorial": "Scrooge (1913) is a British silent adaptation of Dickens's A Christmas Carol. The Zenith Film Company made it, Leedham Bantock directed, and Seymour Hicks played Scrooge. Ellaline Terriss, William Lugg and J. C. Buckstone are also in the cast. It came out in Britain in September 1913 and reached the US in 1926 as Old Scrooge. Some scenes were colour toned. A creator might want it as an early screen Scrooge and as period material for a Christmas project.\n\nThe film does not survive as a sure complete work. A print exists, but reports that the only known copy is at the BFI National Archive and is missing its ending could not be confirmed, so expect that your copy may be incomplete.\n\nThe film and its source are both free by term. The film was first published in Britain in 1913, so the US term ended by 1988. The 1926 US release as Old Scrooge adds no new protection for the 1913 film. The Dickens novella dates from 1843. The Cornell chart treats anything published before 1931 as public domain by expiration, so no renewal search is needed. The trap is the copy you pick up. A modern release may carry a new music score or added titles, and those additions can be protected even though the film is not. Use a copy whose score you can clear, or write your own.",
   "faq": [
     [
-      "Can I reuse footage from the 1913 Scrooge?",
-      "The film itself is out of US copyright, because it was published in 1913. Check the copy you use: a modern score, new titles or other added material on it can be protected separately."
+      "Can I use footage from the 1913 Scrooge in my own film?",
+      "Yes for the film itself, as far as it survives. It was first published in Britain in 1913, and the Cornell chart lists works published before 1931 as public domain due to copyright expiration. Only a print survives, and it may be incomplete, so you may not get the full story or the ending. Check the music and any added titles on the specific copy you take it from, since those can be separately protected."
     ],
     [
-      "Is the 1913 film the same as Old Scrooge?",
-      "Yes. Wikipedia says the 1913 British film was released in the US in 1926 as Old Scrooge. Search under both titles when you look for prints."
+      "Does the Dickens source add any copyright problem?",
+      "No. The film is based on A Christmas Carol, published in 1843, which is also public domain in the US. Later film or stage versions of the story have their own rights, so adapt from the 1843 text and this film, not from a later adaptation."
     ]
   ]
 }
