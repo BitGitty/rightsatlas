@@ -3,29 +3,29 @@
   "title": "D.O.A.",
   "year": 1950,
   "country": "US",
-  "last_verified": "2026-12-09",
+  "last_verified": "2026-12-23",
   "byline": null,
   "layers": {
     "print": {
       "status": "undetermined",
       "evidence": [
         {
-          "type": "registration",
-          "note": "The Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1950, lists D.O.A. as a Harry M. Popkin Production released through United Artists, 1950, 83 min., sound, b&w, 35mm. Registration LP63, dated 21Apr50, claimant Cardinal Pictures, Inc. The notice year is given as 1949. This confirms a 1950 registration, so the renewal window ran through 1977 and 1978.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1950",
-          "url": "https://archive.org/details/catalogofcopyri341213libr"
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1977 volume (Third Series, Parts 12-13). The OCR text was searched for 'D.O.A.' next to a 1950 copyright date and a renewal number, and no such entry was found. Only the OCR text was searched. It is not confirmed that every page of the volume was read, and OCR errors could hide an entry.",
+          "source": "Library of Congress, Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures Jan-Dec 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
         },
         {
-          "type": "research_note",
-          "note": "A text search of the Catalog of Copyright Entries, Fourth Series, Part 8, Renewals, Jan-June 1978 found no entry for 'D.O.A', 'Cardinal Pictures' or 'Popkin'. That covers only one half-year volume. I did not locate or search the Jul-Dec 1978 renewals, the 1977 renewals, or the Copyright Office public catalog (publicrecords.copyright.gov). A later volume could still list a renewal, so non-renewal is not established and the print is not marked verified_pd. The Public Domain Review says the film is public domain through a renewal error, but that is a secondary claim.",
-          "source": "Catalog of Copyright Entries, Fourth Series, Part 8, Renewals, Jan-June 1978",
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, Jan-June 1978. The OCR text was searched for 'D.O.A.' next to a 1950 copyright date and a renewal number, and no such entry was found. Only the OCR text was searched. It is not confirmed that every page of the volume was read, and OCR errors could hide an entry.",
+          "source": "Library of Congress, Catalog of Copyright Entries, Fourth Series, Part 8, Renewals Jan-June 1978",
           "url": "https://archive.org/details/catalogofcopyrig18libr"
         },
         {
           "type": "research_note",
-          "note": "The Public Domain Review says the film is in the US public domain 'due to an error related to the renewal of the copyright.' This is a secondary source and was not checked against the renewal records.",
-          "source": "The Public Domain Review",
-          "url": "https://publicdomainreview.org/collection/d-o-a-1950"
+          "note": "Per Wikipedia, the film opened in Los Angeles on 23 December 1949 and nationwide in the USA on 21 April 1950. The copyright year is unconfirmed until the registration record is checked. A 1949 or 1950 registration would point to different renewal windows. Also not yet confirmed: the original registration record and its exact date, and the Copyright Office online records for renewals filed from mid-1978 on. Wikipedia says only that a filing error meant the copyright was not renewed on time. That is secondary, so the status stays undetermined until the Copyright Office records are checked.",
+          "source": "Wikipedia, D.O.A. (1949 film), infobox and copyright section",
+          "url": "https://en.wikipedia.org/wiki/D.O.A._(1949_film)"
         }
       ]
     },
@@ -34,9 +34,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The 1950 registration entry covers the sound motion picture (83 min., sd.). A sound film's recorded track normally shares the film's own status. I did not check whether any music was separately registered or renewed, so this layer is unresolved.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1950",
-          "url": "https://archive.org/details/catalogofcopyri341213libr"
+          "note": "Wikipedia credits Dimitri Tiomkin with the music. The recorded track normally shares the print's copyright status, so it stays undetermined until the print is resolved. Any later re-recording or new score on a modern release is a separate work.",
+          "source": "Wikipedia, D.O.A. (1949 film), infobox credits",
+          "url": "https://en.wikipedia.org/wiki/D.O.A._(1949_film)"
         }
       ]
     },
@@ -45,9 +45,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The 1950 registration entry credits 'story and screenplay' to Russell Rouse and Clarence Greene, which suggests an original story rather than an adaptation. I did not check whether the screenplay was registered or renewed separately, so this layer is unresolved.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1950",
-          "url": "https://archive.org/details/catalogofcopyri341213libr"
+          "note": "Wikipedia credits the screenplay to Russell Rouse and Clarence Greene. The film is widely reported to be based on the 1931 German film Der Mann, der seinen Mörder sucht, which would be a possible underlying work. The fetched Wikipedia page does not mention that film, so this link is unconfirmed here. Its status is unresolved: it was made in Germany and has not been examined for URAA restoration or other US status. Any separate registration of the screenplay was not checked. This layer is undetermined.",
+          "source": "Wikipedia, D.O.A. (1949 film), infobox credits",
+          "url": "https://en.wikipedia.org/wiki/D.O.A._(1949_film)"
         }
       ]
     },
@@ -63,17 +63,18 @@
   "renewal_search": {
     "renewal_years": [
       1977,
-      1978
+      1978,
+      1979
     ],
-    "negative_result": null,
+    "negative_result": "The OCR text of the CCE Motion Pictures 1977 volume and the CCE Renewals Jan-June 1978 volume was searched for 'D.O.A.' next to a 1950 copyright date, and no renewal entry was found. Only the OCR text was searched, and it is not confirmed that every page was read. Renewals filed in July-December 1978 and later have not been checked in the Copyright Office online records.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, Jan-Dec 1950 (registration, archive.org)",
-        "url": "https://archive.org/details/catalogofcopyri341213libr"
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “D.O.A.”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
       },
       {
-        "label": "Catalog of Copyright Entries, Fourth Series, Part 8, Renewals, Jan-June 1978 (archive.org)",
-        "url": "https://archive.org/details/catalogofcopyrig18libr"
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
       },
       {
         "label": "US Copyright Office public records (1978+ renewals/assignments)",
@@ -83,20 +84,20 @@
   },
   "watch": [
     {
-      "url": "https://archive.org/details/DOA1950",
-      "label": "D.O.A. (1950) on the Internet Archive",
-      "quality": "Metadata gives the title as 'D.O.A. (1950)' and a runtime of about 83 minutes, matching the 83-minute length in the 1950 registration. Files include an MPEG4 and an Ogg video. The description field reads only 'NA', so the source of the print is not stated."
+      "url": "https://archive.org/details/doa-1950_202506",
+      "label": "D.O.A. (1950), Internet Archive upload",
+      "quality": "Transfer quality not checked"
     }
   ],
-  "editorial": "D.O.A. was registered for copyright in 1950 under LP63, dated 21Apr50, with Cardinal Pictures, Inc. as claimant. The Catalog of Copyright Entries lists it as a Harry M. Popkin Production released through United Artists, directed by Rudolph Maté, with story and screenplay by Russell Rouse and Clarence Greene. Its 83-minute length matches the runtime of the Internet Archive copy.\n\nThe Public Domain Review says the film is in the US public domain because of an error in renewing its copyright. This dossier could not confirm that. It found no listing in the Jan-June 1978 renewals volume, but it did not search the later 1978 volumes, the 1977 renewals or the Copyright Office catalog. Until those are searched, the print stays undetermined. The music and the screenplay were not checked for separate registrations. Any copy with added titles, a new score or other new material may also carry protection for those additions.",
+  "editorial": "D.O.A. is a film noir directed by Rudolph Maté, produced by Leo C. Popkin under Harry Popkin Productions and Cardinal Pictures, and released through United Artists. Per Wikipedia, it opened in Los Angeles on 23 December 1949 and nationally on 21 April 1950. Edmond O'Brien plays Frank Bigelow, a man poisoned with a slow toxin who has a day to find his killer. Dimitri Tiomkin scored it, and Russell Rouse and Clarence Greene wrote it. It is widely reported to be based on the 1931 German film Der Mann, der seinen Mörder sucht, which may carry its own separate rights. That is unresolved here. It has been remade several times, so a creator should be clear whether they want the 1950 original or a later version.\n\nThe rights trap is that the film's status depends on dates. The Los Angeles release in December 1949 and the national release in April 1950 could point to different registration years, and so to different renewal windows. The copyright year is unconfirmed until the registration record is checked. We searched the OCR text of the 1977 Motion Pictures volume and the Jan-June 1978 Renewals volume for 'D.O.A.' and found no renewal entry. We did not confirm that every page was read. The Copyright Office records for later in 1978 have not been checked, so we do not call the print public domain. Wikipedia says a filing error left the copyright unrenewed, but that is not a primary source. Check the registration record and the later renewal records before relying on a print. Remakes and any new score or titles on a modern release are separate works.",
   "faq": [
     [
-      "Is D.O.A. (1950) free to reuse?",
-      "The Public Domain Review says its copyright lapsed through a renewal error. This dossier found a 1950 registration (LP63) and no renewal in the Jan-June 1978 renewals volume. It did not search the Jul-Dec 1978 volume, the 1977 renewals or the Copyright Office public catalog, so the claim is unconfirmed. Search those yourself before relying on it, and check the music and the story separately."
+      "Is D.O.A. (1950) in the public domain?",
+      "Not confirmed here. Searches of the OCR text of the 1977 Motion Pictures and Jan-June 1978 Renewals CCE volumes found no renewal entry, but we did not confirm that every page was read. We have not yet checked the Copyright Office records for renewals filed from mid-1978 on, or the original registration date. Until then the print stays undetermined."
     ],
     [
-      "Where can I watch or download a copy?",
-      "The Internet Archive has an item at https://archive.org/details/DOA1950, about 83 minutes long. Its description field reads only 'NA', so the print's source and quality are unverified. A copy with added titles, a new score or other new material may carry protection for those additions."
+      "Can I use the Tiomkin score and the story as well as the picture?",
+      "They were not separately verified. The recorded soundtrack normally shares the print's status. The film is widely reported to be based on the 1931 German film Der Mann, der seinen Mörder sucht, whose US status is unresolved, and any separate registration of the screenplay was not checked. Remakes such as the 1988 film are new works with their own copyrights."
     ]
   ]
 }
