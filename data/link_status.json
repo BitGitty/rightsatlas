@@ -21,6 +21,11 @@
    "film": "a-bucket-of-blood-1959",
    "kind": "evidence"
   },
+  "turner_video_267": {
+   "ok": true,
+   "film": "a-bucket-of-blood-1959",
+   "kind": "evidence"
+  },
   "BucketOfBlood720p1959": {
    "ok": true,
    "film": "a-bucket-of-blood-1959",
@@ -1097,14 +1102,12 @@
    "kind": "evidence"
   }
  },
- "repaired": [
-  {
-   "film": "a-bucket-of-blood-1959",
-   "was": "a-bucket-of-blood-1959",
-   "now": "turner_video_267",
-   "kind": "evidence"
-  }
- ],
+ "repaired": [],
  "dropped": [],
- "unrepaired_evidence": []
+ "unrepaired_evidence": [
+  {
+   "film": "city-lights-1931",
+   "was": "catalogofcopyrig3121213li"
+  }
+ ]
 }
