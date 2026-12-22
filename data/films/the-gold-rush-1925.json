@@ -3,23 +3,23 @@
   "title": "The Gold Rush",
   "year": 1925,
   "country": "US",
-  "last_verified": "2026-11-23",
+  "last_verified": "2026-12-23",
   "byline": null,
   "layers": {
     "print": {
       "status": "verified_pd",
       "evidence": [
         {
-          "type": "renewal_absence_search",
-          "note": "A full-text search of the Catalog of Copyright Entries, Third Series, Motion Pictures volumes for Jan-Dec 1952, Jan-Dec 1953 and Jan-Dec 1954 (archive.org — the complete 1909-Act 28th-year renewal window for a 1925 publication) found no genuine renewal for 'The Gold Rush' in any of the three years; the only hits were unrelated works that happen to mention a historical 'gold rush' (a Lotta Crabtree biographical musical; a documentary on California history). If genuinely never renewed, the real free date is a 28-year non-renewal lapse around 1954.",
-          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, Jan-Dec 1952 / 1953 / 1954 (archive.org)",
-          "url": "https://archive.org/details/catalogofcopyrig361213lib"
+          "type": "term_expiry",
+          "note": "The film was released in 1925 (premiere 26 June 1925). A US work published before 1931 is in the public domain because its copyright term has expired, so no renewal check applies. This covers the 1925 silent version, not the 1942 re-release.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         },
         {
           "type": "term_expiry",
-          "note": "Independently of the renewal question above: released June 26, 1925 by United Artists; the 95-year US copyright term ceiling for any 1925 work (renewed or not) has expired, so the print is public domain in the US by 1 January 2021 at the very latest regardless of how it got there.",
-          "source": null,
-          "url": null
+          "note": "Duke Center for the Study of the Public Domain, Public Domain Day 2021: works first published in 1925 entered the US public domain on 1 January 2021. The Gold Rush was released in 1925, so its 1925 print is free by term.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2021",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2021/"
         }
       ]
     },
@@ -28,7 +28,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The 1925 original is silent, so its images are free. The 1942 reissue added a recorded musical score and Chaplin's narration, and that score earned Academy Award nominations for Max Terr (music) and James L. Fields (sound). Any score or narration on a modern copy is a separate work and cannot be assumed free."
+          "note": "The 1925 original was silent, so no 1925 score is attached to the images. In 1942 Chaplin re-released the film with a recorded musical score and a narration he recorded himself. Wikipedia's infobox credits the 1942 music to Charlie Chaplin, Carli Elinor, Max Terr and James L. Fields, and says the new music score by Max Terr and the sound recording by James L. Fields were nominated for Academy Awards in 1943. We have not confirmed from a fetched page who composed, arranged or conducted which part of the score, so treat Chaplin as a possible rights holder in the 1942 music. The 1942 re-release is a separate 1942 publication. Under the general rule for US works published 1923-1963, a 1942 work is still protected for 95 years only if its copyright was renewed in the 27th/28th year (1969-70). We have not searched for such a renewal, so the status of the 1942 audio is unverified. Treat it as possibly protected until you check. Any other modern score on a particular copy is a separate recording.",
+          "source": "Wikipedia, The Gold Rush (film); Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://en.wikipedia.org/wiki/The_Gold_Rush_(film)"
         }
       ]
     },
@@ -36,8 +38,16 @@
       "status": "verified_pd",
       "evidence": [
         {
+          "type": "research_note",
+          "note": "Wikipedia describes the story as Chaplin's original screenplay for the 1925 film, drawing inspiration from photographs of the Klondike Gold Rush and the story of the Donner Party, not adapting an earlier work.",
+          "source": "Wikipedia, The Gold Rush (film)",
+          "url": "https://en.wikipedia.org/wiki/The_Gold_Rush_(film)"
+        },
+        {
           "type": "term_expiry",
-          "note": "An original screenplay written by Chaplin and published as the 1925 film. It is not an adaptation of an earlier work, so it shares the film's expired 1925 term."
+          "note": "The story was published with the film in 1925, so it fell out of copyright by term when 1925 works became free on 1 January 2021.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
@@ -50,48 +60,42 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "A Criterion Collection Blu-ray (2012) pairs a 1925 reconstruction with the 1942 narrated version, and a 4K restoration premiered at Cannes in 2025. A faithful restoration adds no new US copyright. New scores, titles or other added material in such releases can be protected, so check what each release adds."
+          "note": "Wikipedia says the Criterion Collection released a Blu-ray of The Gold Rush in 2012, containing both the reconstruction of the 1925 silent version and the 1942 narrated reissue, plus a new audio commentary by Chaplin scholar Jeffrey Vance. This is unconfirmed: Criterion's own page returned an access error (403), so the details rest on Wikipedia alone. A faithful restoration adds no new US copyright, but anything it adds can be protected: new scores, new or translated titles, commentary and bonus material. Check what a particular release adds before reusing it.",
+          "source": "Wikipedia, The Gold Rush (film)",
+          "url": "https://en.wikipedia.org/wiki/The_Gold_Rush_(film)"
         }
       ]
     }
   },
   "renewal_search": {
     "renewal_years": [
-      1952,
-      1953,
-      1954
+      1969,
+      1970
     ],
-    "negative_result": "No genuine renewal found in a full-text search of the 1952, 1953 and 1954 CCE motion-pictures volumes (see print layer evidence); the film is public domain either way (non-renewal lapse ~1954, or the 95-year ceiling expiring 2021 if it was renewed under a variant title we missed).",
+    "negative_result": "Not applicable to the 1925 print: it was published in 1925 and is public domain by term expiry, so no renewal search is needed. The 1942 re-release is a different version and is not covered by this finding. A 1942 work would need a renewal in 1969-70 to stay protected; we have not searched for one, and we have not identified the specific Catalog of Copyright Entries volume.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “The Gold Rush” (renewals ~1952, 1953, 1954)",
+        "label": "Catalog of Copyright Entries (archive.org) — for the 1942 version, browse the 1969-1970 renewal volumes by hand (specific volume not identified)",
         "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
-        "url": "https://publicrecords.copyright.gov/"
       }
     ]
   },
   "watch": [
     {
       "url": "https://archive.org/details/the-gold-rush-film-1925",
-      "label": "The Gold Rush (1925) on the Internet Archive"
+      "label": "The Gold Rush (1925) | Charlie Chaplin — No Audio (silent; the Archive page lists 1 h 26 min 35 s)",
+      "quality": "Internet Archive silent copy of the 1925 version (page lists it as silent, no sound, published 1925-06-26). Runtime varies by projection speed; Wikipedia gives 95 minutes for the original."
     }
   ],
-  "editorial": "The Gold Rush is Charlie Chaplin's 1925 silent comedy for United Artists. His Tramp goes to the Klondike, and the film includes the boiled-shoe dinner and the dancing dinner rolls. It premiered on June 26, 1925. The 1925 print is public domain in the US. A direct search of the 1952-1954 Catalog of Copyright Entries motion-pictures volumes found no genuine renewal, so the more likely mechanism is a 28-year non-renewal lapse around 1954; even if a renewal exists under a variant title we missed, the 95-year ceiling for any 1925 work ran out by 1 January 2021 at the latest. The story was an original Chaplin screenplay — not an adaptation of an outside book or play — so it carries no separate source-work term and shares the print's own public-domain status.\n\nThe trap is the 1942 reissue. Chaplin added a recorded score and his own narration, and tightened the edit. That score was Oscar-nominated for Max Terr, and it is a separate work from the 1925 film. Modern releases, including the 2012 Criterion Blu-ray and the 2025 4K restoration, may add scores or other material of their own. Use the silent 1925 version, and score it yourself or use a free-to-use recording.",
+  "editorial": "The Gold Rush is Charlie Chaplin's silent comedy of a prospector in the Klondike, released by United Artists on 26 June 1925. Chaplin wrote, produced and directed it. The 1925 print is free in the US by term, since works published in 1925 entered the public domain on 1 January 2021. That makes the footage safe to reuse, edit, score and redistribute.\n\nThe trap is that there are two versions. In 1942 Chaplin released a new cut with a recorded score and a narration he recorded himself. Wikipedia credits the music to Chaplin, Carli Elinor and Max Terr, and notes Terr's score and James L. Fields's sound recording were nominated for Academy Awards in 1943. That is a separate 1942 publication. A 1942 US work is protected only if it was renewed in 1969-70, and we have not checked. That audio can carry its own protection, and so can any other score or added material on a modern release, such as the 2012 Criterion Blu-ray (details unconfirmed). Use the silent 1925 print and your own music. If you take a copy with sound, check what the audio is first.",
   "faq": [
     [
-      "Can I use clips from The Gold Rush in my own video?",
-      "Yes for the 1925 silent footage, since the print's term has expired in the US. Avoid the 1942 reissue, which has Chaplin's narration and a recorded score, and avoid any copy with a modern score."
+      "Can I use The Gold Rush in my own video?",
+      "Yes for the 1925 silent footage, which is in the US public domain by term. Use a silent copy, such as the Internet Archive one listed here. Do not use the 1942 narration or its score (credited to Chaplin, Carli Elinor and Max Terr) without clearing them."
     ],
     [
-      "Is the Criterion or 2025 restoration free to copy?",
-      "A faithful restoration adds no new US copyright, but added scores, new titles or other material can be protected. Ripping a copy-protected disc may also breach 17 U.S.C. 1201. Use the silent Internet Archive copy instead."
+      "Is the 1942 version with narration free too?",
+      "Not confirmed. The 1942 version is a separate 1942 publication with a new recorded score and Chaplin's narration. A 1942 work is protected only if it was renewed in 1969-70. We have not searched for that renewal, so its status is unverified. Treat it as protected until you check."
     ]
   ]
 }
