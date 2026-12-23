@@ -1,0 +1,87 @@
+{
+  "id": "dr-strangelove-1964",
+  "title": "Dr. Strangelove",
+  "year": 1964,
+  "country": "UK/US",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "UNVERIFIED: our own earlier search reportedly found a 1991 renewal record, number RE0000513771, for this title. We could not retrieve that record again. The Copyright Office Public Records System page is JavaScript-driven and no direct record URL is available. To check it, open the Public Records System, search by Registration Number RE0000513771, or search by title 'Dr. Strangelove' and filter to renewals from 1991. The conclusion does not depend on this record: a 1964 US work is protected for 95 years from publication whether or not the renewal is confirmed (see the term entry).",
+          "source": "U.S. Copyright Office public records (search page only; record not retrieved)",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "term_math",
+          "note": "US release January 1964 (Wikipedia gives January 29, 1964). Works published in 1964 were automatically renewed under the 1992 Act, so the US term is 95 years from publication and runs through the end of 2059.",
+          "source": "17 U.S.C. 304 (renewal terms)",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score is part of the sound film's recorded track and is treated as sharing the film's US copyright term. No separate PD status was found.",
+          "source": "Derived from the print layer",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film was adapted from Peter George's novel Red Alert. Peter George also shares the screenplay credit with Kubrick and Terry Southern. The novel's US copyright and renewal status was not checked.",
+          "source": "Wikipedia, Dr. Strangelove (background only)",
+          "url": "https://en.wikipedia.org/wiki/Dr._Strangelove"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1991,
+      1992,
+      1993
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “Dr. Strangelove” or RE0000513771 (renewals filed 1978 or later)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Stanley Kubrick's Dr. Strangelove, or: How I Learned to Stop Worrying and Love the Bomb, was a UK/US co-production shot at Shepperton Studios in England. It was released in the US by Columbia Pictures in January 1964. Kubrick, Terry Southern and Peter George wrote the screenplay, adapting George's novel Red Alert. Creators want it for its clips, its dialogue and its war-room imagery, which are among the most quoted in film comedy.\n\nThe rights trap is that the film is not free to reuse. As a 1964 US publication it is protected in the US for 95 years, through the end of 2059. A 1991 renewal record (RE0000513771) was reportedly found earlier, but we could not retrieve it again, so treat that number as unverified. The soundtrack follows the film's status. The Red Alert novel is a separate source work whose status was not checked here. Treat any copy online as unlicensed unless the rights holder has cleared it.",
+  "faq": [
+    [
+      "Is Dr. Strangelove in the public domain in the US?",
+      "No. As a 1964 US publication it is protected in the US through the end of 2059. Copies on video sites are not licensed just because they are online."
+    ],
+    [
+      "Can I use a short clip of Dr. Strangelove?",
+      "Only under a licence from the rights holder or a real fair-use argument. The film is still in copyright, so the clip is not free by default. Fair use is decided case by case: criticism, commentary and teaching are the strongest uses, and an unrelated decorative clip is the weakest."
+    ]
+  ]
+}

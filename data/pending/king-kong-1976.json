@@ -1,0 +1,77 @@
+{
+  "id": "king-kong-1976",
+  "title": "King Kong",
+  "year": 1976,
+  "country": "US",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "term_math",
+          "note": "Presumed protected. Released 17 December 1976 by Paramount. Cornell's chart gives 95 years from publication for US works published 1964-1977 with notice, which would run protection to the end of 2071. Renewal was automatic for this period, so no renewal filing was needed. I did not inspect a print's notice or the Copyright Office registration record, so a notice failure is not ruled out. Protected status is a presumption from the term chart, not a check of this film's own records.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits John Barry as composer. I checked no registration, notice or separate soundtrack release for the score. The idea that it shares the film's status is an assumption only.",
+          "source": "Wikipedia, King Kong (1976 film), used for credits only",
+          "url": "https://en.wikipedia.org/wiki/King_Kong_(1976_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1976 film, written by Lorenzo Semple Jr. and directed by John Guillermin, is a remake of the 1933 RKO film. The 1976 film's Wikipedia page states: 'On May 6, 1975, De Laurentiis paid RKO-General $200,000 plus a percentage of the film's gross.' The 1933 film's copyright status was not confirmed from a primary record. If its copyright was renewed, the 95-year term would end 31 December 2028 and the film would enter the US public domain on 1 January 2029. The renewal still needs confirming in the Catalog of Copyright Entries or Copyright Office records (renewal year and source not yet searched). The new material in the 1976 screenplay is presumed protected on its own.",
+          "source": "Wikipedia, King Kong (1976 film)",
+          "url": "https://en.wikipedia.org/wiki/King_Kong_(1976_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": "No renewal search applies to the 1976 film. Renewal was automatic for works published 1964-1977.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records: check the 1976 registration for King Kong",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org): use to check whether the 1933 film's copyright was renewed",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Dino De Laurentiis's King Kong, directed by John Guillermin from a Lorenzo Semple Jr. script and scored by John Barry, opened through Paramount on 17 December 1976. It is a remake of the 1933 RKO film. According to Wikipedia, De Laurentiis paid RKO-General $200,000 plus a percentage of the gross on 6 May 1975 for the rights.\n\nThe print is presumed protected. A US work published 1964-1977 with notice runs 95 years from publication, which would be past 2071, and renewal was automatic. I did not inspect a print's notice or the registration record, so this rests on the term chart. The score's status is undetermined because I checked no record for it.\n\nThe 1933 original is a separate matter. If its copyright was renewed, the term ends 31 December 2028 and it enters the US public domain on 1 January 2029. I have not confirmed that renewal. The 1976 version's own screenplay and new material are presumed protected. Do not reuse clips or music on the strength of the 1933 film's status.",
+  "faq": [
+    [
+      "Is the 1976 King Kong in the public domain in the US?",
+      "Almost certainly not. It was published in 1976, and a US work from 1964-1977 with a notice runs 95 years from publication, which would be past 2071. This is presumed from the term chart. I did not inspect a print's notice or the registration record."
+    ],
+    [
+      "Does the 1933 original's status free the 1976 remake?",
+      "No. The 1976 film has its own copyright in the new screenplay and footage. The 1933 film's status does not cover that new material."
+    ]
+  ]
+}
