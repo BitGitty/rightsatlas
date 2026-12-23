@@ -3,16 +3,16 @@
   "title": "Frankenstein",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-24",
   "byline": null,
   "layers": {
     "print": {
       "status": "undetermined",
       "evidence": [
         {
-          "type": "cce_renewal_entry",
-          "note": "Verified 2026-11-22 in the full text of the Catalog of Copyright Entries, Third Series, Vol. 13, Parts 12-13 (1959), Renewal Registrations. Entry text as read: \"FRANKENSTEIN, a photoplay in eight reels by Universal Pictures Corp. © 16Nov31; LP2631. Universal Pictures Co., Inc. (PWH); 120ct59; R243591.\" That gives original registration LP2631 (16 Nov 1931), renewal number R243591, claimant Universal Pictures Co., Inc. (PWH, work made for hire), and a renewal date printed as '120ct59' (read as 12 Oct 1959). I did not record the page number. This renewal falls in the 28th year of the term, which ran 16 Nov 1958 to 15 Nov 1959. A renewed 1931 work has a 95-year term, which runs through 31 December 2026, so the film would enter the US public domain on 1 January 2027. If no renewal had been filed in 1958 or 1959, the copyright would have ended on 31 December 1959 and the film would have entered the public domain on 1 January 1960. This entry shows a renewal was filed. Status stays undetermined only because I did not check the rest of the chain, such as the original publication and notice. Check the entry yourself in the linked volume before relying on it.",
-          "source": "Catalog of Copyright Entries, Third Series, Vol. 13, Parts 12-13 (1959), Renewal Registrations (archive.org)",
+          "type": "research_note",
+          "note": "The renewal status of the 1931 Universal film is unverified. I fetched the Catalog of Copyright Entries volume at the linked archive.org page. It is Volume 13, Parts 12-13, Motion Pictures and Filmstrips, 1959. The text I could read did not contain a Frankenstein renewal entry. That text covered only part of the volume (January-June 1959), so this is not a negative finding. I found no source for the original registration number or date, so I give none. I found no renewal number, date or page. If the film was renewed, a 1931 work has a 95-year term that runs through 31 December 2026, and it would enter the public domain on 1 January 2027. If it was not renewed, it would already be in the public domain. Until the Catalog of Copyright Entries is checked directly for a renewal, treat the print as possibly protected.",
+          "source": "Catalog of Copyright Entries, Third Series, Volume 13, Motion Pictures and Filmstrips, 1959 (archive.org); partial text read, no Frankenstein entry seen",
           "url": "https://archive.org/details/catalogofcopyrig3131213li"
         }
       ]
@@ -22,9 +22,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "No music or score registration was examined. Whether the soundtrack was covered by the film's registration or renewal was not checked. This layer is unexamined, and any assumption that it follows the print layer is my analysis, not a sourced fact.",
+          "note": "This layer is unresearched. The film has a soundtrack, but I did not check its status, any separate music registration, or any renewal.",
           "source": "Analysis",
-          "url": "https://www.copyright.gov/"
+          "url": null
         }
       ]
     },
@@ -44,15 +44,22 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Universal's monster character and franchise may support trademark claims that outlast copyright. I did not verify any specific registration.",
+          "note": "This layer is unresearched. I did not verify any trademark registration on the monster character or the franchise.",
           "source": "Analysis",
-          "url": "https://www.copyright.gov/"
+          "url": null
         }
       ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This layer is unresearched. I did not check any restoration, home-video release or new score. Any restoration or added material could carry its own protection.",
+          "source": "Analysis",
+          "url": null
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -64,7 +71,7 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries 1959 volume (archive.org), where the Frankenstein renewal R243591 appears",
+        "label": "Catalog of Copyright Entries 1959 Motion Pictures volume (archive.org), to look for the Frankenstein renewal entry",
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
@@ -74,15 +81,15 @@
     ]
   },
   "watch": [],
-  "editorial": "Universal's 1931 Frankenstein is a sought-after title for filmmakers and archivists.\n\nThe rights trap is that the film's copyright was renewed. The 1959 Catalog of Copyright Entries lists renewal R243591 by Universal Pictures Co., Inc. for the photoplay registered 16 November 1931 (LP2631). A renewed 1931 work has a 95-year term that runs through 31 December 2026, so the film would enter the US public domain on 1 January 2027. Until then, treat the film as protected. Whether the soundtrack or music has separate rights was not checked. Trademark claims on the monster were also not checked. The 1818 novel is free only as a story source, not the film's look, and I did not verify any other sources the film drew on.",
+  "editorial": "Universal Pictures' 1931 Frankenstein is a sound film. A filmmaker or archivist might want it for its place in horror history and for its footage.\n\nThe rights question is the renewal, and it is unresolved. I could not find a renewal entry in the part of the 1959 Catalog of Copyright Entries that I read, and that part was incomplete. So I cannot say whether the film was renewed. If it was renewed, a 1931 work has a 95-year term that runs through 31 December 2026, and it would enter the public domain on 1 January 2027. If it was not renewed, it would already be in the public domain. Check the catalog directly before relying on either outcome. The 1818 novel is free as a story source. The film's direct source was a stage play by Peggy Webling, adapted by John L. Balderston, and I did not check the play's publication date or status. I did not research the soundtrack, trademark claims on the monster, or any restoration.",
   "faq": [
     [
-      "Can I use footage from the 1931 Universal film?",
-      "Not yet, as far as I can tell. The 1959 renewal (R243591) was found in the Catalog of Copyright Entries. The film stays protected through 31 December 2026, and the public-domain date is 1 January 2027. Music or soundtrack rights and trademark claims were not checked, so check them before using clips."
+      "Can I use footage from the 1931 Universal film now?",
+      "Unresolved. I could not confirm whether the film's copyright was renewed. If it was renewed, the term runs through 31 December 2026 and it enters the public domain on 1 January 2027. If it was not renewed, it is already in the public domain. Until you check the renewal records, treat the print as possibly protected. I did not research the soundtrack, trademark claims or any restoration."
     ],
     [
-      "Can I adapt Mary Shelley's Frankenstein story now?",
-      "Yes, for the 1818 novel's own text and plot, which are long out of copyright. Do not copy the 1931 film's own additions, such as its distinctive visual designs, until the film itself is free. I did not verify other sources the film drew on or any trademark claims on the monster."
+      "Can I adapt Mary Shelley's Frankenstein story?",
+      "Yes, for the 1818 novel's own text and plot only, which are in the public domain by term. This does not cover the stage play by Peggy Webling, adapted by John L. Balderston, whose publication date and copyright status I did not check. Do not copy the 1931 film's own additions, such as its distinctive visual designs, until the film's status is resolved. I did not check any trademark claims on the monster."
     ]
   ]
 }
