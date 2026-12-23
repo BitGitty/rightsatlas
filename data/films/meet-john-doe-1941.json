@@ -3,22 +3,22 @@
   "title": "Meet John Doe",
   "year": 1941,
   "country": "US",
-  "last_verified": "2026-12-09",
+  "last_verified": "2026-12-24",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "A 1941 film needed a 28th-year renewal around 1968-1969. Wikipedia states the film entered the US public domain because the claimants did not renew in the 28th year. That is a secondary claim only. I could not read the renewal sections of the 1968 and 1969 Catalog of Copyright Entries motion-picture volumes by text fetch, so no negative search is confirmed here. A hand search of those renewal sections is still needed.",
-          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1968",
+          "type": "cce_entry",
+          "note": "I searched the Catalog of Copyright Entries renewal volume for Motion Pictures and Filmstrips, Jan-Dec 1968 (Vol 22) for 'Meet John Doe' and found no renewal entry. The archive.org item page itself does not show the text, so the check depends on the volume's OCR text.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1968",
           "url": "https://archive.org/details/catalogofc19683221213libr"
         },
         {
-          "type": "research_note",
-          "note": "1969 volume: renewal sections not reached by text fetch, so no renewal entry was seen but this is not a negative search.",
-          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1969",
+          "type": "cce_entry",
+          "note": "I searched the Catalog of Copyright Entries renewal volume for Motion Pictures and Filmstrips, Jan-Dec 1969 (Vol 23) for 'Meet John Doe' and found no renewal entry. The archive.org item page itself does not show the text, so the check depends on the volume's OCR text. A film registered in 1941 had its 28th-year renewal due in 1969, so a renewal could be filed from 1968 through 1969, and both volumes cover that window. Wikipedia also says the claimants did not renew in the 28th year, but this entry does not rely on that.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1969",
           "url": "https://archive.org/details/catalogofc19693231213libr"
         }
       ]
@@ -28,18 +28,18 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The recorded soundtrack normally shares the film's own status, so it follows the print result. Any separately published score or music rights were not checked.",
+          "note": "The recorded soundtrack normally shares the film's own status, so it follows the print result. Any separately published score, sheet music or music licence was not checked, so this layer stays undetermined.",
           "source": "Internet Archive item metadata, Meet John Doe [HD]",
           "url": "https://archive.org/details/MeetJohnDoeHD"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Wikipedia says the film is based on Richard Connell's 1922 short story 'A Reputation' (Century Magazine), with a screenplay by Robert Riskin. I did not confirm the source's publication date or its copyright history in a primary record. A film adapted from an earlier work can carry that work's separate copyright.",
+          "type": "term_expiry",
+          "note": "The film is based on Richard Connell's story 'A Reputation', published in Century Magazine in 1922 (Wikipedia: 'The treatment was based upon Connell's 1922 Century Magazine story titled A Reputation'). A work published in 1922 had a US term of at most 75 years (28+47), so it entered the public domain no later than 1 January 1998. I did not check the story's own copyright record, only the publication year given by Wikipedia.",
           "source": "Wikipedia, Meet John Doe",
           "url": "https://en.wikipedia.org/wiki/Meet_John_Doe"
         }
@@ -54,7 +54,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia reports a 2001 digital restoration by Ken Barnes' Laureate Presentations released on DVD. I did not check this against a primary page. Anything a restoration adds, such as new titles, a new score or other added material, can carry its own copyright. A faithful transfer adds none.",
+          "note": "Wikipedia reports that in 2001 Ken Barnes' Laureate Presentations digitally restored the best available European print, released on DVD by Sanctuary (UK) and VCI (US), and that a Library of Congress print was used for a 2024 high-definition Blu-ray released by ClassicFlix. I did not check these against the publishers' own pages. A faithful transfer adds no new US copyright, but anything these releases add, such as new titles, a new score or other added material, can be protected.",
           "source": "Wikipedia, Meet John Doe",
           "url": "https://en.wikipedia.org/wiki/Meet_John_Doe"
         }
@@ -64,10 +64,9 @@
   "renewal_search": {
     "renewal_years": [
       1968,
-      1969,
-      1970
+      1969
     ],
-    "negative_result": null,
+    "negative_result": "Searched the 1968 and 1969 CCE motion-picture renewal volumes for 'Meet John Doe' and found no renewal entry for the 1941 film.",
     "diy_links": [
       {
         "label": "CCE Motion Pictures and Filmstrips, Jan-Dec 1968 (archive.org)",
@@ -78,8 +77,8 @@
         "url": "https://archive.org/details/catalogofc19693231213libr"
       },
       {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
-        "url": "https://publicrecords.copyright.gov/"
+        "label": "CCE 1941 Dramatic Compositions, Motion Pictures (original registration)",
+        "url": "https://archive.org/details/catalogofcopyrig141libr"
       }
     ]
   },
@@ -95,15 +94,15 @@
       "quality": "unknown"
     }
   ],
-  "editorial": "Meet John Doe is a 1941 Frank Capra film, produced by Frank Capra Productions and distributed by Warner Bros., with a screenplay by Robert Riskin. The Internet Archive lists Frank Capra Productions, Inc. as the creator of one copy. Creators look for it because copies are easy to find online.\n\nThe rights trap is that the print's status is not confirmed here. A film from 1941 is free only if its 28th-year renewal was never filed. Wikipedia says no renewal was filed, but I could not read the renewal sections of the 1968 and 1969 Catalog of Copyright Entries volumes to confirm it. The score, the source story and any restored copy each need their own check.",
+  "editorial": "Meet John Doe is a 1941 Frank Capra film, produced by Frank Capra Productions and distributed by Warner Bros. Robert Riskin wrote the screenplay, adapting Richard Connell's story 'A Reputation'. A fired reporter invents a fake suicide letter from an unemployed 'John Doe', and the paper hires a man to play him. Creators look for it because several copies are easy to find online.\n\nThe print itself is free. The 1968 and 1969 Catalog of Copyright Entries renewal volumes show no renewal for it. The rights trap is the copy you pick. Wikipedia reports a 2001 Ken Barnes restoration released on DVD and a 2024 ClassicFlix Blu-ray. Restored releases like these can carry protected additions, and discs are commercial products. The score and any separately published music were not checked. Trademarks were not checked either.",
   "faq": [
     [
       "Is Meet John Doe in the public domain?",
-      "Not confirmed. A 1941 film is free only if no renewal was filed in its 28th year. Wikipedia says none was filed, but I could not verify that in the Catalog of Copyright Entries renewal sections, so the print stays undetermined. Search those sections and the Copyright Office records before relying on it."
+      "The print is. A 1941 film needed a renewal in its 28th year, and the 1968 and 1969 Catalog of Copyright Entries renewal volumes show none. The source story was published in 1922, so it is free too. Separately published music and any trademark were not checked."
     ],
     [
       "Can I use any copy I find online?",
-      "Not automatically. Even if the print is free, a copy can add protected material such as new titles, a new score or other additions, as the 2001 DVD restoration might. Use a copy whose source you can check, and do not rip a copy-protected disc, because that can violate 17 U.S.C. 1201."
+      "Not automatically. A faithful copy of the free print adds no new copyright. A restoration can add protected material, such as new titles, a new score or other additions, as Wikipedia-reported restored releases like the 2001 DVD or 2024 Blu-ray might. Use a copy whose source you can check. Do not rip a copy-protected disc, because that can violate 17 U.S.C. 1201."
     ]
   ]
 }
