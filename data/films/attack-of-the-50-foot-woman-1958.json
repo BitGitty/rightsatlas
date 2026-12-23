@@ -3,7 +3,7 @@
   "title": "Attack of the 50 Foot Woman",
   "year": 1958,
   "country": "US",
-  "last_verified": "2026-12-09",
+  "last_verified": "2026-12-24",
   "byline": null,
   "layers": {
     "print": {
@@ -11,7 +11,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia gives a release date of May 18, 1958, so public domain would depend on a missing notice or a missing renewal. The 28th-year renewal falls in 1985, with 1986 as the late-filing edge. No renewal search was performed: I did not open any Catalog of Copyright Entries volume and did not query the Copyright Office public catalog. I make no renewal-absence finding. The link is only a pointer to where the search can be run. The Wikipedia article gives no copyright or renewal information either way.",
+          "note": "Wikipedia gives a US release date of May 18, 1958, distributed by Allied Artists, so public domain would depend on a missing notice or a missing renewal. The 28th-year renewal falls in 1985, with 1986 as the late-filing edge. No renewal search was performed: I did not open any Catalog of Copyright Entries volume and did not query the Copyright Office public catalog. I make no renewal-absence finding. The link is only a pointer to where the search can be run. The Wikipedia article gives no copyright or renewal information either way.",
           "source": "Researcher note (no renewal search performed)",
           "url": "https://publicrecords.copyright.gov/"
         }
@@ -55,9 +55,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia reports that a Blu-ray was released in December 2022 by Warner Archive Collection, and earlier DVD releases from 2007. I did not confirm from a fetched review what master or scan the Blu-ray uses, so I make no claim about it, and its bearing on rights is unresolved.",
-          "source": "Wikipedia film article",
-          "url": "https://en.wikipedia.org/wiki/Attack_of_the_50_Foot_Woman"
+          "note": "Warner Archive Collection released a restored Blu-ray on December 6, 2022. The High Def Digest review says of it: \"Thankfully the restoration team pulled out all the stops.\" It describes a 1080p transfer. I could not fetch a page stating the source element (for example a 4K scan of the original camera negative), so I make no claim about it. A restoration is a separate, newer layer of work and does not decide the rights status of the original 1958 film. Wikipedia also lists earlier DVD releases from 2007.",
+          "source": "High Def Digest Blu-ray review",
+          "url": "https://bluray.highdefdigest.com/111255/attackofthe50ftwoman.html"
         }
       ]
     }
@@ -86,11 +86,11 @@
       "quality": "unverified"
     }
   ],
-  "editorial": "Attack of the 50 Foot Woman is a Woolner Bros. Pictures production distributed in the US by Allied Artists, with a release date of May 18, 1958 per Wikipedia. Nathan H. Juran directed it under the credit Nathan Hertz, Mark Hanna wrote the screenplay, and Ronald Stein composed the score. Wikipedia lists a 66-minute running time. The Internet Archive page shows no duration, so I did not compare that copy with any cut.\n\nThe rights trap is that an easy-to-find copy proves nothing. A 1958 release is free only if it lacked a valid notice or its copyright was not renewed. The renewal fell due in 1985, with 1986 as the late-filing edge. I did not run a renewal search, and the Internet Archive item carries no license or copyright statement. Warner Archive released a Blu-ray in December 2022, and a 1993 HBO remake exists, so any reuse beyond the original print raises separate questions. Treat the print as unresolved until you have checked the renewal records yourself.",
+  "editorial": "Attack of the 50 Foot Woman is a Woolner Bros. Pictures production. Wikipedia says Allied Artists distributed it in the United States on May 18, 1958, as a double feature with War of the Satellites. Nathan H. Juran directed it under the credit Nathan Hertz, Mark Hanna wrote the screenplay, and Ronald Stein composed the score. Wikipedia lists a 66-minute theatrical running time and a 75-minute edited Allied Artists TV version, citing Bill Warren's Keep Watching the Skies! Vol. 2 (McFarland, 1986). The Internet Archive item's metadata gives about 66 minutes (3946 seconds), which fits the theatrical length. It is a community upload; the item's own metadata shows it was added on October 18, 2025.\n\nThe rights trap is that an easy-to-find copy proves nothing. A 1958 release is free only if it lacked a valid notice or its copyright was not renewed. The renewal fell due in 1985, with 1986 as the late-filing edge. The notice and renewal claimant could be Allied Artists or Woolner Bros., so search the renewal records under Allied Artists, Woolner Bros. and the title. I did not run a renewal search, and the Internet Archive item carries no license or copyright statement. Warner Archive released a restored Blu-ray in December 2022, and a 1993 HBO remake exists. A restoration is a separate, newer layer and does not decide the status of the original film, so any reuse beyond the original print raises separate questions. Treat the print as unresolved until you have checked the renewal records yourself.",
   "faq": [
     [
       "Is Attack of the 50 Foot Woman (1958) in the public domain?",
-      "Not established here. A 1958 film is free only if it lacked a valid notice or its copyright was not renewed (renewal due 1985, late-filing edge 1986). I did not run a renewal search, so check the Catalog of Copyright Entries renewal volumes and the Copyright Office public records (publicrecords.copyright.gov) before relying on it."
+      "Not established here. A 1958 film is free only if it lacked a valid notice or its copyright was not renewed (renewal due 1985, late-filing edge 1986). I did not run a renewal search, so check the Catalog of Copyright Entries renewal volumes and the Copyright Office public records (publicrecords.copyright.gov) under Allied Artists, Woolner Bros. and the title before relying on it."
     ],
     [
       "Can I reuse the Internet Archive copy?",
