@@ -1,0 +1,92 @@
+{
+  "id": "dracula-1958",
+  "title": "Dracula",
+  "year": 1958,
+  "country": "UK",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country is the UK (Hammer Film Productions). The film was still protected in the UK on 1 January 1996, so it was not in the public domain in its source country. It was not already PD in the US by expiry of its full term, since a 1958 work is far inside the US term. Any US loss of protection through a missing notice or renewal was cured by URAA restoration (17 U.S.C. 104A). The US copyright is therefore treated as restored.",
+          "source": "U.S. Copyright Office, Circular 38B (URAA restoration)",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "James Bernard's score is part of the same UK-origin film. It follows the print's status: UK-protected on 1 January 1996 and restored in the US under URAA.",
+          "source": "U.S. Copyright Office, Circular 38B",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is based on Bram Stoker's novel Dracula, published in 1897. A work published that early is in the US public domain, and has been since long before 2026. Hammer's screenplay by Jimmy Sangster is a separate new work that is still protected.",
+          "source": "Cornell Copyright Term and the Public Domain chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A BFI digital restoration led to an uncut UK re-release in 2007. Several DVD and Blu-ray editions have been issued since 2002. Because the underlying film is still protected in the US, the restoration and any added material are not free either.",
+          "source": "Wikipedia, Horror of Dracula",
+          "url": "https://en.wikipedia.org/wiki/Horror_of_Dracula"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1985,
+      1986,
+      1987
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Dracula”, ~1985, 1986, 1987)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Hammer Film Productions made this Dracula in 1958, directed by Terence Fisher from a Jimmy Sangster script, with a score by James Bernard. Universal-International released it in the US as Horror of Dracula, so it would not be confused with Universal's own 1931 film. Creators want it for the Hammer look and for its place in horror history.\n\nThe rights trap is that this is a UK film, so it is not a public-domain title. Even if its US protection had lapsed through formalities, the URAA restored it, because the film was still protected in the UK in 1996. Only the Stoker novel it adapts is free. Hammer's screenplay, Bernard's score and the BFI restoration and home-video editions are not. Treat the film as protected unless a rights holder clears it.",
+  "faq": [
+    [
+      "Can I upload Horror of Dracula (1958) to YouTube or use clips commercially?",
+      "Assume not without a licence. It is a UK film, and the US copyright was most likely restored under the URAA. Only the Bram Stoker novel is free. Hammer's script, the score and the film itself are not."
+    ],
+    [
+      "Is it free because Universal's 1931 Dracula or the Stoker novel is old?",
+      "No. The novel is public domain, so you can adapt it yourself. This film is a separate, later work by Hammer. Its screenplay, performances, score and images are not free because the book is."
+    ]
+  ]
+}
