@@ -1,0 +1,97 @@
+{
+  "id": "the-third-man-1949",
+  "title": "The Third Man",
+  "year": 1949,
+  "country": "UK",
+  "last_verified": "2026-12-23",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1976 (Vol 30 No 1-2). A script search of this volume's text for the title found no renewal entry. The page range, OCR method, search strings and hit count were not recorded, so this is a weak negative, not proof that no renewal exists.",
+          "source": "Library of Congress, Copyright Office, Catalog of Copyright Entries, Third Series, Parts 12-13",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1977 (Vol 31 No 1-2). A script search of this volume's text for the title found no renewal entry. The page range, OCR method, search strings and hit count were not recorded, so this is a weak negative, not proof that no renewal exists. The 1978 volume was not searched.",
+          "source": "Library of Congress, Copyright Office, Catalog of Copyright Entries, Third Series, Parts 12-13",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country is the UK (London Films). UK release 1949, US release 2 February 1950 (per Wikipedia, not a primary source). Whether or not a US renewal exists, the film is a foreign work that appears to have been still protected in the UK on 1 January 1996, so URAA section 104A would restore US copyright from that date. This is an analysis, not a record of a restoration notice. The UK term and any Notice of Intent to Enforce were not checked.",
+          "source": "17 U.S.C. 104A; Copyright Office Circular 38B",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Anton Karas composed and performed the zither score, per Wikipedia (background only, not primary). Likely restored only for the music as it appears in the film. The score as a separate musical composition and as separate sound recordings was not searched, and may have its own registration and renewal history.",
+          "source": "Wikipedia, The Third Man (background only, not primary)",
+          "url": "https://en.wikipedia.org/wiki/The_Third_Man"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Graham Greene wrote a novella as a treatment, then the screenplay. The novella's publication year is not settled here (Wikipedia's Greene bibliography lists 1949; another source may say 1950). The novella's own US registration and renewal were not checked, so its status is undetermined.",
+          "source": "Wikipedia, The Third Man (background only, not primary)",
+          "url": "https://en.wikipedia.org/wiki/The_Third_Man"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1976,
+      1977,
+      1978
+    ],
+    "negative_result": "A script searched the text of the 1976 and 1977 Catalog of Copyright Entries motion-picture volumes for the title and found no renewal entry. Search strings, OCR page range and hit count were not recorded. The 1978 volume and the Copyright Office public records (1978 and later) were not searched. The lack of a hit does not show that no renewal was filed.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Third Man”, ~1976, 1977, 1978)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Carol Reed's The Third Man was made by London Films and released in the UK in 1949 and in the US on 2 February 1950 through Selznick Releasing Organization. Graham Greene wrote the screenplay, working from a novella he wrote as a treatment. Anton Karas composed and performed the zither score. A creator would want it for the Vienna locations, the Harry Lime scenes and the theme. Many online copies exist, but that does not show they are free to reuse.\n\nThe rights trap is the URAA. Our weak text search of the 1976 and 1977 renewal volumes found no renewal under this title, which would normally point to a US lapse. But the film is British, and a foreign work still protected at home in 1996 had its US copyright restored. Treat the film as likely restored and still protected. We did not search the 1978 volume or later Copyright Office records, did not check the UK term, and did not check the score as a separate work or the novella.",
+  "faq": [
+    [
+      "Did the missing renewal put The Third Man in the public domain?",
+      "Not safely. Our text search of the 1976 and 1977 renewal volumes found no renewal, but it was a weak search and did not cover 1978 or later. This is a British film, and URAA restoration in 1996 likely returned US copyright to it, so a lapsed renewal does not clear it."
+    ],
+    [
+      "Can I use the Harry Lime theme or clips?",
+      "Treat both as protected. The music as it appears in the film likely shares the film's restored status. The score as a separate composition or recording, and Greene's novella, were not checked. Get a licence, or check the UK term and restoration status first."
+    ]
+  ]
+}
