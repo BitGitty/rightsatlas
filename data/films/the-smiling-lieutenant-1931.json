@@ -3,7 +3,7 @@
   "title": "The Smiling Lieutenant",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-12-24",
   "byline": null,
   "layers": {
     "print": {
@@ -19,11 +19,25 @@
     },
     "score": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia credits Oscar Straus as composer of the film's music. The score is based on Straus's operetta Ein Walzertraum, which premiered on 2 March 1907 in Vienna. A work published in 1907 is before 1923, so it is in the US public domain. The film's recorded soundtrack and any music written new for the film follow the film's own term. That term depends on the renewal question, which is unverified. I did not confirm who wrote any new music or lyrics for the film.",
+          "source": "Wikipedia: The Smiling Lieutenant; Wikipedia: Ein Walzertraum",
+          "url": "https://en.wikipedia.org/wiki/The_Smiling_Lieutenant"
+        }
+      ]
     },
     "story": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia states the film was written by Samson Raphaelson and Ernest Vajda from the operetta Ein Walzertraum by Oscar Straus, with libretto by Leopold Jacobson and Felix Dörmann. The operetta is based on the novella Nux, der Prinzgemahl by Hans Müller-Einigen, from his 1905 book Buch der Abenteuer. The operetta premiered on 2 March 1907 at the Carltheater in Vienna. Both source works are before 1923 and in the US public domain. The film's own screenplay and adaptation are protected along with the film, and that depends on the unverified renewal.",
+          "source": "Wikipedia: Ein Walzertraum",
+          "url": "https://en.wikipedia.org/wiki/Ein_Walzertraum"
+        }
+      ]
     },
     "trademark": {
       "status": "undetermined",
@@ -43,35 +57,25 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Smiling Lieutenant”, ~1958, 1959, 1960)",
-        "url": "https://publicrecords.copyright.gov/"
+        "label": "Catalog of Copyright Entries (archive.org) - Motion Pictures volume, Jan-Dec 1958",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
   },
-  "watch": [
-    {
-      "url": "https://archive.org/details/the-smiling-lieutenant-1931",
-      "label": "The Smiling Lieutenant (1931) — French-subtitled copy on the Internet Archive",
-      "quality": "unverified copy with burned-in French subtitles; rights status is the uploader's claim, not a clearance"
-    }
-  ],
-  "editorial": "The Smiling Lieutenant is a 1931 Paramount Publix film. Paramount Publix Corp. registered it as a ten-reel photoplay on 3 August 1931 (L2370). Creators look at it because it is an early sound-era Paramount picture, and because at least one copy is on the Internet Archive.\n\nIt is not a film where the renewal question is open for the film itself. Emka, Ltd. renewed the copyright on 13 October 1958 (R222064), so the first term carried into a second. On the 95-year term the copyright should end after 31 December 2026, and that has not yet happened as of 26 November 2026. This dossier covers the film's renewal only. The music and lyrics are separate works and have not been checked here. Until the term ends, treat uploads on the Internet Archive as unverified, and don't read an upload as proof that the film is cleared. Copies with added subtitles may also carry new material of their own.",
+  "watch": [],
+  "editorial": "The Smiling Lieutenant is a 1931 film. It was adapted from Oscar Straus's 1907 operetta Ein Walzertraum, which was itself based on a novella by Hans Müller-Einigen published in 1905. Both source works are before 1923 and in the US public domain, including Straus's 1907 score.\n\nThe film's own status is not settled. An earlier search reported a 1958 renewal (R222064), but I could not confirm it in the 1958 Catalog of Copyright Entries volume I searched, so treat the renewal as unverified. If the film was renewed, the 95-year term would run through 31 December 2026. If it was not renewed, it would already be in the public domain. Check the Copyright Office records before relying on either result. The film's recorded soundtrack, screenplay and any music written new for the film follow the film's own term. No source copy has been verified, so treat any online upload's rights label as unverified.",
   "faq": [
     [
       "Is The Smiling Lieutenant in the public domain today?",
-      "Not yet. The 1931 copyright was renewed in 1958 by Emka, Ltd. (R222064), so the film is still protected as of 2026-11-26. On the 95-year term, protection should lapse after 31 December 2026. Check the term again once that date has passed. The underlying music and lyrics were not checked."
+      "Unknown. A 1958 renewal (R222064) was reported earlier but I could not confirm it in the catalog volume I searched. If it exists, protection should run through 31 December 2026. If it does not, the film would already be in the public domain. Check the Copyright Office records."
     ],
     [
-      "Can I use the Internet Archive copies?",
-      "Streaming them is fine. Reusing one in your own work before the term ends is a risk, because the uploader's rights label is not a clearance. Copies with burned-in subtitles, like the French-subtitled one listed here, may also carry added material that stays protected after the film's own term ends."
+      "Is the music public domain?",
+      "The 1907 Oscar Straus operetta score is a pre-1923 work and is in the US public domain. The film's recorded soundtrack and any music written new for the film follow the film's own term, which depends on the unverified renewal."
     ]
   ]
 }
