@@ -3,7 +3,7 @@
   "title": "House on Haunted Hill",
   "year": 1959,
   "country": "US",
-  "last_verified": "2026-12-10",
+  "last_verified": "2026-12-25",
   "byline": "Bit Git — RightsAtlas research (AI-assisted, human-reviewed)",
   "layers": {
     "print": {
@@ -28,13 +28,13 @@
       "evidence": [
         {
           "type": "renewal_registration",
-          "note": "Renewal RE0000309723 (1986) is recorded for the song 'House on Haunted Hill', words by Richard Kayne, music by Richard Loring, claimant listed as Richard Kayne & Richard Loring. The record page returned no data when fetched, so the entry rests on the catalog hit found by our script. If confirmed, the song composition is renewed and still protected.",
+          "note": "Our script reported a renewal, RE0000309723 (1986), for a song titled 'House on Haunted Hill'. The renewal and its writer credits are unverified. The record page returned no data and no other source for the credits was found. It may be a different work. The song's status is unknown.",
           "source": "U.S. Copyright Office Public Records System (page returned no data)",
           "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7206172"
         },
         {
           "type": "research_note",
-          "note": "A separate registration for a background score was not searched for, so its status is unknown.",
+          "note": "A separate registration for the background score was not searched for, so its status is unknown.",
           "source": null,
           "url": null
         }
@@ -56,7 +56,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "USPTO trademark records were not searched. No active mark for the title could be confirmed or excluded. The title was reused for later remakes and sequels, so check before using it on new products.",
+          "note": "USPTO trademark records were not searched. No active mark for the title could be confirmed or excluded. Check before using the title on new products.",
           "source": null,
           "url": null
         }
@@ -89,19 +89,19 @@
   "watch": [
     {
       "url": "https://archive.org/details/House_On_Haunted_Hill.avi",
-      "label": "The House On Haunted Hill (1959), Internet Archive upload",
-      "quality": "uploader copy; the 'public domain' label is the uploader's claim, not a ruling"
+      "label": "The House On Haunted Hill, Internet Archive upload by DanGleeman (March 2007)",
+      "quality": "The page's metadata lists it as a 1959 William Castle film and the item is about 1.7 GB. No runtime is stated. Completeness and identity of the copy were not checked by viewing it. Any 'public domain' label is the uploader's claim, not a ruling."
     }
   ],
-  "editorial": "William Castle's 1959 film for Allied Artists puts Vincent Price in a mansion as a host who offers his guests $10,000 each if they survive the night. It is a short black-and-white horror title with a famous lead and a simple premise, and copies circulate on the Internet Archive.\n\nThe rights trap is renewal. The Catalog of Copyright Entries lists the original registration, LP12531, with a 1959 notice year. A 1986 renewal, RE0000318809, is reported under the title 'House on a haunted hill', but the Copyright Office page would not load, so we could not confirm it. If it is real, the film is protected to 1 January 2055. The theme song has its own reported 1986 renewal, RE0000309723, also unconfirmed. Do not rely on an uploader's 'public domain' label.",
+  "editorial": "William Castle's film, distributed by Allied Artists, stars Vincent Price as the host of a 'haunted house party' who offers his guests $10,000 each if they survive a night in a murderous mansion. It runs 75 minutes, per Wikipedia. Wikipedia says the exterior shots were filmed at the Ennis House in Los Feliz, California, designed by Frank Lloyd Wright.\n\nThe rights question is renewal, and it is unresolved. Our catalog data points to an original registration, LP12531, but we did not re-read the Catalog of Copyright Entries, so its date and volume are unverified. Wikipedia gives a limited release on 17 December 1958 and a San Francisco premiere on 14 January 1959, so the publication date is undetermined. A 1958 date would put the renewal window in 1986 and expiry on 1 January 2054. A 1959 date would put the window in 1987 and expiry on 1 January 2055. Our catalog data reports a 1986 renewal, RE0000318809, under the title 'House on a haunted hill'. That record is reported but unverified: we could not read the Copyright Office record or the renewals volumes, and it may be a different work. We found no source for the idea that the film is public domain through non-renewal. The theme song has its own reported 1986 renewal, RE0000309723, also unverified. Do not rely on an uploader's 'public domain' label.",
   "faq": [
     [
       "Can I upload or distribute the 1959 House on Haunted Hill?",
-      "Not safely yet. The original registration is confirmed in the 1959 Catalog of Copyright Entries. A 1986 renewal (RE0000318809) is reported but could not be read. Check the Copyright Office record first. Internet Archive labels are uploader claims, not rulings."
+      "Unresolved. Our catalog data points to an original registration (LP12531) that we did not verify. A 1986 renewal (RE0000318809) is reported in our catalog data, but it could not be read and may be a different work. We found no source for a public-domain claim. Read the Copyright Office record or the 1986/1987 renewals volumes before relying on either view. Internet Archive labels are uploader claims, not rulings."
     ],
     [
       "Is the theme song in the film public domain?",
-      "Undetermined, and probably not. A 1986 renewal (RE0000309723) is reported for the song, with words by Richard Kayne and music by Richard Loring. It could not be verified here. Clear the song before using it on its own or in a new recording."
+      "Unknown. A 1986 renewal (RE0000309723) is reported for a song of that title. It and its credits could not be verified, and the score was not searched. Clear the song before using it on its own or in a new recording."
     ]
   ]
 }
