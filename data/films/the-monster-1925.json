@@ -3,7 +3,7 @@
   "title": "The Monster",
   "year": 1925,
   "country": "US",
-  "last_verified": "2026-12-10",
+  "last_verified": "2026-12-25",
   "byline": null,
   "layers": {
     "print": {
@@ -11,15 +11,19 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "The Monster was released in 1925. The 95-year US term for 1925 publications expired at the end of 2020, so the film print has been in the US public domain since January 1, 2021. The Duke CSPD page states that copyrighted works from 1925 entered the US public domain on that date. The page does not name this film.",
+          "note": "Wikipedia gives a release date of 22 February 1925 and says some sources list March 1925. Internet Archive metadata gives 16 March 1925 (USA) and names Metro-Goldwyn Pictures Corporation as the production company. Either date puts the release in 1925. The 95-year US term for 1925 publications ended on 31 December 2020, so the film print has been in the US public domain since 1 January 2021.",
+          "source": "Wikipedia, The Monster (1925 film); Internet Archive metadata for TheMonster1925",
+          "url": "https://en.wikipedia.org/wiki/The_Monster_(1925_film)"
+        },
+        {
+          "type": "term_expiry",
+          "note": "The Duke CSPD page states that copyrighted works from 1925 entered the US public domain on 1 January 2021. It does not name this film. It is cited only for the general rule.",
           "source": "Duke CSPD Public Domain Day 2021 (works from 1925)",
           "url": "https://cspd.law.duke.edu/publicdomainday/2021/"
         },
         {
-          "type": "cce_renewal_entry",
-          "note": "The copyright was renewed. Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, Jan-Dec 1953 (archive.org): 'THE MONSTER, a photoplay in seven reels by Metro-Goldwyn Pictures Corp. (c) 9Mar25, L21216. R106670, 3Feb53, Loew's Incorporated. (PWH)'. This does not change the outcome. A renewed 1925 work still tops out at the same 95-year ceiling, which expired on 1 January 2021.",
-          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, Jan-Dec 1953 (archive.org)",
-          "url": "https://archive.org/details/TheMonster1925"
+          "type": "research_note",
+          "note": "An earlier draft of this dossier cited a renewal (R106670, 3 Feb 1953, Loew's Incorporated). That citation could not be confirmed. A renewal would not change the outcome, since a renewed 1925 work also had a 95-year maximum term that has expired."
         }
       ]
     },
@@ -28,7 +32,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The film is silent, so the images are free. Any music on a modern copy is a separate work or recording and may be protected. Wikipedia's film page says the film has been shown on TCM with an alternative and uncredited musical score. Check where the soundtrack on any copy you use comes from."
+          "note": "Any music on a modern copy is a separate work or recording and may be protected. Check where the soundtrack on any copy you use comes from. Check each copy for added music before reuse."
         }
       ]
     },
@@ -37,7 +41,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The film is based on Crane Wilbur's 1922 stage play of the same name (Wikipedia film page). The Internet Archive metadata also credits Wilbur, C. Gardner Sullivan and Willard Mack as writers. Whether the play script was published or registered, and so what its US term is, was not confirmed. An unpublished play may be protected for the author's life plus 70 years, so the source play is not treated as cleared."
+          "note": "The source of the story and the status of any underlying play or other source work were not confirmed in this session. An unpublished underlying work may still be protected, so any source work is not treated as cleared."
         }
       ]
     },
@@ -46,7 +50,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "No active trademark on the title or on the Dr. Ziska character was found or checked in a trademark database. Not confirmed either way."
+          "note": "No trademark database was checked for the title or any character name. Not confirmed either way."
         }
       ]
     },
@@ -55,28 +59,31 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "No dedicated modern restoration was confirmed. The Wikipedia film page mentions only a TCM presentation with an alternative, uncredited score. A faithful copy adds no new US copyright, but a new score or added titles on a restored copy would be separately protected."
+          "note": "No dedicated modern restoration was confirmed. A faithful copy of a public-domain film adds no new US copyright. A new score or added titles on a restored copy would be separately protected."
         }
       ]
     }
   },
   "renewal_search": {
     "renewal_years": [
-      1952,
-      1953,
-      1954
+      1953
     ],
-    "negative_result": "Not negative. The CCE 1953 motion-pictures volume shows the film WAS renewed (R106670, 3Feb53, Loew's Incorporated); see the print layer evidence. This does not affect the verdict, because the 95-year ceiling for a renewed 1925 work expired on 1 January 2021.",
+    "negative_result": "Not confirmed either way. An earlier note reported a 1953 renewal by Loew's Incorporated (R106670). Only one volume was checked: the 1953 motion-pictures volume (Internet Archive item catalogofcopyrig371213lib), read as text through a page-fetch tool. That tool may read only part of a long volume, so the search was not exhaustive and did not show the entry. The 1952 and 1954 volumes were not checked. The verdict does not depend on renewal, because the 95-year term has expired in either case.",
     "diy_links": []
   },
   "watch": [
     {
-      "url": "https://archive.org/details/silent-the-monster",
+      "url": "https://archive.org/details/TheMonster1925",
       "label": "The Monster (1925) on the Internet Archive",
-      "quality": "Internet Archive silent-era print; check the copy for added music before reuse"
+      "quality": "Internet Archive copy. Its metadata names Metro-Goldwyn Pictures Corporation as the production company. Check the copy for added music before reuse."
+    },
+    {
+      "url": "https://archive.org/details/silent-the-monster",
+      "label": "The Monster (1925), second Internet Archive copy",
+      "quality": "Second Internet Archive copy. Its metadata was not re-checked in this session. Check the copy for added music before reuse."
     }
   ],
-  "editorial": "The Monster is a 1925 American silent horror-comedy directed by Roland West and starring Lon Chaney as Dr. Gustave Ziska. Johnny Arthur plays Johnny Goodlittle, an amateur detective, with Gertrude Olmstead and Hallam Cooley in support. It was made by Roland West Productions and Tec-Art and distributed by Metro-Goldwyn Pictures. A creator would want it for the Chaney performance and its mix of laughs and thrills.\n\nThe film print is in the US public domain because the 95-year term for 1925 publications expired at the end of 2020, even though Loew's Incorporated renewed the copyright in 1953. The trap is the layers around the print. Any score on a modern copy is a separate work. The film adapts Crane Wilbur's 1922 stage play, and whether that play was published, and so when its term ends, was not confirmed. Check the play before you adapt the story rather than just reusing the film.",
+  "editorial": "The Monster is a 1925 American silent film released by Metro-Goldwyn Pictures. Wikipedia gives a release date of 22 February 1925, and the Internet Archive gives 16 March 1925.\n\nThe film print is in the US public domain because the 95-year term for 1925 publications ended on 31 December 2020. The rights trap sits in the layers around the print. Any score on a modern copy is a separate work. This research did not confirm the source of the story or whether any underlying work is still protected. Check that before you adapt the story rather than just reusing the film.",
   "faq": [
     [
       "Can I use footage from The Monster (1925) in my own video?",
@@ -84,7 +91,7 @@
     ],
     [
       "Can I remake or adapt The Monster?",
-      "Remaking the story is a different question from using the print. The film is based on Crane Wilbur's 1922 play, and whether that script was published or what its term is was not confirmed. Check the play's copyright status first. Do not assume the film's status covers it."
+      "Remaking the story is a different question from using the print. This research did not confirm the source of the story or the status of any underlying work. Check that first. Do not assume the film's status covers it."
     ]
   ]
 }
