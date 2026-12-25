@@ -69,10 +69,31 @@
         .then(function (r) { return r.json(); })
         .then(function (res) {
           if (msg) msg.textContent = res === "ok" ? "Thank you! We will e-mail you." : res === "invalid"
-            ? "That e-mail address does not look right." : "Please try again in a few minutes.";
+            ? "That e-mail address does not look right." : res === "confirm"
+            ? "This address unsubscribed before. We will e-mail it a link to confirm, within the hour."
+            : "Please try again in a few minutes.";
           if (res === "ok") { i.value = ""; window.raEvent("signup", f.getAttribute("data-topic") || "news"); }
         }).catch(function () { if (msg) msg.textContent = "Please try again in a few minutes."; });
     }, true);
+    // 12-25: one-click links from our e-mails land on /email/?a=unsub|resub&e=<address>&t=<token>; the database
+    // checks the token, so only the inbox owner can unsubscribe or come back. Acts on the button click only.
+    var eb = document.getElementById("ra-email-go"), em = document.getElementById("ra-email-msg");
+    if (eb && em && q.get("e") && q.get("t") && /^(unsub|resub)$/.test(q.get("a") || "")) {
+      var un = q.get("a") === "unsub";
+      em.textContent = (un ? "Stop all RightsAtlas e-mails to " : "Get RightsAtlas e-mails again at ") + q.get("e") + "?";
+      eb.textContent = un ? "Unsubscribe" : "Yes, send them again";
+      eb.hidden = false;
+      eb.addEventListener("click", function () {
+        eb.disabled = true;
+        rpc(un ? "unsubscribe" : "resubscribe", { p_site: "rightsatlas", p_email: q.get("e"), p_token: q.get("t") })
+          .then(function (r) { return r.json(); })
+          .then(function (res) {
+            em.textContent = res === "ok" ? (un ? "Done. You will get no more e-mails from us." : "Done. Welcome back!")
+              : "This link does not work. Please use the newest e-mail from us.";
+            eb.hidden = true;
+          }).catch(function () { em.textContent = "Please try again in a few minutes."; eb.disabled = false; });
+      });
+    }
     // 2026-12-23 owner: count clicks on links that leave the site, money links first (Ko-fi, guide, Amazon,
     // prints), so we learn which offer people want. Label = "money:<name>" or the other site's host name.
     document.addEventListener("click", function (ev) {

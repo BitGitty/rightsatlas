@@ -8,10 +8,12 @@ page: "Get the full 1 January <year> list"), but nothing ever sent them. This do
                            does not say which box they used. Add a topic suffix in build.py if that matters.
   no topic (news)       -> from the 1st of each month: the films we published last month (drip_state.json log)
 Sent ones are kept in D:\\rightsatlas-private\\notify_sent.json (private, not the public repo). At most 40 per run.
-Mail goes from the AlertMail Gmail account as "RightsAtlas". Every mail says how to stop them.
+Mail goes from the AlertMail Gmail account as "RightsAtlas". Every mail has a one-click unsubscribe link; the
+link's token is made and checked in the database (scripts/sql/security_1225.sql), so nobody can forge it.
 
   python scripts/notify_subscribers.py          # send what is due (the daily status run calls this)
   python scripts/notify_subscribers.py --dry    # list what would be sent, send nothing
+  python scripts/notify_subscribers.py --confirms  # only re-subscribe confirm links (the hourly job calls this)
   python scripts/notify_subscribers.py --check  # self-test of the decision logic (no network)
 """
 import json
@@ -21,6 +23,7 @@ import ssl
 import subprocess
 import sys
 from datetime import date
+from urllib.parse import quote
 from email.message import EmailMessage
 from pathlib import Path
 
@@ -30,8 +33,16 @@ SENT = Path(r"D:\rightsatlas-private\notify_sent.json")
 CREDS = Path(r"D:\shared-tools\alertmail\creds.json")
 SITE = "https://rightsatlas.net"
 CAP = 40
-STOP = ("You get this because you asked for it on rightsatlas.net. To stop, reply with the word STOP.\n"
-        "RightsAtlas researches US copyright status. It is not legal advice.")
+
+
+def link(action: str, email: str, token: str) -> str:
+    """One-click link for the /email/ page; the token (made in the database) proves it came from this inbox."""
+    return f"{SITE}/email/?a={action}&e={quote(email)}&t={token}"
+
+
+def footer(email: str, token: str) -> str:
+    return (f"You get this because you asked for it on rightsatlas.net. Unsubscribe in one click: "
+            f"{link('unsub', email, token)}\nRightsAtlas researches US copyright status. It is not legal advice.")
 
 
 def due(topic: str, film: dict | None, today: date):
@@ -75,38 +86,59 @@ def digest(today: date, log: list, titles: dict):
 
 
 def subscribers() -> list:
-    sql = ("select email, coalesce(topic,'') from subscribers where site='rightsatlas' and not unsubscribed "
-           "order by created")
+    return _rows("select email, coalesce(topic,''), ra_email_token(site, email) from subscribers "
+                 "where site='rightsatlas' and not unsubscribed order by created")
+
+
+def confirm_requests() -> list:
+    """Addresses that unsubscribed, then signed up again in the last 7 days: they get ONE confirm link a week.
+    (12-25: a stranger typing someone's address into the box must not undo their opt-out.)"""
+    return _rows("select email, to_char(max(resub_requested), 'IYYY-IW'), ra_email_token(site, email) from subscribers "
+                 "where site='rightsatlas' and unsubscribed and resub_requested > now() - interval '7 days' "
+                 "group by email, site")
+
+
+def _rows(sql: str) -> list:
     out = subprocess.run([sys.executable, "D:/roomkaki/backend/run_sql.py", "-c", sql], capture_output=True,
                          text=True, encoding="utf-8", errors="replace", timeout=60).stdout.splitlines()
     rows = [l.split(" | ") for l in out[2:] if " | " in l]
     if not out or "OK via" not in out[0]:
         raise RuntimeError("could not read subscribers: " + " / ".join(out[:2]))
-    return [(r[0].strip(), r[1].strip()) for r in rows if "@" in r[0]]
+    return [tuple(x.strip() for x in r) for r in rows if "@" in r[0]]
 
 
-def send(to: str, subject: str, body: str, creds: dict) -> None:
+def send(to: str, subject: str, body: str, creds: dict, token: str) -> None:
     m = EmailMessage()
     m["From"] = f"RightsAtlas <{creds['user']}>"
     m["To"] = to
     m["Subject"] = subject
-    m.set_content(body + "\n--\n" + STOP)
+    m["List-Unsubscribe"] = f"<{link('unsub', to, token)}>"   # mail apps show their own "Unsubscribe" button
+    m.set_content(body + "\n--\n" + footer(to, token))
     with smtplib.SMTP_SSL("smtp.gmail.com", 465, context=ssl.create_default_context(), timeout=60) as s:
         s.login(creds["user"], creds["pass"])
         s.send_message(m)
 
 
-def run(dry: bool = False, today: date | None = None) -> str:
+def run(dry: bool = False, today: date | None = None, confirms_only: bool = False) -> str:
     today = today or date.today()
     sent = json.loads(SENT.read_text(encoding="utf-8")) if SENT.exists() else {}
     todo = []
+    for email, week, token in confirm_requests():
+        key = f"{email}|confirm|{week}"
+        if key not in sent:
+            todo.append((key, email, "Confirm: e-mails from RightsAtlas again?",
+                         f"Someone, probably you, asked for RightsAtlas e-mails at this address, which unsubscribed "
+                         f"before. To get them again, click:\n{link('resub', email, token)}\n\n"
+                         f"Not you? Do nothing: you stay unsubscribed and we will not ask again this week.\n", token))
+    if confirms_only:
+        return _send(todo, sent, dry, today)
     titles = {p.stem: json.loads(p.read_text(encoding="utf-8"))["title"] for p in FILMS.glob("*.json")}
     log = json.loads((ROOT / "data" / "drip_state.json").read_text(encoding="utf-8")).get("log", [])
     news = digest(today, log, titles)
-    for email, topic in subscribers():
+    for email, topic, token in subscribers():
         if not topic:   # monthly news: one per address per month
             if news and f"{email}|news|{news[0]}" not in sent:
-                todo.append((f"{email}|news|{news[0]}", email, news[1], news[2]))
+                todo.append((f"{email}|news|{news[0]}", email, news[1], news[2], token))
             continue
         key = f"{email}|{topic}"
         if key in sent:
@@ -115,14 +147,20 @@ def run(dry: bool = False, today: date | None = None) -> str:
         film = json.loads(p.read_text(encoding="utf-8")) if topic and p.exists() else None
         msg = due(topic, film, today)
         if msg:
-            todo.append((key, email, *msg))
+            todo.append((key, email, *msg, token))
+    return _send(todo, sent, dry, today)
+
+
+def _send(todo: list, sent: dict, dry: bool, today: date) -> str:
     if dry:
-        return f"would send {len(todo)}: " + "; ".join(f"{k.split('|')[1]} -> {s}" for k, _, s, _ in todo[:10])
+        return f"would send {len(todo)}: " + "; ".join(f"{k.split('|')[1]} -> {s}" for k, _, s, _, _ in todo[:10])
+    if not todo:
+        return "Reader e-mails sent: 0"
     creds = json.loads(CREDS.read_text(encoding="utf-8"))
     n = 0
-    for key, email, subject, body in todo[:CAP]:
+    for key, email, subject, body, token in todo[:CAP]:
         try:
-            send(email, subject, body, creds)
+            send(email, subject, body, creds, token)
         except Exception as ex:   # one bad address must not stop the rest; it is retried next run
             print(f"send failed for a {key.split('|')[1]} reader: {type(ex).__name__}")
             continue
@@ -147,6 +185,8 @@ def check() -> None:
     dg = digest(date(2027, 1, 1), lg, {"a-1920": "A", "b-1921": "B"})
     assert dg[0] == "2026-12" and "/film/a-1920/" in dg[2] and "b-1921" not in dg[2], dg
     assert digest(date(2027, 3, 1), lg, {"a-1920": "A"}) is None
+    f = footer("a+b@x.com", "t0k")
+    assert "/email/?a=unsub&e=a%2Bb%40x.com&t=t0k" in f and "STOP" not in f, f
     print("notify_subscribers self-check passed")
 
 
@@ -154,4 +194,4 @@ if __name__ == "__main__":
     if "--check" in sys.argv:
         check()
     else:
-        print(run(dry="--dry" in sys.argv))
+        print(run(dry="--dry" in sys.argv, confirms_only="--confirms" in sys.argv))

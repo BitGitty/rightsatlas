@@ -18,6 +18,8 @@ rem 11-22 owner: free weekly Claude refresh until 2027-03-01 -> 3 titles per run
 if /i "%~1"=="auto" set MODE=--auto 3
 if /i "%~1"=="auto" set MSG=research: rolling batch
 echo ==== %date% %time% start %MODE% >> %LOG%
+REM 12-25: re-subscribe confirm links go out within the hour (the site promises that); never blocks the research
+python scripts\notify_subscribers.py --confirms >> %LOG% 2>&1
 REM a run that died mid-rebase blocks every later run (2026-10-04): clear it, then start
 REM from the latest main so a title the drip just released is not researched again
 git rebase --abort >nul 2>&1

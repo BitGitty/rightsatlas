@@ -170,6 +170,7 @@ def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="s
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 <link rel="stylesheet" href="{BASE}assets/style.css">
@@ -1415,6 +1416,14 @@ def build():
         (OUT / "collections" / c["slug"] / "index.html").write_text(
             collection_page(c, by_id, collections), encoding="utf-8")
 
+    # 12-25: target of the one-click links in our e-mails (unsubscribe / confirm re-subscribe). The click on the
+    # button, not the page load, does it: mail scanners open links, and must not unsubscribe anyone.
+    (OUT / "email").mkdir(parents=True)
+    (OUT / "email" / "index.html").write_text(page(
+        "E-mail settings — RightsAtlas", "Unsubscribe from RightsAtlas e-mails, or confirm you want them again.",
+        '<article class="dossier"><h1>E-mail settings</h1><p id="ra-email-msg">This page needs the link from '
+        'one of our e-mails.</p><p><button id="ra-email-go" class="btn" hidden></button></p></article>',
+        extra_head='<meta name="robots" content="noindex">', path="email/"), encoding="utf-8")
     extras = []
     extra_nav = {"methodology": "how", "about": "about"}
     for extra in ("methodology", "about", "license-data", "privacy", *(f"entering-public-domain-{y}" for y in CLASSES)):

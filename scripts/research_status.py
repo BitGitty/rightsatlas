@@ -203,6 +203,16 @@ def traffic():
         line += f"\nMoney-link clicks (7 days): {out[2].strip() or 'none yet'}"
     except Exception:
         pass
+    # 12-25 security: a bot flood fills the free 500 MB database (shared with RoomKaki); warn well before that
+    try:
+        out = subprocess.run([sys.executable, "D:/roomkaki/backend/run_sql.py", "-c",
+                              "select pg_database_size(current_database()) / 1048576"], capture_output=True,
+                             text=True, encoding="utf-8", errors="replace", timeout=60).stdout.splitlines()
+        mb = int(out[2].strip())
+        line += (f"\nWARN database {mb} MB of 500 MB (bot flood? check pageviews per day)" if mb >= 300
+                 else f"\nDatabase: {mb} MB of 500 MB")
+    except Exception:
+        line += "\nWARN database size could not be read"
     return line
 
 
