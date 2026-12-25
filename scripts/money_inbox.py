@@ -1,5 +1,5 @@
 """MONEY-INBOX v1 (2026-12-03). Owner: Nan owns the money accounts and replies with her Ko-fi link + Amazon Store ID.
-Daily: read the bitgitcode inbox (IMAP, the AlertMail app password) for mail FROM her, pull out
+Daily: read the owner's inbox (IMAP, the AlertMail app password) for mail FROM her, pull out
   https://ko-fi.com/<name>  and  <store>-20  (strict patterns), check the Ko-fi page answers 200, write
 data/money.json, rebuild + run the acceptance tests, commit + push (UTC), and mail the owner what changed.
 Nothing found = exit 0 quietly. Already set = no change.

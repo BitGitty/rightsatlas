@@ -1,7 +1,7 @@
 """GSC-PULL v1.0 (2026-11-21). Owner: "add Google Search Console data" (RightsAtlas Studio).
 Daily: pull Search Console rows (date x query x page: clicks, impressions, position) for sc-domain:rightsatlas.net and
 upsert them into the Supabase table gsc_rows (read only via studio_gsc() with the owner's key).
-Read-only token: ~/.rightsatlas/gsc_token.json (scope webmasters.readonly, account bitgitcode, client of project
+Read-only token: ~/.rightsatlas/gsc_token.json (scope webmasters.readonly, the owner's Google account, client of project
 gamegroove-monitor). Search Console data lags 2-3 days, so every run re-pulls the last 10 days.
     python gsc_pull.py            # last 10 days
     python gsc_pull.py --days 480 # backfill (Search Console keeps 16 months)"""
