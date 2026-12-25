@@ -484,8 +484,29 @@ def finish(cand: dict, verify=True):
     if verify:
         cited = {ev["url"] for L in cand.get("layers", {}).values()
                  for ev in L.get("evidence", []) if str(ev.get("url", "")).startswith("http")}
-        reasons += [f"dead evidence link {u}" for u in sorted(cited) if link_dead(u)]
+        if cited and not network_open():
+            # 12-26 cloud run: behind a blocking proxy every link looks "alive" (403 = bot wall), so the check
+            # silently passed. No verified links, no dossier.
+            reasons.append("link check impossible: this machine cannot reach en.wikipedia.org (network blocked)")
+        else:
+            reasons += [f"dead evidence link {u}" for u in sorted(cited) if link_dead(u)]
     return cand, reasons
+
+
+_NET = {}
+
+
+def network_open() -> bool:
+    """True when a known-good page answers 200, so link_dead() results mean something. Cached per run."""
+    if "ok" not in _NET:
+        try:
+            with urllib.request.urlopen(urllib.request.Request(
+                    "https://en.wikipedia.org/wiki/Main_Page",
+                    headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/130.0"}), timeout=20) as r:
+                _NET["ok"] = r.status == 200
+        except Exception:
+            _NET["ok"] = False
+    return _NET["ok"]
 
 
 def scrub(text: str) -> str:
@@ -610,8 +631,12 @@ def check() -> None:
     assert finish(json.loads(json.dumps(good)), verify=False)[1] == [], "clean candidate must pass"
     # the researcher's likeliest mistakes must still be caught
     bad = json.loads(json.dumps(good))
-    bad["layers"]["story"] = {"status": "likely_pd", "evidence": []}
-    assert finish(bad, verify=False)[1], "likely_pd must be blocked"
+    bad["layers"]["print"] = {"status": "likely_pd", "evidence": good["layers"]["print"]["evidence"]}
+    assert finish(bad, verify=False)[1], "likely_pd on the print layer (the page's answer) must be blocked"
+    side = json.loads(json.dumps(good))     # 12-25 hedge rule: a side-layer hedge becomes honest 'undetermined'
+    side["layers"]["story"] = {"status": "likely_pd", "evidence": []}
+    c, r = finish(side, verify=False)
+    assert c["layers"]["story"]["status"] == "undetermined" and r == [], "side-layer hedge -> undetermined"
     searchy = json.loads(json.dumps(good))
     searchy["layers"]["print"]["evidence"] = [
         {"type": "registration", "url": "https://x.org/search?q=a", "note": "n"}]
@@ -620,6 +645,11 @@ def check() -> None:
     old["layers"]["print"]["evidence"][0]["note"] = "pre-1923, so the 95-year rule does not apply"
     assert any("95-year" in r for r in finish(old, verify=False)[1]), "pre-1923 + '95-year' must be blocked (t16)"
     assert not archive_ok("https://archive.org/search?query=foo"), "search URL is not a watch link"
+    _NET["ok"] = False     # 12-26: blocked network must block, never pass every link as "alive"
+    linked = json.loads(json.dumps(good))
+    linked["layers"]["print"]["evidence"] = [{"type": "registration", "url": "https://example.org/a", "note": "n"}]
+    assert any("network blocked" in r for r in finish(linked, verify=True)[1]), "blocked network must block the dossier"
+    _NET.clear()
     assert link_dead("https://copyright.duke.invalid/publicdomainday/2024/"), "invented domain must be dead"
     # the fact-check verdict is parsed strictly: pass needs an explicit pass with no issues
     assert parse_review('{"verdict": "pass", "issues": []}') == [], "clean review must pass"
