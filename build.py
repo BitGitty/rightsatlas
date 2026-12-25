@@ -4,6 +4,7 @@
 Build FAILS on provenance errors (engine.validate) — by design.
 """
 
+import hashlib
 import html
 import json
 import os
@@ -37,6 +38,11 @@ DISCLAIMER = (
     "RightsAtlas publishes research about the copyright status of works — "
     "it is not legal advice, and it describes <strong>United States</strong> status only; "
     "other countries' terms differ. Verify independently before commercial use."
+)
+DISCLAIMER_ES = (
+    "RightsAtlas publica investigación sobre el estado de los derechos de autor de las obras: "
+    "no es asesoría legal y describe solo la situación en <strong>Estados Unidos</strong>; "
+    "los plazos de otros países son distintos. Verifíquelo por su cuenta antes de cualquier uso comercial."
 )
 
 # same Supabase project/key the analytics snippet already uses (publishable anon key —
@@ -149,8 +155,12 @@ def signup_box(text, topic=""):
             f'<p class="ra-msg" role="status"></p></form>')
 
 
-def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="summary"):
+def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="summary", lang="en"):
     canon = f"{HOST}{BASE}{path}"
+    T = (lambda en, sp: sp if lang == "es" else en)
+    nav_html = main_nav(nav) if lang == "en" else (
+        f'<nav class="mainnav" aria-label="Principal"><a href="{BASE}es/" class="tab">Películas en español</a>'
+        f'<a href="{BASE}" class="tab" hreflang="en" lang="en">English</a></nav>')
     head = f"""<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
@@ -166,7 +176,7 @@ def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="s
 <link rel="alternate" type="application/rss+xml" title="RightsAtlas blog" href="{BASE}blog/feed.xml">
 {ADSENSE_HEAD}{extra_head}"""
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="{lang}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -183,7 +193,7 @@ def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="s
       <span class="bars" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span><span class="b4"></span><span class="b5"></span></span>
       <span class="word">RightsAtlas</span>
     </a>
-    {main_nav(nav)}
+    {nav_html}
   </div>
 {subnav}</header>
 <main>
@@ -192,21 +202,21 @@ def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="s
 <footer>
   <div class="footin">
     <div class="footleft">
-      <p class="disclaimer">{DISCLAIMER}</p>
-      <p class="copyright">© {YEAR} RightsAtlas · research last-reviewed dates are shown per page.</p>
+      <p class="disclaimer">{T(DISCLAIMER, DISCLAIMER_ES)}</p>
+      <p class="copyright">© {YEAR} RightsAtlas · {T("research last-reviewed dates are shown per page.", "cada página muestra la fecha de su última revisión.")}</p>
     </div>
     <nav class="footnav" aria-label="Footer">
-      <a href="{BASE}methodology/">How it works</a>
-      <a href="{BASE}corrections/">Corrections</a>
-      <a href="{BASE}suggest/">Suggestions</a>
-      <a href="{BASE}about/">About</a>
-      <a href="{BASE}license-data/">Use our data</a>
-      <a href="{BASE}privacy/">Privacy</a>{f'''
-      <a href="{KOFI}" rel="noopener" target="_blank">Support the research</a>''' if KOFI else ''}{f'''
-      <a href="{GUIDE}" rel="noopener" target="_blank">Safe-Copy Guide (PDF)</a>''' if GUIDE else ''}
+      <a href="{BASE}methodology/">{T("How it works", "Cómo funciona (en inglés)")}</a>
+      <a href="{BASE}corrections/">{T("Corrections", "Correcciones")}</a>
+      <a href="{BASE}suggest/">{T("Suggestions", "Sugerencias")}</a>
+      <a href="{BASE}about/">{T("About", "Acerca de")}</a>
+      <a href="{BASE}license-data/">{T("Use our data", "Use nuestros datos")}</a>
+      <a href="{BASE}privacy/">{T("Privacy", "Privacidad")}</a>{f'''
+      <a href="{KOFI}" rel="noopener" target="_blank">{T("Support the research", "Apoye la investigación")}</a>''' if KOFI else ''}{f'''
+      <a href="{GUIDE}" rel="noopener" target="_blank">{T("Safe-Copy Guide (PDF)", "Guía Safe-Copy (PDF, en inglés)")}</a>''' if GUIDE else ''}
     </nav>
   </div>
-  <div class="footin follow"><span>Follow us:</span>
+  <div class="footin follow"><span>{T("Follow us:", "Síganos:")}</span>
     <a href="https://bsky.app/profile/rightsatlas.net" rel="me noopener">Bluesky</a>
     <a href="https://mastodon.social/@rightsatlas" rel="me noopener">Mastodon</a>
     <a href="https://x.com/RightsAtlas" rel="me noopener">X</a>
@@ -219,62 +229,214 @@ def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="s
 </html>"""
 
 
-def status_badge(status):
+def status_badge(status, lang="en"):
     # public UI shows Clear/Unclear/Active; the precise internal status is the tooltip
     label, cls = engine.public_label(status)
+    if lang == "es":
+        return f'<span class="badge {cls}" title="{e(ES_STATUS[status])}">{e(ES_LABEL[label])}</span>'
     return f'<span class="badge {cls}" title="{e(engine.STATUSES[status][0])}">{e(label)}</span>'
 
 
-def evidence_list(evidence):
+def evidence_list(evidence, tr=None):
     if not evidence:
-        return '<p class="ev none">No primary evidence on file — treated as unverified.</p>'
+        return ('<p class="ev none">No primary evidence on file — treated as unverified.</p>' if not tr else
+                '<p class="ev none">No hay pruebas primarias en el expediente: se trata como no verificado.</p>')
     items = []
     for ev in evidence:
         link = f' — <a href="{e(ev["url"])}" rel="nofollow noopener">{e(ev.get("source", "source"))}</a>' if ev.get("url") else ""
-        items.append(f'<li><span class="evtype">{e(ev.get("type", "note"))}</span> {e(ev["note"])}{link}</li>')
+        items.append(f'<li><span class="evtype">{e(ev.get("type", "note"))}</span> {e(tr(ev["note"]) if tr else ev["note"])}{link}</li>')
     return f'<ul class="ev">{"".join(items)}</ul>'
 
 
-def film_page(f, post=None, related=()):
+# 12-26 owner "Proceed with Languages": Spanish twins of the most-searched film pages. The film's prose comes from
+# data/i18n/es/<id>.json (scripts/translate_es.py). A twin renders only while its source_hash still matches the
+# English text, so a later English correction can never leave a wrong Spanish page live; the status labels are
+# never translated data, they come from the same engine as the English page.
+ES_DIR = ROOT / "data" / "i18n" / "es"
+ES = {}   # film id -> {English string: Spanish string}, filled by build() for fresh translations only
+ES_LABEL = {"Clear": "Libre", "Unclear": "Sin confirmar", "Active rights": "Derechos vigentes"}
+ES_STATUS = {"verified_pd": "Dominio público verificado", "likely_pd": "Probablemente de dominio público",
+             "partially_protected": "Parcialmente protegida", "likely_restored": "Probablemente restaurada (URAA)",
+             "not_pd": "No es de dominio público", "undetermined": "Sin determinar"}
+ES_LAYERS = {"print": "Copia de la película", "score": "Música", "story": "Historia original / guion",
+             "trademark": "Marcas de los personajes", "restorations": "Restauraciones / reediciones"}
+ES_RISK = {"green": "Riesgo bajo", "amber": "Precaución", "red": "Riesgo alto"}
+ES_FIXED = {   # engine.guidance() and apply_auto_rules() texts (fixed English sentences)
+    "Strong public-domain case across print, score and story — reuse and monetization carry the lowest risk profile.":
+        "Caso sólido de dominio público en la copia, la música y la historia: reutilizarla y monetizarla es lo de menor riesgo.",
+    "One or more rights layers appears protected or restored — reusing this film commercially is risky without "
+    "licensing or specific legal advice.":
+        "Una o más partes parecen protegidas o restauradas: reutilizar esta película con fines comerciales es "
+        "arriesgado sin una licencia o asesoría legal específica.",
+    "The film print may be free, but at least one layer (music, story, or restoration) is unresolved — expect "
+    "Content ID claims; keep evidence handy and consider removing or replacing the score.":
+        "La copia puede ser libre, pero al menos una parte (música, historia o restauración) no está resuelta: espere "
+        "reclamos de Content ID; tenga las pruebas a mano y piense en quitar o cambiar la música.",
+    "Public-domain case is probable but not fully verified — keep this page's evidence for any dispute.":
+        "El dominio público es probable pero no está del todo verificado: guarde las pruebas de esta página para "
+        "cualquier disputa.",
+    "Watching via the linked archival copies is generally the lowest-risk activity.":
+        "Ver las copias de archivo enlazadas suele ser lo de menor riesgo.",
+    "Status unclear — the linked copies may not be authorized.":
+        "Estado sin confirmar: puede que las copias enlazadas no estén autorizadas.",
+    "URAA gate: non-US work in the renewal era without a documented URAA analysis — status downgraded to 'likely "
+    "restored' (Uruguay Round Agreements Act; Golan v. Holder, 565 U.S. 302).":
+        "Regla URAA: obra no estadounidense de la época de renovaciones sin un análisis URAA documentado; el estado "
+        "baja a 'probablemente restaurada' (Uruguay Round Agreements Act; Golan v. Holder, 565 U.S. 302).",
+    "Franchise-character trademark flag: copyright expiry does not extinguish trademark rights (see Edgar Rice "
+    "Burroughs v. Dynamite; Conan Doyle Estate v. Netflix). Check marks before branded use.":
+        "Aviso de marca de personaje: que venza el derecho de autor no extingue los derechos de marca (vea Edgar Rice "
+        "Burroughs v. Dynamite; Conan Doyle Estate v. Netflix). Revise las marcas antes de un uso con marca.",
+}
+
+
+def es_strings(f):
+    """The English prose a Spanish twin shows, in a fixed order; its hash is the twin's source_hash. Call it on the
+    film as stored (before engine rules add their own notes)."""
+    out = [p for p in f.get("editorial", "").split("\n\n") if p.strip()]
+    for q, a in f.get("faq", []):
+        out += [q, a]
+    for key, _ in engine.LAYERS:
+        out += [ev["note"] for ev in (f["layers"][key].get("evidence") or []) if ev.get("note")]
+    out += [w["label"] for w in f.get("watch", []) if w.get("label")]
+    return out
+
+
+def es_hash(f):
+    return hashlib.sha256(json.dumps(es_strings(f), ensure_ascii=False).encode("utf-8")).hexdigest()[:16]
+
+
+def es_load(f):
+    """{English: Spanish} for a fresh translation of the stored film f, else None (missing or stale)."""
+    p = ES_DIR / f"{f['id']}.json"
+    if not p.exists():
+        return None
+    t = json.loads(p.read_text(encoding="utf-8"))
+    return t["strings"] if t.get("source_hash") == es_hash(f) else None
+
+
+def es_tr(fid, s):
+    """Spanish for one English string of film fid. KeyError = not translated: the build then skips the twin."""
+    if not str(s).strip():
+        return s
+    if s in ES.get(fid, {}):
+        return ES[fid][s]
+    if s in ES_FIXED:
+        return ES_FIXED[s]
+    m = re.fullmatch(r"Published (\d{4}): the longest possible US term, 95 years, ended on 31 December (\d{4})\. "
+                     r"The film print has been public domain in the US since 1 January (\d{4}), whether or not it was "
+                     r"renewed\. \(The notes below were written before that date\.\)", s)
+    if m:
+        return (f"Publicada en {m[1]}: el plazo más largo posible en EE. UU., 95 años, terminó el 31 de diciembre de "
+                f"{m[2]}. La copia de la película es de dominio público en EE. UU. desde el 1 de enero de {m[3]}, se "
+                f"haya renovado o no. (Las notas de abajo se escribieron antes de esa fecha.)")
+    m = re.fullmatch(r"Published (\d{4}): US copyright term \(95 years\) has expired for works published through "
+                     r"(\d{4}) — the film print is public domain in the US by term expiry, regardless of country of "
+                     r"origin\.", s)
+    if m:
+        return (f"Publicada en {m[1]}: el plazo de derechos de autor de EE. UU. (95 años) ya venció para las obras "
+                f"publicadas hasta {m[2]}; la copia de la película es de dominio público en EE. UU. por vencimiento "
+                f"del plazo, sea cual sea su país de origen.")
+    raise KeyError(s[:80])
+
+
+def es_title_desc(ft, fy, ps, free_on, arch):
+    """Google title + description for a Spanish twin: the same answers as the English lines, in Spanish."""
+    if arch:
+        return (f'¿{ft} ({fy}) es de dominio público? Sí: véala gratis',
+                f'Sí: vea {ft} ({fy}) gratis y de forma legal. Su copia es de dominio público verificado en EE. UU.; '
+                f'aquí están las pruebas, y la música y la historia que debe revisar antes de reutilizarla.')
+    if ps in ("verified_pd", "likely_pd"):
+        return (f'¿{ft} ({fy}) es de dominio público? Sí, la película es libre en EE. UU.',
+                f'Sí: {ft} ({fy}) es de dominio público en EE. UU. La música, la historia y las restauraciones aún '
+                f'pueden estar protegidas; revisamos cada parte, con fuentes.')
+    if ps == "not_pd" and free_on and free_on > YEAR:
+        return (f'¿{ft} ({fy}) es de dominio público? Todavía no: libre el 1 de enero de {free_on}',
+                f'Todavía no. {ft} ({fy}) entra en el dominio público de EE. UU. el 1 de enero de {free_on}. Qué está '
+                f'protegido hoy (película, música, historia, marca) y qué ya puede usar, con fuentes.')
+    if ps in ("not_pd", "likely_restored"):
+        return (f'¿{ft} ({fy}) es de dominio público? No, sigue protegida en EE. UU.',
+                f'No: {ft} ({fy}) sigue protegida por derechos de autor en EE. UU. Por qué, hasta cuándo y qué partes '
+                f'puede usar, con fuentes.')
+    if ps == "partially_protected":
+        return (f'¿{ft} ({fy}) es de dominio público? En parte: esto es lo libre',
+                f'En parte. Algunas partes de {ft} ({fy}) son libres en EE. UU. y otras no. Cada parte revisada: '
+                f'película, música, historia, marca, con fuentes.')
+    return (f'¿{ft} ({fy}) es de dominio público? Aún sin confirmar: lo que encontramos',
+            f'Aún sin confirmar. Lo que encontramos sobre {ft} ({fy}) hasta ahora, los registros que faltan revisar y '
+            f'qué significa si quiere usarla.')
+
+
+def es_index(films):
+    """/es/: the Spanish twins, A to Z."""
+    rows = "".join(f'<li><a href="{BASE}es/film/{f["id"]}/">{e(f["title"])}</a> ({f["year"]}) · '
+                   f'{e(ES_LABEL[engine.public_label(f["layers"]["print"]["status"])[0]])}</li>'
+                   for f in sorted(films, key=lambda f: (f["title"].lower(), f["year"])))
+    body = (f'<article class="dossier" lang="es"><h1>¿Es de dominio público? Películas clásicas en español</h1>'
+            f'<p class="lead">Revisamos películas clásicas en EE. UU., parte por parte: la película, su música, su '
+            f'historia. Cada respuesta muestra de dónde viene.</p>'
+            f'<p>{len(films)} películas traducidas al español. El resto del sitio está en '
+            f'<a href="{BASE}" hreflang="en" lang="en">inglés</a>.</p><ul class="related">{rows}</ul></article>')
+    return page("Películas clásicas de dominio público en EE. UU. (en español)",
+                "¿Es de dominio público? Respuestas con fuentes para películas clásicas, en español: la película, "
+                "su música y su historia, revisadas por separado.", body,
+                extra_head=f'<link rel="alternate" hreflang="es" href="{HOST}{BASE}es/">'
+                           f'\n<link rel="alternate" hreflang="en" href="{HOST}{BASE}films/">',
+                path="es/", lang="es")
+
+
+def film_page(f, post=None, related=(), lang="en", es_ids=frozenset()):
+    # 12-26: lang="es" renders the Spanish twin from the same template. T() picks the UI text, tr() the film's own
+    # prose (data/i18n/es); English output is unchanged apart from the hreflang links when a twin exists.
+    es = lang == "es"
+    T = (lambda en, sp: sp if es else en)
+    tr = (lambda s: es_tr(f["id"], s)) if es else (lambda s: s)
+    lab = (lambda st: ES_LABEL[engine.public_label(st)[0]] if es else engine.public_label(st)[0])
+    fpath = f"es/film/{f['id']}/" if es else f"film/{f['id']}/"
     g = engine.guidance(f)
     decade = (f["year"] // 10) * 10
     breadcrumb = (f'<nav class="breadcrumb" aria-label="Breadcrumb">'
                   f'<a href="{BASE}films/">Films</a> / <a href="{BASE}films/{decade}s/">{decade}s</a> / '
-                  f'<span>{e(f["title"])}</span></nav>')
+                  f'<span>{e(f["title"])}</span></nav>') if not es else (
+                  f'<nav class="breadcrumb" aria-label="Ruta"><a href="{BASE}es/">Películas en español</a> / '
+                  f'<span>{e(f["title"])}</span> · <a href="{BASE}film/{e(f["id"])}/" hreflang="en" lang="en">'
+                  f'Read in English</a></nav>')
 
     rf_rows = "".join(
-        f'<div class="rf-row"><span class="rf-label">{e(label)}</span>{status_badge(f["layers"][key]["status"])}</div>'
+        f'<div class="rf-row"><span class="rf-label">{e(ES_LAYERS[key] if es else label)}</span>'
+        f'{status_badge(f["layers"][key]["status"], lang)}</div>'
         for key, label in engine.LAYERS)
-    rightsfacts = f"""<div class="rightsfacts" aria-label="Rights Facts for {e(f["title"])}">
-  <div class="rf-title">Rights Facts</div>
-  <div class="rf-head"><span>Layer</span><span>US status</span></div>
+    rightsfacts = f"""<div class="rightsfacts" aria-label="{T("Rights Facts for", "Derechos de")} {e(f["title"])}">
+  <div class="rf-title">{T("Rights Facts", "Derechos, parte por parte")}</div>
+  <div class="rf-head"><span>{T("Layer", "Parte")}</span><span>{T("US status", "Estado en EE. UU.")}</span></div>
   {rf_rows}
-  <p class="rf-note">Verified {e(f.get("last_verified", "—"))} · sources cited per layer · United States only</p>
+  <p class="rf-note">{T("Verified", "Verificado el")} {e(f.get("last_verified", "—"))} · {T("sources cited per layer · United States only", "fuentes citadas en cada parte · solo Estados Unidos")}</p>
 </div>"""
 
+    risk_tag = (lambda tier: ES_RISK[tier] if es else RISK_TAG[tier])
     canpanel = f"""<div class="canpanel">
-  <h2>Can I…</h2>
+  <h2>{T("Can I…", "¿Puedo…")}</h2>
   <div class="qrow">
-    <div class="qhead"><h3>Watch it (stream the archival copy, share the link)?</h3>
-      <span class="risktag {g["watch"][0]}">{e(RISK_TAG[g["watch"][0]])}</span></div>
-    <p>{e(g["watch"][1])}</p>
+    <div class="qhead"><h3>{T("Watch it (stream the archival copy, share the link)?", "verla (ver la copia de archivo, compartir el enlace)?")}</h3>
+      <span class="risktag {g["watch"][0]}">{e(risk_tag(g["watch"][0]))}</span></div>
+    <p>{e(tr(g["watch"][1]))}</p>
   </div>
   <div class="qrow">
-    <div class="qhead"><h3>Reuse it (remix, upload, monetize)?</h3>
-      <span class="risktag {g["reuse"][0]}">{e(RISK_TAG[g["reuse"][0]])}</span></div>
-    <p>{e(g["reuse"][1])}</p>
+    <div class="qhead"><h3>{T("Reuse it (remix, upload, monetize)?", "reutilizarla (remezclar, subir, monetizar)?")}</h3>
+      <span class="risktag {g["reuse"][0]}">{e(risk_tag(g["reuse"][0]))}</span></div>
+    <p>{e(tr(g["reuse"][1]))}</p>
   </div>
 </div>"""
 
     record_rows = "".join(f"""<details>
-  <summary>{e(label)} <span class="rtoggle">{status_badge(f["layers"][key]["status"])} ▾</span></summary>
-  <div class="recbody">{evidence_list(f["layers"][key].get("evidence"))}</div>
+  <summary>{e(ES_LAYERS[key] if es else label)} <span class="rtoggle">{status_badge(f["layers"][key]["status"], lang)} ▾</span></summary>
+  <div class="recbody">{evidence_list(f["layers"][key].get("evidence"), tr if es else None)}</div>
 </details>""" for key, label in engine.LAYERS)
 
     watch_html = ""
     for w in f.get("watch", []):
         watch_html += (f'<li><a href="{e(w["url"])}" rel="nofollow noopener">'
-                       f'{e(w.get("label", "Watch on archive.org"))}</a>'
+                       f'{e(tr(w["label"]) if "label" in w else T("Watch on archive.org", "Ver en archive.org"))}</a>'
                        f'{" · " + e(w["quality"]) if w.get("quality") else ""}</li>')
     # 11-22 (audit C1/C3, quality audit): "Watch it free" only when the film print is free. Not confirmed -> plain
     # archival list with a caution; protected -> no watch list at all (it would read as our endorsement).
@@ -282,86 +444,114 @@ def film_page(f, post=None, related=()):
     if not watch_html or _ps in ("not_pd", "likely_restored", "partially_protected"):
         watch_section = ""
     elif _ps in ("verified_pd", "likely_pd"):
-        watch_section = f'<h2>Watch it free (archival copies)</h2><ul class="watch">{watch_html}</ul>'
+        watch_section = f'<h2>{T("Watch it free (archival copies)", "Véala gratis (copias de archivo)")}</h2><ul class="watch">{watch_html}</ul>'
     else:
-        watch_section = (f'<h2>Archival copies online</h2><p class="caution">Rights not confirmed yet (see the answer '
-                         f'above). Watching is up to you; do not reuse or republish it until the status is clear.</p>'
-                         f'<ul class="watch">{watch_html}</ul>')
+        watch_section = (f'<h2>{T("Archival copies online", "Copias de archivo en línea")}</h2><p class="caution">'
+                         + T('Rights not confirmed yet (see the answer '
+                             'above). Watching is up to you; do not reuse or republish it until the status is clear.',
+                             'Derechos aún sin confirmar (vea la respuesta de arriba). Verla es decisión suya; no la '
+                             'reutilice ni la vuelva a publicar hasta que su estado esté claro.')
+                         + f'</p><ul class="watch">{watch_html}</ul>')
     # 2026-11-20 owner "go": people search "watch <film> free" far more than "is it public domain".
     # Embed the archive.org player, but only when the print is verified public domain (never on
     # unverified pages: that would read as our endorsement of copying it).
     verified = f["layers"]["print"]["status"] == "verified_pd"
     arch = next((w["url"].rsplit("/details/", 1)[1].strip("/") for w in f.get("watch", [])
                  if "archive.org/details/" in w["url"]), None) if verified else None
-    player = (f'<section class="embed watchnow" id="watch"><h2>Watch {e(f["title"])} ({f["year"]}) free</h2>'
+    player = (f'<section class="embed watchnow" id="watch"><h2>{T("Watch", "Vea")} {e(f["title"])} ({f["year"]}) {T("free", "gratis")}</h2>'
               f'<iframe loading="lazy" src="https://archive.org/embed/{e(arch)}" title="{e(f["title"])} '
-              f'on the Internet Archive" allowfullscreen></iframe>'
-              f'<p class="credit">Streamed from the <a href="https://archive.org/details/{e(arch)}" '
-              f'rel="nofollow noopener">Internet Archive</a>. The film print is public domain in the US; '
-              f'a copy with a newer added score may carry separate music rights.</p></section>') if arch else ""
+              f'{T("on the Internet Archive", "en el Internet Archive")}" allowfullscreen></iframe>'
+              f'<p class="credit">{T("Streamed from the", "Transmitida desde el")} <a href="https://archive.org/details/{e(arch)}" '
+              f'rel="nofollow noopener">Internet Archive</a>. '
+              + T('The film print is public domain in the US; '
+                  'a copy with a newer added score may carry separate music rights.',
+                  'La copia de la película es de dominio público en EE. UU.; una copia con una música añadida más '
+                  'tarde puede tener sus propios derechos musicales.')
+              + '</p></section>') if arch else ""
     faq_html, faq_ld = "", []
     for q, a in f.get("faq", []):
+        q, a = tr(q), tr(a)
         faq_html += f"<h3>{e(q)}</h3><p>{e(a)}</p>"
         faq_ld.append({"@type": "Question", "name": q,
                        "acceptedAnswer": {"@type": "Answer", "text": a}})
-    notes = "".join(f'<li>{e(n)}</li>' for n in f.get("auto_notes", []))
+    notes = "".join(f'<li>{e(tr(n))}</li>' for n in f.get("auto_notes", []))
     embed = ""
     if f.get("youtube_recap"):
-        embed = (f'<div class="embed"><h2>Our video on this film</h2>'
+        embed = (f'<div class="embed"><h2>{T("Our video on this film", "Nuestro video sobre esta película")}</h2>'
                  f'<iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/{e(f["youtube_recap"])}" '
-                 f'title="Video recap" allowfullscreen></iframe></div>')
+                 f'title="{T("Video recap", "Resumen en video")}" allowfullscreen></iframe></div>')
     ld = {
         "@context": "https://schema.org",
         "@graph": [
             {"@type": "Movie", "name": f["title"], "datePublished": str(f["year"]),
-             "countryOfOrigin": f.get("country", "US"), "url": f"{HOST}{BASE}film/{f['id']}/",
+             "countryOfOrigin": f.get("country", "US"), "url": f"{HOST}{BASE}{fpath}",
              **({"isAccessibleForFree": True} if arch else {})},
             {"@type": "FAQPage", "mainEntity": faq_ld} if faq_ld else {},
         ],
     }
-    body = f"""
-{breadcrumb}
-<article class="dossier">
-<h1>{e(f["title"])}</h1>
-<p class="lead">Is <em>{e(f["title"])}</em> ({f["year"]}) public domain?</p>
-<p class="meta">Country of origin: {e(f.get("country", "US"))} · Last verified:
-{e(f.get("last_verified", "—"))} · Researched by RightsAtlas (AI-assisted, with automated evidence and fact checks)</p>
-
-<div class="verdict {engine.public_label(f["layers"]["print"]["status"])[1]}">
-  <span class="vhead">Film print:</span> <strong>{e(engine.public_label(f["layers"]["print"]["status"])[0])}</strong>
-  <span class="vsub">— this answer is about the film itself only, not its music, story or restorations (see below).</span>
-</div>
-{player}
-{'<p class="whyunclear">Why <b>Unclear</b>, not Clear? This film is widely treated as public domain, but we have not yet attached a primary renewal-search citation — so the verdict stays Unclear until that evidence is on this page. The background and notes below describe the widely-understood status; the label above is the conservative, evidence-gated verdict.</p>' if f["layers"]["print"]["status"] == "likely_pd" else ''}
-{'<p class="whyunclear">Why <b>Unclear</b>? We have not yet found the primary record that settles this film (its copyright renewal, or proof there was none). Until that evidence is on this page, treat the film as possibly still protected.</p>' if f["layers"]["print"]["status"] == "undetermined" else ''}
-
-<div class="risk">⚠️ <strong>Planning to upload or monetize?</strong> A public-domain film print does
+    if es:
+        ld["@graph"][0]["inLanguage"] = "es"
+    ps_label = lab(f["layers"]["print"]["status"])
+    whyunclear_likely = T('<p class="whyunclear">Why <b>Unclear</b>, not Clear? This film is widely treated as public domain, but we have not yet attached a primary renewal-search citation — so the verdict stays Unclear until that evidence is on this page. The background and notes below describe the widely-understood status; the label above is the conservative, evidence-gated verdict.</p>',
+                          '<p class="whyunclear">¿Por qué <b>Sin confirmar</b> y no Libre? Esta película suele considerarse de dominio público, pero aún no hemos adjuntado una cita de una búsqueda primaria de renovación, así que el veredicto sigue Sin confirmar hasta que esa prueba esté en esta página. El contexto y las notas de abajo describen el estado que se acepta en general; la etiqueta de arriba es el veredicto prudente, basado solo en pruebas.</p>')
+    whyunclear_und = T('<p class="whyunclear">Why <b>Unclear</b>? We have not yet found the primary record that settles this film (its copyright renewal, or proof there was none). Until that evidence is on this page, treat the film as possibly still protected.</p>',
+                       '<p class="whyunclear">¿Por qué <b>Sin confirmar</b>? Aún no hemos encontrado el registro primario que resuelve el caso de esta película (su renovación de derechos de autor, o la prueba de que no la hubo). Hasta que esa prueba esté en esta página, trate la película como posiblemente aún protegida.</p>')
+    risk_box = T(f"""<div class="risk">⚠️ <strong>Planning to upload or monetize?</strong> A public-domain film print does
 <em>not</em> clear the <a href="#layers">music score, story, or restorations</a> — and the score is
 the single most common cause of YouTube Content ID claims. Check every layer, not just the print.{
-'  <br><strong>Pre-1972 sound recordings</strong> can be protected under US state law and the Music Modernization Act until 2067 or later — the print being public domain does not free the recorded music.' if f["year"] < 1972 else ''}</div>
-
-<p class="hint">A film is not one copyright — it is several. Each layer below
+'  <br><strong>Pre-1972 sound recordings</strong> can be protected under US state law and the Music Modernization Act until 2067 or later — the print being public domain does not free the recorded music.' if f["year"] < 1972 else ''}</div>""",
+                 f"""<div class="risk">⚠️ <strong>¿Piensa subirla o monetizarla?</strong> Que la copia de una película sea de dominio público
+<em>no</em> libera la <a href="#layers">música, la historia ni las restauraciones</a>, y la música es
+la causa más común de reclamos de Content ID en YouTube. Revise cada parte, no solo la copia.{
+'  <br><strong>Las grabaciones de sonido anteriores a 1972</strong> pueden estar protegidas por leyes estatales de EE. UU. y por la Music Modernization Act hasta 2067 o más: que la copia sea de dominio público no libera la música grabada.' if f["year"] < 1972 else ''}</div>""")
+    hint = T("""<p class="hint">A film is not one copyright — it is several. Each layer below
 can be free or protected independently. This is why one-click “public domain”
-answers are wrong so often.</p>
+answers are wrong so often.</p>""", """<p class="hint">Una película no tiene un solo derecho de autor, sino varios. Cada parte de abajo
+puede ser libre o estar protegida por separado. Por eso las respuestas rápidas de “dominio público”
+se equivocan tan a menudo.</p>""")
+    packet = T(f"""<p class="packet"><a href="{BASE}packets/{e(f["id"])}.md" rel="nofollow" download>📄 Download the print-layer research packet (Markdown)</a>
+<span class="packet-note">— citations you can attach to a dispute. Not legal advice; print layer only.</span>
+· <a href="{BASE}suggest/?kind=correction&amp;page={quote(f"{f['title']} ({f['year']})")}">Spotted an error? Send a correction</a></p>""",
+               f"""<p class="packet"><a href="{BASE}packets/{e(f["id"])}.md" rel="nofollow" download>📄 Descargar el expediente de la copia (Markdown, en inglés)</a>
+<span class="packet-note">· Citas que puede adjuntar a una disputa. No es asesoría legal; solo la copia de la película.</span>
+· <a href="{BASE}suggest/?kind=correction&amp;page={quote(f"{f['title']} ({f['year']})")}">¿Vio un error? Envíe una corrección</a></p>""")
+    rel_href = (lambda o: f"{BASE}es/film/{o['id']}/" if es and o["id"] in es_ids else f"{BASE}film/{o['id']}/")
+    body = f"""
+{breadcrumb}
+<article class="dossier"{' lang="es"' if es else ''}>
+<h1>{e(f["title"])}</h1>
+<p class="lead">{T("Is", "¿Es")} <em>{e(f["title"])}</em> ({f["year"]}) {T("public domain?", "de dominio público?")}</p>
+<p class="meta">{T("Country of origin", "País de origen")}: {e(f.get("country", "US"))} · {T("Last verified:", "Última verificación:")}
+{e(f.get("last_verified", "—"))} · {T("Researched by RightsAtlas (AI-assisted, with automated evidence and fact checks)", "Investigado por RightsAtlas (con ayuda de IA, con controles automáticos de pruebas y de hechos)")}</p>
+
+<div class="verdict {engine.public_label(f["layers"]["print"]["status"])[1]}">
+  <span class="vhead">{T("Film print:", "Copia de la película:")}</span> <strong>{e(ps_label)}</strong>
+  <span class="vsub">{T("— this answer is about the film itself only, not its music, story or restorations (see below).", "(esta respuesta trata solo de la película en sí, no de su música, su historia ni sus restauraciones: vea abajo).")}</span>
+</div>
+{player}
+{whyunclear_likely if f["layers"]["print"]["status"] == "likely_pd" else ''}
+{whyunclear_und if f["layers"]["print"]["status"] == "undetermined" else ''}
+
+{risk_box}
+
+{hint}
 <div class="layercols">{rightsfacts}{canpanel}</div>
 
-<p class="packet"><a href="{BASE}packets/{e(f["id"])}.md" rel="nofollow" download>📄 Download the print-layer research packet (Markdown)</a>
-<span class="packet-note">— citations you can attach to a dispute. Not legal advice; print layer only.</span>
-· <a href="{BASE}suggest/?kind=correction&amp;page={quote(f"{f['title']} ({f['year']})")}">Spotted an error? Send a correction</a></p>
+{packet}
 
-<section class="record"><h2 id="layers">The record behind each answer</h2>{record_rows}</section>
-{f'<h2>Automatic rule notes</h2><ul class="notes">{notes}</ul>' if notes else ''}
+<section class="record"><h2 id="layers">{T("The record behind each answer", "Las pruebas detrás de cada respuesta")}</h2>{record_rows}</section>
+{f'<h2>{T("Automatic rule notes", "Notas de reglas automáticas")}</h2><ul class="notes">{notes}</ul>' if notes else ''}
 
 {watch_section}
-{buy_line(f)}
+{buy_line(f) if not es else ''}
 
-{f'<p class="readpost">Read our article: <a href="{BASE}blog/{post["slug"]}/">{e(post["title"])}</a></p>' if post else ''}
-<h2>Background</h2>
-{"".join(f"<p>{e(p)}</p>" for p in f.get("editorial", "").split(chr(10) * 2) if p.strip())}
+{f'<p class="readpost">{T("Read our article:", "Lea nuestro artículo (en inglés):")} <a href="{BASE}blog/{post["slug"]}/">{e(post["title"])}</a></p>' if post else ''}
+<h2>{T("Background", "Contexto")}</h2>
+{"".join(f"<p>{e(tr(p))}</p>" for p in f.get("editorial", "").split(chr(10) * 2) if p.strip())}
 
-{f'<h2>Common questions</h2>{faq_html}' if faq_html else ''}
-{('<h2>More films to check</h2><ul class="related">' + "".join(f'<li><a href="{BASE}film/{o["id"]}/">{e(o["title"])}</a> ({o["year"]}) · {e(engine.public_label(o["layers"]["print"]["status"])[0])}</li>' for o in related) + '</ul>') if related else ''}
-{f'<p class="readpost">When do other classics become free? See the <a href="{BASE}public-domain-calendar/">public domain calendar</a>.</p>' if f["year"] >= NEXT_CLASS and f["layers"]["print"]["status"] != "verified_pd" else ''}
+{f'<h2>{T("Common questions", "Preguntas frecuentes")}</h2>{faq_html}' if faq_html else ''}
+{(f'<h2>{T("More films to check", "Más películas para revisar")}</h2><ul class="related">' + "".join(f'<li><a href="{rel_href(o)}">{e(o["title"])}</a> ({o["year"]}) · {e(lab(o["layers"]["print"]["status"]))}</li>' for o in related) + '</ul>') if related else ''}
+{f'<p class="readpost">{T("When do other classics become free? See the", "¿Cuándo quedan libres otros clásicos? Vea el")} <a href="{BASE}public-domain-calendar/">{T("public domain calendar", "calendario del dominio público (en inglés)")}</a>.</p>' if f["year"] >= NEXT_CLASS and f["layers"]["print"]["status"] != "verified_pd" else ''}
 {embed}
 </article>
 <script type="application/ld+json">{json.dumps(ld)}</script>"""
@@ -369,7 +559,9 @@ answers are wrong so often.</p>
     # line must ANSWER: yes / not yet + the date / partly / not confirmed. Brand suffix dropped (titles were cut off).
     ft, fy, ps = f["title"], f["year"], f["layers"]["print"]["status"]
     free_on = fy + 96 if 1923 <= fy <= 1977 else None      # 95-year term for 1923-1977 works
-    if ps in ("verified_pd", "likely_pd"):
+    if es:
+        title, desc = es_title_desc(ft, fy, ps, free_on, arch)
+    elif ps in ("verified_pd", "likely_pd"):
         title = f'Is {ft} ({fy}) public domain? Yes, the film is free in the US'
         desc = (f'Yes: {ft} ({fy}) is public domain in the US. The music, story and restorations can still be '
                 f'protected; we checked each part, with sources.')
@@ -389,15 +581,21 @@ answers are wrong so often.</p>
         title = f'Is {ft} ({fy}) public domain? Not confirmed yet: what we found'
         desc = (f'Not confirmed yet. What we found about {ft} ({fy}) so far, the records still to check, and '
                 f'what that means if you want to use it.')
-    if arch:
+    if arch and not es:
         title = f'Is {ft} ({fy}) public domain? Yes: watch it free'
         desc = (f'Yes: watch {ft} ({fy}) free and legally. Its US film print is verified public domain; here is '
                 f'the evidence, plus the music and story layers to check before reuse.')
     # 2026-11-20: share previews + film<->blog internal links (Google ranks pages that link each other)
     img = f'{HOST}{BASE}blog/img/{post["hero"]}' if post else ""
     head = f'<meta property="og:image" content="{img}">\n<meta name="twitter:image" content="{img}">' if img else ""
+    if f["id"] in es_ids:   # 12-26: each language names the other (Google pairs them by hreflang, both ways)
+        head += (f'\n<link rel="alternate" hreflang="en" href="{HOST}{BASE}film/{f["id"]}/">'
+                 f'\n<link rel="alternate" hreflang="es" href="{HOST}{BASE}es/film/{f["id"]}/">'
+                 f'\n<link rel="alternate" hreflang="x-default" href="{HOST}{BASE}film/{f["id"]}/">')
     # 11-22: e-mail sign-up, worded for the page's answer
-    if ps == "not_pd" and free_on and free_on > YEAR:
+    if es:
+        sig = ""   # ponytail: the e-mails are English only; add a Spanish box when Spanish e-mails exist
+    elif ps == "not_pd" and free_on and free_on > YEAR:
         sig = signup_box(f"Get one e-mail when {ft} becomes free on 1 January {free_on}", f["id"])
     elif ps in ("verified_pd", "likely_pd"):
         sig = signup_box("New public-domain finds by e-mail, about once a month")
@@ -410,7 +608,7 @@ answers are wrong so often.</p>
     if ps == "undetermined" and sum(len(L.get("evidence", [])) for L in f["layers"].values()) <= 2:
         head += '\n<meta name="robots" content="noindex,follow">'
     return page(title, desc, body, extra_head=head, card="summary_large_image" if img else "summary",
-                nav="films", path=f"film/{f['id']}/")
+                nav="films", path=fpath, lang=lang)
 
 
 def index_page(films, backlog_count):
@@ -1345,6 +1543,8 @@ def build():
     errors = []
     for p in sorted((ROOT / "data" / "films").glob("*.json")):
         f = json.loads(p.read_text(encoding="utf-8"))
+        if (es_map := es_load(f)) is not None:   # hash the stored text, before engine rules add their notes
+            ES[f["id"]] = es_map
         errors += engine.validate(f)
         films.append(engine.apply_term_expiry(engine.apply_auto_rules(f)))
     if errors:
@@ -1403,10 +1603,28 @@ def build():
         others = [o for o in films if o["id"] != f["id"]]
         return sorted(others, key=lambda o: (not (coll_of.get(o["id"], set()) & mine), abs(o["year"] - f["year"]),
                                              o["title"]))[:n]
+    # 12-26: Spanish twins first, so only twins that really render get hreflang links on the English page
+    es_pages = {}
+    for f in films:
+        if f["id"] in ES:
+            try:
+                es_pages[f["id"]] = film_page(f, None, related(f), lang="es", es_ids=frozenset(ES))
+            except KeyError as ex:   # a string the translation lacks: no twin rather than a half-English page
+                print(f"ES twin skipped: {f['id']} (untranslated: {ex})")
+    es_ids = frozenset(es_pages)
+    for fid in list(es_pages):   # re-render: related links may have pointed at a twin that then failed
+        f = next(x for x in films if x["id"] == fid)
+        es_pages[fid] = film_page(f, None, related(f), lang="es", es_ids=es_ids)
+    for fid, html_ in es_pages.items():
+        (OUT / "es" / "film" / fid).mkdir(parents=True)
+        (OUT / "es" / "film" / fid / "index.html").write_text(html_, encoding="utf-8")
+    if es_pages:
+        (OUT / "es" / "index.html").write_text(es_index([f for f in films if f["id"] in es_ids]), encoding="utf-8")
     for f in films:
         d = OUT / "film" / f["id"]
         d.mkdir(parents=True)
-        (d / "index.html").write_text(film_page(f, post_by_film.get(f["id"]), related(f)), encoding="utf-8")
+        (d / "index.html").write_text(film_page(f, post_by_film.get(f["id"]), related(f), es_ids=es_ids),
+                                      encoding="utf-8")
 
     by_id = {f["id"]: f for f in films}
     collections = [c for c in seasons.load() if len(seasons.published(c, set(by_id))) >= seasons.MIN_FILMS]
@@ -1552,16 +1770,19 @@ def build():
         (OUT / slug).mkdir(parents=True, exist_ok=True)
         (OUT / slug / "index.html").write_text(html_, encoding="utf-8")
 
+    sitemap_films = [f"{BASE}film/{f['id']}/" for f in films  # 11-22: thin (noindex) pages stay out of the sitemap
+                     if not (f["layers"]["print"]["status"] == "undetermined"
+                             and sum(len(L.get("evidence", [])) for L in f["layers"].values()) <= 2)]
     urls = ([f"{BASE}", f"{BASE}films/", f"{BASE}suggest/"]
             + [f"{BASE}films/{d}s/" for d in sorted(decades)]
-            + [f"{BASE}film/{f['id']}/" for f in films  # 11-22: thin (noindex) pages stay out of the sitemap
-               if not (f["layers"]["print"]["status"] == "undetermined"
-                       and sum(len(L.get("evidence", [])) for L in f["layers"].values()) <= 2)]
+            + sitemap_films
             + [f"{BASE}{x}/" for x in extras + ["corrections", "collections", "tools", "public-domain-calendar",
                                          "already-free", "free-footage"]]
             + [f"{BASE}collections/{c['slug']}/" for c in collections]
             + [f"{BASE}blog/"] + [f"{BASE}blog/{p['slug']}/" for p in posts]
-            + ([f"{BASE}songs/"] + [f"{BASE}song/{s['id']}/" for s in songs] if songs else []))
+            + ([f"{BASE}songs/"] + [f"{BASE}song/{s['id']}/" for s in songs] if songs else [])
+            + ([f"{BASE}es/"] + [f"{BASE}es/film/{i}/" for i in sorted(es_ids)
+                                 if f"{BASE}film/{i}/" in sitemap_films] if es_ids else []))
     (OUT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'

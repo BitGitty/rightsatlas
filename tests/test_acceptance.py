@@ -260,6 +260,42 @@ def t_term_expiry_flips_on_pd_day():
     assert not engine.validate(f), engine.validate(f)
 
 
+def t_spanish_twin_same_verdict_never_stale():
+    """12-26: a Spanish page shows the SAME verdict and layer badges as its English page, and a translation of an
+    older English text is never rendered (a fix to the English page retires the twin until it is re-translated)."""
+    import tempfile
+    import build
+    checked = 0
+    for p in sorted((ROOT / "data" / "i18n" / "es").glob("*.json")):
+        f = json.loads((FILMS / f"{p.stem}.json").read_text(encoding="utf-8"))
+        fresh = build.es_load(f)
+        if fresh is None:
+            continue
+        build.ES[f["id"]] = fresh
+        g = engine.apply_term_expiry(engine.apply_auto_rules(f))
+        ids = frozenset([g["id"]])
+        en, es = build.film_page(g, es_ids=ids), build.film_page(g, lang="es", es_ids=ids)
+        badges = lambda s: re.findall(r'<span class="badge (\w+)"', s)
+        verdict = lambda s: re.search(r'<div class="verdict (\w+)">.*?<strong>(.*?)</strong>', s, re.S).groups()
+        assert badges(en) == badges(es), f"{g['id']}: Spanish layer badges differ"
+        (ce, le), (cs, ls) = verdict(en), verdict(es)
+        assert ce == cs and build.ES_LABEL[le] == ls, f"{g['id']}: Spanish verdict {ls} != English {le}"
+        assert '<html lang="es">' in es and f'hreflang="es" href="{build.HOST}{build.BASE}es/film/{g["id"]}/"' in en
+        checked += 1
+    fx = _base(editorial="One paragraph.")
+    keep = build.ES_DIR
+    with tempfile.TemporaryDirectory() as d:
+        try:
+            build.ES_DIR = Path(d)
+            (Path(d) / f"{fx['id']}.json").write_text(json.dumps(
+                {"source_hash": build.es_hash(fx), "strings": {"One paragraph.": "Un párrafo."}}), encoding="utf-8")
+            assert build.es_load(fx) == {"One paragraph.": "Un párrafo."}
+            assert build.es_load(dict(fx, editorial="One corrected paragraph.")) is None, "stale twin rendered"
+        finally:
+            build.ES_DIR = keep
+    print(f"      ({checked} Spanish twins checked)")
+
+
 TESTS = [v for k, v in sorted(globals().items()) if k.startswith(("t0", "t1", "t_"))]
 
 
