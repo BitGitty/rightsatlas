@@ -27,7 +27,7 @@ git rebase --abort >nul 2>&1
 REM 2026-11-20: a run committed someone's half-finished hand edits in data/films (it stages the whole
 REM folder). While hand edits are pending, skip this run; the daily status flags a whole skipped day.
 git status --porcelain data/films data/pending | findstr . >nul && (echo hand edits pending in data/films or data/pending - run skipped >> %LOG% & exit /b 0)
-git pull --rebase --autostash -q >> %LOG% 2>&1 || (echo pull failed >> %LOG% & exit /b 1)
+git pull --rebase --autostash -q origin main >> %LOG% 2>&1 || (echo pull failed >> %LOG% & exit /b 1)
 REM 12-26 owner: research runs on the PC OR in the cloud, never both. ONE switch: data\runner.json "where": "pc" or "cloud"
 findstr /r /c:"\"where\": *\"cloud\"" data\runner.json >nul 2>&1 && (echo runner.json says cloud - PC run skipped >> %LOG% & exit /b 0)
 python scripts\research_one.py %MODE% >> %LOG% 2>&1
@@ -40,7 +40,7 @@ set TZ=UTC
 git add data/pending data/films data/promote_log.jsonl data/research_runs.jsonl
 git diff --cached --quiet && (echo nothing to commit >> %LOG% & exit /b %GATE%)
 git commit -q -m "%MSG%" >> %LOG% 2>&1 || (echo commit failed >> %LOG% & exit /b 1)
-git pull --rebase --autostash -q >> %LOG% 2>&1 || (echo second pull failed >> %LOG% & git rebase --abort & exit /b 1)
+git pull --rebase --autostash -q origin main >> %LOG% 2>&1 || (echo second pull failed >> %LOG% & git rebase --abort & exit /b 1)
 git push -q >> %LOG% 2>&1 || (echo push failed >> %LOG% & exit /b 1)
 echo ==== %date% %time% pushed >> %LOG%
 exit /b %GATE%
