@@ -1,62 +1,1898 @@
 [
- {"title": "Ain't Misbehavin'", "year_hint": 1929},
- {"title": "Singin' in the Rain", "year_hint": 1929},
- {"title": "Happy Days Are Here Again", "year_hint": 1929},
- {"title": "Puttin' On the Ritz", "year_hint": 1929},
- {"title": "Tiptoe Through the Tulips", "year_hint": 1929},
- {"title": "Am I Blue?", "year_hint": 1929},
- {"title": "Stardust", "year_hint": 1929},
- {"title": "Ol' Man River", "year_hint": 1927},
- {"title": "Makin' Whoopee", "year_hint": 1928},
- {"title": "I Wanna Be Loved by You", "year_hint": 1928},
- {"title": "Let's Do It, Let's Fall in Love", "year_hint": 1928},
- {"title": "Lover, Come Back to Me", "year_hint": 1928},
- {"title": "You're the Cream in My Coffee", "year_hint": 1928},
- {"title": "Sonny Boy", "year_hint": 1928},
- {"title": "Georgia on My Mind", "year_hint": 1930},
- {"title": "I Got Rhythm", "year_hint": 1930},
- {"title": "Embraceable You", "year_hint": 1930},
- {"title": "On the Sunny Side of the Street", "year_hint": 1930},
- {"title": "Body and Soul", "year_hint": 1930},
- {"title": "Jingle Bells", "year_hint": 1857},
- {"title": "Silent Night", "year_hint": 1818},
- {"title": "Deck the Halls", "year_hint": 1862},
- {"title": "We Wish You a Merry Christmas", "year_hint": 1935},
- {"title": "O Holy Night", "year_hint": 1847},
- {"title": "Santa Claus Is Comin' to Town", "year_hint": 1934},
- {"title": "Winter Wonderland", "year_hint": 1934},
- {"title": "White Christmas", "year_hint": 1942},
- {"title": "Rudolph the Red-Nosed Reindeer", "year_hint": 1949},
- {"title": "Happy Birthday to You", "year_hint": 1893},
- {"title": "Brother, Can You Spare a Dime?", "year_hint": 1932},
- {"title": "April in Paris", "year_hint": 1932},
- {"title": "Night and Day", "year_hint": 1932},
- {"title": "I've Got the World on a String", "year_hint": 1932},
- {"title": "Stormy Weather", "year_hint": 1933},
- {"title": "It's Only a Paper Moon", "year_hint": 1933},
- {"title": "Who's Afraid of the Big Bad Wolf?", "year_hint": 1933},
- {"title": "Smoke Gets in Your Eyes", "year_hint": 1933},
- {"title": "Blue Moon", "year_hint": 1934},
- {"title": "Cheek to Cheek", "year_hint": 1935},
- {"title": "Summertime", "year_hint": 1935},
- {"title": "Don't Blame Me", "year_hint": 1933},
- {"title": "Moonglow", "year_hint": 1933},
- {"title": "Sophisticated Lady", "year_hint": 1933},
- {"title": "Yesterdays", "year_hint": 1933},
- {"title": "Autumn in New York", "year_hint": 1934},
- {"title": "Stars Fell on Alabama", "year_hint": 1934},
- {"title": "Solitude", "year_hint": 1934},
- {"title": "In a Sentimental Mood", "year_hint": 1935},
- {"title": "These Foolish Things", "year_hint": 1935},
- {"title": "Pennies from Heaven", "year_hint": 1936},
- {"title": "Caravan", "year_hint": 1936},
- {"title": "I Can't Get Started", "year_hint": 1936},
- {"title": "The Way You Look Tonight", "year_hint": 1936},
- {"title": "A Foggy Day", "year_hint": 1937},
- {"title": "My Funny Valentine", "year_hint": 1937},
- {"title": "Nice Work If You Can Get It", "year_hint": 1937},
- {"title": "They Can't Take That Away from Me", "year_hint": 1937},
- {"title": "Some Day My Prince Will Come", "year_hint": 1937},
- {"title": "Heart and Soul", "year_hint": 1938},
- {"title": "Thanks for the Memory", "year_hint": 1938}
+ {
+  "title": "Ain't Misbehavin'",
+  "year_hint": 1929
+ },
+ {
+  "title": "Singin' in the Rain",
+  "year_hint": 1929
+ },
+ {
+  "title": "Happy Days Are Here Again",
+  "year_hint": 1929
+ },
+ {
+  "title": "Puttin' On the Ritz",
+  "year_hint": 1929
+ },
+ {
+  "title": "Tiptoe Through the Tulips",
+  "year_hint": 1929
+ },
+ {
+  "title": "Am I Blue?",
+  "year_hint": 1929
+ },
+ {
+  "title": "Stardust",
+  "year_hint": 1929
+ },
+ {
+  "title": "Ol' Man River",
+  "year_hint": 1927
+ },
+ {
+  "title": "Makin' Whoopee",
+  "year_hint": 1928
+ },
+ {
+  "title": "I Wanna Be Loved by You",
+  "year_hint": 1928
+ },
+ {
+  "title": "Let's Do It, Let's Fall in Love",
+  "year_hint": 1928
+ },
+ {
+  "title": "Lover, Come Back to Me",
+  "year_hint": 1928
+ },
+ {
+  "title": "You're the Cream in My Coffee",
+  "year_hint": 1928
+ },
+ {
+  "title": "Sonny Boy",
+  "year_hint": 1928
+ },
+ {
+  "title": "Georgia on My Mind",
+  "year_hint": 1930
+ },
+ {
+  "title": "I Got Rhythm",
+  "year_hint": 1930
+ },
+ {
+  "title": "Embraceable You",
+  "year_hint": 1930
+ },
+ {
+  "title": "On the Sunny Side of the Street",
+  "year_hint": 1930
+ },
+ {
+  "title": "Body and Soul",
+  "year_hint": 1930
+ },
+ {
+  "title": "Jingle Bells",
+  "year_hint": 1857
+ },
+ {
+  "title": "Silent Night",
+  "year_hint": 1818
+ },
+ {
+  "title": "Deck the Halls",
+  "year_hint": 1862
+ },
+ {
+  "title": "We Wish You a Merry Christmas",
+  "year_hint": 1935
+ },
+ {
+  "title": "O Holy Night",
+  "year_hint": 1847
+ },
+ {
+  "title": "Santa Claus Is Comin' to Town",
+  "year_hint": 1934
+ },
+ {
+  "title": "Winter Wonderland",
+  "year_hint": 1934
+ },
+ {
+  "title": "White Christmas",
+  "year_hint": 1942
+ },
+ {
+  "title": "Rudolph the Red-Nosed Reindeer",
+  "year_hint": 1949
+ },
+ {
+  "title": "Happy Birthday to You",
+  "year_hint": 1893
+ },
+ {
+  "title": "Brother, Can You Spare a Dime?",
+  "year_hint": 1932
+ },
+ {
+  "title": "April in Paris",
+  "year_hint": 1932
+ },
+ {
+  "title": "Night and Day",
+  "year_hint": 1932
+ },
+ {
+  "title": "I've Got the World on a String",
+  "year_hint": 1932
+ },
+ {
+  "title": "Stormy Weather",
+  "year_hint": 1933
+ },
+ {
+  "title": "It's Only a Paper Moon",
+  "year_hint": 1933
+ },
+ {
+  "title": "Who's Afraid of the Big Bad Wolf?",
+  "year_hint": 1933
+ },
+ {
+  "title": "Smoke Gets in Your Eyes",
+  "year_hint": 1933
+ },
+ {
+  "title": "Blue Moon",
+  "year_hint": 1934
+ },
+ {
+  "title": "Cheek to Cheek",
+  "year_hint": 1935
+ },
+ {
+  "title": "Summertime",
+  "year_hint": 1935
+ },
+ {
+  "title": "Don't Blame Me",
+  "year_hint": 1933
+ },
+ {
+  "title": "Moonglow",
+  "year_hint": 1933
+ },
+ {
+  "title": "Sophisticated Lady",
+  "year_hint": 1933
+ },
+ {
+  "title": "Yesterdays",
+  "year_hint": 1933
+ },
+ {
+  "title": "Autumn in New York",
+  "year_hint": 1934
+ },
+ {
+  "title": "Stars Fell on Alabama",
+  "year_hint": 1934
+ },
+ {
+  "title": "Solitude",
+  "year_hint": 1934
+ },
+ {
+  "title": "In a Sentimental Mood",
+  "year_hint": 1935
+ },
+ {
+  "title": "These Foolish Things",
+  "year_hint": 1935
+ },
+ {
+  "title": "Pennies from Heaven",
+  "year_hint": 1936
+ },
+ {
+  "title": "Caravan",
+  "year_hint": 1936
+ },
+ {
+  "title": "I Can't Get Started",
+  "year_hint": 1936
+ },
+ {
+  "title": "The Way You Look Tonight",
+  "year_hint": 1936
+ },
+ {
+  "title": "A Foggy Day",
+  "year_hint": 1937
+ },
+ {
+  "title": "My Funny Valentine",
+  "year_hint": 1937
+ },
+ {
+  "title": "Nice Work If You Can Get It",
+  "year_hint": 1937
+ },
+ {
+  "title": "They Can't Take That Away from Me",
+  "year_hint": 1937
+ },
+ {
+  "title": "Some Day My Prince Will Come",
+  "year_hint": 1937
+ },
+ {
+  "title": "Heart and Soul",
+  "year_hint": 1938
+ },
+ {
+  "title": "Thanks for the Memory",
+  "year_hint": 1938
+ },
+ {
+  "title": "Some of These Days",
+  "year_hint": 1910,
+  "country": "United States"
+ },
+ {
+  "title": "Waiting for the Robert E. Lee",
+  "year_hint": 1912,
+  "country": "United States"
+ },
+ {
+  "title": "Oh, You Beautiful Doll",
+  "year_hint": 1911,
+  "country": "United States"
+ },
+ {
+  "title": "Meet Me in St. Louis, Louis",
+  "year_hint": 1904,
+  "country": "United States"
+ },
+ {
+  "title": "In the Good Old Summertime",
+  "year_hint": 1902,
+  "country": "United States"
+ },
+ {
+  "title": "Casey Jones",
+  "year_hint": 1909,
+  "country": "United States"
+ },
+ {
+  "title": "School Days",
+  "year_hint": 1907,
+  "country": "United States"
+ },
+ {
+  "title": "Sweet Adeline",
+  "year_hint": 1903,
+  "country": "United States"
+ },
+ {
+  "title": "I'm Always Chasing Rainbows",
+  "year_hint": 1918,
+  "country": "United States"
+ },
+ {
+  "title": "Smiles",
+  "year_hint": 1917,
+  "country": "United States"
+ },
+ {
+  "title": "K-K-K-Katy",
+  "year_hint": 1918,
+  "country": "United States"
+ },
+ {
+  "title": "Hello! Ma Baby",
+  "year_hint": 1899,
+  "country": "United States"
+ },
+ {
+  "title": "Bill Bailey, Won't You Please Come Home",
+  "year_hint": 1902,
+  "country": "United States"
+ },
+ {
+  "title": "Chinatown, My Chinatown",
+  "year_hint": 1910,
+  "country": "United States"
+ },
+ {
+  "title": "By the Beautiful Sea",
+  "year_hint": 1914,
+  "country": "United States"
+ },
+ {
+  "title": "Peg o' My Heart",
+  "year_hint": 1913,
+  "country": "United States"
+ },
+ {
+  "title": "Ja-Da",
+  "year_hint": 1918,
+  "country": "United States"
+ },
+ {
+  "title": "Avalon",
+  "year_hint": 1920,
+  "country": "United States",
+  "note": "Puccini estate sued over the tune; good rights-history story"
+ },
+ {
+  "title": "April Showers",
+  "year_hint": 1921,
+  "country": "United States"
+ },
+ {
+  "title": "Ain't We Got Fun?",
+  "year_hint": 1921,
+  "country": "United States"
+ },
+ {
+  "title": "Whispering",
+  "year_hint": 1920,
+  "country": "United States"
+ },
+ {
+  "title": "The Sheik of Araby",
+  "year_hint": 1921,
+  "country": "United States"
+ },
+ {
+  "title": "Second Hand Rose",
+  "year_hint": 1921,
+  "country": "United States"
+ },
+ {
+  "title": "Look for the Silver Lining",
+  "year_hint": 1920,
+  "country": "United States"
+ },
+ {
+  "title": "Ma! He's Making Eyes at Me",
+  "year_hint": 1921,
+  "country": "United States"
+ },
+ {
+  "title": "Crazy Blues",
+  "year_hint": 1920,
+  "country": "United States"
+ },
+ {
+  "title": "Dinah",
+  "year_hint": 1925,
+  "country": "United States"
+ },
+ {
+  "title": "Yes Sir, That's My Baby",
+  "year_hint": 1925,
+  "country": "United States"
+ },
+ {
+  "title": "I'll See You in My Dreams",
+  "year_hint": 1924,
+  "country": "United States"
+ },
+ {
+  "title": "California, Here I Come",
+  "year_hint": 1924,
+  "country": "United States"
+ },
+ {
+  "title": "Indian Love Call",
+  "year_hint": 1924,
+  "country": "United States"
+ },
+ {
+  "title": "Who's Sorry Now?",
+  "year_hint": 1923,
+  "country": "United States"
+ },
+ {
+  "title": "Carolina in the Morning",
+  "year_hint": 1922,
+  "country": "United States"
+ },
+ {
+  "title": "Lullaby of Broadway",
+  "year_hint": 1935,
+  "country": "United States"
+ },
+ {
+  "title": "Anything Goes",
+  "year_hint": 1934,
+  "country": "United States"
+ },
+ {
+  "title": "I Get a Kick Out of You",
+  "year_hint": 1934,
+  "country": "United States"
+ },
+ {
+  "title": "Easter Parade",
+  "year_hint": 1933,
+  "country": "United States"
+ },
+ {
+  "title": "What Is This Thing Called Love?",
+  "year_hint": 1929,
+  "country": "United States"
+ },
+ {
+  "title": "You Do Something to Me",
+  "year_hint": 1929,
+  "country": "United States"
+ },
+ {
+  "title": "Love for Sale",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "Begin the Beguine",
+  "year_hint": 1935,
+  "country": "United States"
+ },
+ {
+  "title": "Just One of Those Things",
+  "year_hint": 1935,
+  "country": "United States"
+ },
+ {
+  "title": "Manhattan",
+  "year_hint": 1925,
+  "country": "United States"
+ },
+ {
+  "title": "Show Me the Way to Go Home",
+  "year_hint": 1925,
+  "country": "United States"
+ },
+ {
+  "title": "Love Me or Leave Me",
+  "year_hint": 1928,
+  "country": "United States"
+ },
+ {
+  "title": "Are You Lonesome Tonight?",
+  "year_hint": 1926,
+  "country": "United States",
+  "note": "Elvis 1960 recording is later; the song is older"
+ },
+ {
+  "title": "Baby Face",
+  "year_hint": 1926,
+  "country": "United States"
+ },
+ {
+  "title": "Charmaine",
+  "year_hint": 1926,
+  "country": "United States"
+ },
+ {
+  "title": "Lazy River",
+  "year_hint": 1931,
+  "country": "United States"
+ },
+ {
+  "title": "Wrap Your Troubles in Dreams",
+  "year_hint": 1931,
+  "country": "United States"
+ },
+ {
+  "title": "Sweet and Lovely",
+  "year_hint": 1931,
+  "country": "United States"
+ },
+ {
+  "title": "Just Friends",
+  "year_hint": 1931,
+  "country": "United States"
+ },
+ {
+  "title": "Of Thee I Sing",
+  "year_hint": 1931,
+  "country": "United States"
+ },
+ {
+  "title": "Love Is Sweeping the Country",
+  "year_hint": 1931,
+  "country": "United States"
+ },
+ {
+  "title": "When Your Lover Has Gone",
+  "year_hint": 1931,
+  "country": "United States"
+ },
+ {
+  "title": "Prisoner of Love",
+  "year_hint": 1931,
+  "country": "United States"
+ },
+ {
+  "title": "River, Stay 'Way from My Door",
+  "year_hint": 1931,
+  "country": "United States"
+ },
+ {
+  "title": "You Rascal, You",
+  "year_hint": 1931,
+  "country": "United States"
+ },
+ {
+  "title": "Time on My Hands",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "Dancing with Tears in My Eyes",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "Walkin' My Baby Back Home",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "Ten Cents a Dance",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "Little White Lies",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "You're Driving Me Crazy",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "Fine and Dandy",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "Rockin' Chair",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "Memories of You",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "I'm Confessin' (That I Love You)",
+  "year_hint": 1930,
+  "country": "United States"
+ },
+ {
+  "title": "I Can't Give You Anything but Love",
+  "year_hint": 1928,
+  "country": "United States"
+ },
+ {
+  "title": "Honeysuckle Rose",
+  "year_hint": 1929,
+  "country": "United States"
+ },
+ {
+  "title": "(What Did I Do to Be So) Black and Blue",
+  "year_hint": 1929,
+  "country": "United States"
+ },
+ {
+  "title": "St. James Infirmary Blues",
+  "year_hint": 1929,
+  "country": "United States",
+  "note": "credited to Irving Mills in 1929; folk origins disputed"
+ },
+ {
+  "title": "Basin Street Blues",
+  "year_hint": 1928,
+  "country": "United States"
+ },
+ {
+  "title": "Say It Isn't So",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "How Deep Is the Ocean?",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "Willow Weep for Me",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "Forty-Second Street",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "Shuffle Off to Buffalo",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "You're Getting to Be a Habit with Me",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "I Don't Stand a Ghost of a Chance with You",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "It Don't Mean a Thing (If It Ain't Got That Swing)",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "Isn't It Romantic?",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "Lover",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "In a Shanty in Old Shanty Town",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "Alone Together",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "Let's Have Another Cup o' Coffee",
+  "year_hint": 1932,
+  "country": "United States"
+ },
+ {
+  "title": "Over the Rainbow",
+  "year_hint": 1939,
+  "country": "United States",
+  "note": "famous later song people assume is free"
+ },
+ {
+  "title": "When You Wish Upon a Star",
+  "year_hint": 1940,
+  "country": "United States",
+  "note": "later Disney song; trap"
+ },
+ {
+  "title": "Heigh-Ho",
+  "year_hint": 1937,
+  "country": "United States",
+  "note": "Snow White; later Disney song; trap"
+ },
+ {
+  "title": "God Bless America",
+  "year_hint": 1938,
+  "country": "United States",
+  "note": "written 1918, published later; check which year counts"
+ },
+ {
+  "title": "This Land Is Your Land",
+  "year_hint": 1945,
+  "country": "United States",
+  "note": "Guthrie; trap, copyright history disputed"
+ },
+ {
+  "title": "Take the 'A' Train",
+  "year_hint": 1941,
+  "country": "United States"
+ },
+ {
+  "title": "Chattanooga Choo Choo",
+  "year_hint": 1941,
+  "country": "United States"
+ },
+ {
+  "title": "Moonlight Serenade",
+  "year_hint": 1939,
+  "country": "United States"
+ },
+ {
+  "title": "Let It Snow! Let It Snow! Let It Snow!",
+  "year_hint": 1945,
+  "country": "United States"
+ },
+ {
+  "title": "Sleigh Ride",
+  "year_hint": 1948,
+  "country": "United States",
+  "note": "tune 1948, lyrics 1950"
+ },
+ {
+  "title": "Frosty the Snowman",
+  "year_hint": 1950,
+  "country": "United States"
+ },
+ {
+  "title": "Carol of the Bells",
+  "year_hint": 1936,
+  "country": "United States",
+  "note": "Ukrainian tune 1916; English lyrics 1936: use the later year"
+ },
+ {
+  "title": "The Little Drummer Boy",
+  "year_hint": 1958,
+  "country": "United States"
+ },
+ {
+  "title": "Jingle Bell Rock",
+  "year_hint": 1957,
+  "country": "United States"
+ },
+ {
+  "title": "The Christmas Song",
+  "year_hint": 1946,
+  "country": "United States"
+ },
+ {
+  "title": "Have Yourself a Merry Little Christmas",
+  "year_hint": 1944,
+  "country": "United States"
+ },
+ {
+  "title": "I'll Be Home for Christmas",
+  "year_hint": 1943,
+  "country": "United States"
+ },
+ {
+  "title": "Here Comes Santa Claus",
+  "year_hint": 1947,
+  "country": "United States"
+ },
+ {
+  "title": "Blue Christmas",
+  "year_hint": 1948,
+  "country": "United States"
+ },
+ {
+  "title": "Rockin' Around the Christmas Tree",
+  "year_hint": 1958,
+  "country": "United States"
+ },
+ {
+  "title": "Pineapple Rag",
+  "year_hint": 1908,
+  "country": "United States"
+ },
+ {
+  "title": "Elite Syncopations",
+  "year_hint": 1902,
+  "country": "United States"
+ },
+ {
+  "title": "Peacherine Rag",
+  "year_hint": 1901,
+  "country": "United States"
+ },
+ {
+  "title": "The Easy Winners",
+  "year_hint": 1901,
+  "country": "United States"
+ },
+ {
+  "title": "Black and White Rag",
+  "year_hint": 1908,
+  "country": "United States"
+ },
+ {
+  "title": "Dill Pickles Rag",
+  "year_hint": 1906,
+  "country": "United States"
+ },
+ {
+  "title": "Twelfth Street Rag",
+  "year_hint": 1914,
+  "country": "United States"
+ },
+ {
+  "title": "Tiger Rag",
+  "year_hint": 1917,
+  "country": "United States"
+ },
+ {
+  "title": "Weeping Willow",
+  "year_hint": 1903,
+  "country": "United States"
+ },
+ {
+  "title": "Original Rags",
+  "year_hint": 1899,
+  "country": "United States"
+ },
+ {
+  "title": "Solace",
+  "year_hint": 1909,
+  "country": "United States"
+ },
+ {
+  "title": "Heliotrope Bouquet",
+  "year_hint": 1907,
+  "country": "United States"
+ },
+ {
+  "title": "The Memphis Blues",
+  "year_hint": 1912,
+  "country": "United States"
+ },
+ {
+  "title": "Beale Street Blues",
+  "year_hint": 1917,
+  "country": "United States"
+ },
+ {
+  "title": "Yellow Dog Blues",
+  "year_hint": 1914,
+  "country": "United States"
+ },
+ {
+  "title": "Down Hearted Blues",
+  "year_hint": 1922,
+  "country": "United States"
+ },
+ {
+  "title": "'Tain't Nobody's Bizness If I Do",
+  "year_hint": 1922,
+  "country": "United States"
+ },
+ {
+  "title": "Frankie and Johnny",
+  "year_hint": 1912,
+  "country": "United States"
+ },
+ {
+  "title": "West End Blues",
+  "year_hint": 1928,
+  "country": "United States"
+ },
+ {
+  "title": "Dippermouth Blues",
+  "year_hint": 1923,
+  "country": "United States"
+ },
+ {
+  "title": "Livery Stable Blues",
+  "year_hint": 1917,
+  "country": "United States"
+ },
+ {
+  "title": "Creole Love Call",
+  "year_hint": 1927,
+  "country": "United States"
+ },
+ {
+  "title": "Nobody Knows You When You're Down and Out",
+  "year_hint": 1923,
+  "country": "United States"
+ },
+ {
+  "title": "Amazing Grace",
+  "year_hint": 1779,
+  "country": "United States",
+  "note": "Newton 1779; US tune arrangement 1835"
+ },
+ {
+  "title": "Battle Hymn of the Republic",
+  "year_hint": 1862,
+  "country": "United States"
+ },
+ {
+  "title": "Swing Low, Sweet Chariot",
+  "year_hint": 1872,
+  "country": "United States"
+ },
+ {
+  "title": "Joy to the World",
+  "year_hint": 1839,
+  "country": "United States"
+ },
+ {
+  "title": "Hark! The Herald Angels Sing",
+  "year_hint": 1840,
+  "country": "United States"
+ },
+ {
+  "title": "Away in a Manger",
+  "year_hint": 1885,
+  "country": "United States"
+ },
+ {
+  "title": "We Three Kings",
+  "year_hint": 1857,
+  "country": "United States"
+ },
+ {
+  "title": "It Came Upon the Midnight Clear",
+  "year_hint": 1850,
+  "country": "United States"
+ },
+ {
+  "title": "O Little Town of Bethlehem",
+  "year_hint": 1868,
+  "country": "United States"
+ },
+ {
+  "title": "What Child Is This?",
+  "year_hint": 1865,
+  "country": "United States"
+ },
+ {
+  "title": "Over the River and Through the Wood",
+  "year_hint": 1844,
+  "country": "United States"
+ },
+ {
+  "title": "The Star-Spangled Banner",
+  "year_hint": 1814,
+  "country": "United States"
+ },
+ {
+  "title": "America the Beautiful",
+  "year_hint": 1910,
+  "country": "United States"
+ },
+ {
+  "title": "Dixie",
+  "year_hint": 1860,
+  "country": "United States"
+ },
+ {
+  "title": "The Stars and Stripes Forever",
+  "year_hint": 1897,
+  "country": "United States"
+ },
+ {
+  "title": "Oh! Susanna",
+  "year_hint": 1848,
+  "country": "United States"
+ },
+ {
+  "title": "Camptown Races",
+  "year_hint": 1850,
+  "country": "United States"
+ },
+ {
+  "title": "Beautiful Dreamer",
+  "year_hint": 1864,
+  "country": "United States"
+ },
+ {
+  "title": "My Old Kentucky Home",
+  "year_hint": 1853,
+  "country": "United States"
+ },
+ {
+  "title": "When Johnny Comes Marching Home",
+  "year_hint": 1863,
+  "country": "United States"
+ },
+ {
+  "title": "Home! Sweet Home!",
+  "year_hint": 1823,
+  "country": "United States"
+ },
+ {
+  "title": "The Yellow Rose of Texas",
+  "year_hint": 1858,
+  "country": "United States"
+ },
+ {
+  "title": "After the Ball",
+  "year_hint": 1892,
+  "country": "United States"
+ },
+ {
+  "title": "The Band Played On",
+  "year_hint": 1895,
+  "country": "United States"
+ },
+ {
+  "title": "The Sidewalks of New York",
+  "year_hint": 1894,
+  "country": "United States"
+ },
+ {
+  "title": "You're a Grand Old Flag",
+  "year_hint": 1906,
+  "country": "United States"
+ },
+ {
+  "title": "Anchors Aweigh",
+  "year_hint": 1906,
+  "country": "United States"
+ },
+ {
+  "title": "The Marines' Hymn",
+  "year_hint": 1918,
+  "country": "United States"
+ },
+ {
+  "title": "Yankee Doodle Dandy",
+  "year_hint": 1904,
+  "country": "United States"
+ },
+ {
+  "title": "The ABC Song",
+  "year_hint": 1835,
+  "country": "United States"
+ },
+ {
+  "title": "Daisy Bell (Bicycle Built for Two)",
+  "year_hint": 1892,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Lily of Laguna",
+  "year_hint": 1898,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Burlington Bertie from Bow",
+  "year_hint": 1915,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Boiled Beef and Carrots",
+  "year_hint": 1909,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "The Man Who Broke the Bank at Monte Carlo",
+  "year_hint": 1892,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Oh! Mr. Porter",
+  "year_hint": 1892,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "My Old Man (Said Follow the Van)",
+  "year_hint": 1919,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Down at the Old Bull and Bush",
+  "year_hint": 1903,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "I Do Like to Be Beside the Seaside",
+  "year_hint": 1907,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Keep the Home Fires Burning",
+  "year_hint": 1914,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Pack Up Your Troubles in Your Old Kit-Bag",
+  "year_hint": 1915,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Roses of Picardy",
+  "year_hint": 1916,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "There's a Long, Long Trail",
+  "year_hint": 1913,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Goodbye Dolly Gray",
+  "year_hint": 1900,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Land of Hope and Glory",
+  "year_hint": 1902,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Jerusalem",
+  "year_hint": 1916,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Pomp and Circumstance March No. 1",
+  "year_hint": 1901,
+  "country": "United Kingdom",
+  "note": "graduation march"
+ },
+ {
+  "title": "Colonel Bogey March",
+  "year_hint": 1914,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Waiting at the Church",
+  "year_hint": 1906,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Any Old Iron",
+  "year_hint": 1911,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "The Lost Chord",
+  "year_hint": 1877,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Abide with Me",
+  "year_hint": 1861,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Underneath the Arches",
+  "year_hint": 1932,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "We'll Meet Again",
+  "year_hint": 1939,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "The Lambeth Walk",
+  "year_hint": 1937,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Run Rabbit Run",
+  "year_hint": 1939,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "O Come, All Ye Faithful",
+  "year_hint": 1751,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "The First Noel",
+  "year_hint": 1823,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "God Rest Ye Merry, Gentlemen",
+  "year_hint": 1833,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Good King Wenceslas",
+  "year_hint": 1853,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "The Twelve Days of Christmas",
+  "year_hint": 1780,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Ding Dong Merrily on High",
+  "year_hint": 1924,
+  "country": "United Kingdom"
+ },
+ {
+  "title": "Greensleeves",
+  "year_hint": 1580,
+  "country": "United Kingdom",
+  "note": "very old; check first printing"
+ },
+ {
+  "title": "My Wild Irish Rose",
+  "year_hint": 1899,
+  "country": "Ireland"
+ },
+ {
+  "title": "Mother Machree",
+  "year_hint": 1910,
+  "country": "Ireland"
+ },
+ {
+  "title": "Too-Ra-Loo-Ra-Loo-Ral",
+  "year_hint": 1913,
+  "country": "Ireland"
+ },
+ {
+  "title": "I'll Take You Home Again, Kathleen",
+  "year_hint": 1875,
+  "country": "Ireland"
+ },
+ {
+  "title": "Molly Malone",
+  "year_hint": 1883,
+  "country": "Ireland"
+ },
+ {
+  "title": "The Rose of Tralee",
+  "year_hint": 1846,
+  "country": "Ireland"
+ },
+ {
+  "title": "The Last Rose of Summer",
+  "year_hint": 1813,
+  "country": "Ireland"
+ },
+ {
+  "title": "A Little Bit of Heaven",
+  "year_hint": 1914,
+  "country": "Ireland"
+ },
+ {
+  "title": "Galway Bay",
+  "year_hint": 1947,
+  "country": "Ireland",
+  "note": "trap: later song, often thought traditional"
+ },
+ {
+  "title": "Auld Lang Syne",
+  "year_hint": 1796,
+  "country": "Scotland"
+ },
+ {
+  "title": "Loch Lomond",
+  "year_hint": 1841,
+  "country": "Scotland"
+ },
+ {
+  "title": "Annie Laurie",
+  "year_hint": 1838,
+  "country": "Scotland"
+ },
+ {
+  "title": "Waltzing Matilda",
+  "year_hint": 1895,
+  "country": "Australia",
+  "note": "lyrics 1895; the famous tune and 1903 version are later"
+ },
+ {
+  "title": "O Canada",
+  "year_hint": 1880,
+  "country": "Canada"
+ },
+ {
+  "title": "La Marseillaise",
+  "year_hint": 1792,
+  "country": "France"
+ },
+ {
+  "title": "Le Temps des cerises",
+  "year_hint": 1866,
+  "country": "France"
+ },
+ {
+  "title": "Sous les ponts de Paris",
+  "year_hint": 1913,
+  "country": "France"
+ },
+ {
+  "title": "La Madelon",
+  "year_hint": 1914,
+  "country": "France"
+ },
+ {
+  "title": "Mon homme",
+  "year_hint": 1920,
+  "country": "France"
+ },
+ {
+  "title": "J'ai deux amours",
+  "year_hint": 1930,
+  "country": "France"
+ },
+ {
+  "title": "Parlez-moi d'amour",
+  "year_hint": 1930,
+  "country": "France"
+ },
+ {
+  "title": "Ça c'est Paris",
+  "year_hint": 1926,
+  "country": "France"
+ },
+ {
+  "title": "La Vie en rose",
+  "year_hint": 1945,
+  "country": "France",
+  "note": "trap: famous, still protected"
+ },
+ {
+  "title": "Les Feuilles mortes",
+  "year_hint": 1945,
+  "country": "France",
+  "note": "Autumn Leaves; trap"
+ },
+ {
+  "title": "La Mer",
+  "year_hint": 1946,
+  "country": "France",
+  "note": "Beyond the Sea; trap"
+ },
+ {
+  "title": "Je ne regrette rien",
+  "year_hint": 1960,
+  "country": "France",
+  "note": "trap"
+ },
+ {
+  "title": "Plaisir d'amour",
+  "year_hint": 1784,
+  "country": "France"
+ },
+ {
+  "title": "Fascination",
+  "year_hint": 1904,
+  "country": "France",
+  "note": "Marchetti waltz; English words 1932"
+ },
+ {
+  "title": "Ménilmontant",
+  "year_hint": 1933,
+  "country": "France"
+ },
+ {
+  "title": "Mon légionnaire",
+  "year_hint": 1936,
+  "country": "France"
+ },
+ {
+  "title": "La Java bleue",
+  "year_hint": 1939,
+  "country": "France"
+ },
+ {
+  "title": "Les Roses blanches",
+  "year_hint": 1925,
+  "country": "France"
+ },
+ {
+  "title": "Le Chant des partisans",
+  "year_hint": 1943,
+  "country": "France"
+ },
+ {
+  "title": "Valentine",
+  "year_hint": 1924,
+  "country": "France"
+ },
+ {
+  "title": "Clair de lune",
+  "year_hint": 1905,
+  "country": "France",
+  "note": "Debussy"
+ },
+ {
+  "title": "Gymnopédie No. 1",
+  "year_hint": 1888,
+  "country": "France",
+  "note": "Satie"
+ },
+ {
+  "title": "Boléro",
+  "year_hint": 1929,
+  "country": "France",
+  "note": "Ravel; US published 1929"
+ },
+ {
+  "title": "Mack the Knife (Die Moritat von Mackie Messer)",
+  "year_hint": 1928,
+  "country": "Germany",
+  "note": "German 1928; English words 1954"
+ },
+ {
+  "title": "Lili Marleen",
+  "year_hint": 1938,
+  "country": "Germany",
+  "note": "poem 1915, song 1938"
+ },
+ {
+  "title": "O Tannenbaum",
+  "year_hint": 1824,
+  "country": "Germany"
+ },
+ {
+  "title": "Die Lorelei",
+  "year_hint": 1838,
+  "country": "Germany"
+ },
+ {
+  "title": "Heidenröslein",
+  "year_hint": 1821,
+  "country": "Germany"
+ },
+ {
+  "title": "Muss i denn zum Städtele hinaus",
+  "year_hint": 1827,
+  "country": "Germany"
+ },
+ {
+  "title": "Das gibt's nur einmal",
+  "year_hint": 1931,
+  "country": "Germany"
+ },
+ {
+  "title": "Irgendwo auf der Welt",
+  "year_hint": 1932,
+  "country": "Germany"
+ },
+ {
+  "title": "Ich küsse Ihre Hand, Madame",
+  "year_hint": 1928,
+  "country": "Germany"
+ },
+ {
+  "title": "Falling in Love Again (Ich bin von Kopf bis Fuß auf Liebe eingestellt)",
+  "year_hint": 1930,
+  "country": "Germany"
+ },
+ {
+  "title": "Roll Out the Barrel (Beer Barrel Polka)",
+  "year_hint": 1927,
+  "country": "Germany",
+  "note": "Czech tune 1927; English words 1939"
+ },
+ {
+  "title": "Bei mir bist du schön",
+  "year_hint": 1932,
+  "country": "Germany",
+  "note": "Yiddish song by Secunda 1932; English words 1937"
+ },
+ {
+  "title": "An der schönen blauen Donau (The Blue Danube)",
+  "year_hint": 1867,
+  "country": "Austria"
+ },
+ {
+  "title": "Radetzky March",
+  "year_hint": 1848,
+  "country": "Austria"
+ },
+ {
+  "title": "Im weißen Rößl",
+  "year_hint": 1930,
+  "country": "Austria"
+ },
+ {
+  "title": "'O sole mio",
+  "year_hint": 1898,
+  "country": "Italy"
+ },
+ {
+  "title": "Funiculì, Funiculà",
+  "year_hint": 1880,
+  "country": "Italy"
+ },
+ {
+  "title": "Santa Lucia",
+  "year_hint": 1849,
+  "country": "Italy"
+ },
+ {
+  "title": "Torna a Surriento",
+  "year_hint": 1902,
+  "country": "Italy"
+ },
+ {
+  "title": "Core 'ngrato",
+  "year_hint": 1911,
+  "country": "Italy"
+ },
+ {
+  "title": "'O surdato 'nnammurato",
+  "year_hint": 1915,
+  "country": "Italy"
+ },
+ {
+  "title": "Dicitencello vuje",
+  "year_hint": 1930,
+  "country": "Italy"
+ },
+ {
+  "title": "Marechiare",
+  "year_hint": 1886,
+  "country": "Italy"
+ },
+ {
+  "title": "Mattinata",
+  "year_hint": 1904,
+  "country": "Italy"
+ },
+ {
+  "title": "Ciribiribin",
+  "year_hint": 1898,
+  "country": "Italy"
+ },
+ {
+  "title": "Parlami d'amore Mariù",
+  "year_hint": 1932,
+  "country": "Italy"
+ },
+ {
+  "title": "La Spagnola",
+  "year_hint": 1909,
+  "country": "Italy"
+ },
+ {
+  "title": "Non ti scordar di me",
+  "year_hint": 1935,
+  "country": "Italy"
+ },
+ {
+  "title": "Santa Lucia luntana",
+  "year_hint": 1919,
+  "country": "Italy"
+ },
+ {
+  "title": "Mamma",
+  "year_hint": 1940,
+  "country": "Italy"
+ },
+ {
+  "title": "Volare (Nel blu dipinto di blu)",
+  "year_hint": 1958,
+  "country": "Italy",
+  "note": "trap"
+ },
+ {
+  "title": "La Cumparsita",
+  "year_hint": 1916,
+  "country": "Argentina"
+ },
+ {
+  "title": "Por una cabeza",
+  "year_hint": 1935,
+  "country": "Argentina"
+ },
+ {
+  "title": "El choclo",
+  "year_hint": 1903,
+  "country": "Argentina"
+ },
+ {
+  "title": "Adiós muchachos",
+  "year_hint": 1927,
+  "country": "Argentina"
+ },
+ {
+  "title": "Mi Buenos Aires querido",
+  "year_hint": 1934,
+  "country": "Argentina"
+ },
+ {
+  "title": "Caminito",
+  "year_hint": 1926,
+  "country": "Argentina"
+ },
+ {
+  "title": "Volver",
+  "year_hint": 1935,
+  "country": "Argentina"
+ },
+ {
+  "title": "El día que me quieras",
+  "year_hint": 1935,
+  "country": "Argentina"
+ },
+ {
+  "title": "Cambalache",
+  "year_hint": 1935,
+  "country": "Argentina"
+ },
+ {
+  "title": "Yira, yira",
+  "year_hint": 1930,
+  "country": "Argentina"
+ },
+ {
+  "title": "Cielito lindo",
+  "year_hint": 1882,
+  "country": "Mexico"
+ },
+ {
+  "title": "Besame mucho",
+  "year_hint": 1940,
+  "country": "Mexico",
+  "note": "trap: still protected"
+ },
+ {
+  "title": "Perfidia",
+  "year_hint": 1939,
+  "country": "Mexico"
+ },
+ {
+  "title": "La Golondrina",
+  "year_hint": 1862,
+  "country": "Mexico"
+ },
+ {
+  "title": "Júrame",
+  "year_hint": 1926,
+  "country": "Mexico"
+ },
+ {
+  "title": "Estrellita",
+  "year_hint": 1912,
+  "country": "Mexico"
+ },
+ {
+  "title": "Sobre las olas",
+  "year_hint": 1888,
+  "country": "Mexico"
+ },
+ {
+  "title": "María Elena",
+  "year_hint": 1932,
+  "country": "Mexico"
+ },
+ {
+  "title": "Amapola",
+  "year_hint": 1920,
+  "country": "Mexico",
+  "note": "Spanish composer; Mexico/Spain tradition"
+ },
+ {
+  "title": "El manisero (The Peanut Vendor)",
+  "year_hint": 1930,
+  "country": "Cuba"
+ },
+ {
+  "title": "Malagueña",
+  "year_hint": 1928,
+  "country": "Cuba"
+ },
+ {
+  "title": "Siboney",
+  "year_hint": 1929,
+  "country": "Cuba"
+ },
+ {
+  "title": "Andalucía (The Breeze and I)",
+  "year_hint": 1928,
+  "country": "Cuba"
+ },
+ {
+  "title": "Guantanamera",
+  "year_hint": 1929,
+  "country": "Cuba",
+  "note": "disputed; check which version"
+ },
+ {
+  "title": "Quizás, quizás, quizás",
+  "year_hint": 1947,
+  "country": "Cuba",
+  "note": "trap"
+ },
+ {
+  "title": "Granada",
+  "year_hint": 1932,
+  "country": "Spain",
+  "note": "Agustín Lara, Mexican"
+ },
+ {
+  "title": "La Paloma",
+  "year_hint": 1863,
+  "country": "Spain"
+ },
+ {
+  "title": "Aquellos ojos verdes",
+  "year_hint": 1929,
+  "country": "Spain"
+ },
+ {
+  "title": "Tico-Tico no Fubá",
+  "year_hint": 1917,
+  "country": "Brazil"
+ },
+ {
+  "title": "Aquarela do Brasil",
+  "year_hint": 1939,
+  "country": "Brazil",
+  "note": "trap"
+ },
+ {
+  "title": "Carinhoso",
+  "year_hint": 1937,
+  "country": "Brazil"
+ },
+ {
+  "title": "Kojo no Tsuki",
+  "year_hint": 1901,
+  "country": "Japan"
+ },
+ {
+  "title": "Hana (Taki Rentaro)",
+  "year_hint": 1900,
+  "country": "Japan"
+ },
+ {
+  "title": "Akatombo",
+  "year_hint": 1927,
+  "country": "Japan"
+ },
+ {
+  "title": "Furusato",
+  "year_hint": 1914,
+  "country": "Japan"
+ },
+ {
+  "title": "Momiji",
+  "year_hint": 1911,
+  "country": "Japan"
+ },
+ {
+  "title": "Kono Michi",
+  "year_hint": 1927,
+  "country": "Japan"
+ },
+ {
+  "title": "Hamabe no Uta",
+  "year_hint": 1918,
+  "country": "Japan"
+ },
+ {
+  "title": "Kachusha no Uta",
+  "year_hint": 1914,
+  "country": "Japan"
+ },
+ {
+  "title": "Gondola no Uta",
+  "year_hint": 1915,
+  "country": "Japan"
+ },
+ {
+  "title": "Shabon Dama",
+  "year_hint": 1922,
+  "country": "Japan"
+ },
+ {
+  "title": "Yuyake Koyake",
+  "year_hint": 1923,
+  "country": "Japan"
+ },
+ {
+  "title": "Nanatsu no Ko",
+  "year_hint": 1921,
+  "country": "Japan"
+ },
+ {
+  "title": "Tokyo Ondo",
+  "year_hint": 1933,
+  "country": "Japan"
+ },
+ {
+  "title": "Tokyo Koshinkyoku",
+  "year_hint": 1929,
+  "country": "Japan"
+ },
+ {
+  "title": "Hotaru no Hikari",
+  "year_hint": 1881,
+  "country": "Japan"
+ },
+ {
+  "title": "Sakura Sakura",
+  "year_hint": 1888,
+  "country": "Japan"
+ },
+ {
+  "title": "Kimigayo",
+  "year_hint": 1880,
+  "country": "Japan"
+ },
+ {
+  "title": "Ue o Muite Arukou (Sukiyaki)",
+  "year_hint": 1961,
+  "country": "Japan",
+  "note": "trap: Japanese song, big US hit"
+ },
+ {
+  "title": "Vande Mataram",
+  "year_hint": 1882,
+  "country": "India"
+ },
+ {
+  "title": "Jana Gana Mana",
+  "year_hint": 1911,
+  "country": "India"
+ },
+ {
+  "title": "Saare Jahan Se Achha",
+  "year_hint": 1905,
+  "country": "India"
+ },
+ {
+  "title": "Ekla Chalo Re",
+  "year_hint": 1905,
+  "country": "India"
+ },
+ {
+  "title": "Amar Shonar Bangla",
+  "year_hint": 1906,
+  "country": "India"
+ },
+ {
+  "title": "Aayega Aanewala",
+  "year_hint": 1949,
+  "country": "India",
+  "note": "Mahal; trap"
+ },
+ {
+  "title": "Ae Mere Watan Ke Logon",
+  "year_hint": 1963,
+  "country": "India",
+  "note": "trap"
+ },
+ {
+  "title": "Mya Nandar",
+  "year_hint": 1947,
+  "country": "Myanmar",
+  "note": "Myoma Nyein; Myanmar PD but US-restored; see MYANMAR_RESEARCH_2026-11-20.md"
+ },
+ {
+  "title": "Dobama Thachin",
+  "year_hint": 1930,
+  "country": "Myanmar",
+  "note": "Thakin Kodaw Hmaing; verify year"
+ },
+ {
+  "title": "Kalinka",
+  "year_hint": 1860,
+  "country": "Russia"
+ },
+ {
+  "title": "Katyusha",
+  "year_hint": 1938,
+  "country": "Russia"
+ },
+ {
+  "title": "Dark Eyes (Ochi chyornye)",
+  "year_hint": 1884,
+  "country": "Russia"
+ },
+ {
+  "title": "Moscow Nights",
+  "year_hint": 1955,
+  "country": "Russia",
+  "note": "trap"
+ },
+ {
+  "title": "Hava Nagila",
+  "year_hint": 1918,
+  "country": "Israel",
+  "note": "Idelsohn; origin story disputed"
+ }
 ]
