@@ -332,7 +332,8 @@ def film_page(f, post=None, related=()):
   <span class="vsub">— this answer is about the film itself only, not its music, story or restorations (see below).</span>
 </div>
 {player}
-{'<p class="whyunclear">Why <b>Unclear</b>, not Clear? This film is widely treated as public domain, but we have not yet attached a primary renewal-search citation — so the verdict stays Unclear until that evidence is on this page. The background and notes below describe the widely-understood status; the label above is the conservative, evidence-gated verdict.</p>' if f["layers"]["print"]["status"] in ("likely_pd", "undetermined") else ''}
+{'<p class="whyunclear">Why <b>Unclear</b>, not Clear? This film is widely treated as public domain, but we have not yet attached a primary renewal-search citation — so the verdict stays Unclear until that evidence is on this page. The background and notes below describe the widely-understood status; the label above is the conservative, evidence-gated verdict.</p>' if f["layers"]["print"]["status"] == "likely_pd" else ''}
+{'<p class="whyunclear">Why <b>Unclear</b>? We have not yet found the primary record that settles this film (its copyright renewal, or proof there was none). Until that evidence is on this page, treat the film as possibly still protected.</p>' if f["layers"]["print"]["status"] == "undetermined" else ''}
 
 <div class="risk">⚠️ <strong>Planning to upload or monetize?</strong> A public-domain film print does
 <em>not</em> clear the <a href="#layers">music score, story, or restorations</a> — and the score is
