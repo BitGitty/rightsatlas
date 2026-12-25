@@ -196,6 +196,16 @@ def traffic():
                  + (f" · tagged sources: {tags}" if tags.strip() else ""))
     except Exception:
         pass
+    # 12-26 owner "make sure Spanish is trackable": human views on /es/ pages, 7 days
+    sql_es = ("select count(*), sum(case when engaged then 1 else 0 end) from pageviews where site='rightsatlas' "
+              "and path like '%/es/%' and kind='human' and ts > now() - interval '7 days'")
+    try:
+        out = subprocess.run([sys.executable, "D:/roomkaki/backend/run_sql.py", "-c", sql_es], capture_output=True,
+                             text=True, encoding="utf-8", errors="replace", timeout=60).stdout.splitlines()
+        es_views, es_read = (out[2].split(" | ") + ["", ""])[:2]
+        line += f"\nSpanish pages (/es/, since 12-26): {es_views or 0} human views this week, {es_read or 0} real readers"
+    except Exception:
+        line += "\nWARN Spanish pages: could not read their views"
     # 12-23 owner: count clicks on the money links (assets/track.js sends outbound "money:<name>")
     sql3 = ("select coalesce(string_agg(label || ' ' || n, ', ' order by n desc), '') from (select label, count(*) n "
             "from site_events where site='rightsatlas' and kind='outbound' and label like 'money:%' "
