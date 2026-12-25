@@ -1,0 +1,1 @@
+{"where": "pc", "how": "pc = scripts/daily_research.cmd on the owner's PC (task RightsAtlas-Research); the other value runs the same research from the scheduled Anthropic cloud agent. Change this one value and push; the side that is not named skips its run."}

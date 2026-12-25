@@ -219,6 +219,14 @@ def traffic():
     # 12-25 owner 'go' (c): traffic is capped by Google indexing; weekly URL Inspection of the whole sitemap
     import gsc_index_check
     line += "\n" + gsc_index_check.report_line()
+    # 12-26 owner: max usage only until 2027-01-04; then research goes back to --auto 3 and songs to once a day
+    try:
+        where = json.loads((ROOT / "data" / "runner.json").read_text(encoding="utf-8")).get("where", "?")
+    except Exception:
+        where = "unreadable"
+    line += f"\nResearch runs on: {where} (switch: data/runner.json)"
+    if date.today() >= date(2027, 1, 4) and "--auto 5" in (ROOT / "scripts" / "daily_research.cmd").read_text():
+        line += "\nWARN max-usage period ended 2027-01-04: set daily_research.cmd back to --auto 3 and songs to once a day"
     # 12-25 owner 'go' (a): one-time PD Day outreach task (RightsAtlas-PDOutreach, 28 Dec 22:00) - shout if it never sent
     olog = Path("D:/rightsatlas-private/promo/outreach_log.jsonl")
     if date.today() >= date(2026, 12, 29) and olog.exists() and "pdday2027" not in olog.read_text(encoding="utf-8"):
