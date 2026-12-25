@@ -3,49 +3,81 @@
   "title": "The Criminal Code",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-12-25",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Unverified. An earlier catalog scan reported a renewal entry for 'Criminal Code' (LP1894, R211979, 28MAR58) in the Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958. I could not confirm it. On this check I fetched the OCR text of the Internet Archive item below, which is headed 'Volume 12, Parts 12-13, Number 1, Motion Pictures and Filmstrips, January-June 1958'. The fetch read only the first part of a very large file (about 39,000 of 913,000 characters). Searches for 'CRIMINAL CODE', 'R211979' and 'LP1894' found no match in that part. I have no page number or OCR snippet showing the entry. The Copyright Office database was not checked, and no second source for R211979 was found. Until the entry is found on a catalog page or in a Copyright Office record, treat the renewal as unconfirmed and the print status as undetermined.",
-          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Jun 1958 (Internet Archive OCR, partly read)",
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry: 'CRIMINAL CODE, a photoplay in ten reels by Columbia Pictures Corp. © 15Jan31; LP1894. Columbia Pictures Corp. (PWH); 28Mar58; R211979.' The title, claimant, year and ten-reel photoplay description match this film. The entry text comes from the RightsAtlas full-text search of this volume.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1958",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed has a term of 95 years, running to the end of the calendar year. For this 1931 registration the film stays protected through 31 December 2026 and enters the US public domain on 1 January 2027.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is treated as part of the renewed motion picture (LP1894, renewal R211979), so it is protected through 31 December 2026.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
           "type": "research_note",
-          "note": "No source shows the status of the music. Music in a 1931 sound film may have separate publisher registrations or renewals. I did not check any music registrations, and the print layer's renewal is itself unconfirmed.",
-          "source": "Research note",
-          "url": "https://archive.org/details/the.-criminal.-code.-1930"
+          "note": "Separate registrations or renewals for any musical compositions heard in the film were not researched. The film's own term ending does not by itself clear a composition that has its own copyright.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "Martin Flavin's play The Criminal Code carries a 1929 copyright notice. US works published before 1931 are in the public domain by expiry of term. This covers the play, not material first added in the 1931 film, which stays protected through 31 December 2026.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
           "type": "research_note",
-          "note": "The Internet Archive item description says the screenplay is 'based on a 1929 play of the same name by Martin Flavin.' I did not check the play's publication or renewal history. The underlying play may have its own protection separate from the film.",
-          "source": "Internet Archive item metadata",
-          "url": "https://archive.org/details/the.-criminal.-code.-1930"
+          "note": "The scanned edition's title page reads 'The Criminal Code, by Martin Flavin, Liveright Pub. Corp., New York', and the copyright page reads 'Copyright 1929 by Martin Flavin'.",
+          "source": "Internet Archive scan of the 1929 edition",
+          "url": "https://archive.org/details/criminalcode0000mart"
         }
       ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title. Copyright expiry would not by itself end any trademark right.",
+          "source": "Research note",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
     },
     "restorations": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Powerhouse Films (Indicator, UK, Region B) issued a Blu-ray described as a High Definition remaster with original mono audio. It adds newly made material, including a 2021 audio commentary by Nora Fiore, 2021 featurettes and new English subtitles for the deaf and hard of hearing. Those additions can carry their own protection. A faithful remaster of the film itself adds no new US copyright.",
+          "source": "Powerhouse Films product page",
+          "url": "https://www.powerhousefilms.co.uk/collections/frontpage/products/the-criminal-code-bd"
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -57,29 +89,35 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Criminal Code”, ~1958, 1959, 1960)",
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958 (renewal R211979)",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
+      },
+      {
+        "label": "US Copyright Office public records (1978 onward renewals and assignments)",
         "url": "https://publicrecords.copyright.gov/"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
-        "url": "https://publicrecords.copyright.gov/"
+        "label": "Cornell copyright term chart",
+        "url": "https://guides.library.cornell.edu/copyright/publicdomain"
       }
     ]
   },
-  "watch": [],
-  "editorial": "The Criminal Code is a 1931 American pre-Code crime drama directed by Howard Hawks and starring Walter Huston and Phillips Holmes. The Internet Archive item description says the screenplay is based on a 1929 play of the same name by Martin Flavin.\n\nIts copyright status is not settled. An earlier catalog scan pointed to a 1958 renewal (R211979), but I could not find that entry on a catalog page, and no second source confirms it. Do not treat the film as public domain, and do not treat the renewal as proven either. Copies on the Internet Archive are uploads, not a finding that the film is free to use. Check the 1958 Catalog of Copyright Entries and the Copyright Office records yourself before any reuse. The play it is based on may carry a separate copyright, which I did not check.",
+  "watch": [
+    {
+      "url": "https://archive.org/details/the.-criminal.-code.-1930",
+      "label": "The Criminal Code (1931), user upload. The film is in US copyright through 31 December 2026.",
+      "quality": "1424x1072 MP4, about 96 minutes"
+    }
+  ],
+  "editorial": "The Criminal Code is Howard Hawks's prison drama for Columbia, with Walter Huston, Phillips Holmes and Boris Karloff. Columbia registered the ten-reel picture on 15 January 1931 (LP1894) and renewed it on 28 March 1958 (R211979). That renewal keeps the film in US copyright through 31 December 2026. It enters the public domain on 1 January 2027. Martin Flavin's 1929 play, the source of the story, is already free.\n\nThe trap is the date. Some listings, including the Powerhouse Blu-ray pages, call this a 1930 film, which would suggest it became free a year earlier than it does. The copyright record says 1931. Until the term ends, a Creative Commons label on an Internet Archive upload is not permission from the rights holder. Afterwards, the commentary, featurettes and new subtitles on modern discs still need their own clearance, and any separately copyrighted music needs checking.",
   "faq": [
     [
       "Is The Criminal Code (1931) in the public domain?",
-      "Undetermined. An earlier catalog scan suggested a 1958 renewal (R211979), but I could not confirm it against a catalog page or a Copyright Office record. Being hosted online does not make a film public domain."
+      "Not yet. Columbia renewed the copyright in 1958 (R211979), so the film is protected in the US through 31 December 2026 and becomes public domain on 1 January 2027. Music with its own copyright was not researched."
     ],
     [
-      "Can I use clips from the Internet Archive copy?",
-      "Not safely until the status is confirmed. An upload is not a rights clearance. The renewal is unconfirmed, and the underlying 1929 Flavin play may add its own claim. Verify the renewal yourself or get a licence from the rights holder. Rely on fair use only after your own analysis."
+      "Can I adapt the story before 2027?",
+      "You can work from Martin Flavin's 1929 play, which is public domain in the US. Do not take dialogue, scenes or other material that first appeared in the 1931 film until its term ends on 1 January 2027."
     ]
   ]
 }

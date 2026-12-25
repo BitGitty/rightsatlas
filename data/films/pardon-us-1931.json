@@ -3,7 +3,7 @@
   "title": "Pardon Us",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-24",
+  "last_verified": "2026-12-25",
   "byline": null,
   "layers": {
     "print": {
@@ -11,68 +11,103 @@
       "evidence": [
         {
           "type": "cce_renewal_entry",
-          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1958 (Vol 12 No 1-2), Renewal Registrations section (alphabetical by title), reads: PARDON US, a photoplay in six reels by Metro-Goldwyn-Mayer Distributing Corp. © 10Sep31; L2460. Loew's, Inc. (PWH); 19Sep58; R221581. The renewal was filed before the original 28-year term ended, so the 1931 copyright was extended to its full term. I did not record a page number.",
-          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1958, archive.org",
+          "note": "The 1958 Motion Pictures and Filmstrips volume (Vol 12 No 1-2), July-December Renewal Registrations, reads: PARDON US, a photoplay in six reels by Metro-Goldwyn-Mayer Distributing Corp. © 10Sep31; L2460. Loew's, Inc. (PWH); 19Sep58; R221581.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1958, archive.org",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in the US from 1931 through 1963 with notice and a renewed copyright is protected for 95 years after publication, running to the end of the calendar year. For this 1931 film the term ends on 31 December 2026, and it enters the US public domain on 1 January 2027.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's Public Domain Day 2027 page says works from 1931 enter the US public domain on 1 January 2027 and lists Pardon Us, directed by James Parrott, among the films.",
+          "source": "Duke Center for the Study of the Public Domain",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2027/"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Pardon Us is a sound film. I assume the recorded soundtrack is part of the registered photoplay and so shares the film's renewed status. This is an unverified inference: no search for a separate music registration was done, and the 1958 renewal entry cannot show whether one exists.",
-          "source": "Same CCE 1958 renewal entry",
+          "type": "cce_renewal_entry",
+          "note": "The renewed registration covers the film as a photoplay. The recorded track as part of the film is treated as sharing that status through 31 December 2026. This is an inference: the entry does not mention music.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958, archive.org",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "Leroy Shield is credited with the music, and the songs named on the page include Lazy Moon. Separate registrations or renewals for the individual compositions were not researched.",
+          "source": "Wikipedia, Pardon Us (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Pardon_Us"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story as told in the film is covered by the renewed photoplay copyright through 31 December 2026.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958, archive.org",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "The page says producer Hal Roach set out to feature Laurel and Hardy in a short comedy spoofing the prison drama The Big House. It credits H.M. Walker as writer and names no literary source. Studio script records were not checked.",
+          "source": "Wikipedia, Pardon Us (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Pardon_Us"
+        }
+      ]
     },
     "trademark": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Born Licensing, which describes itself as the appointed licensing agent for global advertising and marketing campaigns, states that Larry Harmon Pictures Corporation is the owner and worldwide licensor of Laurel & Hardy, and that the names and likenesses are used under license from it. The page does not cite a trademark registration, and the USPTO register was not checked directly.",
+          "source": "Born Licensing, Laurel & Hardy",
+          "url": "https://bornlicensing.com/laurel-and-hardy"
+        }
+      ]
     },
     "restorations": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "ClassicFlix announced its own restoration of Pardon Us on Blu-ray in 2025. Listed extras are the opening title sequence of the preview version, an alternate ending without audio, and an alternate audio track without incidental music. Duke's Public Domain Day 2027 page cautions that only the original 1931 films become public domain, and later versions might have newly added material that is still copyrighted.",
+          "source": "ClassicFlix blog, Laurel and Hardy: The Restored Features Volume 1",
+          "url": "https://www.classicflix.com/blog/2025/09/29/laurel-and-hardy-the-restored-features-volume-1-this-december"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
-      1958,
-      1959,
-      1960
+      1958
     ],
     "negative_result": null,
     "diy_links": [
       {
-        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Pardon Us”, ~1958, 1959, 1960)",
-        "url": "https://publicrecords.copyright.gov/"
-      },
-      {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
-        "url": "https://publicrecords.copyright.gov/"
+        "label": "Catalog of Copyright Entries, Motion Pictures 1958 (renewal R221581)",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
       }
     ]
   },
   "watch": [],
-  "editorial": "Pardon Us is the 1931 Laurel & Hardy feature, registered for copyright on 10 September 1931 by Metro-Goldwyn-Mayer Distributing Corp. as a six-reel photoplay (L2460). Anyone who wants a Laurel & Hardy feature for a documentary, compilation or classroom screening will look at this one.\n\nThe rights trap is that it is not free. Loew's, Inc. renewed the copyright on 19 September 1958 (R221581), before the original term ended, so the 1931 copyright ran its full term. Copies of the film circulate online, but a copy being posted does not change that. Reusing clips needs a license or a fair-use analysis, not a public-domain assumption.",
+  "editorial": "Pardon Us is Laurel and Hardy's first starring feature-length film, directed by James Parrott, a prison comedy that spoofs The Big House (1930). Metro-Goldwyn-Mayer Distributing Corp. registered it on 10 September 1931 as a six-reel photoplay (L2460), and Loew's, Inc. renewed it on 19 September 1958 (R221581). For anyone cutting a documentary on the team or programming early sound comedy, the date that matters is 1 January 2027, when the renewed 1931 copyright will have run out in the US.\n\nUntil the end of 31 December 2026 the film is still protected. The change on 1 January will not clear everything sold or shown under this title. Larry Harmon Pictures Corporation is named as owner and licensor of Laurel & Hardy, so using the pair's names or faces to advertise or sell something is a separate question. Longer preview versions of the film also circulated on later home video, and this research did not establish the status of their extra footage. Work from the 1931 release version, and check what any modern disc has added.",
   "faq": [
     [
       "Is Pardon Us (1931) in the public domain in the US?",
-      "No. The Catalog of Copyright Entries for 1958 records a renewal by Loew's, Inc. on 19 September 1958 (R221581), so the copyright was not allowed to lapse at 28 years. Check the current term and ownership with the Copyright Office before reusing it."
+      "Not as of 25 December 2026. Loew's, Inc. renewed the copyright in 1958 (R221581), giving a 95-year term that ends on 31 December 2026. The 1931 film enters the US public domain on 1 January 2027. This answer covers US law only."
     ],
     [
-      "Can I use a copy I find online?",
-      "A copy being posted online says nothing about its copyright status. The film was renewed, so you would need permission from the rights holder or a solid fair-use basis for any clip you reuse."
+      "Can I use clips and Laurel and Hardy's likenesses from 1 January 2027?",
+      "Footage from the 1931 film will be free of its film copyright in the US. That does not by itself clear trademark or licensing claims in the names and likenesses, especially in advertising or merchandise, or new material added to modern releases. The status of the individual music compositions was not researched."
     ]
   ]
 }
