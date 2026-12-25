@@ -11,6 +11,18 @@ from PIL import Image, ImageDraw, ImageFont
 
 OUT = Path(__file__).resolve().parent.parent / "content" / "blog" / "img"
 INK, PAPER, OK, WARN, NO = "#141414", "#F6F6F3", "#0E6B57", "#EDB045", "#B23A17"
+# The cloud research agent runs on Linux (12-26): same look from DejaVu when the Windows fonts are missing.
+LINUX = {"arialbd": "DejaVuSans-Bold", "georgiab": "DejaVuSerif-Bold", "georgia": "DejaVuSerif"}
+
+
+def font(name, size):
+    for path in (f"C:/Windows/Fonts/{name}.ttf", f"{LINUX[name]}.ttf",
+                 f"/usr/share/fonts/truetype/dejavu/{LINUX[name]}.ttf"):
+        try:
+            return ImageFont.truetype(path, size)
+        except OSError:
+            pass
+    return ImageFont.load_default(size)
 
 
 def card(name, title, year, tag="Verified public domain (US)"):
@@ -23,16 +35,16 @@ def card(name, title, year, tag="Verified public domain (US)"):
     d = ImageDraw.Draw(im)
     for i, c in enumerate((OK, WARN, OK, "#C9C9C2", NO)):  # the site's five-bar mark
         d.rectangle((60 + i * 22, 60, 76 + i * 22, 110), fill=c)
-    d.text((190, 64), "RIGHTSATLAS", font=ImageFont.truetype("C:/Windows/Fonts/arialbd.ttf", 40), fill=INK)
-    big = ImageFont.truetype("C:/Windows/Fonts/georgiab.ttf", 84)
+    d.text((190, 64), "RIGHTSATLAS", font=font("arialbd", 40), fill=INK)
+    big = font("georgiab", 84)
     lines = textwrap.wrap(title, 22)[:3]
     y = 200
     for ln in lines:
         d.text((60, y), ln, font=big, fill=INK)
         y += 100
-    d.text((60, y + 10), str(year), font=ImageFont.truetype("C:/Windows/Fonts/georgia.ttf", 60), fill="#55554F")
+    d.text((60, y + 10), str(year), font=font("georgia", 60), fill="#55554F")
     d.rectangle((0, H - 90, W, H), fill=INK)
-    d.text((60, H - 68), tag, font=ImageFont.truetype("C:/Windows/Fonts/arialbd.ttf", 40), fill=PAPER)
+    d.text((60, H - 68), tag, font=font("arialbd", 40), fill=PAPER)
     OUT.mkdir(parents=True, exist_ok=True)
     im.save(OUT / name, quality=88)
     return OUT / name
