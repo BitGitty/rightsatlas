@@ -23,6 +23,10 @@ ROOT = Path(__file__).resolve().parent.parent
 MONEY = ROOT / "data" / "money.json"
 CREDS = Path(r"D:\shared-tools\alertmail\creds.json")
 SEEN = ROOT / "data" / "nan_seen.json"        # gitignored: Message-IDs of her mails already handled
+# 12-25 owner: "if she writes mail or telegram u better be able to respond" -> her NON-RightsAtlas mails too
+NANMAIL = Path(r"D:\shared-tools\nanmail")
+SEEN_OTHER = NANMAIL / "seen.json"
+RAW = {}
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 SENDER = "nanwiin@gmail.com"
 KOFI_RE = re.compile(r"https?://(?:www\.)?ko-fi\.com/([A-Za-z0-9_]{3,40})\b")
@@ -68,6 +72,7 @@ def fetch_replies() -> list:
         msg = email.message_from_bytes(data[0][1])
         subj = str(email.header.make_header(email.header.decode_header(msg.get("Subject", ""))))
         out.append((msg.get("Message-ID", "").strip(), subj, body_text(msg)))
+        RAW[out[-1][0]] = msg
     m.logout()
     return out
 
@@ -82,6 +87,41 @@ def new_messages(msgs, seen):
     """12-16 owner: 'make sure u get notified and act upon her request'. Her 12-14 reply sat unread 2 days
     (only links were parsed, her PayPal problem was never seen). Every new RightsAtlas mail from her -> handled."""
     return [(i, s, t) for i, s, t in msgs if i and i not in seen and "rightsatlas" in s.lower()]
+
+
+def other_messages(msgs, seen):
+    """Her mails that are NOT about RightsAtlas (Cargo Sort bank deposit, anything new)."""
+    return [(i, s, t) for i, s, t in msgs if i and i not in seen and "rightsatlas" not in s.lower()]
+
+
+def handle_other(msgs):
+    """One new non-RightsAtlas mail per run -> headless Claude answers her in the same thread (NAN_MAIL.md).
+    First run only records what exists (so old mails are never answered twice)."""
+    if not SEEN_OTHER.exists():
+        SEEN_OTHER.write_text(json.dumps(sorted(i for i, _, _ in msgs if i)), encoding="utf-8")
+        return
+    seen = set(json.loads(SEEN_OTHER.read_text(encoding="utf-8")))
+    fresh = other_messages(msgs, seen)
+    if not fresh:
+        return
+    i, s, t = fresh[0]
+    photos = []
+    msg = RAW.get(i)
+    if msg is not None:
+        for n, p in enumerate(msg.walk()):
+            if p.get_content_maintype() == "image" and p.get_payload(decode=True):
+                f = NANMAIL / f"photo_{n}.{p.get_content_subtype() or 'jpg'}"
+                f.write_bytes(p.get_payload(decode=True)); photos.append(str(f))
+    head = f"MSGID: {i}\nSUBJECT: {s}\n" + "".join(f"PHOTO: {f}\n" for f in photos)
+    (NANMAIL / "latest.txt").write_text(head + "\n" + own_text(t) + "\n", encoding="utf-8")
+    subprocess.run([sys.executable, r"D:\shared-tools\alertmail\alertmail.py", "--name", "Nan wrote (not RightsAtlas)"],
+                   input=f"Nan wrote ({s}). Claude is answering her in the same thread now.\n\n{own_text(t)}",
+                   text=True, encoding="utf-8")
+    import deploy_guard
+    deploy_guard.start_claude("Follow D:\\shared-tools\\nanmail\\NAN_MAIL.md exactly. Nan's new mail is in "
+                              "D:\\shared-tools\\nanmail\\latest.txt")
+    seen.add(i)
+    SEEN_OTHER.write_text(json.dumps(sorted(seen)), encoding="utf-8")
 
 
 def handle_new(msgs):
@@ -124,6 +164,7 @@ def check():
     assert parse("pub-123 is too short") == {}
     m = [("<a>", "Re: RightsAtlas: 2 accounts", "x"), ("<b>", "Re: Application for PM", "y"), ("<c>", "RE: RIGHTSATLAS", "z")]
     assert [i for i, _, _ in new_messages(m, {"<c>"})] == ["<a>"], "new + RightsAtlas subject only"
+    assert [i for i, _, _ in other_messages(m, {"<x>"})] == ["<b>"], "other = not RightsAtlas, not seen"
     assert own_text("PayPal error\n\nOn Sun, Dec 13, 2026 at 5:24 PM Bit Git <b@x> wrote:\n> Hi") == "PayPal error"
     print("money_inbox self-check passed")
 
@@ -136,6 +177,7 @@ def main() -> int:
     rc = links(msgs)
     if "--dry" not in sys.argv:
         handle_new(msgs)
+        handle_other(msgs)
     return rc
 
 
