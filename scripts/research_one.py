@@ -193,6 +193,35 @@ def next_rows(count=1, only_id=None):
     return todo[:count]
 
 
+ENRICH_NOTE = json.loads(Path("D:/rightsatlas-private/enrich_notes_1225.json").read_text(encoding="utf-8"))["*"] \
+    if Path("D:/rightsatlas-private/enrich_notes_1225.json").exists() else ""
+
+
+def enrich_films(count=1) -> list:
+    """12-25 owner 'go' (b): published film pages Google crawled or found but did NOT index (weekly
+    gsc_index_check.py CSV). Used when the topic list and thin pages are empty (research sat idle ~18 h/day).
+    Crawled-not-indexed first; a page is not re-enriched within 30 days."""
+    csvp = next((p for p in (Path("D:/rightsatlas-private/index_status.csv"),
+                             Path("D:/rightsatlas-private/index_status_1225.csv")) if p.exists()), None)
+    if not csvp or not ENRICH_NOTE:
+        return []
+    import csv
+    since = (date.today() - timedelta(days=30)).isoformat()
+    recent = {json.loads(l)["id"] for l in (RUNS.read_text(encoding="utf-8").splitlines() if RUNS.exists() else [])
+              if json.loads(l)["date"] >= since and json.loads(l)["result"] in ("refreshed", "blocked")}
+    rank = {"Crawled - currently not indexed": 0, "Discovered - currently not indexed": 1}
+    rows = sorted((rank[r["state"]], r["url"]) for r in csv.DictReader(open(csvp, encoding="utf-8"))
+                  if r["state"] in rank and "/film/" in r["url"])
+    out = []
+    for _, url in rows:
+        fid = url.rstrip("/").rsplit("/", 1)[-1]
+        if fid not in recent and (FILMS / f"{fid}.json").exists():
+            out.append(json.loads((FILMS / f"{fid}.json").read_text(encoding="utf-8")))
+        if len(out) >= count:
+            break
+    return out
+
+
 def thin_films(count=1) -> list:
     """Published dossiers with 3+ layers never researched (60 of 103 on 2026-10-05: only the
     print layer was done). In-season ones first, then the longest unverified."""
@@ -419,9 +448,20 @@ def link_dead(url: str) -> bool:
         return False
 
 
+def hedge_to_undetermined(cand: dict) -> None:
+    """12-25: the model sometimes invents a hedge status ('unverified', 'probably_pd', 'likely_pd') on a SIDE
+    layer and the whole dossier was blocked (5 titles in a week, King Kong's refresh too). A side layer it could
+    not settle is honestly 'undetermined' (a refresh then keeps the live page's settled layer). The print
+    layer is the page's answer, so a hedge there still blocks."""
+    for k, L in (cand.get("layers") or {}).items():
+        if k != "print" and isinstance(L, dict) and L.get("status") not in set(engine.STATUSES) - {"likely_pd"}:
+            L["status"] = "undetermined"
+
+
 def finish(cand: dict, verify=True):
     """Verify links, run both gates. Returns (candidate, blocking_reasons)."""
     cand.pop("_prefill", None)
+    hedge_to_undetermined(cand)
     cand["watch"] = [w for w in cand.get("watch", []) if not verify or archive_ok(w.get("url"))]
     reasons = qc_candidate.qc(cand) + promote_candidate.gate(cand)
     # 2026-12-13: Felix 1919 said "the 95-year rule does not apply" (true) but tests t16 bans the phrase for
@@ -643,6 +683,12 @@ def main() -> int:
                   "country": d.get("country", "US")}, d) for d in thin_films(n)]
         if jobs:
             print("no new titles left: refreshing thin pages instead")
+    if not jobs and "--auto" in args:
+        # 12-25: still nothing -> deepen pages Google skipped instead of sitting idle
+        jobs = [({"id": d["id"], "title": d["title"], "year": d["year"], "country": d.get("country", "US"),
+                  "enrich": ENRICH_NOTE}, d) for d in enrich_films(n)]
+        if jobs:
+            print("no new titles or thin pages: deepening pages Google did not index")
     if not jobs:
         print("nothing left to research")
         if "--auto" in args:   # leave a record so the daily status names the real cause, not "did not run"

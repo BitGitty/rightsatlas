@@ -2,10 +2,10 @@
 
 Asks Google's URL Inspection API about every URL in the live sitemap and keeps the answer in
 D:/rightsatlas-private/index_status.json (+ .csv). research_status.py shows one line from it daily and
-re-runs this when the file is older than 7 days. 12-25 finding: only 149 of 379 pages were indexed.
+warns when it is older than 9 days (weekly task RightsAtlas-IndexCheck runs it). 12-25 finding: only 149 of 379 pages were indexed.
 
   python scripts/gsc_index_check.py          # run now
-  python scripts/gsc_index_check.py --line   # the report line (re-runs if stale)
+  python scripts/gsc_index_check.py --line   # the report line (reads the last result)
   python scripts/gsc_index_check.py --check  # offline self-check of the line logic
 """
 import collections, csv, json, re, sys, urllib.request
@@ -55,10 +55,14 @@ def line(res: dict) -> str:
 
 
 def report_line() -> str:
+    """Read-only: a full check takes ~30 min (379 URLs), longer than the status task's limit, so the weekly task
+    RightsAtlas-IndexCheck (Sun 03:00) runs it. A result older than 9 days = that task is not running: WARN."""
     try:
         res = json.loads(OUT.read_text()) if OUT.exists() else None
-        if not res or (date.today() - date.fromisoformat(res["date"])).days >= 7:
-            res = run()
+        if not res:
+            return "WARN Google index: no weekly check result yet (task RightsAtlas-IndexCheck)"
+        if (date.today() - date.fromisoformat(res["date"])).days >= 9:
+            return "WARN Google index check is stale (last " + res["date"] + "): " + line(res)
         return line(res)
     except Exception as ex:
         return f"WARN Google index check failed: {type(ex).__name__}: {str(ex)[:100]}"

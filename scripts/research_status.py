@@ -152,7 +152,10 @@ def research_quality():
         # 12-23: one gate reason blocked 57 runs in 2 weeks unnoticed (the gate itself was wrong for foreign and
         # 1964+ films). A reason that repeats 10+ times in 7 days is a pattern to look at, not bad luck.
         from collections import Counter
-        top = Counter(str((r.get("reasons") or ["?"])[0])[:80] for r in rows if r["result"] == "blocked").most_common(1)
+        # blocks for the renewal-citation reason before that gate fix (12-23) are history, not a live pattern
+        top = Counter(str((r.get("reasons") or ["?"])[0])[:80] for r in rows if r["result"] == "blocked"
+                      and not (r["date"] < "2026-12-23" and "renewal-registration citation" in str(r.get("reasons")))
+                      ).most_common(1)
         if top and top[0][1] >= 10:
             line += f"\nWARN same block reason {top[0][1]}x in 7 days: {top[0][0]} (gate or prompt problem?)"
         return line
@@ -216,6 +219,10 @@ def traffic():
     # 12-25 owner 'go' (c): traffic is capped by Google indexing; weekly URL Inspection of the whole sitemap
     import gsc_index_check
     line += "\n" + gsc_index_check.report_line()
+    # 12-25 owner 'go' (a): one-time PD Day outreach task (RightsAtlas-PDOutreach, 28 Dec 22:00) - shout if it never sent
+    olog = Path("D:/rightsatlas-private/promo/outreach_log.jsonl")
+    if date.today() >= date(2026, 12, 29) and olog.exists() and "pdday2027" not in olog.read_text(encoding="utf-8"):
+        line += "\nWARN PD Day outreach e-mails were not sent (see D:/rightsatlas-private/promo/outreach_send.log)"
     return line
 
 
