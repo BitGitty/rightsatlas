@@ -1,0 +1,74 @@
+{
+  "id": "easy-street-1917",
+  "title": "Easy Street",
+  "year": 1917,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Wikipedia gives the release date as January 22, 1917 and the distributor as Mutual Film Corporation. Cornell's chart lists works first published in the US before 1931 as 'In the public domain due to copyright expiration', with no conditions.",
+          "source": "Wikipedia, Easy Street (1917 film); Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://en.wikipedia.org/wiki/Easy_Street_(1917_film)"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Term rule only: Cornell lists works published in the US before 1931 as public domain by copyright expiration, with no conditions.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Wikipedia page's Sound version section says: in 1932 Amedee Van Beuren of Van Beuren Studios purchased Chaplin's Mutual comedies, added music by Gene Rodemich and Winston Sharples and sound effects, and re-released them through RKO Radio Pictures. I did not check copyright registration or renewal records for that 1932 score, so its status is unverified. Any score on a given modern copy is a separate work. Check which score a copy carries before reusing its audio.",
+          "source": "Wikipedia, Easy Street (1917 film)",
+          "url": "https://en.wikipedia.org/wiki/Easy_Street_(1917_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's infobox credits the writing to Charlie Chaplin, Vincent Bryan and Maverick Terrell. I found no source work named on that page. I did not check the AFI catalog or a filmography, so I cannot say the story has no underlying source work. The story layer stays undetermined.",
+          "source": "Wikipedia, Easy Street (1917 film)",
+          "url": "https://en.wikipedia.org/wiki/Easy_Street_(1917_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": null,
+    "diy_links": []
+  },
+  "watch": [],
+  "editorial": "Easy Street is a short Chaplin comedy (19 minutes in the US) released on January 22, 1917 by the Mutual Film Corporation. Chaplin plays the Derelict, Edna Purviance the Mission Worker and Eric Campbell the Bully.\n\nThe 1917 print is public domain in the US: Cornell lists works first published before 1931 as public domain by copyright expiration. The trap is the audio. In 1932 Amedee Van Beuren bought Chaplin's Mutual comedies and re-released them through RKO with added music by Gene Rodemich and Winston Sharples and sound effects. I did not verify the copyright status of that 1932 score. A copy carrying that track, or any newer score, adds material that may be protected. I also did not confirm whether the story rests on an earlier source work, so that layer is undetermined. Check which version you are copying, and use the picture with your own music.",
+  "faq": [
+    [
+      "Can I reuse Easy Street footage in a commercial video?",
+      "The 1917 picture is public domain in the US under Cornell's before-1931 rule. The risk is in what a given copy adds. Some copies carry the 1932 RKO-era music and effects or a modern score, and those are separate works whose status I did not verify. I also did not confirm whether an underlying source work exists. Use a clean silent copy and add your own music."
+    ],
+    [
+      "Does a modern restoration or upload of Easy Street have its own copyright?",
+      "A faithful copy of a public-domain film adds no new US copyright. New material can still be protected, such as a new score, new or translated intertitles, or added commentary. I did not confirm a specific modern restoration, so check the credits of the copy you use."
+    ]
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "salome-1923",
+  "title": "Salome",
+  "year": 1923,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film released in 1922-1923 (Nazimova Productions). Anything published in the US before 1931 is in the public domain through copyright expiration, so no renewal search is needed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1923 film was silent, so the images carry no soundtrack of their own. Any music on a modern copy is a separate recording or composition. For example, one Internet Archive upload adds three soundtracks, one of them improvised by 'Aphir'. Check the rights in whichever score you use.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/details/salome-1923_202507"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts Oscar Wilde's play Salome, written in 1891 and first published in 1893 (French; English translation 1894). A work published before 1931 is in the public domain in the US by term expiry, so the source play is free.",
+          "source": "Wikipedia, Salome (play); Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Lorber issued a digitally restored version in the 'Pioneers: First Women Filmmakers' box set in November 2018. A faithful restoration adds no new US copyright in the images. New scores, new or translated titles and other added material on a restoration can be protected, so check each release.",
+          "source": "Wikipedia, Salomé (1923 film)",
+          "url": "https://en.wikipedia.org/wiki/Salome_(1923_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1950,
+      1951,
+      1952
+    ],
+    "negative_result": "Not needed. The film was published before 1931, so it is public domain by term expiry and no renewal search applies.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “Salome”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org), Motion Pictures volumes",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/salome-1923-alla-nazimova-and-mitchell-lewis",
+      "label": "Salome (1923), Alla Nazimova and Mitchell Lewis",
+      "quality": "Internet Archive video upload; no score credit in the metadata"
+    },
+    {
+      "url": "https://archive.org/details/salome-1923_202507",
+      "label": "Salomé (1923), upload with added soundtracks",
+      "quality": "Internet Archive video upload with three uploader-added soundtracks, so the audio is not original"
+    }
+  ],
+  "editorial": "Salome is Alla Nazimova's 1923 silent adaptation of Oscar Wilde's play, made by her own company, Nazimova Productions. Charles Bryant is credited as director, and Natacha Rambova did the costumes. Both Nazimova and Rambova cited Aubrey Beardsley's illustrations as the look they were after. The Library of Congress selected it for the National Film Registry in December 2000. The Museum of Modern Art holds a preserved copy. It is a standard source for anyone making work about early queer cinema, Beardsley-style design or silent-era costume.\n\nThe film was published before 1931, so the images are in the public domain by term expiry, and so is Wilde's play, which he wrote in 1891 and which was first published in 1893 (French; English translation 1894). The trap is what gets laid on top of the picture. Modern copies often carry a new score, such as the soundtracks added to one Internet Archive upload. Restored releases like Kino Lorber's 2018 'Pioneers: First Women Filmmakers' set may add new titles or music, and those additions can be protected. If you take footage from a disc or an archive upload, use the picture and score it yourself, or confirm the music's source. I found no active trademark, but I did not search for one.",
+  "faq": [
+    [
+      "Can I use footage from Salome (1923) in my own video?",
+      "Yes for the picture. The film was published before 1931, so the images are public domain in the US by term expiry. Don't take the music along with it. Scores on modern copies are separate recordings or compositions, and restored releases may add new titles."
+    ],
+    [
+      "Is it safe to use Kino Lorber's restored version?",
+      "The restoration adds no new US copyright to the film's own images, because a faithful restoration is not an original authorship. Anything the release adds, such as a new score or newly made title cards, can be protected. Check what each release added and keep it out of your cut. Don't rip a copy-protected disc, since circumventing it can break 17 U.S.C. 1201."
+    ]
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "id": "west-of-zanzibar-1928",
+  "title": "West of Zanzibar",
+  "year": 1928,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released by MGM and published in the US in 1928. Its 95-year term ended on 31 December 2023, so it has been in the public domain since 1 January 2024. The Cornell chart lists works published before 1931 as public domain by copyright expiration, so no renewal search is needed.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1928 MGM release carried a synchronized musical score with sound effects and no audible dialogue. That original track was published in 1928 and is free by term. Some modern copies carry newly composed scores. For example, one Internet Archive copy credits music composed and copyrighted by Edward Rolf Boensnes. A new score is a separate work and can be protected.",
+          "source": "Internet Archive item page (WeatOfZanzibar); Wikipedia, West of Zanzibar (1928 film)",
+          "url": "https://archive.org/details/WeatOfZanzibar"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the 1926 play Kongo by Chester De Vonde and Kilbourn Gordon (the Wikipedia page spells the first author's name \"Charles de Vonde\"). This dossier did not check whether the play was published, when, or whether it was renewed. The film's 1928 publication does not settle the play's status, so the play is not cleared here.",
+          "source": "Wikipedia, West of Zanzibar (1928 film)",
+          "url": "https://en.wikipedia.org/wiki/West_of_Zanzibar_(1928_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia's Home media section reports that MGM Home Video released the film with the synchronized score on laser disc in 1993, that a DVD followed in 2012 in the Warner Archive Collection, and that a 35mm positive print is held in the George Eastman Museum film archive. Wikipedia cites silentera.com and lonchaney.org for this; this dossier did not check those sources, so treat these details as unverified. A faithful transfer of a public-domain print adds no new US copyright. New scores, new titles or other added material on a given release can still be protected.",
+          "source": "Wikipedia, West of Zanzibar (1928 film), Home media section",
+          "url": "https://en.wikipedia.org/wiki/West_of_Zanzibar_(1928_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": "Not applicable: the film was published in 1928 and its 95-year term ended on 31 December 2023. No renewal search was run.",
+    "diy_links": []
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/west-of-zanzibar-1928",
+      "label": "West of Zanzibar (1928), Internet Archive, marked Public Domain Mark 1.0",
+      "quality": "full film"
+    },
+    {
+      "url": "https://archive.org/details/WeatOfZanzibar",
+      "label": "West of Zanzibar, Lon Chaney (silent), Internet Archive, with a score credited as copyrighted by Edward Rolf Boensnes",
+      "quality": "full film, added score"
+    }
+  ],
+  "editorial": "West of Zanzibar is a 1928 MGM melodrama directed by Tod Browning and starring Lon Chaney. A paralyzed magician follows the man who crippled him to Africa to seek revenge. It is based on the 1926 play Kongo by Chester De Vonde and Kilbourn Gordon. The Internet Archive holds a copy marked Public Domain Mark 1.0.\n\nThe film was published in 1928. Its 95-year term ended on 31 December 2023, so the picture itself is free by term and no renewal check is needed. The play it is based on has not been checked, and its status is separate. The trap is the sound. The MGM release had a synchronized score and effects but no audible dialogue, and some online copies carry a newly composed score. One Internet Archive copy credits music composed and copyrighted by Edward Rolf Boensnes. Home-video releases such as the reported 1993 laser disc and 2012 Warner Archive DVD are also worth checking before you lift anything from them. Use the images, and clear or replace any score and any added titles.",
+  "faq": [
+    [
+      "Can I use West of Zanzibar in my own video?",
+      "Yes, you can use the 1928 picture. It was published before 1931 and its 95-year term ended on 31 December 2023. Check the soundtrack on your source copy. If it has a newly composed score, that score is protected separately, so use a copy without it or add your own music."
+    ],
+    [
+      "Is the 1932 remake Kongo free too?",
+      "This dossier does not clear it. The 1932 sound film Kongo is a separate work, and its status has not been checked here. The status of the 1926 play it shares with this film has not been checked either."
+    ]
+  ]
+}
