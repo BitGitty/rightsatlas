@@ -40,10 +40,36 @@ def release_one(today: str, pending: Path, films: Path, state: Path, priority=()
     return pick.stem
 
 
+# Owner 12-26 "yes": on Public Domain Day the whole new class goes live at once (search peak), then back to 1/day.
+ONE_TIME = {"2027-01-01": 1931}
+
+
+def release_class(today: str, pending: Path, films: Path, state: Path, one_time=ONE_TIME) -> list:
+    """On a listed day, move every pending dossier of that year into films/, once. Returns the ids."""
+    year = one_time.get(today)
+    st = json.loads(state.read_text(encoding="utf-8")) if state.exists() else {}
+    if not year or today in st.get("class_releases", {}):
+        return []
+    ids = []
+    for p in sorted(pending.glob("*.json")):
+        try:
+            if json.loads(p.read_text(encoding="utf-8")).get("year") == year:
+                shutil.move(str(p), str(films / p.name))
+                ids.append(p.stem)
+        except (ValueError, OSError):
+            continue
+    st.setdefault("class_releases", {})[today] = ids
+    state.write_text(json.dumps(st, indent=2), encoding="utf-8")
+    return ids
+
+
 def main() -> int:
     PENDING.mkdir(parents=True, exist_ok=True)
     sys.path.insert(0, str(Path(__file__).resolve().parent))
     import seasons
+    cls = release_class(date.today().isoformat(), PENDING, FILMS, STATE)
+    if cls:
+        print(f"drip: Public Domain Day class release, {len(cls)} films: {', '.join(cls)}")
     released = release_one(date.today().isoformat(), PENDING, FILMS, STATE, seasons.deadlines())
     n_left = len(list(PENDING.glob("*.json")))
     print(f"drip: released {released} -> data/films/ ({n_left} left)" if released
@@ -65,7 +91,13 @@ def demo():
         (pend / "c-1922.json").write_text("{}"); time.sleep(0.02)
         (pend / "x-1925.json").write_text("{}")
         assert release_one("2026-07-21", pend, films, state, {"x-1925"}) == "x-1925"  # in season first
-        print("OK drip demo: FIFO order + 1/day gate work")
+        (pend / "p-1931.json").write_text('{"year": 1931}')
+        (pend / "q-1931.json").write_text('{"year": 1931}')
+        assert release_class("2026-12-31", pend, films, state, {"2027-01-01": 1931}) == []      # not the day
+        assert release_class("2027-01-01", pend, films, state, {"2027-01-01": 1931}) == ["p-1931", "q-1931"]
+        assert (pend / "c-1922.json").exists()                                                  # other years wait
+        assert release_class("2027-01-01", pend, films, state, {"2027-01-01": 1931}) == []      # once only
+        print("OK drip demo: FIFO order + 1/day gate + one-time class release work")
 
 
 if __name__ == "__main__":
