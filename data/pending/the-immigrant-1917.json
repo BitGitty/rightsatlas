@@ -1,0 +1,98 @@
+{
+  "id": "the-immigrant-1917",
+  "title": "The Immigrant",
+  "year": 1917,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released 17 June 1917 by Mutual Film Corporation. A US work published before 1931 is public domain through copyright expiration (Cornell chart). A 1917 work had at most 75 years, so it was free by 1 January 1993. No renewal search is needed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film was silent. Modern copies often carry newer music. The Internet Archive item the-immigrant-1917 credits its music to Timothy Brock (\"Music Composed and Conducted by Timothy Brock\"). The image is free, but a recording or score added later is a separate work. Check the terms of each copy's soundtrack before reuse.",
+          "source": "Internet Archive metadata for the-immigrant-1917",
+          "url": "https://archive.org/metadata/the-immigrant-1917"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia says that in 1932 Amedee Van Beuren of Van Beuren Studios bought Chaplin's Mutual comedies, added music by Gene Rodemich and Winston Sharples and sound effects, and re-released them through RKO Radio Pictures. It says Chaplin had no legal recourse to stop that release.",
+          "source": "Wikipedia, The Immigrant (1917 film), Sound version section",
+          "url": "https://en.wikipedia.org/wiki/The_Immigrant_(1917_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The story is an original Chaplin work, first made public with the film's 17 June 1917 release, so it is covered by the same term expiry as the print.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The Internet Archive description credits the film as \"Written, Directed, and Produced by Charles Chaplin\". No underlying source work is named there.",
+          "source": "Internet Archive metadata for the-immigrant-1917",
+          "url": "https://archive.org/metadata/the-immigrant-1917"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "One Internet Archive item says the film was restored by Fondazione Cineteca di Bologna and Lobster Films from a safety full-aperture duplicate negative in the Blackhawk Collection. It says the work was done at L'Immagine Ritrovata in 2012, after scanning at Technicolor Digital Services in 2011. A faithful restoration adds no new US copyright in the image. Any new score, new titles or added material in a restored release can be protected.",
+          "source": "Internet Archive metadata for the restored upload",
+          "url": "https://archive.org/metadata/charlie-chaplin-.-the-immigrant-1917-restored-silent-short-film-noir-comedy"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": null,
+    "diy_links": []
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/charlie-chaplin-.-the-immigrant-1917-restored-silent-short-film-noir-comedy",
+      "label": "The Immigrant (1917), Cineteca di Bologna / Lobster Films restoration",
+      "quality": "restored"
+    },
+    {
+      "url": "https://archive.org/details/the-immigrant-1917",
+      "label": "The Immigrant (1917), with a Timothy Brock score",
+      "quality": "good"
+    }
+  ],
+  "editorial": "The Immigrant is a Chaplin two-reeler for the Mutual Film Corporation, released on 17 June 1917. Chaplin wrote, directed and produced it. Edna Purviance, Eric Campbell, Albert Austin and Henry Bergman are in the cast. It follows the Tramp on a rough sea crossing and then into trouble on arrival in America. It was added to the US National Film Registry in 1998, so clean sources are easy to find.\n\nThe picture itself is public domain in the US because of its age. The trap is the sound. Wikipedia says that in 1932 Van Beuren bought the Mutual comedies and re-released them with added music by Gene Rodemich and Winston Sharples, and that Chaplin had no legal recourse to stop it. Newer releases carry newer scores, such as the Timothy Brock one on one Internet Archive copy. Restored copies can also carry added titles. Take the images and put your own music under them, or confirm the terms of the soundtrack you use.",
+  "faq": [
+    [
+      "Can I use The Immigrant (1917) in my own video?",
+      "Yes for the picture. It was published in 1917, which is well past the US term, and the Cornell chart treats US works from before 1931 as expired. The music on a given copy is a separate matter, so use a copy with no score or add your own."
+    ],
+    [
+      "Does the Cineteca di Bologna restoration give anyone rights over the film?",
+      "Not over the film image. A faithful restoration adds no new US copyright to a public-domain print. Anything the restorers added, such as a new score or new titles, can be protected on its own, so check what is added in the copy you take."
+    ]
+  ]
+}

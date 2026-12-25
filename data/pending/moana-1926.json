@@ -1,0 +1,98 @@
+{
+  "id": "moana-1926",
+  "title": "Moana",
+  "year": 1926,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "A US work published in 1926 had its copyright term expire by 1 January 2022 at the latest, even if it was renewed. The Cornell chart lists works published before 1931 as public domain by copyright expiration. Cornell is cited here for the term rule only.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Publication in 1926: the film was released in the US by Paramount Pictures on 7 January 1926. This is a secondary source. The AFI Catalog page could not be fetched (HTTP 403).",
+          "source": "Wikipedia (secondary, context only)",
+          "url": "https://en.wikipedia.org/wiki/Moana_(1926_film)"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1926 release was silent. Any music or soundtrack on a modern copy, including the 1980 'Moana with Sound' track made by Monica Flaherty, is a separate later work and is not covered by the print's term expiry.",
+          "source": "Wikipedia (secondary, context only)",
+          "url": "https://en.wikipedia.org/wiki/Moana_(1926_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was published in 1926, so its US term has expired (Cornell chart).",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia describes the film as a 1926 American silent documentary, or more strictly a work of docufiction, shot in Samoa by Robert Flaherty. No earlier source work is named there, so no separate source copyright is known. Secondary source only.",
+          "source": "Wikipedia (secondary, context only)",
+          "url": "https://en.wikipedia.org/wiki/Moana_(1926_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Later versions add material that can carry new copyright: the 1980 sound version by Monica Flaherty, and the 2014 restoration by Bruce Posner and Sami van Ingen with sound by Lee Dichter, shown at the New York Film Festival on 30 September 2014. A faithful restoration of the images adds no new copyright, but the added soundtrack and any new titles can be protected.",
+          "source": "Wikipedia (secondary, context only)",
+          "url": "https://en.wikipedia.org/wiki/Moana_(1926_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": "No renewal search was run and none is needed for the conclusion. A 1926 US work would have needed renewal in 1953-54 to last 95 years, but even a renewed 1926 work's 95-year term ended on 31 December 2021.",
+    "diy_links": [
+      {
+        "label": "Cornell chart: US copyright term and public domain",
+        "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/moana-1926-by-robert-j.-flaherty",
+      "label": "Moana (1926) by Robert J. Flaherty — Internet Archive",
+      "quality": "unknown; not checked"
+    }
+  ],
+  "editorial": "Moana is Robert Flaherty's film shot in Samoa (Safune, on Savai'i), made after Nanook of the North. Paramount Pictures released it in the US on 7 January 1926. It runs about 85 minutes on seven reels and was made as a silent film with English intertitles. A creator can use the images freely, because a US work published in 1926 has reached the end of its term.\n\nThe trap is the sound. The original had no score. The 1980 'Moana with Sound' version by Monica Flaherty, and the 2014 restoration by Bruce Posner and Sami van Ingen with sound by Lee Dichter, add audio that can be protected. Use a copy of the silent image track, or a copy whose score you can trace, and write your own music. No trademark on the title has been checked, so the title Moana alone does not clear a commercial release.",
+  "faq": [
+    [
+      "Can I upload or sell the 1926 Moana?",
+      "The images and intertitles of the 1926 film are free in the US, since it was published in 1926. Check which copy you use. A copy with the 1980 or 2014 sound track includes audio that may still be protected."
+    ],
+    [
+      "Does the Disney film of the same name matter?",
+      "This dossier covers Flaherty's 1926 film only. The title Moana is also a name used by other works, and I did not check marks or rights in them. Avoid a title or artwork that could be confused with a newer franchise."
+    ]
+  ]
+}

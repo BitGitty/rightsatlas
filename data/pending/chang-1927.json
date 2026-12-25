@@ -1,0 +1,92 @@
+{
+  "id": "chang-1927",
+  "title": "Chang",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Published in 1927. The Cornell chart lists US works published before 1931 as public domain because their copyright term has expired. The Internet Archive item for the film carries the same rights statement.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1927 film was silent, so the images are free. Any music on a modern copy is a separate recording or composition and needs its own clearance. The Internet Archive lists a 'With Audio' copy of the film, so check what that audio is before reusing it.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/details/chang-a-drama-of-the-wilderness-1927"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Internet Archive metadata describes a documentary about a farmer and his family in northern Thailand. It credits Merian C. Cooper, Ernest B. Schoedsack and, on two of the three items, Achmed Abdullah. I did not confirm whether any separate underlying literary source exists, so this layer is undetermined.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/details/chang-a-drama-of-the-wilderness_1927"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — Motion Pictures volumes",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/chang-a-drama-of-the-wilderness_1927",
+      "label": "Chang: A Drama of the Wilderness (1927), 69 min",
+      "quality": "unverified"
+    },
+    {
+      "url": "https://archive.org/details/chang-a-drama-of-the-wilderness-1927",
+      "label": "Chang (1927), copy listed as 'With Audio', 69 min",
+      "quality": "unverified"
+    }
+  ],
+  "editorial": "Chang: A Drama of the Wilderness is a 1927 feature documentary by Merian C. Cooper and Ernest B. Schoedsack. It follows a farmer and his family in northern Thailand and their struggle to survive. The Internet Archive notes that it was nominated for the Unique and Artistic Production award at the first Academy Awards. A creator might want it as early feature-length documentary footage, or for its wildlife and jungle scenes. The Archive's description also warns that it includes animal violence.\n\nThe 1927 print is public domain in the US through term expiry, with no renewal search needed. The trap is the audio. Internet Archive hosts a copy labelled 'With Audio', and any soundtrack added to a silent film in later years is a separate work. The same goes for new intertitles or other added material. Take the picture from a copy whose added music you can identify, or score it yourself.",
+  "faq": [
+    [
+      "Can I reuse the images from Chang in my own video?",
+      "Yes for the 1927 picture itself. Cornell's chart treats US works published before 1931 as public domain, and the Internet Archive item carries the same rights statement. Check the specific copy you use for added music, new titles or other additions, which can be separately protected."
+    ],
+    [
+      "Is the music on the Internet Archive copy free to use?",
+      "Not automatically. The film was silent, so any score on a modern copy is a later work. Find out who made the audio before you reuse it, or use a score you have cleared."
+    ]
+  ]
+}

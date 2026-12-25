@@ -1,0 +1,99 @@
+{
+  "id": "grass-1925",
+  "title": "Grass",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Published in the US in 1925 (Paramount release, New York premiere at the Criterion Theatre, March 1925). Works published before 1931 are in the public domain in the US by expiry of the 95-year term, as shown in the Cornell copyright term chart updated 1 January 2026. No renewal search is needed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The original 1925 release carried a Hugo Riesenfeld score, which is itself a 1925 work. A modern DVD or streaming copy may carry a newer recorded or composed score, and that is separately protected. Check which score a given copy carries.",
+          "source": "Wikipedia article on the film (background only, not a primary source)",
+          "url": "https://en.wikipedia.org/wiki/Grass_(1925_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is a documentary shot on location with the Bakhtiari migration in Persia. No source work with a separate term was confirmed in the pages checked, so this layer is left undetermined.",
+          "source": "Wikipedia article on the film (background only)",
+          "url": "https://en.wikipedia.org/wiki/Grass_(1925_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Milestone Film and Video obtained rights in 1990, reissued the film theatrically in the early 1990s and released it on video and DVD. A faithful transfer of the PD film adds no new US copyright. Any new score, new or translated titles or added material in those editions can be protected.",
+          "source": "Wikipedia article on the film (background only)",
+          "url": "https://en.wikipedia.org/wiki/Grass_(1925_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953,
+      1954
+    ],
+    "negative_result": "Not needed: the 1925 publication is free by term expiry, so renewal is irrelevant.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org)",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/grass-1925",
+      "label": "Grass: A Nation's Battle for Life (1925), Internet Archive",
+      "quality": "Archive.org item; metadata confirms the 1925 Cooper/Schoedsack film"
+    },
+    {
+      "url": "https://archive.org/details/xd-13934-grass-feature-version-mos-vwr",
+      "label": "Grass, 57-minute feature version (Periscope Film), Internet Archive",
+      "quality": "Archive.org item; metadata confirms the same film, a different cut"
+    }
+  ],
+  "editorial": "Grass is Merian C. Cooper and Ernest B. Schoedsack's 1925 record of a Bakhtiari tribe's seasonal migration across Persia. It follows leader Haidar Khan as about 50,000 people and their herds cross the Karun River and climb Zard Kuh mountain. Paramount distributed it. It was selected for the National Film Registry in 1997. Footage like this suits documentary, education, history and film-studies reuse.\n\nThe 1925 print is free by term: it was published before 1931, so no renewal check applies. The trap is the edition. Milestone obtained rights in 1990 and reissued the film, and modern releases may carry new scores, titles or added material that are protected separately from the film. Use a copy from the Internet Archive or another copy whose score and added material you can identify, and do not rip a copy-protected disc.",
+  "faq": [
+    [
+      "Can I reuse footage from Grass (1925) in my own video?",
+      "Yes for the picture itself. The 1925 print is in the US public domain by term expiry. Check the score and any added titles or material on your source copy, because those can be separately protected."
+    ],
+    [
+      "Does a Milestone or DVD release of Grass have its own copyright?",
+      "A faithful copy of the PD film adds no new US copyright. New scores, translated or new titles, and added material in a modern edition can be protected, so take only the images or use a copy without those additions."
+    ]
+  ]
+}
