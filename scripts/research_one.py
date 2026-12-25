@@ -184,7 +184,18 @@ def next_rows(count=1, only_id=None):
     done = {_key(p.stem) for p in [*FILMS.glob("*.json"), *PENDING.glob("*.json")]} | recently_blocked()
     season = {_key(i): d for i, d in seasons.deadlines().items()}
     cutoff = engine.pd_cutoff_year()
-    todo = [r for r in rows if _key(r["id"]) not in done and r.get("renewal_truth") != "known_renewed"]
+    # 12-26: a new topic batch had 'sunrise-a-song-of-two-humans-1927' while sunrise-1927 was live: also skip a row
+    # whose short title (before ':') + year matches a published/pending dossier under another id
+    short = lambda t: re.sub(r"[^a-z0-9]", "", re.sub(r"^(the|a|an)\s+", "", str(t).lower().split(":")[0]))
+    have_ty = set()
+    for p in [*FILMS.glob("*.json"), *PENDING.glob("*.json")]:
+        try:
+            d = json.loads(p.read_text(encoding="utf-8"))
+            have_ty.add((short(d.get("title")), int(d.get("year") or 0)))
+        except (ValueError, TypeError):
+            pass
+    todo = [r for r in rows if _key(r["id"]) not in done and r.get("renewal_truth") != "known_renewed"
+            and (short(r.get("title")), int(r.get("year") or 0)) not in have_ty]
     # nearest holiday first, then bright-line US titles (term expiry is arithmetic), then demand
     todo.sort(key=lambda r: (
         season.get(_key(r["id"]), "9999"),
