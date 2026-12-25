@@ -48,3 +48,11 @@ data/pending/*.tmp
 data/films/*.tmp
 data/deploy_guard_state.json
 data/nan_seen.json
+*token*.json.*
+*token*.bak
+*token*.txt
+*credential*.json.*
+*.bak
+.wrangler/
+storage_state*.json
+*cookies*.json
