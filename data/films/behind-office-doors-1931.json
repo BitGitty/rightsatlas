@@ -3,17 +3,29 @@
   "title": "Behind Office Doors",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-12-25",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Wikipedia, citing David Pierce (Film History 19(2), 2007), says the film's US copyright was not renewed in its 28th year and that it entered the public domain in 1959. I could not check this against the Catalog of Copyright Entries renewal volumes or the Copyright Office public records. The renewal sections of those volumes were not searched, and the Copyright Office search app could not be queried. The print therefore stays undetermined until the renewal absence is confirmed first-hand.",
-          "source": "Wikipedia, Behind Office Doors (secondary, not primary)",
-          "url": "https://en.wikipedia.org/wiki/Behind_Office_Doors"
+          "type": "registration",
+          "note": "Original registration: 'Behind office doors; from a story by Alan Brener Schultz, screen play by Carey Wilson, directed by Melville Brown. 9 reels.' Copyright 15 March 1931, L 2095, R K O Radio Pictures, Inc. The 28th year of the first term, when renewal had to be made, therefore ran into March 1959.",
+          "source": "Catalog of Copyright Entries, New Series, Part 1, Group 3, 1931, Vol. 4 (March 1931 motion picture entries)",
+          "url": "https://archive.org/details/catalogofcopyri41libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The B entries around 'Behind' were read in the OCR text of both 1958 renewal lists. Jan-June: no entry appears between 'The Beauty Parade' and 'Believe It or Not'. July-Dec: no entry appears between 'The Behavior of Light' and 'The Beloved Bachelor'. Neither place lists a renewal of Behind Office Doors.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1958, Vol. 12, Nos. 1-2 (Jan-June and July-Dec renewal lists)",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The B entries around 'Behind' were read in the OCR text of the Jan-June 1959 renewal list. No entry for Behind Office Doors appears between 'Beauty and the Boss' and 'Behind the Line'. This list covers the end of the renewal period in March 1959. The July-Dec 1959 list was not read for this note.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1959, Vol. 13, Nos. 1-2 (Jan-June renewal list)",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
         }
       ]
     },
@@ -22,54 +34,75 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a 1931 sound film, so the recorded track normally shares the print's copyright status. No separate music copyright was checked. Cue-sheet and publisher status are unknown.",
-          "source": "research note",
-          "url": "https://archive.org/details/BehindOfficeDoors"
+          "note": "This is a sound film, and US law defines a motion picture to include its accompanying sounds (17 U.S.C. 101). The music inside the track was not cleared piece by piece. Wikipedia credits Max Steiner with the music and names the song 'Three Little Words' (Harry Ruby, Bert Kalmar) as nightclub dance music. No cue sheet or separate music registration was checked.",
+          "source": "Wikipedia, Behind Office Doors (secondary)",
+          "url": "https://en.wikipedia.org/wiki/Behind_Office_Doors"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "The film's working title was 'Private Secretary'. It was adapted from the 1929 novel 'Private Secretary' by Alan Schultz. The novel's renewal status was not checked, so the source's copyright status is unknown.",
-          "source": "Wikipedia, Behind Office Doors (citing AFI Catalog)",
-          "url": "https://en.wikipedia.org/wiki/Behind_Office_Doors"
+          "type": "term_expiry",
+          "note": "The source is Alan Brener Schultz's novel 'Private Secretary, the Story of Mary Linden' (New York: Simon and Schuster, 1929). A work published in the US in 1929 is past its copyright term.",
+          "source": "Open Library edition record for the 1929 Simon and Schuster edition",
+          "url": "https://openlibrary.org/books/OL6730058M"
+        },
+        {
+          "type": "term_expiry",
+          "note": "US copyright term chart: works registered or first published in the US before 1931 are in the public domain.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "registration",
+          "note": "The film's registration says it is from a story by Alan Brener Schultz, with screen play by Carey Wilson.",
+          "source": "Catalog of Copyright Entries, 1931, L 2095",
+          "url": "https://archive.org/details/catalogofcopyri41libr"
         }
       ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or characters.",
+          "source": "research note",
+          "url": "https://en.wikipedia.org/wiki/Behind_Office_Doors"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Whether a documented restoration exists has not been established. Any new music, titles or other added material on a particular release could be separately protected.",
+          "source": "research note",
+          "url": "https://archive.org/details/BehindOfficeDoors"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
       1958,
-      1959,
-      1960
+      1959
     ],
-    "negative_result": null,
+    "negative_result": "No renewal of L 2095 (Behind Office Doors, 15 March 1931) was found in the renewal lists inspected in the Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips): Jan-June 1958, July-Dec 1958 and Jan-June 1959. The inspection covered the B entries around 'Behind' in the OCR text of each list.",
     "diy_links": [
       {
-        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Behind Office Doors”, ~1958, 1959, 1960)",
-        "url": "https://publicrecords.copyright.gov/"
-      },
-      {
-        "label": "CCE 1958 Motion Pictures and Filmstrips (archive.org) — check the renewal section",
+        "label": "CCE 1958 Motion Pictures and Filmstrips (archive.org), Jan-June and July-Dec renewal lists",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "CCE 1959 Motion Pictures and Filmstrips (archive.org) — check the renewal section",
+        "label": "CCE 1959 Motion Pictures and Filmstrips (archive.org), Jan-June renewal list",
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
-        "label": "CCE 1931 Motion Pictures (archive.org) — original registration",
+        "label": "CCE 1931 Motion Pictures (archive.org), original registration L 2095",
         "url": "https://archive.org/details/catalogofcopyri41libr"
       }
     ]
@@ -78,18 +111,18 @@
     {
       "url": "https://archive.org/details/BehindOfficeDoors",
       "label": "Behind Office Doors (1931), RKO Radio Pictures, 82 min, black and white",
-      "quality": "Internet Archive upload from 2010, public-domain mark set by the uploader"
+      "quality": "Internet Archive upload from 2010 with sound; original file is a 720x540 AVI"
     }
   ],
-  "editorial": "Behind Office Doors is a 1931 RKO Radio Pictures drama. William LeBaron produced it and Melville W. Brown directed. Mary Astor plays Mary Linden, a private secretary. The picture ran 82 minutes and was released under the working title 'Private Secretary'. It was adapted from Alan Schultz's 1929 novel of that name, with a screenplay by Carey Wilson and adaptation and dialogue by J. Walter Ruben. Creators will find it as an early-sound office melodrama with a recognizable cast, and copies are on the Internet Archive.\n\nThe rights question is renewal. A film released in 1931 was protected for 28 years and needed a renewal filing in 1958 or 1959 to continue. Wikipedia says no renewal was filed, but I could not verify that in the Catalog of Copyright Entries renewal volumes or the Copyright Office records. Until you check those, do not treat the print as cleared. The Internet Archive's public-domain label is the uploader's claim, not a rights finding. The underlying novel's status has also not been checked.",
+  "editorial": "Behind Office Doors is an RKO Radio Pictures drama directed by Melville W. Brown and produced by William LeBaron. Mary Astor plays Mary Linden, who pushes the salesman she secretly loves, played by Robert Ames, into the top job and becomes his secretary. Ricardo Cortez is also in the cast. Carey Wilson wrote the screenplay from Alan Brener Schultz's 1929 novel Private Secretary, the Story of Mary Linden. For anyone cutting an essay on early-1930s office life or Astor's career, it offers 82 minutes of sound-era material.\n\nThe film's copyright, registered as L 2095, dates from 15 March 1931. No renewal for it was found in the Jan-June 1958, July-Dec 1958 or Jan-June 1959 motion picture renewal lists, so the picture's copyright lapsed after its first 28 years. The novel behind it is also out of copyright by age. The catch is the soundtrack: the individual music in it, including the song 'Three Little Words', has not been cleared here piece by piece. A modern release may also carry new material of its own, so work from a copy whose origin you know.",
   "faq": [
     [
-      "Can I use Behind Office Doors in a video or documentary?",
-      "Not yet with confidence. Wikipedia reports that the 1931 copyright was not renewed, but I did not confirm that in the Catalog of Copyright Entries renewal volumes or the Copyright Office public records. Search those yourself first. The Internet Archive's public-domain label is only the uploader's claim."
+      "Can I use clips from Behind Office Doors in a video or documentary?",
+      "The picture itself is public domain in the US: no renewal of its 1931 registration was found in the renewal lists checked. Music is the part to check. The soundtrack's individual compositions were not cleared here, so review them or mute the track if you need certainty. This finding covers the US only."
     ],
     [
-      "Does the Internet Archive copy settle the rights?",
-      "No. The uploader marked it public domain, but that is not a rights determination. The novel 'Private Secretary' (1929) and any music in the soundtrack have also not been checked."
+      "Can I adapt the story, including the novel it came from?",
+      "Schultz's 1929 novel Private Secretary, the Story of Mary Linden is old enough that its US copyright has expired. Work from the 1929 text or the film. Later editions or adaptations could contain new protected material."
     ]
   ]
 }

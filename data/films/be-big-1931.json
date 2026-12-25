@@ -3,66 +3,86 @@
   "title": "Be Big!",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-12-25",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
-          "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Motion Pictures 1958 volume (Jan-Dec 1958). Search method: an archive.org search of the volume text for \"be big\" returned no match. The fetch tool reads only part of a long volume, so this does not show the whole volume was scanned, and OCR errors could hide an entry. Not proof of absence.",
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry, January-June 1958: \"THE CHISELERS, a photoplay in three reels by Metro-Goldwyn-Mayer Distributing Corp. © 9Feb31; L1959. Loew's, Inc. (PWH); 12Feb58; R209025.\" The entry does not name Be Big! or Laurel and Hardy. We identify it as this film because the three-reel length, MGM and the 9 February 1931 copyright date all match. That identification is our inference. The original 1931 registration entry was not read.",
           "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips 1958",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
         },
         {
-          "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Motion Pictures 1959 volume. Search method: an archive.org search of the volume text for \"be big\" returned no match. The fetch tool reads only part of a long volume, so this does not show the whole volume was scanned, and OCR errors could hide an entry. Not proof of absence.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips 1959",
-          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+          "type": "research_note",
+          "note": "Gives \"Copyrighted February 9, 1931\", a release date of 7 February 1931 and a length of 3 reels for Be Big!, matching the renewal entry for The Chiselers.",
+          "source": "Lord Heath, Be Big!",
+          "url": "https://www.lordheath.com/menu1_177.html"
         },
         {
-          "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Motion Pictures 1960 volume. Search method: an archive.org search of the volume text for \"be big\" returned no match. The volume was not read page by page, and OCR errors could hide an entry. Not proof of absence.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips 1960",
-          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+          "type": "research_note",
+          "note": "A work published with notice in 1931 and renewed is protected for 95 years. For this 1931 film the term runs through 31 December 2026, and it enters the US public domain on 1 January 2027.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
           "type": "research_note",
-          "note": "Sound film. No source in this dossier establishes the copyright status of the recorded track separately from the film, so this layer is undetermined and unsupported by evidence.",
+          "note": "Sound film. The recorded track is treated as part of the 1931 film and so shares its renewed term through 31 December 2026. No separate registration or renewal for music was researched, and any independently copyrighted composition heard on the track would need its own check.",
           "source": "RightsAtlas research",
           "url": null
         }
       ]
     },
     "story": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The pages consulted name no earlier novel, play or other source. H.M. Walker is credited as writer. The story and dialogue as expressed in the film are treated as sharing the film's renewed term through 31 December 2026.",
+          "source": "Wikipedia, Be Big!",
+          "url": "https://en.wikipedia.org/wiki/Be_Big!"
+        }
+      ]
     },
     "trademark": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Born Licensing states that Larry Harmon Pictures Corporation is the owner and worldwide licensor of Laurel & Hardy, and that the names and likenesses of Stan Laurel and Oliver Hardy are used under license from it. Born Licensing handles advertising and marketing licensing. Expiry of the film's copyright does not end these claims.",
+          "source": "Born Licensing, Laurel and Hardy",
+          "url": "https://bornlicensing.com/laurel-and-hardy"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Kit Parker Films Blu-ray Laurel & Hardy: The Definitive Restorations (limited reissue) lists its shorts, and Be Big! is not among them. We did not establish whether another modern restoration of this film exists.",
+          "source": "MVD Shop product listing",
+          "url": "https://mvdshop.com/products/laurel-hardy-the-definitive-restorations-blu-ray"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
       1958,
-      1959,
-      1960
+      1959
     ],
-    "negative_result": "Searches of the text of the Catalog of Copyright Entries Motion Pictures volumes for 1958, 1959 and 1960 (archive.org, search for the phrase \"be big\") returned no match. The fetch tool reads only part of a long volume and the 1960 volume was not read page by page, so the volumes were not shown to be fully scanned and OCR errors could hide an entry. This is not conclusive evidence of non-renewal, and a manual check is still needed.",
+    "negative_result": "Not a negative result. No renewal was found under the title \"Be Big\", but the 1958 volume has renewal R209025 (12 February 1958) under the title The Chiselers, matching this film's copyright date, reel count and studio.",
     "diy_links": [
       {
-        "label": "CCE Motion Pictures 1958 (archive.org) - check the Hal Roach renewals by hand",
+        "label": "CCE Motion Pictures 1958 (archive.org) - look up THE CHISELERS, R209025",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
@@ -70,11 +90,7 @@
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
-        "label": "CCE Motion Pictures 1960 (archive.org)",
-        "url": "https://archive.org/details/catalogofcopyr3141213libr"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
@@ -82,19 +98,19 @@
   "watch": [
     {
       "url": "https://archive.org/details/halroachtworeeltalkies",
-      "label": "Hal Roach Two Reel Talkies (1929-1936) compilation; its file list includes a file named '046 Be Big.mp4' (unverified: file contents not checked, and its listed running time of about 28 minutes is not confirmed as the complete 1931 short)",
-      "quality": "compilation item; file metadata lists 640x480, quality unverified"
+      "label": "Hal Roach Two Reel Talkies (1929-1936) compilation, file '046 Be Big.mp4' (about 28 minutes). The film is in US copyright through 31 December 2026; picture content and provenance of this upload were not checked.",
+      "quality": "640x480 MPEG4 per item metadata"
     }
   ],
-  "editorial": "Be Big! is a 1931 Laurel and Hardy two-reel sound comedy made at Hal Roach Studios, directed by James W. Horne. Wikipedia gives its release date as February 7, 1931. A file named '046 Be Big.mp4' is listed in an Internet Archive Hal Roach two-reel compilation, but we have not confirmed that the file is the complete film.\n\nThe rights question is renewal. Searches of the 1958, 1959 and 1960 Catalog of Copyright Entries volumes for \"be big\" found no renewal for Be Big!. Those searches did not cover the volumes page by page, and OCR can miss entries. So the print is not marked verified public domain. Check the Hal Roach renewal pages of those volumes by hand before relying on it.",
+  "editorial": "Be Big! is a three-reel Laurel and Hardy sound comedy produced by Hal Roach and distributed by Metro-Goldwyn-Mayer. It was shot in November and December 1930 and released on 7 February 1931. James W. Horne is named as director in contemporary publicity, although the opening titles credit James Parrott, and H.M. Walker is the credited writer. Roach's company also made extended French and Spanish versions, Les Carottiers and Los Calaveras, each combined with the short Laughing Gravy.\n\nThe trap is the title. A renewal search for \"Be Big\" comes up empty, but the 1958 catalog lists a three-reel MGM photoplay called The Chiselers, copyrighted 9 February 1931 and renewed by Loew's on 12 February 1958. We match it to Be Big! on date, length and studio. That keeps the picture, track and story protected through 31 December 2026, with US public domain status starting on 1 January 2027. Laurel and Hardy's names and likenesses are a separate matter: Larry Harmon Pictures Corporation is reported as their owner and licensor.",
   "faq": [
     [
       "Was Be Big! renewed?",
-      "We found no renewal in text searches of the 1958, 1959 or 1960 Catalog of Copyright Entries volumes. Those searches were not page-by-page and OCR may hide an entry, so a manual page check is still needed."
+      "Yes, on our reading of the record. The 1958 Catalog of Copyright Entries lists renewal R209025 for The Chiselers, a three-reel MGM film with the same 9 February 1931 copyright date as Be Big!. The entry does not use the release title, so the match is an inference from those details."
     ],
     [
-      "Can I use the Internet Archive copy?",
-      "A file named '046 Be Big.mp4' is listed inside a compilation item. We have not confirmed that it is the complete film, and its provenance is not documented here. If the renewal check clears, the film itself may be free to reuse. Clear any added material in a particular transfer before reuse. We found no source on the status of the score and soundtrack, so do not assume they follow the film."
+      "When can I reuse it?",
+      "The 1931 film enters the US public domain on 1 January 2027. Until then, get permission from the rights holder. Afterwards, the original film is free of this copyright in the US, but material added by later releases may be protected, and advertising or merchandise using Laurel and Hardy's names or likenesses may need a license."
     ]
   ]
 }

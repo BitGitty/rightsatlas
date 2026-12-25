@@ -3,7 +3,7 @@
   "title": "M",
   "year": 1931,
   "country": "DE",
-  "last_verified": "2026-12-23",
+  "last_verified": "2026-12-25",
   "byline": null,
   "layers": {
     "print": {
@@ -11,42 +11,66 @@
       "evidence": [
         {
           "type": "uraa_analysis",
-          "note": "Source country Germany. M premiered 11 May 1931 in Berlin and was produced by Nero-Film A.G. German film copyright runs 70 years after the death of the longest-living of the director, screenplay author, dialogue author and film composer (UrhG s.65(2)). Fritz Lang, director and co-writer, died 2 August 1976, so the work was still protected in Germany on 1 January 1996, the URAA restoration date. It was not in the US public domain through expiry of its full term, so US copyright was restored under 17 U.S.C. 104A. A restored work runs for the remainder of the term it would otherwise have had in the US. For a 1931 publication that term ends 31 December 2026, so on today's date (23 December 2026) the print is still protected for about one more week. No US renewal applies to a restored work, and the renewal-hit entries our script found are other films.",
-          "source": "17 U.S.C. 104A, Copyright Office",
+          "note": "Source country: Germany. M premiered on 11 May 1931 in Berlin and was produced by Nero-Film A.G. German film copyright lasts 70 years after the death of the last survivor of the principal director, screenplay author, dialogue author and composer of music written for the film. Director and co-writer Fritz Lang died on 2 August 1976, so the film was still protected in Germany on 1 January 1996 and was not in the US public domain through expiry of a full term. On that basis any US lapse was restored under 17 U.S.C. 104A. A restored work keeps the remainder of the US term it would otherwise have had, which for a 1931 publication is 95 years, running through 31 December 2026. On 25 December 2026 the print is therefore still protected. Restoration does not depend on a US renewal.",
+          "source": "17 U.S.C. 104A, U.S. Copyright Office",
           "url": "https://www.copyright.gov/title17/92chap1.html"
         },
         {
           "type": "research_note",
-          "note": "Duke CSPD lists Fritz Lang's M among the 1931 films that enter the US public domain on 1 January 2027 (works from 1931 were copyrighted through 2026).",
+          "note": "For foreign works first published from 1931 to 1977 that were not in the public domain in the home country on 1 January 1996, and that meet the chart's conditions on US formalities and US publication, the chart gives a US term of 95 years after publication.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's Public Domain Day 2027 page lists M, directed by Fritz Lang, among the films from 1931 and states that works from 1931 enter the US public domain on 1 January 2027. It cautions that this covers the original films, and that later versions might contain newly added copyrighted material.",
           "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2027",
           "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
         },
         {
           "type": "research_note",
-          "note": "German term rule for films: 70 years after the death of the longest-living of director, screenplay author, dialogue author and film composer.",
-          "source": "Urheberrechtsgesetz s.65",
-          "url": "https://www.gesetze-im-internet.de/urhg/__65.html"
+          "note": "German term rule for film works (section 65(2) UrhG): 70 years after the death of the longest-living of the principal director, screenplay author, dialogue author and composer of music composed for the film.",
+          "source": "Urheberrechtsgesetz s.65, dejure.org",
+          "url": "https://dejure.org/gesetze/UrhG/65.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Fritz Lang died on 2 August 1976.",
+          "source": "Wikipedia, Fritz Lang",
+          "url": "https://en.wikipedia.org/wiki/Fritz_Lang"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "likely_restored",
       "evidence": [
         {
           "type": "research_note",
-          "note": "The only music prominent in the film is the whistled theme from Grieg's Peer Gynt, 'In the Hall of the Mountain King', which Lang himself dubbed. The recorded track is part of the film and so follows the print's status. Any modern re-recorded or added score on a restoration is a separate matter.",
+          "note": "Peter Lorre's character whistles Grieg's 'In the Hall of the Mountain King'. Lorre could not whistle, so Lang dubbed the whistling. The recorded soundtrack is part of the 1931 film and follows the print's status, protected in the US through 31 December 2026. Any score or recording added later is a separate matter.",
           "source": "Wikipedia, M (1931 film)",
           "url": "https://en.wikipedia.org/wiki/M_(1931_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "The underlying Grieg composition is much older than the film: written for Peer Gynt in 1875, with Suite No. 1, which includes 'In the Hall of the Mountain King', published in 1888. The composition is free by age in the US; that does not free the film's recording of it before 2027.",
+          "source": "Wikipedia, Peer Gynt (Grieg)",
+          "url": "https://en.wikipedia.org/wiki/Peer_Gynt_(Grieg)"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "likely_restored",
       "evidence": [
         {
           "type": "research_note",
-          "note": "Screenplay by Fritz Lang and Thea von Harbou (died 1 July 1954). No source novel is credited; the film is often said to be inspired by the Düsseldorf killer Peter Kürten, which Lang disputed in a 1963 interview. The screenplay was a 1931 German work whose US status follows the print.",
-          "source": "Wikipedia, M (1931 film); Wikipedia, Thea von Harbou",
+          "note": "The screenplay is by Fritz Lang and Thea von Harbou. No source novel or play is credited on the page consulted. Some critics have said the film is based on the serial killer Peter Kürten; Lang denied this in a 1963 interview. As expressed in the film, the screenplay follows the print's US status through 31 December 2026. Separate script drafts or other texts were not researched.",
+          "source": "Wikipedia, M (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/M_(1931_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Thea von Harbou died on 1 July 1954; M was a collaboration with Lang.",
+          "source": "Wikipedia, Thea von Harbou",
           "url": "https://en.wikipedia.org/wiki/Thea_von_Harbou"
         }
       ]
@@ -60,7 +84,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Restored in 2000 by the Netherlands Film Museum with the Federal Film Archive, Cinemateque Suisse, Kirsch Media and ZDF/ARTE. The 2010 Criterion Collection release added a complete print of the English version and selected scenes from the French version. In 2013 Kino Lorber released a DCP restored by TLEFilms with Archives francaises du film and PostFactory. A faithful restoration adds no US copyright, but added material such as new subtitles, extras or other-language versions may be protected.",
+          "note": "A 2000 restoration was made by the Netherlands Film Museum with the Federal Film Archive, Cinemateque Suisse, Kirsch Media and ZDF/ARTE. The 2010 Criterion Collection release included a complete print of the English version and selected scenes from the French version. A 2013 DCP released by Kino Lorber was restored by TLEFilms with Archives françaises du film and PostFactory. Faithful restoration of the 1931 footage adds no new US copyright, but newly added material such as new subtitles or disc extras may be protected. The status of the other-language versions was not determined.",
           "source": "Wikipedia, M (1931 film)",
           "url": "https://en.wikipedia.org/wiki/M_(1931_film)"
         }
@@ -73,7 +97,7 @@
       1959,
       1960
     ],
-    "negative_result": "Not applicable: M is a German work whose US copyright was restored by the URAA, so no US renewal was ever required. The renewal hits our script found (Terry of the Times, Old English, 55 Quick Millions, etc.) are other films matched on the letter 'M' and do not concern this film.",
+    "negative_result": "A US renewal does not decide this film's status: M is a German work, and URAA restoration applies whether or not it was renewed. The renewal entries matched by the script concern other titles and claimants, such as The Easiest Way, Old English and Quick Millions, and matched on the letter 'M' in names like M. Schenck and M. & M. TV Corp.",
     "diy_links": [
       {
         "label": "US Copyright Office public records (1978+ renewals/assignments)",
@@ -88,24 +112,24 @@
   "watch": [
     {
       "url": "https://archive.org/details/MFritzLangPublicDomainMovies",
-      "label": "M (1931), Fritz Lang, Internet Archive",
-      "quality": "video, multiple formats"
+      "label": "M (1931), Fritz Lang, user upload on Internet Archive (its public domain mark is premature for the US before 2027)",
+      "quality": "640x480 MP4, about 111 minutes"
     },
     {
       "url": "https://archive.org/details/m_20201016",
-      "label": "M (1931), Internet Archive upload, 2.9 GB mp4",
-      "quality": "high-resolution mp4"
+      "label": "M (1931), user upload on Internet Archive; the file name indicates a broadcast copy, and it is still protected in the US through 2026",
+      "quality": "1280x720 MP4, about 107 minutes"
     }
   ],
-  "editorial": "M (M - Eine Stadt sucht einen Mörder) is Fritz Lang's first sound film, written by Lang and Thea von Harbou and produced by Nero-Film A.G. It premiered on 11 May 1931 at the Ufa-Palast am Zoo in Berlin, and reached the US in April 1933 through Foremco Pictures. Peter Lorre's child-killer whistles Grieg's 'In the Hall of the Mountain King', one of the best-known leitmotifs in film. That makes it a useful source for noir, crime and sound-design work.\n\nThe rights trap is timing. M is a German work, so its US copyright was restored on 1 January 1996 under the URAA, and no renewal search can change that. A 1931 publication carries a 95-year US term that ends on 31 December 2026, so as of 23 December 2026 the print is still protected. Duke's Public Domain Day 2027 list names M among the films entering the US public domain on 1 January 2027. Even then, the 2010 Criterion edition's extra material and the 2013 Kino Lorber release's added content are not covered by the film's term. Also check that German and other-country terms still apply outside the US: Lang died in 1976, so German protection runs well beyond this date.",
+  "editorial": "M is Fritz Lang's first sound film, written with Thea von Harbou and produced for Nero-Film, and it premiered at the Ufa-Palast am Zoo in Berlin on 11 May 1931. Peter Lorre plays a child murderer hunted down and brought to justice by Berlin's criminal underworld. The killer's whistled phrase from Grieg's 'In the Hall of the Mountain King' was dubbed by Lang because Lorre could not whistle. Anyone working on crime stories or sound design has a precise model here of a tune used to identify a character.\n\nThe trap is the date. Because M is German and was still protected at home in 1996, the URAA restored its US copyright, and a missing renewal does not help. The 95-year term for a 1931 film runs through 31 December 2026, so the print, its soundtrack and its screenplay as filmed are still protected on 25 December 2026. Duke's Public Domain Day 2027 list names M for 1 January 2027. That date does not automatically clear disc extras, new subtitles or other-language versions, and it does not end German protection, which is measured from Lang's death in 1976.",
   "faq": [
     [
       "Can I use M (1931) in a US project today?",
-      "Not before 1 January 2027. Its US copyright was restored by the URAA and runs through 31 December 2026. From 1 January 2027 the 1931 print is in the US public domain, according to Duke's Public Domain Day 2027 list."
+      "Not on the public domain basis until 1 January 2027. As of 25 December 2026 the US copyright restored under the URAA is still running. From 1 January 2027 the original 1931 film is in the US public domain. Before then you need permission or another legal basis such as fair use."
     ],
     [
-      "Does that make the Criterion or Kino Lorber release free to copy?",
-      "No. A faithful restoration adds no new US copyright, but added material can be protected: the English and French versions on the 2010 Criterion release, new subtitles, commentary and extras. Take footage from the film itself, not the packaging, and do not rip copy-protected discs (17 U.S.C. 1201). Outside the US, German terms still apply until 70 years after Lang's death (1976)."
+      "From 2027, can I copy a Criterion or Kino Lorber disc?",
+      "Use only the original 1931 material. Faithful restoration adds no new US copyright, but extras, new subtitles and other added material may be protected, and the English and French versions need their own check. Breaking a disc's copy protection can violate the DMCA (17 U.S.C. 1201). Outside the US, local terms apply; in Germany the film remains protected until 70 years after Lang's 1976 death."
     ]
   ]
 }
