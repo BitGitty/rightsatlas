@@ -213,6 +213,9 @@ def traffic():
                  else f"\nDatabase: {mb} MB of 500 MB")
     except Exception:
         line += "\nWARN database size could not be read"
+    # 12-25 owner 'go' (c): traffic is capped by Google indexing; weekly URL Inspection of the whole sitemap
+    import gsc_index_check
+    line += "\n" + gsc_index_check.report_line()
     return line
 
 

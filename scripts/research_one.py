@@ -467,6 +467,11 @@ def research(row: dict, old: dict | None = None):
             row = {**row, "refresh_note": "Already published. An independent audit found these problems on this page; "
                    "check each against the primary source yourself and fix it (do not just copy the audit): "
                    + row["audit_fix"]}
+        elif old and row.get("enrich"):   # 12-25: Google crawled the page but did not index it (not unique enough)
+            row = {**row, "refresh_note": "Already published and checked. Google crawled it but chose not to index it, "
+                   "because it adds too little that other sites do not have. Keep every correct fact and citation, "
+                   "and add unique, sourced detail: " + row["enrich"]}
+            skeleton = {k: v for k, v in old.items() if not k.startswith("_")}
         elif old:
             row = {**row, "refresh_note": "Already published, but most layers were never researched "
                    "(status undetermined). Research every layer now; keep existing evidence that is correct."}
@@ -625,7 +630,8 @@ def main() -> int:
                  if "--notes" in args else {})
         olds = [json.loads((FILMS / f"{i}.json").read_text(encoding="utf-8")) for i in ids if (FILMS / f"{i}.json").exists()]
         jobs = [({"id": d["id"], "title": d["title"], "year": d["year"], "country": d.get("country", "US"),
-                  **({"audit_fix": notes[d["id"]]} if notes.get(d["id"]) else {})}, d) for d in olds]
+                  **({("enrich" if "--enrich" in args else "audit_fix"): notes.get(d["id"]) or notes.get("*")}
+                     if notes.get(d["id"]) or notes.get("*") else {})}, d) for d in olds]
     elif refresh:
         jobs = [({"id": d["id"], "title": d["title"], "year": d["year"],
                   "country": d.get("country", "US")}, d) for d in thin_films(n)]
