@@ -158,9 +158,12 @@ def signup_box(text, topic=""):
 def page(title, desc, body, extra_head="", nav=None, path="", subnav="", card="summary", lang="en"):
     canon = f"{HOST}{BASE}{path}"
     T = (lambda en, sp: sp if lang == "es" else en)
+    es_links = (f'<a href="{BASE}es/" class="tab">Películas en español</a>'
+                f'<a href="{BASE}" class="tab" hreflang="en" lang="en">English</a>')
+    # 12-26: phones hide .mainnav, so the Spanish header also needs the ☰ menu (same as English)
     nav_html = main_nav(nav) if lang == "en" else (
-        f'<nav class="mainnav" aria-label="Principal"><a href="{BASE}es/" class="tab">Películas en español</a>'
-        f'<a href="{BASE}" class="tab" hreflang="en" lang="en">English</a></nav>')
+        f'<nav class="mainnav" aria-label="Principal">{es_links}</nav>'
+        f'<details class="mobmenu"><summary aria-label="Menú">☰</summary><nav aria-label="Menú">{es_links}</nav></details>')
     head = f"""<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
