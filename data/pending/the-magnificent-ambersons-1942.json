@@ -1,0 +1,104 @@
+{
+  "id": "the-magnificent-ambersons-1942",
+  "title": "The Magnificent Ambersons",
+  "year": 1942,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, motion pictures, July-December 1969, Renewal Registrations, p. 111: 'The Magnificent Ambersons', a photoplay in 10 reels by RKO Radio Pictures, original copyright 7 July 1942, renewed 11 August 1969 by RKO General, Inc. (proprietor of a work made for hire), renewal R467006. A 95-year term from 1942 runs through the end of 2037.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The Cornell term chart gives works published 1931-1963 with notice and a renewed copyright a term of 95 years after publication.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "R467006 renews the photoplay. We treat the music as heard on its soundtrack as covered by that renewal and therefore not free. No separate registration or renewal for the music was checked.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Bernard Herrmann composed the score and insisted that his credit be removed after the studio heavily edited the music along with the film.",
+          "source": "Wikipedia, The Magnificent Ambersons (film)",
+          "url": "https://en.wikipedia.org/wiki/The_Magnificent_Ambersons_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Booth Tarkington's source novel was published in 1918, before 1931, so its US copyright has expired. This frees the novel only. Material first appearing in the 1942 film remains covered by the film's renewed copyright.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg hosts the text of Tarkington's novel and marks it public domain in the USA. The page's automatically generated summary gives 1918 as the publication year.",
+          "source": "Project Gutenberg ebook 8867",
+          "url": "https://www.gutenberg.org/ebooks/8867"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A December 2018 review of the Criterion Blu-ray describes a new 4K transfer of the 88-minute cut, with added material including interviews, video essays and a booklet. The underlying film is still protected, and newly authored extras may carry their own copyrights.",
+          "source": "ScreenAnarchy, Blu-ray review of Criterion's The Magnificent Ambersons",
+          "url": "https://screenanarchy.com/2018/12/blu-ray-review-peer-into-cinemas-great-missing-link-with-criterions-the-magnificent-ambersons.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1969
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1969 (archive.org): in the July-December issue, see Renewal Registrations, p. 111, for R467006",
+        "url": "https://archive.org/details/catalogofc19693231213libr"
+      },
+      {
+        "label": "US Copyright Office public records databases: check each one's date coverage. The Public Records System lists 1898-1945 and 1978 to present, so it does not cover 1969 filings",
+        "url": "https://www.copyright.gov/public-records/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Magnificent Ambersons is Orson Welles's 1942 adaptation of Booth Tarkington's novel, released by RKO Radio Pictures. It runs 88 minutes against an original cut of 131: the studio took control of the editing, removed footage and shot a happier ending, and the excised negative was later destroyed. Bernard Herrmann's score was cut so heavily that Herrmann insisted on having his credit removed.\n\nThe damage done to the film did not cost RKO its copyright. RKO General renewed it on 11 August 1969 (R467006), so the picture and its soundtrack remain protected in the US through 2037. The trap is the source: Tarkington's 1918 novel is in the public domain, and you can adapt it freely, but that gives you no right to Welles's images, the film's soundtrack or material the film added to the book. Work from the novel's text, not from the movie.",
+  "faq": [
+    [
+      "Can I use clips from The Magnificent Ambersons in my video?",
+      "Not as public-domain material. The film's copyright was renewed in 1969 and runs through 2037 in the US. You would need permission from the current rights holder, or a use that qualifies as fair use, which is judged case by case."
+    ],
+    [
+      "Can I make my own adaptation of The Magnificent Ambersons?",
+      "Yes, from Booth Tarkington's 1918 novel, which is in the US public domain. Do not borrow dialogue, scenes, designs or music that originate in the 1942 film. Check the law separately for any other country where you plan to release it."
+    ]
+  ]
+}
