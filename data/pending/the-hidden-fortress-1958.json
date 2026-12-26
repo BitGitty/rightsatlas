@@ -1,0 +1,110 @@
+{
+  "id": "the-hidden-fortress-1958",
+  "title": "The Hidden Fortress",
+  "year": 1958,
+  "country": "JP",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000281301, registered 9 January 1986: \"The Hidden fortress; motion picture film. By Toho Company, Ltd.\", claimant Toho Company, Ltd. (PWH). The record is classed as a motion picture and names PA0000221705 as the registration renewed.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7177947"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000221705, registered 7 June 1984: \"Kakushi toride no san akunin\" (other title \"The Hidden fortress\"), claimant Toho Company, Ltd. as employer for hire, first published 28 December 1958.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11081372"
+        },
+        {
+          "type": "term_math",
+          "note": "First published 1958 and renewed in 1986. A renewed pre-1978 copyright runs 95 years from the date it was secured, so counting from 1958 it lasts through 31 December 2053.",
+          "source": "17 U.S.C. 304",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Foreign status: a 2008 report on the Japanese Intellectual Property High Court ruling says Kurosawa's pre-1971 films remain protected in Japan until 2036. This is a secondary account; the judgment itself was not read. The US result here rests on the registration and renewal above.",
+          "source": "akirakurosawa.info",
+          "url": "https://akirakurosawa.info/2008/08/01/intellectual-property-high-court-rules-kurosawa-still-under-copyright/"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "The 1984 film registration credits \"music by Masaru Sato\". The recorded music on the soundtrack is treated here as sharing the renewed film's protection. Separate registrations for the music or for soundtrack albums were not researched.",
+          "source": "US Copyright Office public records, PA0000221705",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11081372"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "The registration credits the screenplay to Ryuzo Kikushima, Hideo Oguni, Shinobu Hashimoto and Akira Kurosawa and names no earlier literary source. The script as filmed is covered with the renewed picture. A plot idea or story archetype is not protected, but this film's characters, dialogue and specific expression should not be reused without permission.",
+          "source": "US Copyright Office public records, PA0000221705",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11081372"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review dated August 2025 describes a BFI 4K UHD release with a new 4K restoration, audio restoration and a newly recorded commentary by Tony Rayns. New material such as the commentary can carry its own protection. A faithful restoration adds no new US copyright of its own, but the underlying film here is still protected.",
+          "source": "Nerdly review of the BFI 4K UHD",
+          "url": "https://www.nerdly.co.uk/?p=123214"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1985,
+      1986,
+      1987
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Hidden Fortress”, ~1985, 1986, 1987)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Hidden Fortress is Akira Kurosawa's 1958 adventure for Toho: a princess and her general, Rokurota Makabe, played by Toshiro Mifune, try to get the clan's gold through enemy territory, with two bickering, greedy farmers in tow. It was Kurosawa's first widescreen film and won him the Silver Bear for Best Director at Berlin. Filmmakers and essayists return to it largely because of its influence on George Lucas's Star Wars, where the farmers find an echo in R2-D2 and C-3PO.\n\nThe trap is assuming that an old Japanese film must have slipped into the US public domain for want of American paperwork. Toho did the paperwork: it registered the film in June 1984 and renewed it in January 1986 as RE0000281301. On a 95-year term from 1958, US protection lasts through 2053. A band work by Anthony Donato shares the title and has its own renewal, so check that a record is for the motion picture before relying on it. Clips, stills taken from the film, Masaru Sato's music and new disc extras should all be treated as needing permission unless an exception such as fair use applies.",
+  "faq": [
+    [
+      "Is The Hidden Fortress in the public domain in the United States?",
+      "No. Toho Company renewed the film's copyright in 1986 (RE0000281301). Counting 95 years from its 1958 publication, it is protected through 31 December 2053."
+    ],
+    [
+      "Can I make my own story inspired by it, as Star Wars did?",
+      "General ideas, such as an escort mission seen through two lowly companions, are not protected by copyright. Copying this film's characters, dialogue, scenes or music is a different matter and calls for a licence unless an exception such as fair use applies."
+    ]
+  ]
+}

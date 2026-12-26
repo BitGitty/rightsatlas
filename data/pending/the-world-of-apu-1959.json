@@ -1,0 +1,128 @@
+{
+  "id": "the-world-of-apu-1959",
+  "title": "The World of Apu",
+  "year": 1959,
+  "country": "IN",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: India. The film premiered on 1 May 1959. India's film term runs sixty years from the start of the year after publication, so the film was still protected there on 1 January 1996, and its full US term had not expired. A US failure of notice or renewal does not bar restoration under 17 U.S.C. 104A. Restoration also requires an eligible author or rightholder and no US publication within 30 days of the Indian publication. Edward Harrison distributed the film in the US, but the pages read give no US release date, so the 30-day condition is not confirmed from a primary record. A restored 1959 work keeps a 95-year term, through the end of 2054.",
+          "source": "17 U.S.C. 104A (Cornell Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives a 95-year term from publication for works first published abroad from 1931 through 1977 that were not in the public domain in the source country on 1 January 1996 and meet the chart's other conditions.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Indian Copyright Act 1957, section 26: copyright in a cinematograph film lasts until sixty years from the beginning of the calendar year following publication.",
+          "source": "WIPO Lex, Copyright Act, 1957 (India)",
+          "url": "https://www.wipo.int/wipolex/en/text/469619"
+        },
+        {
+          "type": "research_note",
+          "note": "Release date 1 May 1959; country India; produced by Satyajit Ray; production company Satyajit Ray Productions.",
+          "source": "Wikipedia, The World of Apu",
+          "url": "https://en.wikipedia.org/wiki/The_World_of_Apu"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Music by Ravi Shankar. This is a sound film, and the music on its soundtrack is treated here as sharing the film's restored status. Separately issued recordings or later arrangements of the music were not researched.",
+          "source": "Wikipedia, The World of Apu",
+          "url": "https://en.wikipedia.org/wiki/The_World_of_Apu"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts the second half of Bibhutibhushan Bandopadhyay's novel Aparajito.",
+          "source": "Wikipedia, The World of Apu",
+          "url": "https://en.wikipedia.org/wiki/The_World_of_Apu"
+        },
+        {
+          "type": "research_note",
+          "note": "The novel was serialised in the monthly Prabasi from the Poush 1336 to the Ashwin 1338 issues of the Bengali calendar (about the turn of 1930 to autumn 1931) and appeared in book form in two parts in 1932. Any text published in 1930 or earlier is out of US copyright by term. Restored 1931 text runs through the end of 2026, and material first published in the 1932 book runs through the end of 2027. Which instalments contain the portion Ray filmed was not determined.",
+          "source": "Bengali Wikipedia, Aparajito (novel)",
+          "url": "https://bn.wikipedia.org/wiki/%E0%A6%85%E0%A6%AA%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A6%BF%E0%A6%A4_(%E0%A6%89%E0%A6%AA%E0%A6%A8%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B8)"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: India. The author died on 1 November 1950, so the novel was still within India's life-plus-term protection on 1 January 1996. Text published after 1930 had not expired in the US by full term and is treated as restored, assuming no disqualifying US publication.",
+          "source": "Wikipedia, Bibhutibhushan Bandyopadhyay",
+          "url": "https://en.wikipedia.org/wiki/Bibhutibhushan_Bandyopadhyay"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Criterion undertook a large restoration of the three Apu films. For Apur Sansar it worked from a fine-grain master and a safety duplicate, and the subtitles were newly redone. New subtitle text and any other new creative material can carry their own protection. Faithful repair of the original image adds no new copyright.",
+          "source": "The Hudson Review, Satyajit Ray's Apu Trilogy Restored (2015)",
+          "url": "https://hudsonreview.com/2015/08/satyajit-rays-apu-trilogy-restored"
+        },
+        {
+          "type": "research_note",
+          "note": "The restoration began in 2013 with the Criterion Collection, the Academy of Motion Picture Arts and Sciences and L'Immagine Ritrovata.",
+          "source": "TCM, Apur Sansar (The World of Apu)",
+          "url": "https://www.tcm.com/articles/1135256/apur-sansar-the-world-of-apu"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The World of Apu”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The World of Apu (Apur Sansar), which premiered on 1 May 1959, closes Satyajit Ray's Apu trilogy after Pather Panchali and Aparajito. Ray produced and directed it, adapting the second half of Bibhutibhushan Bandopadhyay's novel Aparajito, with Soumitra Chatterjee as Apu, Sharmila Tagore as Aparna and music by Ravi Shankar. For a filmmaker or essayist, it offers the adult Apu's marriage and fatherhood, in images and a score that are still licensed material in the United States.\n\nThe trap is the gap between India and the US. India's sixty-year film term for a 1959 release ran out at the end of 2019, but the film was still protected at home on 1 January 1996, which is the test for URAA restoration. In the US it is treated as restored through the end of 2054, so a missing American renewal would not free it. The restoration Criterion worked on also has newly redone subtitles, which are a separate thing to clear.",
+  "faq": [
+    [
+      "It is out of copyright in India. Can I use it in a US project?",
+      "Not on that basis. The expiry of the Indian film term does not end a restored US copyright, which for this 1959 film is treated as running through the end of 2054. Plan on a licence or a use that qualifies as fair use."
+    ],
+    [
+      "Can I adapt Bandopadhyay's novel instead of the film?",
+      "Only with care. Text published in 1930 or earlier is out of US copyright, but the serial continued into 1931 and the book appeared in 1932. Restored 1931 text stays protected through the end of 2026, and material new in the 1932 book through the end of 2027. Check which text you are working from, and do not borrow what Ray's film added."
+    ]
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "harakiri-1962",
+  "title": "Harakiri",
+  "year": 1962,
+  "country": "JP",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000489823, registered 30 August 1990 to Shochiku Company, Ltd. (PWH), title 'Seppuku' (other title 'Harakiri'). It renews PA0000242569, the registration for the Kobayashi film, with first publication given as 16 September 1962.",
+          "source": "US Copyright Office public records, RE0000489823",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7384985"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "PA0000242569, registered 22 January 1985 to Shochiku: 'Seppuku: Harakiri', directed by Kobayashi, notice year c1962, first published 16 September 1962, 135 minutes, sound, black and white.",
+          "source": "US Copyright Office public records, PA0000242569",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11102083"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: 95 years from publication for a foreign work of this period that complied with US formalities, and also for a restored one. Counted from 1962, US protection runs through 2057.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Toru Takemitsu composed the music. This is a sound film, and the recorded track as part of the film is covered by the renewed film copyright. Rights in the music as a separate composition were not researched.",
+          "source": "Japanese Wikipedia, film entry for Seppuku (staff list)",
+          "url": "https://ja.wikipedia.org/wiki/%E5%88%87%E8%85%B9_(%E6%98%A0%E7%94%BB)"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Japan. The film adapts Yasuhiko Takiguchi's 'Ibun ronin ki', dated 1958. Takiguchi lived until 2004, so the story was still protected in Japan on 1 January 1996. A 1958 work had not passed into the US public domain by expiry of a full term. No US registration or renewal for the story itself was located or specifically searched. If restored, or if US formalities were met, the 95-year term runs through 2053.",
+          "source": "Japanese Wikipedia, Yasuhiko Takiguchi",
+          "url": "https://ja.wikipedia.org/wiki/%E6%BB%9D%E5%8F%A3%E5%BA%B7%E5%BD%A6"
+        },
+        {
+          "type": "research_note",
+          "note": "The Copyright Office registration for the film states 'From a novel by Yasuhiko Takiguchi' and names Takiguchi as an author.",
+          "source": "US Copyright Office public records, PA0000242569",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11102083"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000597404, registered 23 November 1992 to Shochiku, renews PA0000242568. The new matter is an English subtitle track.",
+          "source": "US Copyright Office public records, RE0000597404",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7489771"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "PA0000242568: English subtitle track added to the original Japanese-language film, first published 5 August 1964.",
+          "source": "US Copyright Office public records, PA0000242568",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11102082"
+        },
+        {
+          "type": "research_note",
+          "note": "Eureka issued a Region B Blu-ray with English subtitles (catalogue EKA70034). The listing does not describe the restoration work, and the underlying film is itself still protected.",
+          "source": "BFI Shop listing",
+          "url": "https://shop.bfi.org.uk/harakiri-blu-ray/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1989,
+      1990,
+      1991
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Harakiri”, ~1989, 1990, 1991)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Harakiri (Seppuku) is Masaki Kobayashi's 1962 period drama for Shochiku, written by Shinobu Hashimoto from Yasuhiko Takiguchi's story Ibun ronin ki, with Tatsuya Nakadai as the ronin Tsugumo Hanshiro and music by Toru Takemitsu. It took the Special Jury Prize at Cannes in 1963. Editors, essayists and remixers are drawn to its black-and-white widescreen images and its attack on the code of samurai honor, but the film is still under US copyright.\n\nThe trap is assuming that an old Japanese film lapsed in the United States for want of paperwork. Shochiku registered it in 1985, renewed the 1962 film in August 1990 under the title Seppuku (RE0000489823), and in November 1992 renewed a separate registration covering the English subtitle track (RE0000597404). Search only for Harakiri and the later date, and it is easy to miss that there are two renewals. The film's US term runs through 2057. Takiguchi's story is a separate layer, and a license for footage should not be assumed to cover a new adaptation of it.",
+  "faq": [
+    [
+      "Can I use clips or stills from Harakiri without permission?",
+      "Not on public-domain grounds. Shochiku renewed the US copyright, which runs through 2057. Without a license you would need an exception such as fair use, which depends on what you use and how."
+    ],
+    [
+      "If the film's copyright ever ends, is everything on a disc free?",
+      "No. The English subtitle track has its own registration and renewal, dating from 1964, and later editions may add material of their own. Takiguchi's story and the music also need to be checked as separate works."
+    ]
+  ]
+}
