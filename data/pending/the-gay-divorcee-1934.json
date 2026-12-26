@@ -1,0 +1,103 @@
+{
+  "id": "the-gay-divorcee-1934",
+  "title": "The Gay Divorcee",
+  "year": 1934,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "July-December 1961 renewal registrations: 'THE GAY DIVORCEE, a photoplay in thirteen reels by RKO Radio Pictures', original registration LP5063 of October 1934 (the day is OCR-garbled, apparently 11Oct34), renewed 11Dec61 as R286601 by RKO Radio Pictures, a division of RKO General, Inc. (PWH).",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1961",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Works published 1931-1963 with notice and renewed have a term of 95 years after publication, running through the end of the calendar year. For this 1934 film that is through 31 December 2029, with US public domain from 1 January 2030.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the sound film whose registration LP5063 was renewed as R286601, so it is not free while the film is protected. Rights in the individual songs are separate from the film renewal and their renewals were not checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1961",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Max Steiner with the score. Songs include 'Night and Day' (Cole Porter), 'The Continental' (music Con Conrad, lyrics Herb Magidson), 'A Needle in a Haystack' (Conrad and Magidson), and 'Don't Let It Bother You' and 'Let's K-nock K-nees' (music Harry Revel, lyrics Mack Gordon).",
+          "source": "Wikipedia, The Gay Divorcee",
+          "url": "https://en.wikipedia.org/wiki/The_Gay_Divorcee"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts the 1932 stage musical Gay Divorce, with a book by Dwight Taylor adapted by Kenneth Webb and Samuel Hoffenstein, music and lyrics by Cole Porter, based on an unproduced play by J. Hartley Manners. No registration or renewal record for the stage work was checked.",
+          "source": "Wikipedia, Gay Divorce",
+          "url": "https://en.wikipedia.org/wiki/Gay_Divorce"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1961,
+      1962,
+      1963
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Gay Divorcee”, ~1961, 1962, 1963)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/TheatricalTrailer-TheGayDivorcee",
+      "label": "The Gay Divorcee: theatrical trailer (not the feature)",
+      "quality": "Black-and-white trailer, about 1 min 17 sec"
+    }
+  ],
+  "editorial": "The Gay Divorcee is RKO's 1934 musical comedy starring Fred Astaire and Ginger Rogers, directed by Mark Sandrich and produced by Pandro S. Berman. It came from the 1932 stage musical Gay Divorce, in which Astaire had already played Guy Holden. Of the stage score's Cole Porter songs, the film kept only \"Night and Day\", and its new number \"The Continental\", by Con Conrad and Herb Magidson, won the first Academy Award for Best Original Song.\n\nThe trap for a reuser is the assumption that a 1934 film this old must have slipped out of copyright. It did not: RKO General renewed the registration on 11 December 1961 (R286601, renewing LP5063), so the picture and its soundtrack remain protected in the US through the end of 2029. The songs and the stage source carry their own rights, which need to be checked separately even after the film's term ends.",
+  "faq": [
+    [
+      "Can I use clips from The Gay Divorcee in my own project?",
+      "Not as public-domain material. The film's copyright was renewed in 1961 and its US term runs through 31 December 2029. Before then you need permission from the current rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Will \"Night and Day\" and the other songs be free when the film is?",
+      "Do not assume the dates match. The songs are separate works from the film, and \"Night and Day\" was introduced on stage in 1932, before the film was made. Check each song's own publication and renewal record, including for any new recording or performance you want to make."
+    ]
+  ]
+}

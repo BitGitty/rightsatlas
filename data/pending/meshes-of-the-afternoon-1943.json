@@ -1,0 +1,136 @@
+{
+  "id": "meshes-of-the-afternoon-1943",
+  "title": "Meshes of the Afternoon",
+  "year": 1943,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1970 (vol. 24, nos. 1-2), which has a Renewal Registrations section. On 2026-12-26, Internet Archive search-inside queries for 'meshes' and 'meshes of the afternoon' returned no match; a control query for 'renewal' returned matches. This was a search of the scanned volume's text index, not a page-by-page reading.",
+          "source": "Catalog of Copyright Entries, 1970 (Internet Archive)",
+          "url": "https://archive.org/details/catalogofc19703241213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1971 (vol. 25, nos. 1-2), which has a Renewal Registrations section. On 2026-12-26, search-inside queries for 'meshes' and 'meshes of the afternoon' returned no match; a control query for 'renewal' returned matches. This was a search of the scanned volume's text index, not a page-by-page reading.",
+          "source": "Catalog of Copyright Entries, 1971 (Internet Archive)",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "1972 motion picture volume (vol. 26, nos. 1-2), checked in case first publication came after 1943. Search-inside queries for 'meshes' and 'meshes of the afternoon' returned no match; a control query for 'renewal' returned matches.",
+          "source": "Catalog of Copyright Entries, 1972 (Internet Archive)",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "1973 motion picture volume (vol. 27, nos. 1-2). Search-inside queries for 'meshes' and 'meshes of the afternoon' returned no match; a control query for 'renewal' returned matches.",
+          "source": "Catalog of Copyright Entries, 1973 (Internet Archive)",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "1974 motion picture volume (vol. 28, nos. 1-2). Search-inside queries for 'meshes' and 'meshes of the afternoon' returned no match; a control query for 'renewal' returned matches.",
+          "source": "Catalog of Copyright Entries, 1974 (Internet Archive)",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        },
+        {
+          "type": "research_note",
+          "note": "Searched the Copyright Office Public Records System for \"Meshes of the Afternoon\" on 2026-12-26. It returned four records: a recordation naming a Scott Appel album track, a Scott Appel sound recording registration and two visual material registrations. None is a renewal or concerns this film. The Copyright Office describes the system as covering 1898-1945 and 1978 to the present, so this search cannot show whether a renewal was filed in 1970-1974. The absence finding rests on the Catalog of Copyright Entries volumes.",
+          "source": "Copyright Office public records overview (coverage dates)",
+          "url": "https://www.copyright.gov/public-records/"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikimedia Commons tags the film PD-US-no-notice: published in the US without a copyright notice. This is a secondary source; the original 1940s prints were not inspected for this dossier, and no original registration was checked.",
+          "source": "Wikimedia Commons file page",
+          "url": "https://commons.wikimedia.org/wiki/File:Meshes_of_the_Afternoon_(1943).webm"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film was silent, and Teiji Ito's music was added later. The description of the 1997 album 'Meshes' dates the composition to 1959. The soundtrack is a separate layer from the 1943 picture and is not cleared here: the copyright status of Ito's composition and recording was not established. Do not reuse the soundtrack without clearance.",
+          "source": "Internet Archive item for Teiji Ito, 'Meshes' (¿What Next? Recordings)",
+          "url": "https://archive.org/details/teiji-ito-meshes"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The page credits Maya Deren as writer, and no earlier novel, play or story was identified as a source. The scenario is treated as original to the film and as sharing the picture's status.",
+          "source": "Wikipedia, Meshes of the Afternoon",
+          "url": "https://en.wikipedia.org/wiki/Meshes_of_the_Afternoon"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Classics and Re:Voir present new 2K restorations in The Maya Deren Collection (Blu-ray, 2020), with a booklet and audio outtakes from the Meshes recording sessions with Teiji Ito. A faithful restoration of the public domain picture adds no new US copyright, but new material and audio in such an edition can be protected.",
+          "source": "Blu-ray.com, The Maya Deren Collection",
+          "url": "https://www.blu-ray.com/movies/The-Maya-Deren-Collection-Blu-ray/257502/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1970,
+      1971,
+      1972,
+      1973,
+      1974
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records, covering 1898–1945 and 1978 to present (does not show renewals filed 1970–1974)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1970 renewal-year volume",
+        "url": "https://archive.org/details/catalogofc19703241213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1971 renewal-year volume",
+        "url": "https://archive.org/details/catalogofc19713251213libr"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/meshes_of_the_afternoon",
+      "label": "Meshes of the Afternoon (community upload crediting Teiji Ito; the public domain finding does not clear the soundtrack)",
+      "quality": "626x480 MP4, about 13.5 minutes"
+    }
+  ],
+  "editorial": "Meshes of the Afternoon is a 1943 short by Maya Deren and Alexander Hammid, with Deren on screen. It circles through repeating motifs, including a flower and a falling key. The film was selected for preservation in the National Film Registry in 1990. For an editor, video artist or musician, it offers striking imagery that can carry a new soundtrack.\n\nIn the US the picture is public domain: it is reported to have been published without a copyright notice, and our searches of the 1970 to 1974 renewal volumes found no renewal. The trap is the sound. Copies may carry Teiji Ito's music, composed well after the picture, and we have not cleared it. Mute the track and supply your own. This finding is for the United States; the film may still be protected elsewhere.",
+  "faq": [
+    [
+      "Can I reuse footage from Meshes of the Afternoon in my own video?",
+      "In the United States, the 1943 picture is public domain, so you can copy and edit it. Strip the soundtrack unless you have cleared Teiji Ito's music, and do not assume that new material in a modern disc edition is free. Check the law separately for distribution outside the US."
+    ],
+    [
+      "Is the music part of the public domain film?",
+      "Do not treat it that way. The film was silent and Ito's score was added later. We did not establish the copyright status of that composition or its recording."
+    ]
+  ]
+}
