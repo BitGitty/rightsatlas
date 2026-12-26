@@ -3,15 +3,33 @@
   "title": "Kept Husbands",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-26",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "cce_entry",
+          "note": "Searched the Internet Archive search-inside OCR index of this scan (catalogofcopyrig3121213li), which has both January-June and July-December 1958 headings. The queries \"kept husbands\", \"kept husband\" and \"kept\" returned no matches. Matches for \"renewal registrations\" include scan pages 61-75 and 143-155. As a control, the search found a 1958 renewal line for the film Virtuous Husband on scan page 153. This was an index search, not a page-by-page reading, so an entry badly garbled by OCR could be missed.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Searched the Internet Archive search-inside OCR index of this scan (catalogofcopyrig3131213li), which has both January-June and July-December 1959 headings. The queries \"kept husbands\", \"kept husband\" and \"kept\" returned no matches. Matches for \"renewal registrations\" include scan pages 53-61 and 117-127. As a control, a search for \"radio pictures\" returned many entries in the volume. This was an index search, not a page-by-page reading, so an entry badly garbled by OCR could be missed.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
           "type": "research_note",
-          "note": "Wikipedia states the film entered the US public domain in 1959 because the copyright was not renewed in the 28th year. That is a secondary source. The Catalog of Copyright Entries volumes for 1958 and 1959 were not searched to completion in this session, so non-renewal is not confirmed from primary records.",
+          "note": "A work published in the US in 1931 with notice whose copyright was not renewed is in the US public domain. A work published then without notice is also in the public domain. The original 1931 registration entry was not confirmed from a primary record in this research.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Secondary corroboration: Wikipedia, citing David Pierce in Film History (2007), states that the film entered the US public domain in 1959 because the copyright was not renewed.",
           "source": "Wikipedia, Kept Husbands",
           "url": "https://en.wikipedia.org/wiki/Kept_Husbands"
         }
@@ -22,9 +40,27 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the music to Max Steiner. It is a sound film, so the recorded track normally shares the film's own status, which is still undetermined. The underlying composition's status was not checked.",
+          "note": "TCM credits the music to Max Steiner. The separate status of the music was not checked against registration or renewal records, and no complete cue list was confirmed.",
+          "source": "TCM, Kept Husbands",
+          "url": "https://www.tcm.com/articles/99332/kept-husbands"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia lists Mendelssohn's Wedding March and 'Three Little Words' by Bert Kalmar and Harry Ruby, whistled by Joel McCrea, as music in the film.",
           "source": "Wikipedia, Kept Husbands",
           "url": "https://en.wikipedia.org/wiki/Kept_Husbands"
+        },
+        {
+          "type": "research_note",
+          "note": "'Three Little Words' was published in 1930. This concerns the composition, not later recordings of it.",
+          "source": "Wikipedia, Three Little Words (song)",
+          "url": "https://en.wikipedia.org/wiki/Three_Little_Words_(song)"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart, current as of 1 January 2026, lists works published before 1931 as in the US public domain.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
@@ -33,7 +69,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the original story to Louis Sarecky, the film's associate producer, with the adaptation by Forrest Halsey and Alfred Jackson. No earlier published source was found, so it appears to be an original 1931 story. Its separate copyright status was not checked.",
+          "note": "Wikipedia credits the original story to Louis Sarecky, the film's associate producer, adapted by Forrest Halsey and Alfred Jackson. No earlier published source was identified. A separate registration or renewal for the story was not checked.",
           "source": "Wikipedia, Kept Husbands",
           "url": "https://en.wikipedia.org/wiki/Kept_Husbands"
         }
@@ -48,9 +84,27 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The Internet Archive lists a user upload titled 'kept husbands 1931 [colorised, 4k, 60FPS]'. Its description says the black-and-white film was colorised, upscaled to 4K and frame-rate boosted to 60 FPS in 2021 using AI tools. Colorization and upscaling are added material and can carry their own protection. No institutional restoration was confirmed.",
-          "source": "Internet Archive item page",
+          "note": "Kino Classics released 'RKO Classic Romances' on Blu-ray on 21 May 2019, including Kept Husbands. The review says, of the films in the release collectively, that they were preserved by the Library of Congress and restored by Lobster Films.",
+          "source": "ZekeFilm, RKO Classic Romances and RKO Classic Adventures Blu-ray review",
+          "url": "https://www.zekefilm.org/?p=27069"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work extends only to the material contributed by its author. It gives no exclusive right in the preexisting material and does not affect that material's copyright protection. This does not show that any particular edition of Kept Husbands holds a copyright.",
+          "source": "17 U.S.C. 103(b), Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/103"
+        },
+        {
+          "type": "research_note",
+          "note": "An Internet Archive upload is described as colorised, upscaled to 4K and boosted to 60 FPS in 2021 using AI tools. Those changes are not part of the 1931 film. Their copyright status has not been determined, and they have not been cleared for reuse.",
+          "source": "Internet Archive item metadata",
           "url": "https://archive.org/details/kept-husbands-4-k"
+        },
+        {
+          "type": "research_note",
+          "note": "Another Internet Archive upload has a file name that includes 'KINO.1080p.BluRay'.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/details/kept-husbands-1931-by-lloyd-bacon"
         }
       ]
     }
@@ -60,42 +114,43 @@
       1958,
       1959
     ],
-    "negative_result": null,
+    "negative_result": "No renewal for Kept Husbands was found by searching the Internet Archive OCR text index of the 1958 and 1959 motion picture catalog scans, each of which has January-June and July-December headings and Renewal Registrations headings. The queries were \"kept husbands\", \"kept husband\" and \"kept\". The volumes were not read page by page.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1959 (check the Renewal Registrations section)",
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1959 (check the Renewal Registrations sections)",
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1958 (check the Renewal Registrations section)",
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1958 (check the Renewal Registrations sections)",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1950-1959",
-        "url": "https://archive.org/details/Motionpict19591960librrich0008"
-      },
-      {
-        "label": "US Copyright Office public records (secondary check only; covers records from 1978 onward, search “Kept Husbands” for any later-filed record)",
+        "label": "US Copyright Office Public Records System",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
   },
   "watch": [
     {
+      "url": "https://archive.org/details/KeptHusbands",
+      "label": "Kept Husbands (1931), Internet Archive, uploaded 2009",
+      "quality": "standard definition"
+    },
+    {
       "url": "https://archive.org/details/kept-husbands-1931",
-      "label": "Kept Husbands (1931), Internet Archive",
-      "quality": "unverified quality"
+      "label": "Kept Husbands (1931), Internet Archive, uploaded 2023",
+      "quality": "1420x1080; source of transfer not stated"
     }
   ],
-  "editorial": "Kept Husbands is a Radio Pictures (RKO) comedy-drama directed by Lloyd Bacon and released on February 22, 1931. Joel McCrea plays a former All-American football star turned steel-mill supervisor who marries the mill owner's spoiled daughter, played by Dorothy Mackaill. Ned Sparks, Mary Carr and Clara Kimball Young are in the cast. Max Steiner is credited with the music.\n\nThe film was published in 1931, so its status depends on renewal, not on term. Wikipedia says the copyright was not renewed in the 28th year, but that claim is not yet backed by a primary record. Check the Renewal Registrations sections of the 1958 and 1959 Catalog of Copyright Entries before relying on it. The trap for a reuser is that an upload labelled public domain, or a colorised copy, can add material that is protected. Clear the specific copy you use.",
+  "editorial": "Kept Husbands is a Radio Pictures drama with comedy, directed by Lloyd Bacon and released on 22 February 1931. Joel McCrea plays a steel mill worker who marries the owner's spoiled daughter, played by Dorothy Mackaill. Ned Sparks, Mary Carr and Clara Kimball Young are also in the cast. For a creator, it offers footage of McCrea and a pre-Code story about money and marriage. A search of the OCR text of the 1958 and 1959 motion picture catalogs found no renewal, and Wikipedia, citing David Pierce (Film History, 2007), reports that the copyright was not renewed. On that basis the 1931 picture is in the US public domain.\n\nThe trap is the copy you pick up. A Kino Classics Blu-ray set issued in 2019 carries the film, with restoration credited to Lobster Films for the set, and one high-definition upload on the Internet Archive has a file name pointing to the Kino Blu-ray. A colorised 4K, 60 FPS version also circulates. Material added in those editions has not been cleared here, and neither have the music and Louis Sarecky's story as separate works.",
   "faq": [
     [
       "Is Kept Husbands (1931) public domain in the US?",
-      "Probably, but not confirmed here. It was published in 1931, so term expiry does not apply. Wikipedia, a secondary source, states the copyright was not renewed. That is unverified. Check the Renewal Registrations sections of the 1958 and 1959 Catalog of Copyright Entries. Use publicrecords.copyright.gov only as a secondary check for any later-filed record."
+      "The 1931 picture is. A search of the OCR text of the 1958 and 1959 Catalog of Copyright Entries motion picture volumes, which cover its renewal period, found no renewal, and Wikipedia, citing David Pierce, reports the same. That was a text search, not a page-by-page reading. The score and story layers are still marked undetermined because their separate records were not checked, and this finding does not cover rights outside the US."
     ],
     [
-      "Can I use the colorised or 4K versions on the Internet Archive?",
-      "Not safely without checking. Colorization, upscaling, new titles or added audio can be protected even if the original film is not. The Internet Archive item kept-husbands-1931 may be a better starting point, but its contents are unverified. Check the file itself before use."
+      "Can I use the HD or colorised copies on the Internet Archive?",
+      "Check where the copy came from first. Whether material added in later editions is protected has not been determined, so it has not been cleared for reuse. Any copyright in such additions would not restore protection to the 1931 film. Avoid the colorised 4K upload if you want only the 1931 film. The 1420x1080 item kept-husbands-1931 does not state its source, although its frame size and running time match an upload whose file name points to the Kino Blu-ray. The standard-definition item KeptHusbands was uploaded in 2009, before that 2019 disc."
     ]
   ]
 }

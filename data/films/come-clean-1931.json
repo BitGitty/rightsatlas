@@ -3,7 +3,7 @@
   "title": "Come Clean",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-26",
   "byline": null,
   "layers": {
     "print": {
@@ -11,8 +11,8 @@
       "evidence": [
         {
           "type": "cce_renewal_entry",
-          "note": "Catalog of Copyright Entries, Motion Pictures, 1958 volume lists COME CLEAN, a photoplay in two reels, by Metro-Goldwyn-Mayer Distributing Corp., registered 1 Sep 1931 as LP2431. The renewal claimant is Hal Roach Studios (PWH), renewed 23 Sep 1958 as R221669. The 1931 registration date, title and two-reel format match the Laurel & Hardy short, so the copyright was renewed in its 28th year.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1958 (Vol 12 No 1-2)",
+          "note": "The Renewal Registrations section (page 116, July-Dec 1958) lists COME CLEAN, a photoplay in two reels by Metro-Goldwyn-Mayer Distributing Corp., © 1 Sep 1931, LP2431. It was renewed by Hal Roach Studios (PWH) on 23 Sep 1958 as R221669. The title, date and two-reel format match the Laurel & Hardy short, and the renewal falls in the 28th year.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1958 (Vol. 12)",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
         }
       ]
@@ -21,36 +21,68 @@
       "status": "not_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Come Clean is a sound film. The recorded soundtrack was registered and renewed as part of the same photoplay, so it shares the print's renewed status. I did not research any separately registered music.",
-          "source": "Catalog of Copyright Entries, 1958 Motion Pictures volume",
+          "type": "cce_renewal_entry",
+          "note": "Come Clean is a sound film, and its recorded track is treated here as sharing the status of the renewed photoplay (LP2431, renewal R221669). This entry is for the film. No separate registrations or renewals for individual music compositions were researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958 (Vol. 12)",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "Marvin Hatley and Leroy Shield are credited with the music.",
+          "source": "Wikipedia, Come Clean (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/Come_Clean_(1931_film)"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Writing is credited to H. M. Walker, with Stan Laurel uncredited. The page consulted names no literary or stage source, so the film's own story and dialogue are treated as covered by the renewed photoplay. The opening revisits a sequence from the 1928 silent Should Married Men Go Home?. Material already published in that 1928 film is out of US copyright by term, but what Come Clean adds to it is not.",
+          "source": "Wikipedia, Come Clean (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/Come_Clean_(1931_film)"
+        }
+      ]
     },
     "trademark": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Born Licensing, the appointed advertising licensing agent, states that Larry Harmon Pictures Corporation is the owner and worldwide licensor of Laurel & Hardy, and that names and likenesses are used under its license. Individual USPTO registrations were not checked directly.",
+          "source": "Born Licensing, Laurel & Hardy",
+          "url": "https://bornlicensing.com/laurel-and-hardy"
+        },
+        {
+          "type": "research_note",
+          "note": "States that Larry Harmon Pictures Corporation acquired the global intellectual property rights in the 1960s and has been sole owner of the Laurel and Hardy names, likenesses and characters since. This is a licensing-side source, not an independent record.",
+          "source": "Jampol Artist Management, Laurel & Hardy",
+          "url": "https://wemanagelegends.com/laurel-hardy"
+        }
+      ]
     },
     "restorations": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review of Laurel & Hardy: The Definitive Restorations (Kit Parker/MVD Blu-ray) lists Come Clean with an optional commentary by Randy Skretvedt. It describes the set as restored in new 2K and 4K transfers using original 35mm nitrate prints, without specifying the elements used for this short. The added commentary is a separate work, and the underlying film remains under its renewed copyright.",
+          "source": "The Movie Waffler, review of Laurel & Hardy: The Definitive Restorations",
+          "url": "https://www.themoviewaffler.com/2020/07/laurel-hardy-definitive-restorations-bluray-review.html?m=1"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
       1958,
-      1959,
-      1960
+      1959
     ],
     "negative_result": false,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1958 (archive.org). Renewal entry R221669 for Come Clean appears here",
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1958 (archive.org). Renewal R221669 for Come Clean is on page 116 of the July-Dec issue",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
@@ -62,19 +94,19 @@
   "watch": [
     {
       "url": "https://archive.org/details/laurel-hardy-come-clean-1931-short-film-classic-comedy",
-      "label": "Laurel & Hardy Come Clean (1931) on the Internet Archive. Viewing only, not a rights clearance.",
-      "quality": "unknown"
+      "label": "Come Clean (1931), about 21 minutes, on the Internet Archive. The uploader's CC0 tag conflicts with the recorded renewal, so treat this as viewing only.",
+      "quality": "MP4, 1420x1080"
     }
   ],
-  "editorial": "Come Clean is a two-reel Laurel & Hardy talkie. Metro-Goldwyn-Mayer distributed it and Hal Roach Studios produced it. The short was registered for copyright on 1 September 1931 as LP2431. Stan Laurel, Oliver Hardy and Mae Busch star. Short comedies with these two are in steady demand for clip reels, compilations and streaming channels.\n\nThe rights trap is that this film is not out of copyright. The 1958 Catalog of Copyright Entries records a renewal by Hal Roach Studios on 23 September 1958 under R221669, filed inside the 28th-year window. That renewal secured the full term, so the film is not public domain in the US. Copies on the Internet Archive and elsewhere are not a license. Any reuse needs clearance from whoever now holds the Hal Roach Studios rights. I did not research restorations, the underlying story or any marks.",
+  "editorial": "Come Clean is a Laurel & Hardy two-reel sound comedy directed by James W. Horne, produced by Hal Roach and released on 19 September 1931. Mae Busch plays Kate, with Gertrude Astor and Linda Loredo as the wives and Charlie Hall as the ice cream vendor. A creator after the team's domestic comedy gets both husbands, both wives and Busch in about 21 minutes.\n\nThe trap is the renewal. Metro-Goldwyn-Mayer's registration of 1 September 1931 (LP2431) was renewed by Hal Roach Studios on 23 September 1958 as R221669, so the short is still under US copyright. An Internet Archive upload tagged CC0 does not change that. The Laurel and Hardy names and likenesses are a second matter: Larry Harmon Pictures Corporation is stated to own and license them, so clearing the film alone may not cover merchandise or advertising.",
   "faq": [
     [
       "Is Come Clean (1931) in the public domain in the US?",
-      "No. The 1958 Catalog of Copyright Entries shows Hal Roach Studios renewed the 1931 registration (LP2431) on 23 September 1958 as R221669. A renewed film keeps its full term, so you need permission from the current rights holder."
+      "No. The 1958 Catalog of Copyright Entries shows that Hal Roach Studios renewed the 1931 registration (LP2431) on 23 September 1958 as R221669. Reusing footage or the soundtrack calls for permission from whoever now holds those rights, which this research did not trace."
     ],
     [
-      "Can I reuse a copy found on the Internet Archive?",
-      "Not on that basis alone. Hosting on archive.org says nothing about the copyright status. The renewal means clips from this short still need clearance, and I did not research who holds the rights today."
+      "Can I use the Internet Archive copy, since it is marked CC0?",
+      "Do not rely on that tag. It sits on an uploaded copy of a film whose copyright was renewed, and an uploader cannot release rights they do not own. Using Laurel and Hardy's names or likenesses to promote something may also need a license from Larry Harmon Pictures Corporation."
     ]
   ]
 }
