@@ -1,0 +1,112 @@
+{
+  "id": "once-upon-a-time-in-the-west-1968",
+  "title": "Once Upon a Time in the West",
+  "year": 1968,
+  "country": "IT",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000740942, a Motion Pictures renewal dated 1996-12-19, for 'Once upon a time in the West', by Euro International Films, SpA and Rafran Cinematografica, SpA. It renews LF0000000034, dated 1968-12-20. The claimant is Paramount Pictures Corporation (PWH).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7622724"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: the Cornell chart gives 95 years from publication for US works published with notice from 1964 through 1977, and for works published abroad in that period in compliance with US formalities. Under 17 U.S.C. 305, terms run to the end of the calendar year. Counted from 1968, the term runs through the end of 2063. This assumes the film met the notice requirement, which was not checked on a print.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000746575 renews EU0000123563 (dated 1969-06-24), music from the motion picture, naming Ennio Morricone. The claimant is Famous Music Corporation (PWH).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7628355"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000746451 renews EP0000263104 (dated 1969-09-02), covering music naming Morricone, with piano and instrumental arrangements credited to George Terry. The claimant is Famous Music Corporation (PWH).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7628231"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "V10002D298 is a section 304(c) notice of termination concerning the musical score composition by Ennio Morricone, recorded 2024-12-30, with a stated termination date of 31 December 2024. It lists Morricone's spouse and children as one party and Sony ATV Harmony as the other. A termination concerns who holds granted rights; it does not put the music in the public domain.",
+          "source": "US Copyright Office recordation",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_38093379"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Story credited to Dario Argento, Bernardo Bertolucci and Sergio Leone, with a screenplay by Sergio Donati and Leone. The article describes a treatment devised for this film and names no earlier published work as its source.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_West"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "The story and dialogue as expressed in the film are covered by the renewed motion picture, RE0000740942.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7622724"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2024 4K release announcement says the film was restored from the original 35mm Techniscope camera negative by Paramount's archive team, L'Immagine Ritrovata and The Film Foundation, and refers to a 2007 Film Foundation photochemical restoration overseen by Martin Scorsese. The set adds new commentary and a new Leonard Maltin piece. A restored copy still contains the protected film and music.",
+          "source": "BroadwayWorld, 21 February 2024",
+          "url": "https://www.broadwayworld.com/bwwtv/article/ONCE-UPON-A-TIME-IN-THE-WEST-Celebrates-Its-55th-Anniversary-With-4K-Ultra-HD-Debut-20240221"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1995,
+      1996,
+      1997
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Once Upon a Time in the West”, ~1995, 1996, 1997)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Sergio Leone's western, with Claudia Cardinale, Henry Fonda, Jason Robards and Charles Bronson, opened in Italy in December 1968. Paramount released it in New York on 28 May 1969; its US release was shortened from the longer European version. Its Italian origin can suggest an orphaned foreign title, but the US paper trail says otherwise: in December 1996 a renewal, RE0000740942, was filed with Paramount Pictures as claimant, against a registration dated 20 December 1968. The picture is protected in the United States, and counting 95 years from 1968 keeps it so through 2063.\n\nThe trap for a reuser is Ennio Morricone's music. It has its own registrations, renewed by Famous Music Corporation, and in December 2024 a termination notice from Morricone's family concerning the score was recorded at the Copyright Office. Clearing footage with the studio should not be assumed to clear the music for a new use. Ask who currently controls the composition, and clear the soundtrack recording as a separate question.",
+  "faq": [
+    [
+      "Is Once Upon a Time in the West in the public domain in the US because it is an Italian film?",
+      "No. A renewal for the motion picture, RE0000740942, was filed in 1996 with Paramount Pictures Corporation as claimant. Counting 95 years from 1968, the term runs through the end of 2063."
+    ],
+    [
+      "Can I use Morricone's music from the film in my own project?",
+      "Not without permission. The music has its own renewed registrations, and a 2024 termination notice means you should confirm who currently controls the composition. A particular recording of it needs to be cleared as well."
+    ]
+  ]
+}
