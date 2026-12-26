@@ -3,7 +3,7 @@
   "title": "Chickens Come Home",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-26",
   "byline": null,
   "layers": {
     "print": {
@@ -11,9 +11,15 @@
       "evidence": [
         {
           "type": "cce_renewal_entry",
-          "note": "Renewal entry for CHICKENS COME HOME, a photoplay in three reels (Metro-Goldwyn-Mayer), claimant Hal Roach Studios (OCR text reads 'AL ROACH STUDIOS (PWH)'), dated 23SEP58, renewal number R221668, listed in the Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958. The 1931 film's 28th-year window was 1958-1959, so this renewal is timely and the US copyright was extended. The entry text comes from our own catalog scan. I could not re-read the line in a second pass of the volume, so a person should confirm it on the page.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1958",
+          "note": "Renewal registration for CHICKENS COME HOME, a photoplay in three reels by Metro-Goldwyn-Mayer, claimant Hal Roach Studios (PWH) (OCR reads 'al Roach Studios (PWH)'), dated 23Sep58, renewal number R221668. The entry is on page 116, in the July-December renewal registrations.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1958",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed copyright of this age lasts 95 years from the date it was originally secured (17 U.S.C. 304(b)), and terms run to the end of the calendar year (17 U.S.C. 305). For a copyright secured in 1931, that means protection through 31 December 2026 and US public domain status for this print from 1 January 2027.",
+          "source": "17 U.S.C. chapter 3, US Copyright Office",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
         }
       ]
     },
@@ -22,19 +28,45 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a sound film with a synchronized track. The recorded track shares the film's status, so it follows the renewed copyright in the print.",
-          "source": "RightsAtlas analysis",
-          "url": "https://publicrecords.copyright.gov/"
+          "note": "The recorded soundtrack of this sound film is treated as sharing the film's renewed term, which runs through 31 December 2026. Separate copyrights in the individual musical compositions were not researched, so the film's expiry does not by itself clear the music for separate use.",
+          "source": "RightsAtlas analysis of 17 U.S.C. 304-305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US works published before 1931 are in the public domain by expiry of term as of 2026. This covers the 1927 source film, Love 'Em and Weep, but not the new material added in the 1931 remake.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Love 'Em and Weep was released on 12 June 1927, distributed by Pathé Exchange and produced by Hal Roach Studios.",
+          "source": "Silent Era, Love 'Em and Weep (1927)",
+          "url": "https://silentera.com/PSFL/data/L/LoveEmAndWeep1927.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Chickens Come Home is a remake of the silent short Love 'Em and Weep. The new dialogue and other material in the 1931 version follow the film's renewed term through 31 December 2026.",
+          "source": "Laurel and Hardy Central, Chickens Come Home",
+          "url": "https://www.laurelandhardycentral.com/chickens.html"
+        }
+      ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Born Licensing, which describes itself as the appointed licensing agent for Laurel & Hardy for global advertising and marketing campaigns, states that Larry Harmon Pictures Corporation is the owner and worldwide licensor of Laurel & Hardy, and gives a credit line covering the names and likenesses. No trademark registration record was checked, so the scope and status of any mark are not determined here.",
+          "source": "Born Licensing, Laurel & Hardy",
+          "url": "https://bornlicensing.com/laurel-and-hardy"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
@@ -50,25 +82,21 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Chickens Come Home”, ~1958, 1959, 1960)",
-        "url": "https://publicrecords.copyright.gov/"
-      },
-      {
-        "label": "Catalog of Copyright Entries (archive.org) — 1958 Motion Pictures volume containing the renewal",
+        "label": "Catalog of Copyright Entries (archive.org): 1958 Motion Pictures volume, July–December renewals, page 116",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       }
     ]
   },
   "watch": [],
-  "editorial": "Chickens Come Home is a 1931 Laurel & Hardy short made by Hal Roach Studios and released through Metro-Goldwyn-Mayer. Creators look for it because it is a well-known Laurel & Hardy comedy, but the copyright history does not favour reuse.\n\nThe catalog shows a renewal for the film: R221668, dated 23 September 1958, in the Motion Pictures volume for 1958. That falls inside the 28th-year window and is the key rights fact. Treat the print and its sound track as still protected in the US until a person confirms otherwise. Do not assume that a free-to-watch copy online is cleared for reuse. A Spanish-language version, Politiquerias, circulates separately on the Internet Archive. It is a different release, and this dossier does not clear it.",
+  "editorial": "Chickens Come Home is a three-reel Laurel & Hardy sound comedy, produced by Hal Roach, directed by James W. Horne and released by Metro-Goldwyn-Mayer in February 1931. It remakes the 1927 silent Love 'Em and Weep, with Mae Busch and Stan Laurel returning, and the cast also includes Thelma Todd and James Finlayson. A Spanish-language version, Politiquerias, was completely re-shot, with the stars delivering their lines in phonetic Spanish.\n\nThe date matters here. Hal Roach Studios renewed the film's copyright on 23 September 1958 (R221668), which keeps the print and its recorded track under US copyright through 31 December 2026. The print's term ends at the end of that day, and the print enters the US public domain on 1 January 2027, so a release made before then needs permission. The later trap is the duo themselves: Larry Harmon Pictures Corporation is presented as the owner and licensor of Laurel & Hardy, so expiry of the film's copyright should not be read as permission to sell merchandise or advertising built on their names and likenesses.",
   "faq": [
     [
       "Is Chickens Come Home in the US public domain?",
-      "Our catalog hit says no. The film was copyrighted in 1931 and renewed on 23 September 1958 (R221668) by Hal Roach Studios, so US copyright was extended. Confirm the entry on the volume page before relying on this."
+      "Not as of 26 December 2026. Its copyright was renewed in 1958 (R221668) and runs through 31 December 2026. The 1931 print enters the US public domain on 1 January 2027. This does not settle music, name and likeness, or trademark questions, or material added by later restorations."
     ],
     [
-      "Can I use a copy from the Internet Archive?",
-      "Hosting on the Internet Archive does not clear the rights. The renewal points to a still-protected print, so get permission from the rights holder before reusing it in a commercial or public project."
+      "Can I use Stan Laurel and Oliver Hardy from this film to promote a product?",
+      "Do not rely on the film's copyright expiry for that. Born Licensing states that Larry Harmon Pictures Corporation owns and licenses Laurel & Hardy, and its credit line covers their names and likenesses. Clear advertising or merchandise uses separately."
     ]
   ]
 }

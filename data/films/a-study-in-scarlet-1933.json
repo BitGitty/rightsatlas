@@ -3,23 +3,41 @@
   "title": "A Study in Scarlet",
   "year": 1933,
   "country": "US",
-  "last_verified": "2026-11-26",
+  "last_verified": "2026-12-26",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "The film was released in the US on 14 May 1933, so it does not qualify for public domain by term alone. Its status depends on a missing notice or a missing renewal. The 28th-year renewal window is 1960-1961. A text check of the 1960 and 1961 Catalog of Copyright Entries motion-picture volumes found no 'Study in Scarlet' renewal entry. The volume text was truncated during retrieval, so this is not a complete search. No notice-failure document has been found.",
-          "source": "Catalog of Copyright Entries, Motion Pictures 1960 (partial text check)",
+          "type": "cce_entry",
+          "note": "The archive.org search-inside index of the 1960 motion-picture volume was queried for 'Study in Scarlet' (exact phrase), 'Study Scarlet', 'Scarlet' and '3969'. No entry for this film or its registration number was returned. The 'Scarlet' hits include Scarlet River in the later pages, where renewal registrations are listed, so the search reached the renewal material. This is a search of OCR text, not a page-by-page reading.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1960",
           "url": "https://archive.org/details/catalogofcopyr3141213libr"
         },
         {
-          "type": "research_note",
-          "note": "Companion check of the 1961 motion-picture volume, same partial coverage and same result: no renewal entry seen.",
-          "source": "Catalog of Copyright Entries, Motion Pictures 1961 (partial text check)",
+          "type": "cce_entry",
+          "note": "The same four queries were run on the 1961 volume. No entry for this film or its registration number was returned. The 'Scarlet' hits include Scarlet Empress in the later pages, where renewal registrations are listed, so the search reached the renewal material. This is also a search of OCR text.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1961",
           "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Original registration: the Copyright Office card-catalog record reads 'A Study in Scarlet 8 Reels', L 3969, claimant 'K B S. Prod. Inc', first published 2 April 1933. The 28th-year renewal window therefore fell in 1960-1961, the years of the two volumes above.",
+          "source": "US Copyright Office Public Records, card catalog record L 3969",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=L3969"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart states that a US work published from 1931 through 1963 with notice, whose copyright was not renewed, is in the public domain.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "A 2020 assignment (V9973D833) lists 'A Study in Scarlet; Feature Film / By Edwin L. Marin' among about 1,200 titles. It is recorded as an assignment, not a renewal.",
+          "source": "US Copyright Office Public Records, recordation V9973D833",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V9973D833"
         }
       ]
     },
@@ -28,18 +46,36 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a 1933 sound film. The recorded track would normally share the film's own copyright status, which is unresolved. No separate composer or score ownership has been confirmed.",
-          "source": "Internet Archive item metadata",
-          "url": "https://archive.org/details/A_Study_In_Scarlet"
+          "note": "The film's musical compositions were not identified, and their registrations and renewals were not searched. The absence of a film renewal does not establish the status of any underlying music. A title search of Copyright Office records also shows a 2025 assignment (V15039D074) titled 'A Study In Scarlet ;Music.' Its connection to this film was not established.",
+          "source": "US Copyright Office Public Records, title search",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=A%20Study%20in%20Scarlet"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "Duke's Center for the Study of the Public Domain states that Sherlock Holmes was first introduced in 1887 and that, as of 2023, all of Doyle's Sherlock Holmes works are in the public domain in the US. This covers the 1887 novel that supplied the title and the Holmes character.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The screenplay matter as it appears in the film depends on the film's status. The searches of the 1960 volume returned no renewal of the film.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The searches of the 1961 volume returned no renewal of the film.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1961",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
           "type": "research_note",
-          "note": "Only the title comes from Arthur Conan Doyle's 1887 novel. The screenplay by Robert Florey was an original story. The screenplay is therefore a 1933 work that follows the film's own copyright status, not the novel's.",
+          "note": "The article says the title is taken from Doyle's 1887 novel and that Robert Florey's screenplay was original. Reginald Owen is also credited for continuity and dialogue.",
           "source": "Wikipedia article on the film (background, not primary)",
           "url": "https://en.wikipedia.org/wiki/A_Study_in_Scarlet_(1933_film)"
         }
@@ -47,31 +83,50 @@
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Conan Doyle Estate website returned only a request-verification page, so its content could not be read. No trademark register record for Sherlock Holmes was checked. Trademarks do not expire automatically with copyright.",
+          "source": "Conan Doyle Estate website",
+          "url": "https://conandoyleestate.com/"
+        }
+      ]
     },
     "restorations": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Film Detective's Sherlock Holmes Vault Collection includes this film with a full audio commentary track and an essay. The announcement was posted in November 2021 and gives a 21 December release. These additions are separate from the 1933 film and can carry their own protection.",
+          "source": "Blu-ray.com announcement of the collection",
+          "url": "https://m.blu-ray.com/news/newsitem.php?id=29551"
+        },
+        {
+          "type": "research_note",
+          "note": "The distributor's press release describes a four-film set that includes this title, with a commentary track on each disc, booklet essays and other extras.",
+          "source": "The Film Detective press release on Newswire",
+          "url": "https://www.newswire.com/news/the-film-detective-releases-limited-deluxe-edition-of-the-sherlock-21547058"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
       1960,
-      1961,
-      1962
+      1961
     ],
-    "negative_result": "Partial text checks of the 1960 and 1961 CCE motion-picture volumes found no 'Study in Scarlet' renewal. The text was truncated, so this is not a conclusive negative. No complete search has been done. Renewals filed before 1978 are not in the online Copyright Office catalog, so the CCE volumes must be read by hand.",
+    "negative_result": "The archive.org search-inside index of the 1960 and 1961 Catalog of Copyright Entries motion-picture volumes was queried for 'Study in Scarlet' (exact phrase), 'Study Scarlet', 'Scarlet' and '3969'. No renewal entry for the 1933 film was returned. Other 'Scarlet' titles were returned from the renewal material in both years. This relies on OCR text and is not a page-by-page reading. The original registration is L 3969 (K.B.S. Productions, published 2 April 1933).",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures 1960 (archive.org)",
+        "label": "Catalog of Copyright Entries, Motion Pictures 1960 (archive.org; search inside for 'Scarlet')",
         "url": "https://archive.org/details/catalogofcopyr3141213libr"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures 1961 (archive.org)",
+        "label": "Catalog of Copyright Entries, Motion Pictures 1961 (archive.org; search inside for 'Scarlet')",
         "url": "https://archive.org/details/catalogofcopyr3151213libr"
       },
       {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
@@ -80,23 +135,23 @@
     {
       "url": "https://archive.org/details/A_Study_In_Scarlet",
       "label": "A Study in Scarlet (1933), 71 min, Internet Archive",
-      "quality": "full feature, b&w sound"
+      "quality": "640x480, black and white, sound"
     },
     {
       "url": "https://archive.org/details/AStudyInScarlet720p1933",
-      "label": "A Study in Scarlet (1933), 720p copy, Internet Archive",
-      "quality": "720p"
+      "label": "A Study in Scarlet (1933), second Internet Archive copy",
+      "quality": "640x480 (the identifier says 720p)"
     }
   ],
-  "editorial": "A Study in Scarlet (1933) is an American pre-Code mystery. Edwin L. Marin directed it, with Reginald Owen as Sherlock Holmes and Anna May Wong as Mrs. Pyke. KBS Productions made it. It was released 14 May 1933 through Sono Art-World Wide Pictures and Fox Film Corporation. Despite the title, the story is not Doyle's novel. The screenplay by Robert Florey is original. It follows a secret society in London that collects the assets of its dead members. A creator would want it for the early sound Holmes, the Limehouse atmosphere and the Wong casting.\n\nThe trap is the 1933 copyright, which has not been resolved here. The Doyle novel is long out of copyright, but that does not cover the original screenplay or the film. Our partial check of the 1960 and 1961 renewal volumes found no renewal, but the text was truncated, so the search is not complete. Read the renewal volumes in full before treating the print as free. Do not assume the Internet Archive copies prove the film's status.",
+  "editorial": "A Study in Scarlet is a 1933 KBS Productions mystery directed by Edwin L. Marin, with Reginald Owen as Sherlock Holmes, Anna May Wong as Mrs. Pyke and Alan Dinehart as the lawyer Thaddeus Merrydew. It takes its title from Arthur Conan Doyle's 1887 novel, but Robert Florey's screenplay is original: a secret society divides a dead member's interest among the survivors, and a widow turns to Holmes to get paid. Arthur Edeson photographed it. A creator gets an early sound-era Holmes, a Wong performance and a self-contained conspiracy plot to excerpt or remix.\n\nK.B.S. registered the picture as L 3969, and searches of the 1960 and 1961 renewal volumes returned no renewal, so the 1933 images and story are treated as free in the US. The music is a separate question: the compositions heard in the film were not identified or searched, so replace or clear the music before reusing the soundtrack. The Film Detective's Blu-ray adds a commentary and an essay that are not part of the 1933 film. Trademark rights in the Sherlock Holmes name were not resolved here, so check them before using it to brand a product.",
   "faq": [
     [
-      "Is the 1933 A Study in Scarlet public domain?",
-      "Not confirmed. A partial check of the 1960 and 1961 renewal volumes found no renewal, but the text was truncated and no notice-failure document has been found. Treat the print as undetermined until the volumes are read in full."
+      "Can I reuse the 1933 A Study in Scarlet?",
+      "In the US the images and story are assessed as public domain because searches found no renewal of the 1933 registration. The status of the music is undetermined, as are trademark questions about the Sherlock Holmes name. Extras on modern releases, such as commentary and essays, are not covered. This is a US assessment only."
     ],
     [
-      "Does Conan Doyle's novel make the film free to use?",
-      "No. Only the title comes from Doyle's 1887 novel. The screenplay by Robert Florey is original, so the film stands on its own 1933 copyright status."
+      "Is it an adaptation of Conan Doyle's novel?",
+      "No. It takes the title from the 1887 novel and uses Holmes, but the screenplay by Robert Florey is original. Reginald Owen, who plays Holmes, is also credited for continuity and dialogue."
     ]
   ]
 }
