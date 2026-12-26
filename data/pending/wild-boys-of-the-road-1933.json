@@ -1,0 +1,103 @@
+{
+  "id": "wild-boys-of-the-road-1933",
+  "title": "Wild Boys of the Road",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, January-June 1961, renewal registrations: Wild Boys of the Road, a photoplay in seven reels by First National Pictures, LP4134, renewed by United Artists Associated, Inc. (PWH), renewal number R272612. The main entry, under W, is garbled in the scanned text: it reads 'WILLD BOYS OF THE ROAD', with the dates as '26Sep35' and 'QMar61', so a match on title plus 1933 date misses that entry. The correctly spelled title, marked (R), also appears in the name index under First National Pictures and United Artists Associated. The registration number LP4134 matches the 1933 registration.",
+          "source": "Catalog of Copyright Entries, Third Series, vol. 15, parts 12-13 (1961)",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office public records show registration L 4134 for 'Wild Boys of the Road', 7 reels, claimant First National Pictures Inc, first published 26 September 1933, with a representative date of 28 September 1933.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=wild%20boys%20of%20the%20road&field_type=keyword&records_per_page=25&sort_order=asc&highlight=false&model="
+        },
+        {
+          "type": "research_note",
+          "note": "Works published from 1931 through 1963 with notice and renewed have a term of 95 years after publication.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright terms run to the end of the calendar year in which they would otherwise expire. For a 1933 publication with a 95-year term, that is 31 December 2028, with US public domain entry on 1 January 2029.",
+          "source": "17 U.S.C. § 305",
+          "url": "https://www.law.cornell.edu/uscode/text/17/305"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film was renewed as R272612. TCM lists Bernhard Kaun as uncredited composer. Separate rights in any individual musical compositions heard in the film were not checked.",
+          "source": "Catalog of Copyright Entries, Third Series, vol. 15, parts 12-13 (1961)",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The statutory definition of motion pictures includes any accompanying sounds, so the recorded soundtrack is treated here as sharing the film's status.",
+          "source": "17 U.S.C. § 101",
+          "url": "https://www.law.cornell.edu/uscode/text/17/101"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "TCM credits Daniel Ahern for the story and Earl Baldwin for the screenplay. Whether Ahern's story was separately published, registered or renewed was not established.",
+          "source": "Turner Classic Movies article on the film",
+          "url": "https://www.tcm.com/articles/91129/wild-boys-of-the-road"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1961
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1961 Motion Pictures volume (renewal R272612, listed under W in the January-June renewals)",
+        "url": "https://archive.org/details/catalogofcopyr3151213libr"
+      },
+      {
+        "label": "US Copyright Office public records (search “Wild Boys of the Road” for the registration and later recorded documents)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Wild Boys of the Road is William A. Wellman's 1933 Depression drama, with Frankie Darro, Edwin Phillips, Rochelle Hudson and Dorothy Coonan in the cast. Its young characters take to the road and ride freight trains. Earl Baldwin wrote the screenplay from a story by Daniel Ahern. For a documentary maker or video essayist it offers a studio picture of homeless youth made during the Depression.\n\nThe trap is that a narrow catalog search can suggest there was no renewal when there was one. First National Pictures is the claimant on the 1933 registration, LP4134, and United Artists Associated renewed the film in 1961 as R272612. The main renewal entry is garbled in the scanned text, reading \"WILLD BOYS\" with a misread date, so matching on title plus 1933 date misses it. The correctly spelled title does appear in the name index, marked (R). The renewal keeps the film under US copyright through the end of 2028, with public domain entry on 1 January 2029.",
+  "faq": [
+    [
+      "Can I use clips from Wild Boys of the Road without permission?",
+      "Not on a public domain basis before 1 January 2029 in the US. The film's copyright was renewed in 1961 (R272612). Until then you need a license from the current rights holder or a use that qualifies as fair use."
+    ],
+    [
+      "I searched the renewal catalog and found nothing. Is it really renewed?",
+      "Yes. The main entry is in the January-June renewal section of the 1961 Motion Pictures volume, but the scanned text reads \"WILLD BOYS OF THE ROAD\" with a misread date, so matching on title plus 1933 date misses it. The correctly spelled title appears in the name index, marked (R), under First National Pictures and United Artists Associated. To find the full entry with R272612, look under W or search for LP4134."
+    ]
+  ]
+}
