@@ -1,0 +1,100 @@
+{
+  "id": "easy-rider-1969",
+  "title": "Easy Rider",
+  "year": 1969,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000757380, registered 6 March 1997, Motion Pictures: \"Easy rider. By Raybert Productions, Inc.\", claimant Columbia Pictures Industries, Inc. (PWH). It is a renewal of LP0000036999, dated 1 July 1969.",
+          "source": "US Copyright Office Public Records System, record voyager_7639160",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7639160"
+        },
+        {
+          "type": "research_note",
+          "note": "The record fields quoted for RE0000757380 were read from the Copyright Office's public records data service. The record page itself returned only its heading, not these fields, when fetched.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000757380&field_type=keyword"
+        },
+        {
+          "type": "term_math",
+          "note": "Released in 1969. This calculation assumes the film was published with a copyright notice; no print was inspected for this dossier. A work first published in the US from 1964 through 1977 with notice is protected for 95 years, through the end of the calendar year, so this term runs to 31 December 2064.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's music includes songs with their own writers and performers, among them \"Born to Be Wild\" (written by Mars Bonfire; performed by Steppenwolf), \"The Weight\" (written by Robbie Robertson; performed by The Band in the film), \"If 6 Was 9\" (written by Jimi Hendrix; performed by The Jimi Hendrix Experience) and \"Ballad of Easy Rider\" (credited by the cited source to Roger McGuinn and Bob Dylan; performed by McGuinn). Rights in these songs and recordings are separate from the film copyright and need their own clearance.",
+          "source": "Wikipedia, Easy Rider (soundtrack)",
+          "url": "https://en.wikipedia.org/wiki/Easy_Rider_(soundtrack)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay is credited to Peter Fonda, Dennis Hopper and Terry Southern and was nominated for the Academy Award for Best Original Screenplay. No earlier source work was identified that would give the story a separate, older term.",
+          "source": "Wikipedia, Easy Rider",
+          "url": "https://en.wikipedia.org/wiki/Easy_Rider"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A restored or remastered copy still reproduces the 1969 film, which is under copyright through 2064. No separate analysis was made of what any particular restoration added.",
+          "source": "US Copyright Office public records, renewal RE0000757380",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7639160"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1996,
+      1997,
+      1998
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Easy Rider”, ~1996, 1997, 1998)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Easy Rider is Dennis Hopper's film from The Pando Company and Raybert Productions, released by Columbia Pictures in 1969. Peter Fonda produced it and plays Wyatt, Hopper plays Billy, and Jack Nicholson's George Hanson earned a supporting actor Oscar nomination. It won an award at Cannes in May, opened in New York that July, and entered the National Film Registry in 1998. It is not free to reuse: Columbia Pictures Industries is the claimant on a 1997 renewal, and the term runs through the end of 2064.\n\nThe trap specific to this film is the music. Cinematographer László Kovács put the cost of the licensed songs at about $1 million, roughly three times the budget for shooting the rest of the picture. The soundtrack album could not license The Band's recording of \"The Weight\" heard in the film, so a cover by the group Smith took its place. Permission to use footage from Columbia should not be assumed to cover Steppenwolf, Hendrix, the Byrds or the other performers and songwriters. A scene with music needs both the picture and the music cleared.",
+  "faq": [
+    [
+      "Is Easy Rider in the public domain?",
+      "No. The renewal RE0000757380 was registered in 1997, and the 95-year term for this 1969 film runs through 31 December 2064. Copies found free online are not evidence that it may be reused."
+    ],
+    [
+      "Can I use a clip with its song, such as the \"Born to Be Wild\" sequence?",
+      "Not without permission unless an exception such as fair use applies, which depends on the particular use. Plan on clearing the film footage and, separately, both the song and the recording."
+    ]
+  ]
+}
