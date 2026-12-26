@@ -3,35 +3,93 @@
   "title": "One Good Turn",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-27",
+  "last_verified": "2026-12-25",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "The film was released on 31 Oct 1931, so its renewal window is the 28th year, 31 Oct 1958 to 31 Oct 1959. Renewal would normally be filed in 1959, or in late 1958 if filed early. The Jan-Jun 1958 volume (Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1958, Vol. 12, Nos. 1-2) is too early for an Oct 1931 release, so a negative result there tells us almost nothing. Search method: a partial fetch of the archive.org OCR text for that volume (about 43% retrieved verbatim, the rest truncated), looking for the string 'ONE GOOD TURN'. The fetched text shows a name-index line 'ONE GOOD TURN. (R)' under Associated Artists Productions Corp. We did not retrieve the full renewal entry, so we cannot confirm its claimant basis, original copyright date or renewal number, and we have not confirmed which film it covers. Separately, a partial fetch of the Jan-Jun 1959 volume (Vol. 13, Nos. 1-2, about 49% retrieved verbatim) found no 'ONE GOOD TURN' entry in the portions read. We could not locate an archive.org item for the Jul-Dec 1958 volume. No volume has been fully searched, so no renewal for the 1931 Laurel & Hardy short has been found or ruled out. The renewal records still have to be checked by hand.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1958 (Jan-Jun, Vol. 12) and 1959 (Jan-Jun, Vol. 13) (archive.org)",
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry: 'ONE GOOD TURN, a photoplay in two reels by Metro-Goldwyn-Mayer Distributing Corp. © 5Oct31; LP2529. Hal Roach Studios (PWH); 2Dec58; R225702.' The OCR prints the registration date as '50ct31'. The two-reel format, 1931 date and Hal Roach claimant match the Laurel & Hardy short.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1958, Vol. 12 (archive.org)",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright has a term of 95 years from publication, running to the end of the calendar year. For this 1931 film, protection lasts through 31 December 2026, and it enters the US public domain on 1 January 2027.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's Public Domain Day 2027 page states that works from 1931 are open to all on 1 January 2027.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2027",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's copyright was renewed as R225702, so the soundtrack as part of this sound film is treated as sharing the film's term, through 31 December 2026.",
+          "source": "Catalog of Copyright Entries, 1958 Motion Pictures renewals (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "Marvin Hatley and Leroy Shield are credited for the music. The individual music cues, and any separate registrations or renewals for them, were not researched. Do not assume that the film's expiry clears every composition or any later re-recording.",
+          "source": "Wikipedia, One Good Turn (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/One_Good_Turn_(1931_film)"
+        }
+      ]
     },
     "story": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as expressed in the film are covered by the film's renewed copyright, R225702, through 31 December 2026.",
+          "source": "Catalog of Copyright Entries, 1958 Motion Pictures renewals (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "H. M. Walker is credited as writer. The page consulted names no earlier play, story or novel as a source. This is a secondary source, so an underlying work has not been ruled out from studio records.",
+          "source": "Wikipedia, One Good Turn (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/One_Good_Turn_(1931_film)"
+        }
+      ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A licensing agent for the brand states that Larry Harmon Pictures Corporation is the owner and worldwide licensor of Laurel & Hardy, and that the names and likenesses of Stan Laurel and Oliver Hardy are used under its license. The current status and scope of specific USPTO registrations were not verified. Expiry of the film's copyright does not end trademark or name-and-likeness claims.",
+          "source": "Born Licensing, Laurel & Hardy",
+          "url": "https://bornlicensing.com/laurel-and-hardy"
+        }
+      ]
     },
     "restorations": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Blu-ray set Laurel & Hardy: The Definitive Restorations Volume 1 (Kit Parker Films, 2020) includes One Good Turn with a commentary by Randy Skretvedt. The commentary is added material, separate from the 1931 film, and the film's expiry should not be assumed to cover it.",
+          "source": "Blu-ray.com, Laurel & Hardy: The Definitive Restorations Volume 1",
+          "url": "https://www.blu-ray.com/movies/Laurel-and-Hardy-The-Definitive-Restorations-Volume-1-Blu-ray/263565/"
+        },
+        {
+          "type": "research_note",
+          "note": "The reissue listing credits the restorations to Jeff Joseph/SabuCat in conjunction with the UCLA Film & Television Archive and the Library of Congress, and lists One Good Turn among the shorts.",
+          "source": "MVD Shop, Laurel & Hardy: The Definitive Restorations (Limited Reissue)",
+          "url": "https://mvdshop.com/products/laurel-hardy-the-definitive-restorations-blu-ray"
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -42,25 +100,25 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "US Copyright Office public records — search “One Good Turn” (renewal window: 1959 is the primary year, late 1958 the early-renewal tail)",
-        "url": "https://publicrecords.copyright.gov/"
+        "label": "Catalog of Copyright Entries, 1958 Motion Pictures volume: see the July-December renewal entry for One Good Turn, R225702",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Jul-Dec 1958 and 1959 Motion Pictures renewal volumes by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "US Copyright Office public records",
+        "url": "https://publicrecords.copyright.gov/"
       }
     ]
   },
   "watch": [],
-  "editorial": "One Good Turn is a 1931 two-reel Laurel & Hardy comedy. A creator might want it for the Laurel & Hardy name and for 1931 sound-era slapstick.\n\nThe rights question is the renewal, and we have not settled it. The film came out on 31 October 1931, so its renewal window runs from late 1958 to 31 October 1959. The Jan-Jun 1958 volume we checked predates that window, so it cannot settle the question. It does contain a name-index line for a 'One Good Turn' renewal under Associated Artists Productions Corp. We did not retrieve the full entry and have not confirmed which film it covers. We read only part of the Jan-Jun 1959 volume and found no entry there. We could not find the Jul-Dec 1958 volume. A missing renewal in partly read volumes does not prove the film is public domain. Do not treat the many online copies as clearance. Until the renewal records are checked by hand, treat the film as possibly still protected and get a license or a rights opinion before any use.",
+  "editorial": "One Good Turn is a two-reel Laurel & Hardy comedy, directed by James W. Horne, produced by Hal Roach, written by H. M. Walker and released through Metro-Goldwyn-Mayer on 31 October 1931. Stan and Ollie, reduced to begging for food, overhear an old woman rehearsing a play, believe she is really about to lose her home, and try to raise the money by auctioning their car. Mary Carr plays the woman, James Finlayson plays an amateur actor whose rehearsal as the landlord Stan and Ollie mistake for the real thing, and Billy Gilbert plays a drunk. Hal Roach Studios renewed the copyright on 2 December 1958 (R225702), which keeps the film protected in the US through 31 December 2026. It enters the public domain on 1 January 2027.\n\nThe trap for a reuser is Stan and Ollie themselves. Larry Harmon Pictures Corporation is presented by its licensing agent as the owner and worldwide licensor of Laurel & Hardy, and the end of the film's copyright does not by itself permit using their names or likenesses to sell or brand something. We have not verified the current trademark registrations. The Definitive Restorations Volume 1 Blu-ray also carries a Randy Skretvedt commentary that should not be assumed to expire with the film, and the music cues by Marvin Hatley and Leroy Shield have not been researched separately.",
   "faq": [
     [
       "Is One Good Turn (1931) in the public domain in the US?",
-      "Not established. The film's renewal window runs from late 1958 to 31 October 1959. The Jan-Jun 1958 volume we checked predates that window. We read only part of the Jan-Jun 1959 volume and found no entry there. We could not locate the Jul-Dec 1958 volume. Check those volumes and the Copyright Office records by hand. Free copies online do not change the answer."
+      "Not until 1 January 2027. Its copyright was renewed in 1958 as R225702, so the film is still protected through 31 December 2026. From 1 January 2027 the original 1931 film is out of copyright in the US, but that does not cover added material such as new commentary, and it does not settle trademark or music-cue questions."
     ],
     [
-      "Can I use a clip from an online copy?",
-      "Not safely. The film's status is unresolved, so it may still be protected. Get a license or a rights opinion first. Whether a limited use could qualify as fair use is a separate question."
+      "Can I use Laurel and Hardy clips from this film in my own project from 2027?",
+      "You can reuse the original 1931 footage as far as the film's copyright is concerned. Take it from a source without new additions, and leave out any modern commentary. Get advice before using the Laurel & Hardy name or likenesses in a title, advertising or merchandise, and check the music separately if you keep the soundtrack. Do not rip a copy-protected disc, which can violate the DMCA (17 U.S.C. 1201)."
     ]
   ]
 }
