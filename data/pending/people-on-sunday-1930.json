@@ -1,0 +1,157 @@
+{
+  "id": "people-on-sunday-1930",
+  "title": "People on Sunday",
+  "year": 1930,
+  "country": "DE",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "German film released in 1930. The 95-year US term for a 1930 publication ran through 31 December 2025, so the film as released has been in the US public domain since 1 January 2026. This holds whether or not its US copyright had been restored under the URAA.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Germany. The film was still protected there on 1 January 1996: co-writer Billy Wilder was then alive, and German film terms run 70 years from the death of the last survivor of a group that includes the screenplay author. A restored US copyright lasts only for the remainder of the term the work would otherwise have had, which is 95 years from 1930. Any restored US copyright therefore ended on 31 December 2025.",
+          "source": "US Copyright Office, Circular 38b, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "cce_entry",
+          "note": "A title check found no renewal for \"People on Sunday\" or \"Menschen am Sonntag\" where they would file (under P and M) in the renewal sections of three issues: Vol. 11, No. 1 (January-June 1957), Vol. 11, No. 2 (July-December 1957) and Vol. 12, No. 1 (January-June 1958, https://archive.org/details/catalogofcopyrig3121213li). Name indexes and claimant names were not fully searched, so this does not prove that no renewal was filed. The US status here rests on expiry of the term, not on non-renewal.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Vol. 11, Nos. 1 and 2 (1957) and Vol. 12, No. 1 (1958)",
+          "url": "https://archive.org/details/catalogofcopyrig3111213li"
+        },
+        {
+          "type": "research_note",
+          "note": "German Copyright Act section 65(2) measures a film's term from the death of the last survivor among the principal director, screenplay author, dialogue author and composer of music made for the film.",
+          "source": "UrhG section 65 (dejure.org)",
+          "url": "https://dejure.org/gesetze/UrhG/65.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Billy Wilder, credited on the scenario, died on 27 March 2002. Under the German rule, protection there lasts at least through 2072.",
+          "source": "Wikipedia, Billy Wilder",
+          "url": "https://en.wikipedia.org/wiki/Billy_Wilder"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. Modern editions carry later accompaniments: Elena Kats-Chernin's score (BFI 2005 and 2019, Criterion 2011), a Mont Alto Motion Picture Orchestra score (Criterion 2011) and a score by the group múm (BFI 2019). These newer scores and recordings do not become free with the 1930 film.",
+          "source": "Silent Era, home video listing for People on Sunday",
+          "url": "https://silentera.com/video/peopleOnSundayHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The story as told in the 1930 film shares the film's expired US term: 95 years from 1930, ending 31 December 2025.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era credits the scenario to Billy Wilder and Robert Siodmak, assisted by Fred Zinnemann and Edgar G. Ulmer, from an idea by Kurt (Curt) Siodmak.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/M/MenschenAmSonntag1930.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Il Cinema Ritrovato describes the source as a reportage by Kurt Siodmak. No separately published version of that source was located or checked.",
+          "source": "Il Cinema Ritrovato, Menschen am Sonntag",
+          "url": "https://ilcinemaritrovato.it/en/film/menschen-am-sonntag-2/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register was searched for either the English or the German title.",
+          "source": "RightsAtlas research",
+          "url": "https://silentera.com/PSFL/data/M/MenschenAmSonntag1930.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No complete copy of the film is known to survive. Martin Koerber reconstructed it in 1997 for the Eye Film Instituut Nederland, and the BFI's 2005 DVD used that reconstruction with a newer score.",
+          "source": "Silent Era, home video listing for People on Sunday",
+          "url": "https://silentera.com/video/peopleOnSundayHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Il Cinema Ritrovato lists a 1993 edition restored by CINEMATEK in Brussels. It says that restored copy still lacked 250 metres compared with the original, mostly from the first reel.",
+          "source": "Il Cinema Ritrovato, Menschen am Sonntag",
+          "url": "https://ilcinemaritrovato.it/en/film/menschen-am-sonntag-2/"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's 2026 Public Domain Day page states that if a film has been restored or reconstructed, only original and creative additions are eligible for copyright. Added music and other new material can therefore be protected.",
+          "source": "Duke Center for the Study of the Public Domain",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1957,
+      1958
+    ],
+    "negative_result": "No renewal was found under either title, checked under P and M in the renewal sections of the Catalog of Copyright Entries, Parts 12-13: Vol. 11, No. 1 (January-June 1957), Vol. 11, No. 2 (July-December 1957) and Vol. 12, No. 1 (January-June 1958). Name indexes and claimant names were not fully searched. The US result rests on expiry of the 95-year term and does not depend on this search.",
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, motion pictures, 1957 scan (Vol. 11)",
+        "url": "https://archive.org/details/catalogofcopyrig3111213li"
+      },
+      {
+        "label": "Catalog of Copyright Entries, motion pictures, 1958 scan (Vol. 12)",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
+      },
+      {
+        "label": "US Copyright Office public records, for records catalogued since 1978 (not the 1957-1958 renewal volumes)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/peopleOnSundaymenschenAmSonntag1930",
+      "label": "People on Sunday (Menschen am Sonntag), about 74 minutes. An incomplete or reconstructed version: no complete copy of the film is known to survive. The source of any soundtrack is not identified, so do not assume it is free to reuse.",
+      "quality": "640x480"
+    },
+    {
+      "url": "https://archive.org/details/people-on-sunday_1930",
+      "label": "People on Sunday, about 74 minutes, larger upload. An incomplete or reconstructed version: no complete copy of the film is known to survive. The source of its restoration and soundtrack is not identified, so check both before reuse.",
+      "quality": "1440x1080"
+    }
+  ],
+  "editorial": "People on Sunday (Menschen am Sonntag) is a silent feature made in Berlin and credited to Filmstudio 1929. Robert Siodmak and Edgar G. Ulmer directed, Billy Wilder worked on the scenario from an idea by Curt Siodmak, Eugen Schüfftan photographed it, and Fred Zinnemann was camera assistant. Amateur performers play the five leading parts in a lightly scripted, observational story of a weekend outing. For an editor or essayist, it offers images of Berlin's streets and the lake at Wannsee, together with early work by people who later made careers in film.\n\nThe film does not survive complete. Silent Era reports that the original nitrate negative is presumed lost and that no complete copy exists. Available versions are reconstructions or incomplete copies with footage missing.\n\nIn the United States the 1930 film itself became free on 1 January 2026, when its 95-year term had run out. The trap is what travels with a modern copy: newer scores by Elena Kats-Chernin, the Mont Alto Motion Picture Orchestra and múm accompany various releases and are not part of that expiry. The US answer also does not carry over to Germany, where Wilder's death in 2002 keeps the film protected at least through 2072. Silent Era's film listing names the Friedrich-Wilhelm-Murnau-Stiftung as the current rights holder.",
+  "faq": [
+    [
+      "Can I use footage from People on Sunday in my own video in the US?",
+      "Yes, you can use the images of the 1930 film, which left US copyright on 1 January 2026. Remove the soundtrack unless you know who made it and have permission, and use your own music or music you have cleared. Original and creative material added to a restored edition, such as a modern score, can still be protected. Copying a copy-protected disc can also violate the DMCA (17 U.S.C. 1201), even when the underlying film is free."
+    ],
+    [
+      "Is it also free to use in Germany and elsewhere in Europe?",
+      "Do not assume so. German law counts 70 years from the death of the last survivor among certain contributors to a film, including the screenplay author. Billy Wilder died in 2002, so protection in Germany runs at least through 2072. If your project will be distributed there, clear the rights first and check the law of each other country you target."
+    ]
+  ]
+}
