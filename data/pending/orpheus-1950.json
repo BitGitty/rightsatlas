@@ -1,0 +1,116 @@
+{
+  "id": "orpheus-1950",
+  "title": "Orpheus",
+  "year": 1950,
+  "country": "FR",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "US renewal RE 8-638 (RE0000008638), dated 3 November 1978: 'Orpheus. By Andre Paulve', other title 'Orphee', type Motion Pictures, claimant Andre Paulve (A). It renews an original motion-picture (class L) registration dated 30 November 1950, which the online record displays as 'PA0000001372'. The term runs 95 years from 1950, through 31 December 2045.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6906121"
+        },
+        {
+          "type": "research_note",
+          "note": "The renewal details above were read from the Copyright Office public records data service for registration number RE0000008638.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000008638&field_type=keyword"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Georges Auric's music is part of this sound film. The recorded track is treated as sharing the status of the film, renewed under RE 8-638. Rights in Auric's composition as a separate musical work were not researched.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6906121"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Georges Auric with the music.",
+          "source": "Wikipedia, Orpheus (film)",
+          "url": "https://en.wikipedia.org/wiki/Orpheus_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is partly based on Cocteau's play Orphée, first published in 1927. The chart lists foreign works published before 1931 as public domain in the US, subject to a special case. In the Ninth Circuit states and territories, a work published in a language other than English, without a copyright notice and without later republication with one, is treated as unpublished. Whether this applies to the 1927 play was not checked. None of this frees the film's own screenplay or any later translation of the play.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the play as first produced in 1926, first published in 1927, with an English translation in 1933.",
+          "source": "EBSCO Research Starters, Orpheus by Jean Cocteau",
+          "url": "https://www.ebsco.com/research-starters/literature-and-writing/orpheus-jean-cocteau"
+        },
+        {
+          "type": "research_note",
+          "note": "States that the film is partially based on Cocteau's 1926 play of the same title.",
+          "source": "Wikipedia, Orpheus (film)",
+          "url": "https://en.wikipedia.org/wiki/Orpheus_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Describes a 2011 Criterion Blu-ray made from a new transfer with additional restoration, with extras including a commentary by James S. Williams, and a 2019 BFI Blu-ray. The underlying film is itself still under US copyright, and new material on these editions can carry separate rights.",
+          "source": "Mondo Digital review",
+          "url": "https://mondo-digital.com/orpheusbd.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Orpheus”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Jean Cocteau's Orpheus (Orphée), produced by André Paulvé and released in France in September 1950, sets the myth in contemporary Paris. Jean Marais plays the poet Orpheus, María Casares the Princess who is Death, François Périer her chauffeur Heurtebise and Marie Déa Eurydice. Georges Auric wrote the music and Nicolas Hayer photographed it. For a video essayist or a director quoting screen versions of the underworld, this is Cocteau reworking a subject he had already put on stage in the 1920s.\n\nThe trap is assuming that an old French film must be free to use in the US. The 1978 renewal RE 8-638, in Paulvé's name, renews an original motion-picture (class L) registration dated 30 November 1950, which the online record displays as 'PA0000001372'. That keeps the film protected through the end of 2045, soundtrack included. The ancient myth is free, and the earlier play, published in 1927, is generally free in the US by term. There is a caveat for the play: in the Ninth Circuit, which includes California, a French-language work published abroad without a copyright notice may still be protected. Neither the myth nor the play gives you the film's images, its recorded music or the material Cocteau added for the screen.",
+  "faq": [
+    [
+      "Can I use clips from Orpheus because it is a 1950 foreign film?",
+      "Not on public-domain grounds. The US copyright was renewed in 1978 (RE 8-638) and runs through 31 December 2045. Use outside fair use or another exception needs permission."
+    ],
+    [
+      "Can I adapt Cocteau's Orphée without licensing the film?",
+      "You can work from the 1927 play rather than the film, but check the play first. It is generally free in the US by term. In the Ninth Circuit states and territories, however, it may still be protected if it was published in French without a copyright notice and not later republished with one; that was not checked here. Do not borrow scenes, dialogue or designs that first appear in the 1950 film. The 1933 English translation may have its own copyright, which was also not checked, and the rules in other countries differ from those in the US."
+    ]
+  ]
+}
