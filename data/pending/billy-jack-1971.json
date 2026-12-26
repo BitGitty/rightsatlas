@@ -1,0 +1,116 @@
+{
+  "id": "billy-jack-1971",
+  "title": "Billy Jack",
+  "year": 1971,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "Catalog of Copyright Entries, Motion Pictures, January-June 1974: Billy Jack, © National Student Film Corporation, 112 min., sound, color, 35 mm. The title index gives LP43345; the number in the main entry is garbled in the scanned text. The claim date reads '28Apr713' in that text, interpreted here as 28 April 1971 plus a stray character.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, Jan-June 1974 (Internet Archive)",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        },
+        {
+          "type": "term_math",
+          "note": "Released in 1971, with a © claim recorded in the copyright catalog; no print was inspected for the notice itself. For works published 1964-1977 with notice the US term is 95 years, so protection runs through 31 December 2066 and the film enters the public domain on 1 January 2067.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "For works first copyrighted from 1 January 1964 through 31 December 1977, including this 1971 film, renewal is automatic under the Copyright Renewal Act of 1992 (17 U.S.C. 304(a)). A missing renewal filing therefore does not put the film in the public domain.",
+          "source": "US Copyright Office, Title 17 chapter 3",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The recorded soundtrack is part of the 1971 sound film, which is still in copyright. The theme 'One Tin Soldier', by Dennis Lambert and Brian Potter, was first recorded by The Original Caste in 1969, before the film. A recording by Coven, with lead vocalist Jinx Dawson, was featured in Billy Jack. The song needs its own clearance.",
+          "source": "Wikipedia, One Tin Soldier",
+          "url": "https://en.wikipedia.org/wiki/One_Tin_Soldier"
+        },
+        {
+          "type": "research_note",
+          "note": "Separately released sound recordings fixed before 15 February 1972 also have federal protection under 17 U.S.C. 1401. The end date depends on when the recording was first published or fixed; for the latest group it is 15 February 2067.",
+          "source": "US Copyright Office, 17 U.S.C. 1401",
+          "url": "https://www.copyright.gov/title17/92chap14.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay is credited to Tom Laughlin and Delores Taylor under pseudonyms, and the story as told in the film shares the film's unexpired term.",
+          "source": "Wikipedia, Billy Jack",
+          "url": "https://en.wikipedia.org/wiki/Billy_Jack"
+        },
+        {
+          "type": "research_note",
+          "note": "The character Billy Jack was introduced earlier, in The Born Losers (1967). The copyright status of that earlier film was not researched here.",
+          "source": "Wikipedia, The Born Losers",
+          "url": "https://en.wikipedia.org/wiki/The_Born_Losers"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No official USPTO record was retrieved, so the status of any BILLY JACK mark is unconfirmed. Check the USPTO trademark search before using the name on products or as branding.",
+          "source": "Wikipedia, Tom Laughlin (rights background only)",
+          "url": "https://en.wikipedia.org/wiki/Tom_Laughlin"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1998,
+      1999,
+      2000
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Billy Jack”, ~1998, 1999, 2000)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse Motion Pictures volumes for original registrations",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Billy Jack (1971) is Tom Laughlin's independent hit about a character Laughlin had already introduced in The Born Losers (1967). Laughlin directed it as T. C. Frank and wrote it with Delores Taylor under further pseudonyms. National Student Film Corporation produced it and Warner Bros. distributed it. A creator might want its footage for a documentary on independent film or on the song 'One Tin Soldier', but the picture is not free to reuse. The copyright catalog records National Student Film Corporation's claim, indexed as LP43345, and US protection for this 1971 film lasts through 2066.\n\nThe trap is the renewal search. A 1971 film did not need a renewal filing to keep its copyright, so finding none proves nothing. Confirm who can license the film today. Wikipedia reports that Billy Jack Rights, LLC, co-founded in 2010 by members of the Laughlin family, manages the rights to Tom Laughlin's films. The song has its own rights, separate from the footage.",
+  "faq": [
+    [
+      "Is Billy Jack public domain because no renewal turns up?",
+      "No. It was published in 1971, and renewal for works of that period did not depend on filing. Its US term runs through 31 December 2066."
+    ],
+    [
+      "Can I use 'One Tin Soldier' from the film in my own project?",
+      "Not without permission. The song by Dennis Lambert and Brian Potter predates the film, and both the composition and the recording you choose need to be cleared."
+    ]
+  ]
+}
