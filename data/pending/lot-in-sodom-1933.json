@@ -1,0 +1,138 @@
+{
+  "id": "lot-in-sodom-1933",
+  "title": "Lot in Sodom",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1960. Parts of the OCR text were read, not the whole file. The January–June renewal list was read from A to Y, and the July–December renewal list from E through U. No \"Lot in Sodom\" entry appears where it would sort in either list. In January–June it would fall between \"The Lost Special\" and \"Love Me Tonight\"; in July–December, between \"The Lost Special\" and \"Love in Tents\".",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1960 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1961. Parts of the OCR text were read, not the whole file. The January–June and July–December renewal lists were each read from A to Z. No \"Lot in Sodom\" entry appears where it would sort in either list. In January–June it would fall between \"Looking for Trouble\" and \"Love, Honor and Oh Baby\"; in July–December, between \"A Lost Lady\" and \"Love Birds\".",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1961 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A US work published from 1931 to 1963 is in the public domain if it was published without notice, or with notice but not renewed. The film premiered in New York on 25 December 1933 according to Wikipedia, which puts the renewal window in 1960-1961. The 1962 volume was not searched.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "A Copyright Office public records query for \"lot in sodom\" returned nine hits, including recordations and a 1935 music registration. None was a motion picture registration or renewal for this film. No original registration for the film was located, and its on-screen notice was not inspected.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22lot%20in%20sodom%22&page_number=1&records_per_page=25"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Copyright Office card catalog shows an unpublished musical composition titled \"Lot in Sodom\" with Louis Siegel as claimant, registered 5 June 1935 (E unpub 105204). Whether that registration was renewed was not checked.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22lot%20in%20sodom%22&page_number=1&records_per_page=25"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Louis Siegel with composing and conducting the musical score, performed by students at the Eastman School of Music.",
+          "source": "Wikipedia, Lot in Sodom",
+          "url": "https://en.wikipedia.org/wiki/Lot_in_Sodom"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is loosely based on the nineteenth chapter of Genesis, an ancient text published many centuries before 1931, and its intertitles quote the Bible. The source narrative is in the public domain by age.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "States that the film is loosely based on Genesis 19 and uses Bible quotations for its intertitles.",
+          "source": "Wikipedia, Lot in Sodom",
+          "url": "https://en.wikipedia.org/wiki/Lot_in_Sodom"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Reports a 2003 DVD from David Shepard's Blackhawk Films pairing the film with Salomé (1923). What that edition added to Lot in Sodom, such as new titles or music, was not confirmed.",
+          "source": "Wikipedia, Lot in Sodom",
+          "url": "https://en.wikipedia.org/wiki/Lot_in_Sodom"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records include a 2012 mortgage and security agreement (V3622D511) titled \"Salome/Lot in Sodom (Silent) / Film Preservation Associates\". A recordation of this kind is not a registration or renewal and does not by itself show what is protected.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22lot%20in%20sodom%22&page_number=1&records_per_page=25"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1960,
+      1961
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “Lot in Sodom” for registrations and recordations)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1960",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1961",
+        "url": "https://archive.org/details/catalogofcopyr3151213libr"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/Lot_in_Sodom_1933",
+      "label": "Lot in Sodom (1933), about 27 minutes",
+      "quality": "SD AVI, 597x448"
+    },
+    {
+      "url": "https://archive.org/details/lot_in_sodom",
+      "label": "Lot in Sodom (1933), about 26 minutes",
+      "quality": "1920x1080 MKV, community upload, filename marked WEB"
+    }
+  ],
+  "editorial": "Lot in Sodom is an American avant-garde short by James Sibley Watson and Melville Webber, loosely drawn from the nineteenth chapter of Genesis, with Bible quotations for intertitles and a musical score by Louis Siegel. Watson's Prince Street studio and a homemade optical printer were used to make it. Friedrich Haak plays Lot and Hildegarde Watson plays Lot's wife. It premiered at the Little Carnegie Theatre in New York on 25 December 1933. For an editor, VJ or essayist, it offers experimental optical imagery on a biblical subject.\n\nThe picture is the free part: no renewal for it was found in the 1960 or 1961 motion picture renewal listings checked. The trap is the music. A composition called \"Lot in Sodom\" was separately registered in 1935 as an unpublished work, with Siegel as claimant. We have not traced whether that registration was renewed, so treat the soundtrack as unresolved. Later home video editions may also carry additions of their own, so check what your source copy contains before reusing it.",
+  "faq": [
+    [
+      "Can I reuse footage from Lot in Sodom?",
+      "The 1933 picture is in the public domain in the US: no renewal was found for it. Work from a copy without added titles, music or other new material. This finding covers US rights only."
+    ],
+    [
+      "Can I keep the original soundtrack?",
+      "Not without more checking. An unpublished composition titled \"Lot in Sodom\" was registered in 1935 with Louis Siegel as claimant, and its renewal status has not been confirmed. Muting the track and using music you have rights to avoids that open question."
+    ]
+  ]
+}
