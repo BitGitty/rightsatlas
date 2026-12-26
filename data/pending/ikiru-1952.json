@@ -1,0 +1,140 @@
+{
+  "id": "ikiru-1952",
+  "title": "Ikiru",
+  "year": 1952,
+  "country": "JP",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Japan; Toho film released there on 9 October 1952. It was still protected in Japan on 1 January 1996: a 2008 Intellectual Property High Court ruling, as reported, keeps Kurosawa's pre-1971 films in Japanese copyright until 2036. It had not become public domain in the US by expiry of a full term, since 95 years from 1952 has not run. Under 17 U.S.C. 104A a qualifying foreign work was restored on 1 January 1996 for the rest of its normal US term, here through the end of 2047. If US formalities had instead been met and the copyright renewed, the film would also still be protected. No US registration or renewal record was checked for this entry.",
+          "source": "17 U.S.C. 104A (Cornell Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Report of the Intellectual Property High Court upholding the Tokyo District Court: works Kurosawa directed before 1971 remain under Japanese copyright until 2036, counting 38 years from the director's death. The report does not name Ikiru individually.",
+          "source": "Akira Kurosawa info, 1 August 2008",
+          "url": "https://akirakurosawa.info/2008/08/01/intellectual-property-high-court-rules-kurosawa-still-under-copyright/"
+        },
+        {
+          "type": "research_note",
+          "note": "The Cornell chart gives a term of 95 years from publication for works published solely abroad from 1931 through 1977 without US formalities and not public domain in the home country on 1 January 1996.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The Copyright Office states that 1 January 1996 is the effective restoration date for works from currently eligible countries.",
+          "source": "US Copyright Office, Notices of Restored Copyrights",
+          "url": "https://www.copyright.gov/gatt.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Japan. Fumio Hayasaka's music as recorded on the soundtrack is part of the 1952 film, which was still protected in Japan on 1 January 1996 and had not expired in the US by full term. It follows the film's restored status.",
+          "source": "17 U.S.C. 104A (Cornell Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Fumio Hayasaka (died 1955) scored Ikiru.",
+          "source": "Wikipedia, Fumio Hayasaka",
+          "url": "https://en.wikipedia.org/wiki/Fumio_Hayasaka"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's theme song, \"Gondola no Uta\", is a 1915 ballad with lyrics by Isamu Yoshii and melody by Shinpei Nakayama.",
+          "source": "Wikipedia, Gondola no Uta",
+          "url": "https://en.wikipedia.org/wiki/Gondola_no_Uta"
+        },
+        {
+          "type": "term_expiry",
+          "note": "The 1915 song itself, as distinct from the film's recorded performance of it, is public domain in the US by term because it dates from before 1931.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Japan. The screenplay by Akira Kurosawa, Shinobu Hashimoto and Hideo Oguni, as embodied in the 1952 film, was protected in Japan on 1 January 1996 and has not expired in the US by full term. Tolstoy's 1886 novella, which partly inspired it, is public domain by age, but that does not free the film's own characters, scenes or dialogue.",
+          "source": "17 U.S.C. 104A (Cornell Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "The screenplay was partly inspired by Leo Tolstoy's 1886 novella The Death of Ivan Ilyich.",
+          "source": "Wikipedia, Ikiru",
+          "url": "https://en.wikipedia.org/wiki/Ikiru"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Toho carried out a 4K restoration using a master positive and duplicate negative elements because the original negatives could not be located. A faithful restoration does not by itself add a new US copyright, but new material packaged with a modern edition, such as new subtitles or extras, can be protected separately.",
+          "source": "Wikipedia, Ikiru",
+          "url": "https://en.wikipedia.org/wiki/Ikiru"
+        },
+        {
+          "type": "research_note",
+          "note": "A new 4K restoration screened in August 2025 with Janus Films listed as US distributor.",
+          "source": "SIFF, Akira Kurosawa retrospective",
+          "url": "https://www.siff.net/programs-and-events/akira-kurosawa-retrospective/ikiru"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Ikiru”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Ikiru is Akira Kurosawa's 1952 film for Toho, written with Shinobu Hashimoto and Hideo Oguni, led by Takashi Shimura, shot by Asakazu Nakai and scored by Fumio Hayasaka. It reached New York through Brandon Films in January 1960, after showing in California in 1956 under the title Doomed. Its pull for new creators is visible in Living (2022), Oliver Hermanus's English-language remake from a screenplay by Kazuo Ishiguro.\n\nThe trap is reading a 1952 Japanese release with an uncertain US paper trail as free to use. US law restored qualifying foreign works on 1 January 1996, and Japanese courts have treated Kurosawa's pre-1971 films as still in copyright, so treat the picture, soundtrack and screenplay as protected in the US through 2047. Two older ingredients are open: Tolstoy's The Death of Ivan Ilyich, which partly inspired the script, and the 1915 song \"Gondola no Uta\". You can work from those directly, but not lift Kurosawa's scenes or the film's recording of the song.",
+  "faq": [
+    [
+      "Can I use clips or stills from Ikiru because it is more than 70 years old?",
+      "Not on the strength of age. The film is treated here as restored under US law, with a term running through 2047. Get permission from the rights holder, starting with Toho, or make sure your use qualifies as fair use."
+    ],
+    [
+      "Can I perform or record \"Gondola no Uta\", the song in Ikiru?",
+      "The 1915 song by Isamu Yoshii and Shinpei Nakayama is public domain in the US, so you can make your own performance from the original words and melody. That does not cover the recording in the film, or any later arrangement or translation that is separately protected."
+    ]
+  ]
+}

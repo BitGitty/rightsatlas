@@ -1,0 +1,144 @@
+{
+  "id": "aelita-queen-of-mars-1924",
+  "title": "Aelita: Queen of Mars",
+  "year": 1924,
+  "country": "SU",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released in the Soviet Union on 25 September 1924. Cornell's chart lists foreign works published before 1931 as public domain, subject to a special Ninth Circuit rule for certain foreign-language works that was not analysed here. The 95-year term counted from a 1924 publication ran through 2019.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "The film is a Soviet production. A work restored under URAA gets only the remainder of the term it would otherwise have been granted in the US (17 U.S.C. 104A(a)(1)(B)). For a 1924 publication that term ended with 2019, so restoration does not keep the film protected today. Its status in its source country on 1 January 1996 was not determined here.",
+          "source": "17 U.S.C. 104A, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists a Mezhrabpom-Rus production released 25 September 1924, a US release on 25 March 1929, and a US rights status of public domain.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/A/Aelita1924.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Flicker Alley's edition carries a modern piano score by Alexander Rannie based on Prokofiev themes. The review cited here states no licence for reusing it.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/aelitaHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "One Internet Archive upload adds a revised soundtrack using works by Skryabin, Stravinsky and Glazunov. The item description does not establish the rights in the recordings used.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/Aelita-QueenOfMarsrussianScience-fictionFilm1924"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Publications before 1931 are listed as public domain in the US, subject to the special case noted on the chart for certain foreign-language works. This applies to the early Russian text of Aelita, not to later revisions or translations.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "States that the film was based on Alexei Tolstoy's novel of the same name.",
+          "source": "Wikipedia, Aelita (film)",
+          "url": "https://en.wikipedia.org/wiki/Aelita_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "States that publication of the novel began in Krasnaya Nov', running from issue 6 of 1922 to issue 2 of 1923.",
+          "source": "Russian Wikipedia, Аэлита (роман)",
+          "url": "https://ru.wikipedia.org/wiki/%D0%90%D1%8D%D0%BB%D0%B8%D1%82%D0%B0_(%D1%80%D0%BE%D0%BC%D0%B0%D0%BD)"
+        },
+        {
+          "type": "research_note",
+          "note": "Says Tolstoy considerably reworked the novel in 1935–1938, and lists English translations published in 1950, 1981 and 1985. These later versions may be separately protected.",
+          "source": "Wikipedia, Aelita (novel)",
+          "url": "https://en.wikipedia.org/wiki/Aelita_(novel)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Flicker Alley's DVD-R, released 14 March 2017, was mastered from a duplicate 35mm print and has English-language intertitles and a score by Alexander Rannie.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/aelitaHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a new version of a work covers only the new material, such as a translation or musical arrangement. It is independent of the copyright in the earlier version.",
+          "source": "US Copyright Office, Circular 6A",
+          "url": "https://www.copyright.gov/circs/circ15.pdf"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1951 renewals: open the Motion Pictures volume for July–December. A renewal search does not change the result, because the 95-year maximum term has run out.",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1951r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1952 renewals: check the Motion Pictures volumes",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "US Copyright Office pre-1978 card catalog: use the 1946–1954 index, where the catalog interfiles registrations and renewals",
+        "url": "https://copyright.gov/vcc/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/aelita-queen-of-mars-1924_202506",
+      "label": "Aelita: Queen of Mars (1924), about 110 minutes, listed as silent",
+      "quality": "720x576 MKV; 600x480 MP4"
+    },
+    {
+      "url": "https://archive.org/details/AelitaQueenOfMarsoriginalVersion",
+      "label": "Original version with English intertitles, about 111 minutes; uploader says the background music track was removed",
+      "quality": "720x576 MP4"
+    }
+  ],
+  "editorial": "Aelita is Yakov Protazanov's science fiction feature for the Mezhrabpom-Rus studio, adapted from Aleksey N. Tolstoy's Mars novel and released on 25 September 1924. Yuliya Solntseva plays the Martian queen, and Igor Ilyinsky is also in the cast. For designers, animators and video artists the draw is the look of Mars: Aleksandra Ekster designed the costumes, and the constructivist Martian sets are credited to Isaac Rabinovich and Victor Simov. The 95-year term for the 1924 images has run out in the United States, which opens stills and clips taken from them to reuse there.\n\nThe trap is in the copy you pick up. Flicker Alley's edition carries Alexander Rannie's score based on Prokofiev themes, and at least one Internet Archive upload has revised intertitles and an added soundtrack. New music and new English title text do not become free just because the pictures under them are. Take the images from a silent source, write your own titles or check where the existing ones came from, and clear or replace the music. The same care applies to Tolstoy: the early Russian text is old enough to be out of US term, but a later revision or English translation is a separate matter.",
+  "faq": [
+    [
+      "Wasn't this Soviet film's US copyright restored by URAA?",
+      "Restoration does not help it now. URAA gives a restored foreign work only the rest of the US term it would otherwise have had, and for a 1924 publication that term ended with 2019. This answer is about US law; check the rules separately for use in Russia or elsewhere."
+    ],
+    [
+      "Can I upload a copy of Aelita with its music and English titles?",
+      "Not automatically. The 1924 images are free in the US, but a modern score, its recording and newly written or translated intertitles may be protected. Use the picture without the added audio, supply music you have rights to, and check the source of the title cards."
+    ]
+  ]
+}
