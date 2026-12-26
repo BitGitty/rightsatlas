@@ -1,0 +1,122 @@
+{
+  "id": "the-seventh-seal-1957",
+  "title": "The Seventh Seal",
+  "year": 1957,
+  "country": "SE",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000244277, registered 8 April 1985: renewal for the motion picture 'Det Sjunde inseglet' (other title 'The Seventh seal'), claimant Svensk Filmindustri, A.B., renewing PA0000043482 with a publication date of 16 February 1957.",
+          "source": "US Copyright Office public records, record voyager_7140926",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7140926"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000043482, dated 26 June 1978: motion picture 'Det Sjunde inseglet', created 1956, first published 16 February 1957, imprint c1957, claimant Svensk Filmindustri, A.B.",
+          "source": "US Copyright Office public records, record voyager_10903278",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_10903278"
+        },
+        {
+          "type": "term_math",
+          "note": "First published 1957 and renewed in 1985. The first 28-year term plus a 67-year renewal term gives 95 years, running to the end of the calendar year: protected through 31 December 2052, free in the US on 1 January 2053.",
+          "source": "17 U.S.C. 304(a) and 305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Sweden. The film was first published in 1957 and Bergman, its writer-director, was then alive, so a Swedish term measured from an author's death could not have run out by 1 January 1996. Its 95-year US term had not expired either. The 1985 renewal shows US copyright was kept by renewal, so the protection does not depend on URAA restoration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records search response showing the text of the renewal and its link to PA0000043482.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000244277"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The registration credits the music to Erik Nordgren and describes a sound film. The recorded soundtrack is part of the registered and renewed motion picture. The medieval 'Dies irae' heard in the film is old material, but the film's arrangement and recording of it are not thereby free.",
+          "source": "US Copyright Office public records, PA0000043482",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_10903278"
+        },
+        {
+          "type": "research_note",
+          "note": "Music credits list Erik Nordgren as composer, songs with lyrics by Bergman, and the Latin 'Dies irae'.",
+          "source": "Ingmar Bergman Foundation, The Seventh Seal",
+          "url": "https://www.ingmarbergman.se/en/production/seventh-seal"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay is Bergman's own, developed from their one-act play 'Wood Painting' (Trämålning), written in 1953-1954 and first performed as a radio play on 21 September 1954. The film's story and dialogue are covered by the renewed film copyright. The play is a separate work by the same author and is not old enough to have expired by term.",
+          "source": "Ingmar Bergman Foundation, The Seventh Seal",
+          "url": "https://www.ingmarbergman.se/en/production/seventh-seal"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Film Forum lists a 4K restoration courtesy of the Swedish Film Institute, released by Janus Films. The underlying film is protected regardless; whether the restoration or its release adds separately protected material was not determined.",
+          "source": "Film Forum, The Seventh Seal",
+          "url": "https://filmforum.org/film/the-seventh-seal"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1984,
+      1985,
+      1986
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office renewal record RE0000244277 (filed under the Swedish title “Det Sjunde inseglet”)",
+        "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7140926"
+      },
+      {
+        "label": "US Copyright Office public records — search “Det Sjunde inseglet” for the renewal and later transfers",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Ingmar Bergman shot The Seventh Seal for Svensk Filmindustri in July and August 1956, building it out of Wood Painting, a one-act play Bergman had written for acting pupils at the Malmö City Theatre. It opened at Röda Kvarn on 16 February 1957 and went on to share the Special Jury Prize at Cannes with Andrzej Wajda's Kanał. Max von Sydow's knight, Bengt Ekerot's Death, Gunnar Fischer's photography and Erik Nordgren's music are what tempt editors, designers and essayists to lift from it.\n\nThe trap is assuming that a 1950s Swedish film with copies circulating online slipped out of US copyright. It did not. Svensk Filmindustri registered it in 1978 and renewed it in 1985 as RE 244-277, under the title Det Sjunde inseglet with The Seventh seal as the other title. The US term runs through the end of 2052. Copyright Office records also show later assignments and security agreements citing the title, so confirm who can license it today instead of relying on the name on the renewal.",
+  "faq": [
+    [
+      "Can I use clips or stills from The Seventh Seal in my own project?",
+      "Not as public-domain material. The film was renewed in the US in 1985 and remains protected through 31 December 2052. Reuse needs permission from the current rights holder or a use that qualifies as fair use."
+    ],
+    [
+      "Can I make my own version of the knight playing chess with Death?",
+      "The general idea of a game against Death is not something this film's copyright gives anyone ownership of, but Bergman's dialogue, characters, shot compositions and Nordgren's music are protected. Build your scene from your own writing, images and sound rather than recreating the film's."
+    ]
+  ]
+}
