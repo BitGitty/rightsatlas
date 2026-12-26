@@ -1,0 +1,129 @@
+{
+  "id": "westfront-1918-1930",
+  "title": "Westfront 1918",
+  "year": 1930,
+  "country": "DE",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is dated 23 May 1930. Works published before 1931 have reached the end of the 95-year US term. One qualification: Cornell's chart says that in Alaska, Arizona, California, Hawaii, Idaho, Montana, Nevada, Oregon, Washington, Guam and the Northern Mariana Islands, a non-English work published abroad without a compliant copyright notice may be treated as unpublished, with a different term (Twin Books v. Walt Disney). Whether this affects the film was not checked.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Germany. The film was still protected there on 1 January 1996, since director G. W. Pabst died in 1967 and the German film term runs at least 70 years past that. A URAA-restored copyright lasts only for the remainder of the term the work would otherwise have had in the US. For a work published in 1930 that term ended on 31 December 2025.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "cce_entry",
+          "note": "1957 Motion Pictures volume: the W section of the renewal title listing was read for both January-June and July-December, and no entry for Westfront 1918 appears there. The rest of the volume was not read, and the OCR is partly garbled.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, 1957",
+          "url": "https://archive.org/details/catalogofcopyrig3111213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "1958 Motion Pictures volume: the W section of the renewal title listing was read for both January-June and July-December, and no entry for Westfront 1918 appears there. The rest of the volume was not read. The US public-domain status here rests on expiry of the term, not on this absence.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "This is a sound film, and the music and recorded track released as part of it in 1930 are treated here as sharing the film's US term, subject to the qualification noted for the film. A score or recording added to a later edition is not covered.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Music credit: Alexander Laszlo.",
+          "source": "Wikipedia, Westfront 1918",
+          "url": "https://en.wikipedia.org/wiki/Westfront_1918"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Ernst Johannsen's German novel Vier von der Infanterie, published in 1929. Its 95-year US term has expired. The regional qualification noted for the film, about foreign-language works published without a compliant notice, was not checked for the novel either. This does not cover later translations or protection outside the US.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Johannsen (1898-1977) wrote the novel in 1929, and it was published that year by Fackelreiter-Verlag.",
+          "source": "German Wikipedia, Ernst Johannsen",
+          "url": "https://de.wikipedia.org/wiki/Ernst_Johannsen"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Criterion has released Deutsche Kinemathek's 2014 2K digital restoration on Blu-ray and DVD, and the release package includes a video interview with Jan-Christopher Horak.",
+          "source": "Wikipedia, Westfront 1918",
+          "url": "https://en.wikipedia.org/wiki/Westfront_1918"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work covers only the new material its author contributed and does not enlarge or extend protection in the preexisting work. New material such as interviews or new subtitle translations can be protected.",
+          "source": "17 U.S.C. 103(b)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/103"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1957,
+      1958
+    ],
+    "negative_result": "No renewal entry under the title Westfront 1918 was found in the W sections of the four half-year renewal title listings in the 1957 and 1958 Catalog of Copyright Entries Motion Pictures volumes. The rest of those volumes was not read, and other titles for the film were not searched. The current US conclusion rests on expiry of the 95-year term, not on this result.",
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1957: check the renewal listings for both halves of the year",
+        "url": "https://archive.org/details/catalogofcopyrig3111213li"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1958: check the renewal listings for both halves of the year",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/westfront-1918_1930",
+      "label": "Westfront 1918 (1930), Internet Archive upload, about 96 minutes",
+      "quality": "1296x1080 MPEG4 main file with a 576x480 H.264 derivative; the item does not state which restoration or source it comes from"
+    }
+  ],
+  "editorial": "Westfront 1918 is G. W. Pabst's first sound film, a 1930 German anti-war picture about four infantrymen in the last months of the First World War. It is based on Ernst Johannsen's 1929 novel Vier von der Infanterie. Ladislaus Vajda is credited with the screenplay, with Peter Martin Lampel as co-writer. Fritz Arno Wagner and Charles Métain photographed it, and Seymour Nebenzal produced. Pabst recorded live sound during complex tracking shots through the trenches, which makes the film useful to documentary makers, video essayists and anyone studying early sound staging. The Nazi government later banned it from public viewing.\n\nIn the United States the 95-year term for the 1930 film, its original soundtrack and the source novel has run out, and URAA restoration did not add years beyond that. There is one regional qualification: courts in the Ninth Circuit may treat a foreign-language work published abroad without a compliant copyright notice as unpublished, and whether that affects these works was not checked.\n\nThe larger trap is territory. EU and German film terms run for 70 years after the death of the last survivor among the principal director, screenplay author, dialogue author and composer of music made for the film. Pabst died in 1967, so the film remains protected in Germany at least into 2037. Alexander Laszlo, credited with the music, died in 1970; if that music was composed for the film, protection runs into 2040. Johannsen died in 1977, which keeps the novel protected in Germany into 2047. A use that is lawful for US audiences can still infringe when the film is streamed or sold in Europe.",
+  "faq": [
+    [
+      "Can I use clips from Westfront 1918 in my own video?",
+      "In the US, the 95-year term for footage and original sound from the 1930 film has expired, subject to the Ninth Circuit qualification described above. Leave out supplements, newly translated subtitles and other material added by modern editions. Bypassing copy protection that controls access to a disc carrying protected material can violate 17 U.S.C. 1201. If your video will be available in Germany or elsewhere in the EU, the film is still protected there and you need permission or an applicable exception."
+    ],
+    [
+      "Didn't URAA restore the copyright in this German film?",
+      "URAA restored qualifying foreign works only for the rest of the term they would otherwise have had in the US. For a work published in 1930 that term ended on 31 December 2025, so a restored copyright in Westfront 1918 has expired too."
+    ]
+  ]
+}
