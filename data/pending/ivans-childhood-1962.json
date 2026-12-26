@@ -1,0 +1,158 @@
+{
+  "id": "ivans-childhood-1962",
+  "title": "Ivan's Childhood",
+  "year": 1962,
+  "country": "SU",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "copyright_gov_record",
+          "note": "Registration PA0001093626, dated 28 February 2002, for the motion picture 'Ivan's childhood.' The claimant is Federal State Unitary Enterprise Kinokontsern Mosfilm.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=ivanovo%20detstvo&field_type=keyword&page_number=1&records_per_page=25"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "GATT Notice of Intent to Enforce V8004P047, recorded 7 May 1997, for 'Ivanovo detstvo =Ivan's childhood.'",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=ivanovo%20detstvo&field_type=keyword&page_number=1&records_per_page=25"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "GATT Notice of Intent to Enforce V8002P656, recorded 16 December 1996, for 'Ivanovo oetstvo =Ivan's childhood.' (spelled that way in the record).",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=ivan%27s%20childhood&field_type=keyword&page_number=1&records_per_page=25"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "Federal Register list of 25 April 1997 (62 FR 20211) shows 'Ivanovo oetstvo' under the owner heading Mosfilm Studios.",
+          "source": "Federal Register, Fourth List of Notices of Intent to Enforce",
+          "url": "https://www.copyright.gov/fedreg/1997/62fr20211.html"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "Federal Register list of 19 December 1997 shows 'Ivanovo detstvo' under the owner heading Rigma America Corporation. A second party has therefore claimed ownership in a notice. Confirm the current rights holder or licensee before licensing.",
+          "source": "Federal Register, Sixth List of Notices of Intent to Enforce",
+          "url": "https://www.govinfo.gov/content/pkg/FR-1997-12-19/html/97-33232.htm"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: USSR, with Russia as the relevant treaty country in 1996. Russia joined Berne on 13 March 1995, so the restoration date is 1 January 1996. The Soviet Union became a party to the Universal Copyright Convention on 27 May 1973, after this 1962 film appeared, so the film lacked US national eligibility when published.",
+          "source": "US Copyright Office Circular 38A, International Copyright Relations of the United States",
+          "url": "https://www.copyright.gov/circs/circ38a.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Director Andrei Tarkovsky died on 29 December 1986.",
+          "source": "Wikipedia, Andrei Tarkovsky",
+          "url": "https://en.wikipedia.org/wiki/Andrei_Tarkovsky"
+        },
+        {
+          "type": "term_math",
+          "note": "A restored work gets the rest of the term it would otherwise have had. For a work first published before 1978 that is generally 95 years from the year of first publication, so a 1962 film runs through 31 December 2057.",
+          "source": "US Copyright Office Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Russian term: the 1993 law protected works of known authors until 50 years after the author's death, so the film was still protected at home on 1 January 1996. A 2004 amendment extended the term to 70 years for works still protected when it took effect.",
+          "source": "Wikipedia, Copyright law of the Russian Federation",
+          "url": "https://en.wikipedia.org/wiki/Russian_copyright_law"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Vyacheslav Ovchinnikov wrote the music. The soundtrack as used in this sound film follows the film's restored status. Ovchinnikov died in 2019, so the music was still protected in the source country on 1 January 1996. A separate soundtrack release needs its own clearance.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Composer credit for Ovchinnikov.",
+          "source": "TCM article, My Name Is Ivan",
+          "url": "https://www.tcm.com/articles/88886/my-name-is-ivan"
+        },
+        {
+          "type": "research_note",
+          "note": "Ovchinnikov's death date, 4 February 2019.",
+          "source": "Wikipedia, Vyacheslav Ovchinnikov",
+          "url": "https://en.wikipedia.org/wiki/Vyacheslav_Ovchinnikov"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "The film adapts Vladimir Bogomolov's story 'Ivan', dated 1957. As a Soviet work from before 27 May 1973 it lacked US national eligibility. Bogomolov died in 2003, so it was still protected in the source country on 1 January 1996. This assumes first publication in the USSR with no US publication within 30 days, which was not separately checked. No record of a US registration or notice for the story itself was looked up.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Bogomolov's dates (1924 to 2003) and the 1957 date of 'Ivan'.",
+          "source": "Wikipedia, Vladimir Bogomolov (writer)",
+          "url": "https://en.wikipedia.org/wiki/Vladimir_Bogomolov_(writer)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is reported to have been digitally restored in 2016. The restoring party and any newly added material were not confirmed. Whatever a restoration added, the underlying film is still treated as protected.",
+          "source": "Wikipedia, Ivan's Childhood",
+          "url": "https://en.wikipedia.org/wiki/Ivan%27s_Childhood"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1989,
+      1990,
+      1991
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Ivan's Childhood”, ~1989, 1990, 1991)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Ivan's Childhood is Andrei Tarkovsky's Soviet war drama about an orphaned boy, played by Nikolai Burlyayev, who goes on reconnaissance missions during World War II. It adapts Vladimir Bogomolov's story 'Ivan'. Mosfilm first gave the screenplay to Eduard Abalov; that project was terminated, and Tarkovsky received it in 1961. With Vadim Yusov as cinematographer and music by Vyacheslav Ovchinnikov, the film won the Golden Lion at Venice in 1962. It has also been known in the US as My Name Is Ivan.\n\nThe trap for a reuser is the idea that an old Soviet film is free in America. Soviet works of 1962 did lack US protection when they appeared, but the URAA restored eligible ones in 1996, and this film appears to qualify. Notices of intent to enforce were filed in the names of Mosfilm Studios (listed April 1997) and Rigma America Corporation (listed December 1997), and Mosfilm registered the restored copyright in 2002. By the standard 95-year calculation it lasts through 2057. Copies labelled Blu-ray posted on the Internet Archive do not change that, and neither does a Public Domain Mark on a soundtrack item there. Treat picture, music and source story as needing permission, and confirm the current rights holder or licensee before licensing.",
+  "faq": [
+    [
+      "Can I use clips from Ivan's Childhood in my own video without permission?",
+      "Do not assume so. The film appears to be under a URAA-restored US copyright, expected to run through 2057. Unless your use qualifies as fair use, license the footage, and check the music and Bogomolov's story as well. Mosfilm registered the copyright in 2002, but Rigma America Corporation was also listed as an owner in a 1997 notice, so confirm who currently holds or licenses the rights."
+    ],
+    [
+      "It was a Soviet film with no US copyright when it came out. Isn't it public domain?",
+      "It was unprotected in the US at first, but the URAA restored copyright in eligible foreign works on 1 January 1996. Notices of intent to enforce were recorded for this film in 1996 and 1997."
+    ]
+  ]
+}
