@@ -1,0 +1,110 @@
+{
+  "id": "yojimbo-1961",
+  "title": "Yojimbo",
+  "year": 1961,
+  "country": "JP",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "US Copyright Office record RE0000419106, title \"Yojimbo.\", motion picture, registered 9 January 1989, claimant Toho Company, Ltd. (PWH). It renews PA0000185586, which the record dates 25 April 1961, the Japanese release date.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7314845"
+        },
+        {
+          "type": "research_note",
+          "note": "For a work of this period published with US formalities and renewed, the term is 95 years from publication, running to the end of the calendar year. Counted from 1961, the term runs through 31 December 2056.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Japan. A 1961 film was still protected there on 1 January 1996: the earlier film term of 50 years from publication alone ran past that date. Its full US term had not expired either. So even if a US formality had been missed, URAA restoration would give the remainder of the same 95-year term.",
+          "source": "Wikimedia Commons, copyright rules for Japan",
+          "url": "https://commons.wikimedia.org/wiki/Commons:Copyright_rules_by_territory/Japan"
+        },
+        {
+          "type": "research_note",
+          "note": "US Copyright Office Circular 38B sets out the URAA eligibility conditions and states that a restored copyright lasts for the remainder of the term the work would otherwise have had.",
+          "source": "US Copyright Office, Circular 38B",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Masaru Sato is credited with the music. The recorded soundtrack is part of the sound film covered by renewal RE0000419106 and is treated here as sharing the film's status. No separate registration for the music was researched.",
+          "source": "Wikipedia, Yojimbo (credits)",
+          "url": "https://en.wikipedia.org/wiki/Yojimbo"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The story is credited to Akira Kurosawa and the screenplay includes Kurosawa and Ryūzō Kikushima, so the story as told in the film falls under the film's renewed copyright. Kurosawa named The Glass Key, a film of a Dashiell Hammett novel, as a major source for the plot. Scholars have also compared it with Hammett's Red Harvest. The rights in those works were not researched.",
+          "source": "Wikipedia, Yojimbo",
+          "url": "https://en.wikipedia.org/wiki/Yojimbo"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A separate renewal, RE0000462333 (23 January 1990, Toho), covers new matter described as English subtitles, renewing PA0000185585, dated 16 October 1962. No modern restoration was confirmed from a page that could be opened, so restoration additions are not assessed.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7357756"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1988,
+      1989,
+      1990
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Yojimbo”, ~1988, 1989, 1990)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Yojimbo is Akira Kurosawa's 1961 samurai film for Toho, with Toshiro Mifune in the lead, Tatsuya Nakadai opposite, and music by Masaru Sato. It opened in Japan on 25 April 1961, and Seneca International released it in the United States that September in subtitled and dubbed versions. Filmmakers keep returning to its plot: Last Man Standing (1996) was an official remake, while Sergio Leone's A Fistful of Dollars (1964) drew a lawsuit from Toho that was settled out of court.\n\nThe trap is assuming that an older Japanese film shown in the US has slipped into the public domain. Toho renewed this one: Copyright Office record RE0000419106, dated 9 January 1989, covers the film, and a second renewal in 1990 covers English subtitles. The US term on the 1961 film runs through the end of 2056. Clips, the soundtrack, the subtitles and a scene-for-scene remake all call for permission unless an exception such as fair use applies.",
+  "faq": [
+    [
+      "Can I upload or sell a copy of Yojimbo in the US?",
+      "Not without permission, unless an exception applies. Toho renewed the US copyright (RE0000419106), and the 95-year term counted from 1961 runs through 31 December 2056."
+    ],
+    [
+      "Can I make my own version of the story?",
+      "A remake that takes the film's characters, scenes or detailed plot needs a license. The general idea of a drifter playing two rival gangs against each other is not protected by itself, but how closely you follow the film matters. Toho sued over A Fistful of Dollars."
+    ]
+  ]
+}
