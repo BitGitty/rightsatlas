@@ -1,0 +1,111 @@
+{
+  "id": "the-virgin-spring-1960",
+  "title": "The Virgin Spring",
+  "year": 1960,
+  "country": "SE",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000337636, dated 1987-05-01: 'The Virgin spring' (Jungfrukaellan), motion picture, claimant Svensk Filmindustri. It renews PA0000146424 (registered 1982-03-30; first published 1960-02-08; year in notice 1959).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7234080"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000379695, dated 1988-03-14: 'The Virgin spring' (Jungfrukaellan), motion picture, claimant Svensk Filmindustri. It renews PA0000146423 (registered 1982-03-30; first published 1960-11-15). New matter: English subtitles.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7275668"
+        },
+        {
+          "type": "research_note",
+          "note": "The chart gives a term of 95 years after publication for works from 1931-1963 that were published with notice and renewed, and for foreign works that complied with US formalities. Terms run to the end of the calendar year. Counting conservatively from the 1959 notice year, rather than the 1960 first publication, the film stays protected through at least the end of 2054.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000337636 renews the motion picture 'The Virgin spring'. The record does not list the music separately.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7234080"
+        },
+        {
+          "type": "research_note",
+          "note": "Erik Nordgren is credited as composer; the film's sound system is optical mono.",
+          "source": "Ingmar Bergman Foundation",
+          "url": "https://www.ingmarbergman.se/en/production/virgin-spring"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay by Ulla Isaksson is based on the song 'Töres dotter i Wänge', which the Foundation describes as a 13th century folksong. The medieval song itself is free to adapt; Isaksson's additions to it are not.",
+          "source": "Ingmar Bergman Foundation",
+          "url": "https://www.ingmarbergman.se/en/production/virgin-spring"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000411335, dated 1988-12-29: text of 'The Virgin spring', original Swedish work by Ulla Isaksson, translation by Lars Malmstrom and David Kushner, claimant Isaksson. The record links it as a renewal of A485627, with the date 1960-12-28. New matter: translation.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7307096"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review of the Criterion Blu-ray reports a new HD master from a 2K scan of the original camera negative, digitally restored under Svensk Filmindustri's supervision. The disc also carries English subtitles, an English dub, a Birgitta Steene commentary, interviews, an Ang Lee introduction and a booklet. The film underneath is still protected, and added material may carry its own rights.",
+          "source": "Film Freak Central, review by Bryant Frazer, 11 May 2020",
+          "url": "https://filmfreakcentral.net/2020/05/the-virgin-spring/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1987,
+      1988
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Virgin Spring”, 1987 and 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Virgin Spring (Jungfrukällan) is Ingmar Bergman's 1960 Svensk Filmindustri drama of rape, murder and a father's revenge, written by Ulla Isaksson from a medieval Swedish song, shot by Sven Nykvist and scored by Erik Nordgren. Max von Sydow stars, and the film won the Academy Award for Best Foreign Language Film. A filmmaker might want its Dalarna location imagery or its spare revenge structure.\n\nThe trap is to assume that an old Swedish film must have lost its US copyright. The Copyright Office records show that Svensk Filmindustri renewed it: once in May 1987 for the registration tied to a 1959 notice, and again in March 1988 for the version with English subtitles. Isaksson separately renewed the translated text in December 1988. The picture and soundtrack are not free to reuse. What you can freely work from is the medieval song behind the story, using your own telling and none of the film's inventions or modern translations.",
+  "faq": [
+    [
+      "Can I use clips from The Virgin Spring without permission because it dates from 1960?",
+      "Not on public-domain grounds. The film's US copyright was renewed, and it remains protected through at least the end of 2054. You need a license unless your use qualifies as fair use. An online upload of the film does not change that."
+    ],
+    [
+      "Can I make my own version of the story?",
+      "You can adapt the medieval song 'Töres dotter i Wänge' from a source that is itself free to use. Do not borrow characters, scenes or dialogue that Isaksson and Bergman added, and do not copy a protected modern translation of the song or the screenplay."
+    ]
+  ]
+}

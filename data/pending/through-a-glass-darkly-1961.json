@@ -1,0 +1,112 @@
+{
+  "id": "through-a-glass-darkly-1961",
+  "title": "Through a Glass Darkly",
+  "year": 1961,
+  "country": "SE",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000379696, registered 14 March 1988: 'Through a glass darkly', other title 'Saesom i en spegel', motion picture, claimant Svensk Filmindustri, A.B. (PWH). It renews PA0000146426, dated 1961-10-16 (in notice: 1960).",
+          "source": "US Copyright Office Public Records, RE0000379696",
+          "url": "https://publicrecords.copyright.gov/detailed-record/7275669"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000146426, registered 26 March 1982: a film by Ingmar Bergman, English version directed by Peter Riethof. Claimant A.B. Svensk Filmindustri; created 1960; first published 16 October 1961. An English subtitle version was deposited in lieu of the original Swedish version.",
+          "source": "US Copyright Office Public Records, PA0000146426",
+          "url": "https://publicrecords.copyright.gov/detailed-record/11006163"
+        },
+        {
+          "type": "research_note",
+          "note": "Machine-readable Copyright Office record showing the renewal fields quoted above.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?field_type=keyword&query=RE0000379696"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works first published outside the US from 1931 through 1977, in compliance with US formalities such as notice and renewal, a term of 95 years. The renewal record shows 1960 as the year in the notice, earlier than the 1961 publication, so the 95 years are counted from 1960 and protection runs through 31 December 2055.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "For works protected before 1978, a work published with a year date in the notice earlier than the actual publication date has its term computed from the year in the notice. Copyright terms run through the end of the calendar year in which they expire.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Foundation lists the Sarabande from Bach's Suite No. 2, BWV 1008 (dated 1720) as music in the film, and credits Erling Blöndal Bengtsson as performer and Erik Nordgren as music composer. Bach's composition is old enough to be free, but the recorded soundtrack is part of the renewed film and should not be lifted from it.",
+          "source": "Ingmar Bergman Foundation",
+          "url": "https://www.ingmarbergman.se/en/production/through-glass-darkly"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Ingmar Bergman is credited with the screenplay, and no earlier source work is named on the Foundation's production page. The script as filmed is treated here as sharing the protection of the renewed film.",
+          "source": "Ingmar Bergman Foundation",
+          "url": "https://www.ingmarbergman.se/en/production/through-glass-darkly"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Criterion has released the film on DVD (2003) and on Blu-ray in the set Ingmar Bergman's Cinema (2018). What any restoration or edition adds that is separately protected was not verified. The underlying film is itself still protected.",
+          "source": "Wikipedia, Through a Glass Darkly (film)",
+          "url": "https://en.wikipedia.org/wiki/Through_a_Glass_Darkly_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1988,
+      1989,
+      1990
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (look up RE0000379696)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Cornell chart of US copyright terms",
+        "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Through a Glass Darkly is Ingmar Bergman's black-and-white drama for Svensk Filmindustri, shot by Sven Nykvist with Harriet Andersson, Gunnar Björnstrand, Max von Sydow and Lars Passgård. It opened in Stockholm on 16 October 1961, reached New York through Janus Films in March 1962 and won the Oscar for Best Foreign Language Film. Its four-person cast and recurring Bach sarabande make it an obvious target for video essayists and anyone studying how to build tension from very little.\n\nIt is not free to reuse in the United States. Svensk Filmindustri renewed the US copyright on 14 March 1988 under RE0000379696, linked to registration PA0000146426. The copyright notice is dated 1960, so the 95-year term is counted from 1960 and runs through 31 December 2055. A foreign film of this age can look like a candidate for a missed renewal, but this one was renewed. A 1989 renewal under the same title belongs to CBS and covers a different work. You may record your own performance of the Bach sarabande from a free edition of the music, but the cello heard on this soundtrack is not yours to take.",
+  "faq": [
+    [
+      "Is Through a Glass Darkly in the US public domain?",
+      "No. The Copyright Office records show that Svensk Filmindustri renewed it in 1988 (RE0000379696). It stays protected through 2055, on a 95-year term counted from the 1960 year date in the copyright notice. Copies posted online are not evidence of permission to reuse it."
+    ],
+    [
+      "Can I use the Bach cello music from the film?",
+      "Bach's Sarabande from BWV 1008 is an old composition you can perform and record yourself, working from an edition that is free to use. Erling Blöndal Bengtsson's performance as heard in the film is part of the protected soundtrack, so do not copy it from the movie without permission."
+    ]
+  ]
+}
