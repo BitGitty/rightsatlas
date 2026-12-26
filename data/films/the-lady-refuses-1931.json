@@ -3,34 +3,40 @@
   "title": "The Lady Refuses",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-26",
   "byline": "RKO Radio Pictures, directed by George Archainbaud",
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1959 (vol. 13, nos. 1-2), covers the 28th-year renewal window for a 1931 release. No renewal entry for THE LADY REFUSES was located in the searchable text reviewed; the exact search string and sections searched were not recorded, and OCR of long volumes can be partial or garbled.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1959",
-          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+          "type": "registration",
+          "note": "Original registration: THE LADY REFUSES, 1931, 8 reels, sound; copyright RKO Radio Pictures, Inc.; 8 March 1931; LP2050. The entry credits George Archainbaud as director, an original story by Robert Milton and Guy Bolton, and a screenplay by Wallace Smith. Read from the OCR text of the volume.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
         },
         {
           "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1958 (vol. 12, nos. 1-2). No renewal entry for THE LADY REFUSES was located in the searchable text reviewed; the search method and scope were not recorded.",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, vol. 12 (1958): the motion picture renewal lists for January-June and July-December were checked at the title's alphabetical place; no renewal for The Lady Refuses is listed.",
           "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1958",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
         },
         {
           "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1960 (vol. 14, nos. 1-2). No renewal entry for THE LADY REFUSES was located in the searchable text reviewed; the search method and scope were not recorded.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1960",
-          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, vol. 13 (1959): the motion picture renewal lists for January-June and July-December were checked at the title's alphabetical place; no renewal for The Lady Refuses is listed.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
         },
         {
           "type": "research_note",
-          "note": "Wikipedia states the film entered the US public domain in 1959 because the claimants did not renew the copyright registration in the 28th year. This is a pointer only. The original 1931 registration entry and its claimant were not located, so the status stays open.",
-          "source": "Wikipedia, The Lady Refuses (used as a pointer only)",
+          "note": "Cornell's chart states that a US work published from 1931 through 1963 with notice, whose copyright was not renewed, is in the public domain.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia also states the film entered the US public domain in 1959 for lack of renewal, citing David Pierce, Film History 19:2 (2007). Used as a pointer only.",
+          "source": "Wikipedia, The Lady Refuses",
           "url": "https://en.wikipedia.org/wiki/The_Lady_Refuses"
         }
       ]
@@ -40,9 +46,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a 1931 sound film, so the recorded soundtrack normally shares the film's status. I did not confirm who composed or published any music in it, so this layer stays open. Any separately published song or cue would have its own copyright history.",
-          "source": "Reviewer note",
-          "url": ""
+          "note": "The registration entry marks the film as sound, and the credits read from it name no composer. No composer or music publisher was identified, so any song or composition used in the film has not been checked.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
         }
       ]
     },
@@ -51,40 +57,53 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the film to a story by Guy Bolton and Robert Milton, with a screenplay by Wallace Smith. I did not check whether the story was published separately, and I found no CCE or AFI entry showing it was original and unpublished. This layer stays open.",
-          "source": "Wikipedia, The Lady Refuses (used as a pointer only)",
-          "url": "https://en.wikipedia.org/wiki/The_Lady_Refuses"
+          "note": "The registration entry credits an original story by Robert Milton and Guy Bolton and a screenplay by Wallace Smith. Whether the story was separately published, registered or renewed was not established.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
         }
       ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or character names.",
+          "source": "Reviewer note",
+          "url": ""
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No modern restoration was identified or specifically searched for. Anything a later edition adds, such as new music or titles, would need its own check.",
+          "source": "Reviewer note",
+          "url": ""
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
       1958,
-      1959,
-      1960
+      1959
     ],
-    "negative_result": "No renewal entry for THE LADY REFUSES was located in the searchable text of the Catalog of Copyright Entries motion picture volumes for 1958, 1959 and 1960. The search string and sections searched were not recorded, and archive.org OCR of these volumes can be partial or garbled, so this is not proof of absence. The 28th-year window for a 1931 release falls in 1959, and the adjacent years were also reviewed. The original 1931 registration was not located. The renewal window closed before 1978, so the Copyright Office public catalog was not needed for this title.",
+    "negative_result": "The film's copyright is dated 8 March 1931 (LP2050, RKO Radio Pictures, Inc.), so its renewal year ran from 1958 into 1959. The motion picture renewal lists in both half-year numbers of the 1958 (vol. 12) and 1959 (vol. 13) Catalog of Copyright Entries volumes were checked at the title's alphabetical place, and no entry was found. The renewal deadline fell before 1978, so these printed catalogs are the relevant record.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, 1959 (archive.org)",
-        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        "label": "Original registration: Motion Pictures 1912-1939 (archive.org)",
+        "url": "https://archive.org/details/Motionpict19121939librrich0010"
       },
       {
         "label": "Catalog of Copyright Entries, Motion Pictures, 1958 (archive.org)",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, 1960 (archive.org)",
-        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1959 (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
         "label": "US Copyright Office public records",
@@ -95,24 +114,24 @@
   "watch": [
     {
       "url": "https://archive.org/details/TheLadyRefused31",
-      "label": "The Lady Refuses (1931), full film, about 72 min",
-      "quality": "good"
+      "label": "The Lady Refuses (1931), about 71 min",
+      "quality": "fair"
     },
     {
       "url": "https://archive.org/details/TheLadyRefuses1931-03-08",
-      "label": "The Lady Refuses (1931), paired with The Ghost Walks (1934) in the same item",
+      "label": "The Lady Refuses (1931), in an item that also holds The Ghost Walks (1934)",
       "quality": "fair"
     }
   ],
-  "editorial": "The Lady Refuses is an RKO Radio Pictures drama released on March 8, 1931. George Archainbaud directed Betty Compson as June, a destitute young woman hired by a wealthy aristocrat, Sir Gerald Courtney, to pull his playboy son Russell, played by John Darrow, away from a gold digger. Gilbert Emery plays the father and Margaret Livingston plays the gold digger. Complications follow when June and the father fall for each other, and a murder adds to the trouble. It runs about 72 minutes. It suits anyone building a program of early-sound studio films, or looking for a Betty Compson vehicle.\n\nThe print status is still open. The 1958, 1959 and 1960 Catalog of Copyright Entries motion picture volumes yielded no renewal entry for the title in the searchable text reviewed, and the 28th-year window fell in 1959. Wikipedia also says the film went into the public domain in 1959 for lack of renewal. I did not find the original 1931 registration, and the catalog search was not exhaustive, so treat the print as probably free but unconfirmed. The score and the underlying story are also not confirmed as free here. Any modern transfer may add new titles, music or other material that carries its own rights. Check the specific copy you plan to use, not just the film.",
+  "editorial": "The Lady Refuses is a 1931 RKO Radio Pictures sound feature directed by George Archainbaud, with a father hiring a woman to lure his son away from a gold digger. Betty Compson plays June, the woman hired; Gilbert Emery is Sir Gerald Courtney, John Darrow is Russell Courtney, and Margaret Livingston and Ivan Lebedeff are also in the cast. Leo Tover photographed it. For anyone cutting an early-talkie compilation or a Betty Compson retrospective, it is a studio picture with online copies running about 71 minutes.\n\nRKO's copyright in the film is dated 8 March 1931 and registered as LP2050, and no renewal appears in the 1958 or 1959 motion picture renewal lists, so the film print is in the US public domain. The catch lies underneath the footage: the registration credits an original story by Robert Milton and Guy Bolton, and that story's own rights history has not been traced. No composer has been identified for any music on the track either. Check both before building a remake on the plot or lifting music on its own, and check any particular copy for material added later.",
   "faq": [
     [
-      "Is The Lady Refuses free to reuse in the US?",
-      "Probably, but this is not confirmed. No renewal entry was located in the Catalog of Copyright Entries volumes for 1958, 1959 and 1960, and Wikipedia says the film entered the public domain in 1959. The original 1931 registration was not located, and the score and story layers are not confirmed, so check the copy you use."
+      "Can I reuse footage from The Lady Refuses in the US?",
+      "The film print is public domain in the US: its copyright dates from 1931 (LP2050) and no renewal is listed in the 1958 or 1959 catalogs. The music and the underlying story are separate layers that have not been confirmed, so assess them for your use."
     ],
     [
-      "Can I use the Internet Archive copy?",
-      "You can use the film itself, subject to the open status above. Treat any added music, titles or other material in that particular upload as separate and check it before reuse. A faithful scan adds no new copyright in the film."
+      "Can I remake the story?",
+      "Not on the strength of the film's lapsed copyright alone. The registration credits an original story by Robert Milton and Guy Bolton, and whether that story carries separate rights has not been established."
     ]
   ]
 }
