@@ -2066,3 +2066,5 @@
 {"date": "2026-12-26", "id": "the-big-boss-1971", "result": "queued", "reasons": []}
 {"date": "2026-12-26", "id": "the-way-of-the-dragon-1972", "result": "queued", "reasons": []}
 {"date": "2026-12-26", "id": "one-armed-swordsman-1967", "result": "queued", "reasons": []}
+{"date": "2026-12-26", "id": "alla-en-el-rancho-grande-1936", "result": "blocked", "reasons": ["fact-check: layers.score.evidence[0] (note, source and url): The note says Spanish Wikipedia gives conflicting days in 1943 for Lorenzo Barcelata's death, but the entry cites only the English Wikipedia article on the film. That article credits Barcelata with the music and does not show any death date, so the cited source does not support the claim the Mexican-term reasoning relies on. The claim itself is borne out by Spanish Wikipedia's Barcelata article, which gives 30 June, 13 July and 13 June 1943. -> Add a separate evidence entry, or change the citation, to https://es.wikipedia.org/wiki/Lorenzo_Barcelata for the 1943 death dates. Keep the English film article only for the music credit."]}
+{"date": "2026-12-26", "id": "alla-en-el-rancho-grande-1936", "result": "queued", "reasons": []}
