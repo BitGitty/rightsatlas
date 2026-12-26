@@ -1,0 +1,133 @@
+{
+  "id": "stray-dog-1949",
+  "title": "Stray Dog",
+  "year": 1949,
+  "country": "JP",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Japan. The film was first released there in 1949. Japan's 1970 Act gave cinematographic works 50 years after release, or the old-law term where that was longer, so the film was still protected in Japan on 1 January 1996. A 1949 work's full US term of 95 years had not expired, so it was not in the US public domain through expiry of term.",
+          "source": "Agency for Cultural Affairs (Japan), FAQ on the term of protection, December 2018, Q10",
+          "url": "https://www.bunka.go.jp/english/policy/copyright/pdf/93468601_03.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "URAA restoration applies automatically to eligible foreign works that were still protected at home and had lost or lacked US protection for reasons such as missing formalities. It took effect on 1 January 1996 for Berne and WTO countries. A restored pre-1978 work generally lasts 95 years from first publication, which for a 1949 film runs through 31 December 2044.",
+          "source": "US Copyright Office, Circular 38b",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000881189, registered 29 December 1997 to Toho Company, Ltd.: 'Stray dog' (Norainu), first published 1949, author Shin Toho, annotated 'Reg. under GATT/URAA restoration'.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11698399"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "V8007P181, recorded 29 December 1997: Toho's Notice of Intent to Enforce a restored copyright in 'Norainu = Stray dog', a motion picture, filed for all rights.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6883365"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "RE0000579418, a 1992 renewal in Toho's name for 'Stray dog' (Norainu). It renews PA0000408541 and its new matter is the English-subtitled version, so it covers that version and is not a renewal of the 1949 Japanese original.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7471813"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Motion picture volume of the Catalog of Copyright Entries for 1976. No complete check of this volume for a renewal of the 1949 film is documented, so no finding is recorded here. The URAA restoration does not depend on a renewal.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1976",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Motion picture volume of the Catalog of Copyright Entries for 1977. No complete check of this volume for a renewal of the 1949 film is documented, so no finding is recorded here. The URAA restoration does not depend on a renewal.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Fumio Hayasaka is credited with the music. The soundtrack as recorded in the film is treated as sharing the film's restored status. Separate rights in individual compositions or songs heard in the film were not researched.",
+          "source": "SIFF programme credits",
+          "url": "https://www.siff.net/programs-and-events/akira-kurosawa-retrospective/stray-dog"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Akira Kurosawa and Ryuzo Kikushima are credited with the screenplay, which is based on Kurosawa's own unpublished novel. The screenplay as embodied in the film follows the film's restored status. Any separate rights in the novel were not researched.",
+          "source": "AFI Silver Theatre programme note",
+          "url": "https://silver.afi.com/movies/detail/0100003579"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Criterion's 4K UHD and Blu-ray edition, with a street date of 5 May 2026, uses a new 4K master restored from print materials and includes English subtitles, a 2004 commentary by Stephen Prince and a short documentary piece. Original added material may carry its own protection, separate from the film's restored copyright.",
+          "source": "Trailers From Hell (CineSavant review)",
+          "url": "https://trailersfromhell.com/stray-dog-4k/"
+        },
+        {
+          "type": "research_note",
+          "note": "AFI Silver describes the film as restored in 4K by Toho Co., Ltd.",
+          "source": "AFI Silver Theatre",
+          "url": "https://silver.afi.com/movies/detail/0100003579"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1976,
+      1977
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1976: check the renewal registrations by hand for 'Stray Dog' and 'Nora inu'",
+        "url": "https://archive.org/details/1976motionpictur3301213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1977: check the renewal registrations by hand for 'Stray Dog' and 'Nora inu'",
+        "url": "https://archive.org/details/1977motionpictur3311213libr"
+      },
+      {
+        "label": "US Copyright Office online public records: for postwar material, covers filings from 1978 onward only, so use it for later registrations and notices, not 1976-1977 renewals",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Stray Dog (Nora inu) is Akira Kurosawa's 1949 crime film, co-produced by Shintoho and the Film Art Association. Toshiro Mifune plays a detective whose pistol is stolen, with Takashi Shimura alongside. Kurosawa wrote the screenplay with Ryuzo Kikushima, based on Kurosawa's own unpublished novel, and Fumio Hayasaka wrote the music. A creator might want its baseball game scene, shot at Korakuen Stadium.\n\nThe trap is that an empty renewal search proves nothing here. This is a Japanese work whose US copyright was restored under the URAA, so a missing renewal in 1976 or 1977 would not free it. Toho filed a Notice of Intent to Enforce and a restoration registration in December 1997. Treat the picture, script and soundtrack as protected in the United States through the end of 2044 under current law, and ask the rights holder before reusing them.",
+  "faq": [
+    [
+      "If no 1970s renewal turns up, is Stray Dog in the US public domain?",
+      "No. It is a Japanese film that was still protected in Japan on 1 January 1996, so the URAA restored its US copyright. Toho's 1997 registration and Notice of Intent to Enforce are on file at the Copyright Office. The restored term runs through 31 December 2044 under current law."
+    ],
+    [
+      "Can I reuse a copy from the Internet Archive that carries a public domain mark?",
+      "Do not rely on the mark. At least one upload of the film there carries it, but Copyright Office records show Toho claiming a restored copyright. A label on an upload does not give you permission. License footage from the rights holder, or assess whether a specific use qualifies as fair use."
+    ]
+  ]
+}
