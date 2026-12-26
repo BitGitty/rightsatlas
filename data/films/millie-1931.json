@@ -3,23 +3,35 @@
   "title": "Millie",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-26",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Wikipedia's article on the film says it entered the US public domain in 1959 because the claimants did not renew the registration in the 28th year. That is a secondary source. I did not independently search the Catalog of Copyright Entries volumes, the 1960 volume was not checked, and the Copyright Office records were not searched. The copyright claimant (the film was produced by Charles R. Rogers and distributed by RKO Radio Pictures) was not confirmed from a registration record.",
-          "source": "Wikipedia, Millie (film)",
-          "url": "https://en.wikipedia.org/wiki/Millie_(film)"
+          "type": "registration",
+          "note": "Original registration, read on the page image of printed p. 543: MILLIE, 1931, 9 reels, from the novel by Donald Henderson Clarke; producer Charles R. Rogers, director John Francis Dillon; © RKO Radio Pictures, Inc., 6 February 1931, LP1984. The 28th-year renewal window therefore fell in 1958-1959.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1912-1939, p. 543",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010/page/n556/mode/1up"
+        },
+        {
+          "type": "cce_entry",
+          "note": "1958 renewals. The M entries were read on the page images of p. 53 (January-June) and p. 120 (July-December), and neither lists Millie. On p. 120 the M entries reach 'Minding the Baby', and p. 121 continues with 'The Miracle Woman'. A search of the volume's OCR text through the Internet Archive's search-inside index also returned no match for 'millie'.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, vol. 12, nos. 1-2 (1958), renewal registrations, pp. 53 and 120",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li/page/n66/mode/1up"
+        },
+        {
+          "type": "cce_entry",
+          "note": "1959 renewals. The M entries were read on the page images of p. 42 (January-June), where 'Military Tactics' is followed by 'Minding the Baby', and p. 95 (July-December), where 'The Milkman' is followed by 'Million Dollar Legs'. Neither lists Millie. A search of the volume's OCR text for 'millie' returned two matches, both for 'The Millie Davis Story', a different work. Page 42 does list a renewal by RKO of another 1931 picture, 'Laugh and Get Right'.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, vol. 13, nos. 1-2 (1959), renewal registrations, pp. 42 and 95",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li/page/n55/mode/1up"
         },
         {
           "type": "research_note",
-          "note": "The Internet Archive item page for the film shows a Public Domain Mark 1.0 label and a 1931-02-05 date. This is the uploader's label, not a rights determination. It does not show whether a renewal exists.",
-          "source": "Internet Archive, Millie (1931)",
-          "url": "https://archive.org/details/millie-1931"
+          "note": "Wikipedia's article on the film also says it entered the US public domain in 1959 because the registration was not renewed. This is a secondary source that agrees with the catalog check.",
+          "source": "Wikipedia, Millie (film)",
+          "url": "https://en.wikipedia.org/wiki/Millie_(film)"
         }
       ]
     },
@@ -28,35 +40,60 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Sound film. I did not identify any separately registered music or confirm composer credits. The score is unconfirmed.",
-          "source": "RightsAtlas research",
-          "url": null
+          "note": "Wikipedia credits the film's music to Arthur Lange and Nacio Herb Brown. The copyright status of the musical compositions is assessed separately from that of the picture.",
+          "source": "Wikipedia, Millie (film)",
+          "url": "https://en.wikipedia.org/wiki/Millie_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "A song titled \"Millie\", music by Nacio Herb Brown, was published by Nacio Herb Brown, Inc., New York, in 1931 and is listed under the Radio picture Millie. Whether its copyright was renewed was not determined.",
+          "source": "Kent State University Libraries, sheet music holdings",
+          "url": "https://www.library.kent.edu/special-collections-and-archives/sheet-music-b"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in 1931 with notice and renewed has a 95-year term, and US copyright terms of this kind run to the end of the calendar year. The 1931 song publication is therefore out of US copyright from 1 January 2027 at the latest, whether or not it was renewed. Later arrangements or recordings are separate.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "Donald Henderson Clarke's novel Millie (New York, Vanguard Press, 1930) appears in the 1930 books catalog as entry 9696. Works published in the US before 1931 are in the public domain there because their copyright has expired.",
+          "source": "Catalogue of Copyright Entries, Books, 1930 (vol. 27)",
+          "url": "https://archive.org/details/catalogofcopyri271libr"
+        },
+        {
           "type": "research_note",
-          "note": "Wikipedia says the film is based on the 1930 novel \"Millie\" by Donald Henderson Clarke. A 1930 book needed renewal in 1957 or 1958. I did not check the novel's renewal in the Stanford Copyright Renewal Database or the Catalog of Copyright Entries book volumes, so the novel's status is unresolved.",
-          "source": "Wikipedia, Millie (film)",
-          "url": "https://en.wikipedia.org/wiki/Millie_(film)"
+          "note": "The film's 1931 registration entry states that it is from the novel by Donald Henderson Clarke.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1912-1939, p. 543",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010/page/n556/mode/1up"
         }
       ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark database search was run for this title or its characters.",
+          "source": "RightsAtlas research",
+          "url": null
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
       "evidence": [
         {
           "type": "research_note",
-          "note": "I did not search for modern restorations or commercial releases. The only copy I looked at is the Internet Archive item.",
-          "source": "RightsAtlas research",
-          "url": "https://archive.org/details/millie-1931"
+          "note": "A review dated July 2019 reports that Kino Lorber released Millie in the Blu-ray set RKO Classic Romances, and that the films in the set were restored by Lobster Films and preserved by the Library of Congress. It reports no extras on the disc. No added score, titles or other new material was identified, but the disc itself was not examined.",
+          "source": "Laura's Miscellaneous Musings, review of Millie (Kino Lorber)",
+          "url": "https://laurasmiscmusings.blogspot.com/2019/07/tonights-movie-millie-1931-kino-lorber.html"
         }
       ]
     }
@@ -64,45 +101,53 @@
   "renewal_search": {
     "renewal_years": [
       1958,
-      1959,
-      1960
+      1959
     ],
-    "negative_result": "No renewal was confirmed by a search I ran. A secondary source (Wikipedia) says no renewal was filed. I did not search the 1958, 1959 or 1960 Catalog of Copyright Entries motion-picture volumes myself, and I did not search the Copyright Office records.",
+    "negative_result": "The film was registered on 6 February 1931 (LP1984, RKO Radio Pictures, Inc.). No renewal of Millie appears among the M entries of the motion picture renewal registrations for 1958 (pp. 53 and 120) or 1959 (pp. 42 and 95), read on the page images. Searches of the two volumes' OCR text for 'millie' found no renewal entry.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958 renewal volume (archive.org) — search the full text for MILLIE, Charles R. Rogers and RKO",
-        "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        "label": "Original registration of MILLIE, p. 543",
+        "url": "https://archive.org/details/Motionpict19121939librrich0010/page/n556/mode/1up"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1959 renewal volume (archive.org) — same search",
-        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        "label": "Renewals, January-June 1958, p. 53 (M)",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li/page/n66/mode/1up"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1960 volume (find it on archive.org) — not yet checked",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures+1960"
+        "label": "Renewals, July-December 1958, p. 120 (M)",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li/page/n147/mode/1up"
       },
       {
-        "label": "US Copyright Office public records — online records may not cover 1950s renewals",
-        "url": "https://publicrecords.copyright.gov/"
+        "label": "Renewals, January-June 1959, p. 42 (M)",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li/page/n55/mode/1up"
+      },
+      {
+        "label": "Renewals, July-December 1959, p. 95 (M)",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li/page/n120/mode/1up"
       }
     ]
   },
   "watch": [
     {
       "url": "https://archive.org/details/millie-1931",
-      "label": "Millie (1931), John Francis Dillon, Internet Archive",
-      "quality": "unverified quality"
+      "label": "Millie (1931), Internet Archive",
+      "quality": "standard-definition MP4, 622x480, about 84 minutes"
+    },
+    {
+      "url": "https://archive.org/details/Millie1931RadioPictures",
+      "label": "Millie (1931), Radio Pictures, second Internet Archive upload",
+      "quality": "about 84 minutes, picture quality not checked"
     }
   ],
-  "editorial": "Millie (1931) is an RKO Radio Pictures release directed by John Francis Dillon. The cast includes Helen Twelvetrees, Lilyan Tashman, Joan Blondell and Anita Louise. The Internet Archive describes it as the story of Millie Blake, who builds an independent life after a bad first marriage and hesitates over remarrying. Years later, men who once courted her turn their attention to her daughter.\n\nThe print's status is undetermined. Wikipedia says the film entered the US public domain in 1959 because no renewal was filed. I did not confirm that in the Catalog of Copyright Entries or the Copyright Office records, and the 1960 volume was not checked. The rights trap is the layers around the print. The film is based on Donald Henderson Clarke's 1930 novel \"Millie\", and I did not check that novel's renewal. I also did not confirm any separately owned music. Check those before commercial reuse. A newer transfer from a different source may add its own protectable elements.",
+  "editorial": "Millie is a 1931 picture produced by Charles R. Rogers, directed by John Francis Dillon and registered for copyright by RKO Radio Pictures on 6 February 1931. Helen Twelvetrees plays Millie, who leaves an unfaithful husband, makes her own way and refuses to marry again. Years later, when a man she once turned down takes an interest in her teenage daughter, she takes drastic action. Lilyan Tashman, Joan Blondell and Anita Louise are also in the cast. For an editor or essayist working on early-1930s pictures about women, the film itself is usable material: the 1958 and 1959 renewal registrations show no renewal for it, and Donald Henderson Clarke's 1930 source novel is out of US copyright by age.\n\nThe layer to watch is the music. A song called \"Millie\" by Nacio Herb Brown was published separately as sheet music in 1931, and its renewal status has not been established here. That publication reaches the end of its longest possible US term when 2026 closes, but a later arrangement or a new recording of it can carry its own rights. A review of Kino Lorber's RKO Classic Romances Blu-ray reports that the films in the set were restored by Lobster Films. The disc itself was not examined for new material.",
   "faq": [
     [
       "Is the Millie (1931) film print free to reuse in the US?",
-      "Not confirmed. Wikipedia says no renewal was filed and the film entered the public domain in 1959. I did not independently search the Catalog of Copyright Entries or the Copyright Office records, and the 1960 volume was not checked. The source novel's renewal and the music are separate layers that were not confirmed."
+      "Yes, the print is in the US public domain. It was registered on 6 February 1931, and the 1958 and 1959 motion picture renewal registrations show no renewal. This answer covers the print; the music, any trademark use and additions on modern releases are separate questions."
     ],
     [
-      "Can I use any copy of Millie that I find online?",
-      "Use copies whose source you can trace. A faithful copy of the film adds no new US copyright, but any added score, new titles or other new material on a particular copy can be protected."
+      "Can I reuse the theme song \"Millie\" from the film?",
+      "Check the date and the version. Whether the 1931 song publication was renewed has not been established here, so treat it as possibly protected through 31 December 2026. From 1 January 2027 the 1931 publication is out of US copyright, while later arrangements and recordings may still be protected."
     ]
   ]
 }

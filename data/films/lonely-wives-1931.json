@@ -3,23 +3,35 @@
   "title": "Lonely Wives",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-26",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
           "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1958 (Vol 12 No 1-2). Only the portion of this volume that could be fetched was searched, for 'Lonely Wives', 'E.B. Derr' and Pathe Exchange/Pathe Pictures renewals. The fetch was truncated by file size, so the whole volume was not read. No renewal was found in the portion searched, which does not show that none exists.",
-          "source": "Catalog of Copyright Entries 1958 motion pictures, archive.org",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1958 (Vol 12 No 1-2). Searched on 26 December 2026 with archive.org's search-inside service, which queries the item's OCR index (reported as indexed), including pages headed Renewal Registrations. The phrase \"lonely wives\" returned no matches. \"lonely\" returned 12 matches (pages 21, 38, 45, 49, 83, 122, 126, 131, 141, 142) and \"wives\" returned 6 (pages 63, 71, 76, 78, 85); none of the matched fragments is Lonely Wives. As a control, the phrase \"sweethearts and wives\" was found on pages 71, 76 and 78, including renewal entries. Query for the word lonely: https://ia800603.us.archive.org/fulltext/inside.php?item_id=catalogofcopyrig3121213li&doc=catalogofcopyrig3121213li&path=/15/items/catalogofcopyrig3121213li&q=lonely",
+          "source": "Catalog of Copyright Entries 1958, Motion Pictures, archive.org",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
         },
         {
           "type": "cce_entry",
-          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1959 (Vol 13 No 1-2). Only the portion of this volume that could be fetched was searched, for the title, E.B. Derr and Pathe renewals. The fetch was truncated by file size, so the whole volume was not read. No renewal was found in the portion searched, which does not show that none exists.",
-          "source": "Catalog of Copyright Entries 1959 motion pictures, archive.org",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1959 (Vol 13 No 1-2). Searched the same way on 26 December 2026, including pages headed Renewal Registrations. The phrase \"lonely wives\" returned no matches. \"lonely\" returned 7 matches (pages 33, 61, 65, 88, 98, 109) and \"wives\" returned 5 (pages 16, 44, 121, 134, 135); none of the matched fragments is Lonely Wives. As a control, the phrase \"models and wives\", a title with a 1931 copyright date, was found on pages 121, 134 and 135, including renewal entries. Query for the word lonely: https://ia800702.us.archive.org/fulltext/inside.php?item_id=catalogofcopyrig3131213li&doc=catalogofcopyrig3131213li&path=/21/items/catalogofcopyrig3131213li&q=lonely",
+          "source": "Catalog of Copyright Entries 1959, Motion Pictures, archive.org",
           "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "research_note",
+          "note": "Secondary corroboration: Wikipedia states that the film entered the US public domain in 1959 because its copyright was not renewed. It cites David Pierce, \"Forgotten Faces: Why Some of Our Cinema Heritage Is Part of the Public Domain\", Film History 19(2), 2007, note 60, page 143. The Pierce article itself was not read.",
+          "source": "Wikipedia, Lonely Wives",
+          "url": "https://en.wikipedia.org/wiki/Lonely_Wives"
+        },
+        {
+          "type": "research_note",
+          "note": "Rule applied: a US work published with notice from 1931 through 1963 whose copyright was not renewed is in the public domain. The film was released on 22 February 1931, which puts its renewal period in 1958-1959. The original 1931 registration entry was not read.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
@@ -28,8 +40,8 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the music to Francis Gromon. I did not confirm his copyright or renewal status, or whether the film uses pre-existing music cues, so the score layer stays undetermined.",
-          "source": "Wikipedia, Lonely Wives (1931 film)",
+          "note": "Wikipedia credits the music to Francis Gromon and lists two songs, 'Madeline' and 'Baby Feet' (the latter sung by Maude Eburne), with composers unknown. Separate registrations or renewals for the compositions were not searched.",
+          "source": "Wikipedia, Lonely Wives",
           "url": "https://en.wikipedia.org/wiki/Lonely_Wives"
         }
       ]
@@ -39,23 +51,28 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia says the film is based on Tanzanwalt, a 1912 German vaudeville act by Pordes Milo, Walter Schütt and Eric Urban. It also names an English stage adaptation, Lonely Wives, by Walter DeLeon and Mark Swan, produced in Stamford, Connecticut on 11 August 1922. I did not confirm publication or renewal records for either source, so the layer stays undetermined.",
-          "source": "Wikipedia, Lonely Wives (1931 film)",
+          "note": "Wikipedia says the film is based on Tanzanwalt, a 1912 German vaudeville act by Pordes Milo, Walter Schütt and Eric Urban. Walter DeLeon and Mark Swan translated it for the American stage as Lonely Wives. The article says A.H. Woods produced it in Stamford, Connecticut, on 11 August 1922, and also says a New York opening scheduled for that month never took place. Publication, registration and renewal of the act and the stage version were not checked.",
+          "source": "Wikipedia, Lonely Wives",
           "url": "https://en.wikipedia.org/wiki/Lonely_Wives"
         }
       ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title or the characters."
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia reports a 2001 DVD release by Roan/Troma Entertainment. I did not confirm whether it added new material.",
-          "source": "Wikipedia, Lonely Wives (1931 film)",
+          "note": "Wikipedia reports a 2001 DVD release by Roan/Troma Entertainment. Whether that edition added new protectable material was not checked.",
+          "source": "Wikipedia, Lonely Wives",
           "url": "https://en.wikipedia.org/wiki/Lonely_Wives"
         }
       ]
@@ -64,35 +81,45 @@
   "renewal_search": {
     "renewal_years": [
       1958,
-      1959,
-      1960
+      1959
     ],
-    "negative_result": "Incomplete, partial search; the renewal question is still open. Only the fetchable portions of the 1958 and 1959 Catalog of Copyright Entries motion picture volumes were searched, and no renewal was found in them. The fetch was truncated, so neither volume was fully read. The 1960 volume was not checked. The Copyright Office public catalog was not searched. The film's original registration date was not confirmed (Wikipedia gives a release date of 22 February 1931), so the renewal window has not been derived from a registration entry.",
+    "negative_result": "No renewal for Lonely Wives was found in the 1958 or 1959 Catalog of Copyright Entries motion picture volumes. Both were searched through archive.org's search-inside OCR index for the phrase \"lonely wives\" and separately for \"lonely\" and \"wives\". The volumes were not read page by page, so an entry badly garbled by OCR could be missed. The original 1931 registration entry was not read; the renewal years are based on the 22 February 1931 release.",
     "diy_links": [
       {
-        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Lonely Wives”, ~1958, 1959, 1960)",
-        "url": "https://publicrecords.copyright.gov/"
-      },
-      {
-        "label": "Catalog of Copyright Entries 1958 motion pictures (archive.org)",
+        "label": "Catalog of Copyright Entries 1958, Motion Pictures (archive.org)",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "Catalog of Copyright Entries 1959 motion pictures (archive.org)",
+        "label": "Catalog of Copyright Entries 1959, Motion Pictures (archive.org)",
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      },
+      {
+        "label": "Cornell chart: US copyright term and the public domain",
+        "url": "https://guides.library.cornell.edu/copyright/publicdomain"
       }
     ]
   },
-  "watch": [],
-  "editorial": "Lonely Wives is a 1931 pre-Code comedy made by Pathé Exchange (producer E.B. Derr) and released through RKO Radio Pictures. Russell Mack directed. Edward Everett Horton plays two roles: a straitlaced lawyer, Richard \"Dickie\" Smith, and Felix, the Great Zero, an impersonator who swaps lives with him. Esther Ralston, Laura La Plante and Patsy Ruth Miller co-star. It is a good fit for compilations of early-sound comedy or Horton retrospectives, and for pre-Code material in general.\n\nThe print's status is undetermined. It may be free, but I could not confirm it. I found no renewal in the fetchable portions of the 1958 and 1959 motion-picture catalogs, but those fetches were truncated. The 1960 volume and the Copyright Office catalog were not searched. I also did not confirm the film's original registration date, so the renewal window is not yet derived. The renewal question is still open. There are also open questions in the layers around the print. The source is a 1912 German vaudeville act, Tanzanwalt, with an English stage version from 1922. I did not clear the status of either, nor of the music (credited on Wikipedia to Francis Gromon). A reuser should also treat any 2001 DVD transfer (Roan/Troma) as a source for its extras and not assume everything on it is free.",
+  "watch": [
+    {
+      "url": "https://archive.org/details/Lonely_Wives_1931",
+      "label": "Lonely Wives (1931), Internet Archive, 85 min",
+      "quality": "SD; MP4, AVI and Ogg files"
+    },
+    {
+      "url": "https://archive.org/details/lonely-wives-pnm",
+      "label": "Lonely Wives (1931) [P&M], Internet Archive",
+      "quality": "SD 528x400; MP4 and AVI"
+    }
+  ],
+  "editorial": "Lonely Wives is a 1931 comedy from Pathé Exchange, produced by E.B. Derr, directed by Russell Mack and released by RKO on 22 February 1931. Edward Everett Horton plays two parts: the lawyer Richard \"Dickie\" Smith and Felix, the Great Zero, an impersonator. Esther Ralston, Laura La Plante and Patsy Ruth Miller co-star. The dual role makes it useful material for a Horton retrospective, a video essay or a study of mistaken-identity staging.\n\nThe picture itself is free to use in the US: no renewal for it was found in the 1958 or 1959 motion picture catalogs. The trap is what sits underneath. The story comes from the 1912 German vaudeville act Tanzanwalt by way of Walter DeLeon and Mark Swan's American stage version, and the film includes the songs \"Madeline\" and \"Baby Feet\". None of those has been cleared separately, so remaking the plot or re-recording a song is a different question from reusing footage.",
   "faq": [
     [
-      "Is the Lonely Wives print free to reuse in the US?",
-      "Undetermined. A 1931 film needed a renewal in its 28th year, but I have not confirmed its registration date or the exact window. I searched only the fetchable portions of the 1958 and 1959 Catalog of Copyright Entries motion-picture volumes and found no renewal. Those fetches were truncated. The 1960 volume and the Copyright Office catalog were not searched. Complete those checks before relying on it commercially."
+      "Can I reuse footage from Lonely Wives in the US?",
+      "The film print is in the public domain in the US because no renewal for it was found in the 1958 or 1959 motion picture catalogs. The underlying stage material, the songs as compositions and anything added by a modern release have not been cleared. This finding does not cover other countries."
     ],
     [
-      "Are there other rights besides the film print?",
-      "Possibly. The film was adapted from a 1912 German vaudeville act and a 1922 English stage version, and Wikipedia credits the music to Francis Gromon. I did not confirm the status of those sources or of the music. Added material in modern releases, such as new titles, scores or commentary, can carry its own copyright even where the original print is free."
+      "Can I remake the story or re-record the songs?",
+      "Not on the strength of the film's status alone. The plot derives from the German act Tanzanwalt and an English-language stage adaptation, and the songs \"Madeline\" and \"Baby Feet\" may have their own rights history. Research those before making a new version."
     ]
   ]
 }
