@@ -1,0 +1,129 @@
+{
+  "id": "le-jour-se-leve-1939",
+  "title": "Le Jour se leve",
+  "year": 1939,
+  "country": "FR",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country France. First released there on 9 June 1939 and shown in the US the following year, so not within the 30-day window that would block restoration. Director Marcel Carné was alive on 1 January 1996, and the French term for an audiovisual work is counted from the death of the last surviving listed co-author, so the film had not expired in France on that date. A 1939 publication was also not past its full US term. On these facts it meets the URAA restoration conditions, and the restored term runs 95 years from publication, through the end of 2034.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "French Intellectual Property Code, article L123-2: for audiovisual works the term is counted from the death of the last survivor among the scenario author, dialogue author, composer of specially written music and main director. The WIPO Lex English text is an earlier (2006) version.",
+          "source": "WIPO Lex, French Intellectual Property Code",
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23227"
+        },
+        {
+          "type": "research_note",
+          "note": "Marcel Carné died on 31 October 1996.",
+          "source": "Wikipedia, Marcel Carné",
+          "url": "https://en.wikipedia.org/wiki/Marcel_Carn%C3%A9"
+        },
+        {
+          "type": "research_note",
+          "note": "Release in France on 9 June 1939; shown in the US the following year.",
+          "source": "Wikipedia, Le jour se lève",
+          "url": "https://en.wikipedia.org/wiki/Le_jour_se_l%C3%A8ve"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Partial check of the 1966 Motion Pictures volume. The renewal section was reached, and its J, L and D ranges were read for “Jour”, “Le Jour” and “Daybreak”; no entry was seen. The receipt dates seen there were mainly July to December 1966, so this check does not establish that no renewal was filed. For a URAA-restored French work, a missing renewal does not put the film in the US public domain.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1966",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Partial check of the 1967 Motion Pictures volume. The renewal section was reached, and its J, L and D ranges were read for “Jour”, “Le Jour” and “Daybreak”; no entry was seen. The receipt dates seen there were mostly July to December, with some from February 1967, so this check does not establish that no renewal was filed. Restoration under 17 U.S.C. 104A does not depend on a renewal.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1967",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country France. Maurice Jaubert's music is heard as part of the 1939 sound film, and the recorded track is treated as sharing the film's restored status: the film was still protected in France on 1 January 1996 and its US full term had not expired. Jaubert died in 1940. This entry does not separately assess the music as a composition used apart from the film.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Maurice Jaubert composed the music for Le Jour se lève and died on 19 June 1940.",
+          "source": "Wikipedia, Maurice Jaubert",
+          "url": "https://en.wikipedia.org/wiki/Maurice_Jaubert"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country France. The press dossier says Jacques Viot proposed a script to Carné, then rewrote it with Jacques Prévert, who also wrote the dialogue. The story and dialogue as expressed in the film are treated as protected in France on 1 January 1996 (Carné was still alive) and not past a full US term.",
+          "source": "Studiocanal press dossier for the 2014 restoration",
+          "url": "https://www.destudio.com/sites/default/files/2022-07/LE_JOUR_SE_LEVE_persdossier.pdf"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Studiocanal began restoration work with Éclair in 2013. The dossier describes a 4K restoration from a 4K scan of a decomposing nitrate fine-grain element, with sound restored by Diapason. Scenes cut under Vichy, located through the film archives of Milan and Brussels, were reinstated. This entry does not assess whether the restoration work carries any separate copyright. The underlying film is treated here as restored under URAA.",
+          "source": "Studiocanal press dossier",
+          "url": "https://www.destudio.com/sites/default/files/2022-07/LE_JOUR_SE_LEVE_persdossier.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Cannes Classics presented Studiocanal's 4K restoration in 2014.",
+          "source": "Festival de Cannes",
+          "url": "https://www.festival-cannes.com/en/2014/cannes-classics-daybreak-the-committed-chronicle-of-an-assassin/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967
+    ],
+    "negative_result": "No renewal entry was seen in the J, L and D ranges of the renewal sections of the 1966 and 1967 Motion Pictures volumes of the Catalog of Copyright Entries, checked for “Jour”, “Le Jour” and “Daybreak”. This was a partial check: it did not cover all receipt periods or a search by claimant name, so no conclusion is drawn that the film was never renewed. Either way, as a French work it is treated as restored under URAA.",
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1966: check the renewal section under J, L and D, and look for any other half-year issue",
+        "url": "https://archive.org/details/catalogofc19663201213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1967: check the renewal section under J, L and D, and look for any other half-year issue",
+        "url": "https://archive.org/details/catalogofc19673211213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Marcel Carné's Le Jour se lève, released in France in June 1939 and known in English as Daybreak, opens on a gunshot. François, a sandblaster played by Jean Gabin, has killed a man played by Jules Berry, barricades himself in his top-floor room, and remembers how he got there while police and a crowd gather. Jacques Viot supplied the script idea, Jacques Prévert wrote the dialogue, Arletty plays Clara, and Alexandre Trauner built the five-storey tenement. A filmmaker studying flashback structure or single-room staging has a great deal to take from it.\n\nThe trap is reading a failure to find a renewal as a green light. This is a French film that URAA restoration reaches, so picture, soundtrack and story should be treated as protected in the US through 2034. The 2014 Studiocanal restoration also put back material cut under Vichy, including a shot of Arletty nude in the shower and a scene suggesting the police were fascist thugs. Copying that edition means copying the protected film, so license it before reusing clips, stills, music or dialogue.",
+  "faq": [
+    [
+      "I found no copyright renewal for Daybreak. Can I use it in the US?",
+      "Not on that basis. The film is French, was still protected in France on 1 January 1996, and meets the conditions for URAA restoration as far as the sources show. A restored copyright needs no US renewal and lasts 95 years from the 1939 publication, through the end of 2034. Get permission, or assess whether your particular use qualifies as fair use."
+    ],
+    [
+      "Can I remake the story, since RKO already did in 1947 as The Long Night?",
+      "RKO's remake does not open the story to others. It is reported that RKO acquired distribution rights to the French film and tried to buy up and destroy copies. The story and dialogue of the 1939 film should be treated as protected, so a remake or close adaptation needs a license. Clearing The Long Night, a separate film, would not clear the French original."
+    ]
+  ]
+}
