@@ -1,0 +1,139 @@
+{
+  "id": "arsenal-1929",
+  "title": "Arsenal",
+  "year": 1929,
+  "country": "SU",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Arsenal dates from 1929. The Cornell chart treats works published before 1931 as public domain in the US, including foreign works, subject to a special case noted separately.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: the Soviet Union (production in Soviet Ukraine by VUFKU). A URAA-restored copyright lasts only for the remainder of the term the work would otherwise have had (17 U.S.C. 104A(a)(1)(B)). For a 1929 work that term has ended, so restoration, whether or not the film qualified for it, gives no current US protection to the original film.",
+          "source": "17 U.S.C. 104A, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell notes a special case arising from the Ninth Circuit's Twin Books decision, concerning certain non-English works published abroad without US-compliant formalities.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a US release on 9 November 1929. No copyright notice or registration for that release was checked.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/A/Arsenal1929.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2003 Film Preservation Associates DVD and the 2011 Mr Bongo DVD carry an orchestral score taken from the 1972 Mosfilm restoration print. This later music is separate from the 1929 silent images and has not been shown to be free.",
+          "source": "Silent Era home video review",
+          "url": "https://t.silentera.com/video/arsenalHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Harvard Film Archive listed 2006 screenings of Arsenal in a tribute to Vyacheslav Ovchinnikov and describes Ovchinnikov's string orchestral music for the film.",
+          "source": "Harvard Film Archive",
+          "url": "https://harvardfilmarchive.org/calendar/arsenal-2006-05"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The story as told in the 1929 film shares the film's expired term. The underlying 1918 events are historical fact.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scenario credit for Aleksandr Dovzhenko. No earlier literary source is named on this listing.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/A/Arsenal1929.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "DVD editions from 2003 and 2011 are mastered from the 1972 Mosfilm restoration and carry its orchestral score. The 2003 disc includes an audio commentary by Vance Kepley. Both have English subtitles.",
+          "source": "Silent Era home video review",
+          "url": "https://t.silentera.com/video/arsenalHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work extends only to the material contributed by its author and does not enlarge the protection of the preexisting material (17 U.S.C. 103(b)).",
+          "source": "17 U.S.C. 103, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/103"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1956,
+      1957,
+      1958
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1956: open the Motion Pictures volumes and check the renewal pages for “Arsenal”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1956r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1957: open the Motion Pictures volumes and check the renewal pages for “Arsenal”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1957r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1958: open the Motion Pictures volumes and check the renewal pages for “Arsenal”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1958r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/arsenal_1929",
+      "label": "Internet Archive: Arsenal, about 73 minutes (soundtrack rights not cleared)",
+      "quality": "640x480 MPEG4"
+    },
+    {
+      "url": "https://archive.org/details/arsenal-eng-sub",
+      "label": "Internet Archive: Arsenal with score and English subtitles, about 88 minutes (score and subtitle rights not cleared)",
+      "quality": "1280x720 MP4"
+    }
+  ],
+  "editorial": "Arsenal is Aleksandr Dovzhenko's silent film about the January 1918 uprising in Kyiv, when workers at the Arsenal plant backed the Bolsheviks against the Central Rada of the Ukrainian People's Republic. Dovzhenko wrote and directed it for VUFKU, shooting at the Odessa studio with cameraman Danylo Demutsky, and Semyon Svashenko plays Timosha. For an essayist, documentary editor or projection designer, it offers 1929 images of war and revolt made by a Ukrainian filmmaker about events in Kyiv only about a decade earlier.\n\nThe 1929 film's US term has run out, and URAA restoration cannot stretch it. The trap is the soundtrack on the copy in your hands. DVDs released in 2003 and 2011 were mastered from Mosfilm's 1972 restoration and carry its orchestral music, and the 2003 disc adds a commentary by Vance Kepley. Take the silent picture, leave the music, commentary and modern subtitles unless you have cleared them, and commission or license your own score. This assessment covers the United States only.",
+  "faq": [
+    [
+      "Can I reuse footage from Arsenal in a US project?",
+      "Yes, the 1929 picture itself is in the US public domain because its term has expired. Strip the audio from modern copies, and do not assume that added subtitles, commentary or other new material are free. Rights outside the US need a separate check."
+    ],
+    [
+      "Can I use the music on the DVD or online copy along with the pictures?",
+      "Not without clearing it. The 2003 and 2011 DVDs use an orchestral score from the 1972 Mosfilm restoration print, which is much later than the film. An Internet Archive upload, even one marked public domain by its uploader, does not establish that its music or subtitles are free."
+    ]
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "la-strada-1954",
+  "title": "La Strada",
+  "year": 1954,
+  "country": "IT",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000138234, registered 4 October 1982: 'La Strada. By Dino DeLaurentiis & Carlo Ponti', type Motion Pictures, claimant Michael Arthur Film Productions (PWH). It renews original registration LP0000007328, which the record dates 1954-05-01.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7035710"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works published from 1931 through 1963 with notice and renewed a term of 95 years after publication, running to the end of the calendar year. Taking 1954 as the publication year, protection lasts through 31 December 2049.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000180835, registered 20 October 1983, renews EP0000091776 (29 July 1955), a published vocal and piano arrangement of the theme titled 'You and you alone', music by N. Rota, with Italian words by M. Galdieri and English words by Paul Weston, arranged by Leeds Music Corporation staff. The new matter is listed as 'arr.' and the claimant is M C A Music (PWH). This record does not by itself establish protection of the underlying melody.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7078312"
+        },
+        {
+          "type": "research_note",
+          "note": "Nino Rota wrote the film's music.",
+          "source": "The Film Foundation, Restoration Screening Room, June 2022",
+          "url": "https://www.film-foundation.org/rsr-june-2022"
+        },
+        {
+          "type": "research_note",
+          "note": "The melody's status here rests on the film's renewal, on the reading that Rota's music for the film is covered as part of the renewed motion picture. This is an inference: the film's renewal record does not list the music separately.",
+          "source": "US Copyright Office public records, RE0000138234",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7035710"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000138234, registered 4 October 1982, renews the copyright in the motion picture La Strada. Protection of the original screenplay is inferred from this renewal: the record does not list the screenplay separately.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7035710"
+        },
+        {
+          "type": "research_note",
+          "note": "Supports authorship only: the TCM article credits the screenplay to Federico Fellini, Ennio Flaiano and Tullio Pinelli and names no earlier source work.",
+          "source": "TCM article on La Strada",
+          "url": "https://www.tcm.com/articles/17950/la-strada-1954"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "4K restoration by the Criterion Collection and The Film Foundation at Cineteca di Bologna's L'Immagine Ritrovata laboratory, from a 35mm dupe negative preserved by Beta Film GmbH, with funding from the Hollywood Foreign Press Association.",
+          "source": "The Film Foundation",
+          "url": "https://www.film-foundation.org/hfpa-la-strada"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work extends only to the material its author contributed, and it does not affect the scope or duration of protection in the preexisting material. A restored copy therefore does not free the underlying film, which is still protected.",
+          "source": "17 U.S.C. § 103(b), Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/103"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1981,
+      1982,
+      1983
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “La Strada”, ~1981, 1982, 1983)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "La Strada is Federico Fellini's road picture with Giulietta Masina as Gelsomina, produced by Dino De Laurentiis and Carlo Ponti, written by Fellini with Tullio Pinelli and Ennio Flaiano, and scored by Nino Rota. It took the Silver Lion at Venice and won the Oscar for Best Foreign Language Film in 1957. Neither the picture nor Rota's theme should be treated as free to use in the United States.\n\nThe trap is assuming that an Italian film of this age must have lapsed here. The Copyright Office shows a renewal, RE0000138234, registered in October 1982 by Michael Arthur Film Productions, and the film is protected through 2049. A 1983 renewal by MCA Music also covers a vocal and piano arrangement of the theme under the title “You and you alone”, so a license for footage should not be assumed to cover the song.",
+  "faq": [
+    [
+      "Is La Strada in the public domain in the United States?",
+      "No. Its US copyright was renewed in 1982 (RE0000138234). Counting 95 years from 1954, protection runs through 31 December 2049. Using clips beyond what fair use allows requires permission from the current rights holder. The renewal names the 1982 claimant, which may not be the owner today, so check later transfers in the Copyright Office records."
+    ],
+    [
+      "Can I use Nino Rota's La Strada theme on its own?",
+      "Do not assume so without permission. Rota wrote the theme for a film whose copyright was renewed. Separately, RE0000180835 (1983) renews a 1955 vocal and piano arrangement of the theme with Italian and English words, with the new matter listed as 'arr.'. That record covers an arrangement and does not by itself establish protection of the melody."
+    ]
+  ]
+}
