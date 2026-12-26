@@ -1,0 +1,142 @@
+{
+  "id": "sanjuro-1962",
+  "title": "Sanjuro",
+  "year": 1962,
+  "country": "JP",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000462335, registered 1990-01-23, 'Tsubaki Sanjuro; motion picture film', claimant Toho Company, Ltd. (PWH). It is a renewal registration for PA0000365779, and its new matter statement reads 'entire work excluding English subtitles'.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7357758"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000462336, registered 1990-01-23, 'Sanjuro; motion picture film', claimant Toho Company, Ltd. (PWH). It is a renewal registration for PA0000365780, and its new matter is the English subtitled version.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7357759"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000365779, registered 1988-03-21: 'Sanjuro', a Toho-Kurosawa production directed by Akira Kurosawa, first published 1962-01-01, claimant Toho Company, Ltd. The record states that an English subtitled version was deposited in lieu of the original Japanese film.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11220395"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Japan. Under the Japanese Copyright Act as it stood before the 2003 amendment, a film was in principle protected for 50 years after publication, so this 1962 film was still protected in Japan on 1 January 1996. A 1962 work had also not run a full US term by then. Any loss of US copyright through a formality would therefore have been reversed by URAA, assuming the other statutory conditions are met. Toho's renewals are on record, and the 95-year US term from 1962 runs through 31 December 2057.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "In its judgment of 18 December 2007 (2007 (Ju) No. 1105), the Supreme Court of Japan set out that Article 54(1) of the Copyright Act, before the 2003 amendment, in principle protected a cinematographic work until 50 years after publication, counted from the year following publication. The extension to 70 years took effect on 1 January 2004 for films still protected on that date.",
+          "source": "Supreme Court of Japan",
+          "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-35509.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The soundtrack is treated here as part of the sound film renewed as RE0000462335. Separate rights in the composition or in soundtrack releases were not researched.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7357758"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Masaru Sato.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sanjuro"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Shugoro Yamamoto's story 'Hibi Heian' (日日平安, literally 'Peaceful Days').",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sanjuro"
+        },
+        {
+          "type": "research_note",
+          "note": "Aozora Bunko gives first publication as a Sunday Mainichi special summer issue dated 1 July 1954, and the author's dates as 22 June 1903 to 14 February 1967.",
+          "source": "Aozora Bunko",
+          "url": "https://www.aozora.gr.jp/cards/001869/card57728.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Japan's extension of the general term from 50 to 70 years after the author's death took effect on 30 December 2018 and did not revive terms that had already expired. With the author dying in 1967, the story's Japanese term had ended before then.",
+          "source": "Agency for Cultural Affairs (Japan)",
+          "url": "https://www.bunka.go.jp/seisaku/chosakuken/hokaisei/kantaiheiyo_chosakuken/1411890.html"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Japan. With a term of at least life plus 50 years, the story was still protected in Japan on 1 January 1996, and a 1954 work had not run a full US term by then. If US protection had been lost through a formality, URAA would restore it, assuming the other statutory conditions are met. The 95-year US term runs through 31 December 2049. No full search for a separate US registration or renewal of the story has been done.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No USPTO trademark database search for 'Sanjuro' has been done. This is not a trademark clearance.",
+          "source": "Research scope"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The English subtitled version is claimed as new matter in its own renewal, RE0000462336.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7357759"
+        },
+        {
+          "type": "research_note",
+          "note": "SIFF lists a new 4K restoration of the film with subtitles and names Janus Films as US distributor. The listing does not say whether the restoration or its subtitles carry any new copyright claim.",
+          "source": "Seattle International Film Festival",
+          "url": "https://www.siff.net/programs-and-events/akira-kurosawa-retrospective/sanjuro"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1990
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records, 1978 to present (search “Sanjuro”, RE0000462335 or RE0000462336; renewals registered 1990)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Sanjuro (Tsubaki Sanjuro) is Akira Kurosawa's samurai picture for Toho and Kurosawa Production, released in Japan on 1 January 1962. It is a sequel to Yojimbo, with Toshiro Mifune as the masterless samurai opposite Tatsuya Nakadai. A creator might want it for Mifune's ronin, the sword staging or Masaru Sato's music. The film is not free to take in the US: Toho registered it in 1988 and renewed it on 23 January 1990, in one filing for the film excluding English subtitles and another for the subtitled version. The US term runs through 2057.\n\nThe trap is the source story. Shugoro Yamamoto's 'Hibi Heian' first appeared in 1954, and the author died in 1967, so its Japanese term of 50 years after death ended before Japan moved to 70 years. You can find it on Aozora Bunko, a Japanese online library. That does not clear it for US use: it was still protected in Japan on 1 January 1996, which points to US copyright, restored if it had lapsed, running through 2049. Adapting the story instead of the film is therefore not a safe way to avoid US copyright.",
+  "faq": [
+    [
+      "Is Sanjuro in the public domain in the United States?",
+      "No. Toho's 1990 renewals are on record with the US Copyright Office (RE0000462335 and RE0000462336), and the film's 95-year term runs through 31 December 2057. Reusing footage, stills or the soundtrack needs permission unless an exception such as fair use applies."
+    ],
+    [
+      "Can I adapt the original Yamamoto story instead?",
+      "Not safely in the US without permission. 'Hibi Heian' (1954) is out of copyright in Japan, but the facts point to US copyright running through 2049. An original wandering-swordsman story that does not copy protected expression from the story or the film is a different matter."
+    ]
+  ]
+}
