@@ -1,0 +1,106 @@
+{
+  "id": "suspicion-1941",
+  "title": "Suspicion",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, January-June 1969 issue, renewal registrations, p. 43: \"SUSPICION, a photoplay in 10 reels by RKO Radio Pictures. © 14Nov41; L10870. RKO General, Inc. (PWH); 21Mar69; R457478.\" The studio and date match the 1941 Hitchcock film (the OCR text prints the date as \"l4Nov41\").",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright is protected for 95 years from publication, with the term running to the end of the calendar year. For this 1941 film, protection runs through the end of 2036, and it enters the US public domain on 1 January 2037.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewal R457478 covers the 10-reel photoplay. The recorded soundtrack is treated as sharing the film's status. No separate registrations for the music were searched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Franz Waxman is credited with the film's music, which also uses Johann Strauss's waltz \"Wiener Blut\". The old waltz composition is distinct from the film's recorded arrangements and performances of it, which should not be lifted from the soundtrack.",
+          "source": "Wikipedia, Suspicion (1941 film)",
+          "url": "https://en.wikipedia.org/wiki/Suspicion_(1941_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Before the Fact, a 1932 novel published under the name Francis Iles, with Gollancz listed as publisher. Whether the novel's US copyright was renewed or restored has not been determined. If it is protected on the basis of 1932 publication, the 95-year term runs through the end of 2027.",
+          "source": "Wikipedia, Before the Fact",
+          "url": "https://en.wikipedia.org/wiki/Before_the_Fact"
+        },
+        {
+          "type": "research_note",
+          "note": "Francis Iles was a pen name of the English writer Anthony Berkeley Cox (1893-1971).",
+          "source": "Wikipedia, Anthony Berkeley Cox",
+          "url": "https://en.wikipedia.org/wiki/Anthony_Berkeley_Cox"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No specific restoration and its added material were verified. A restored copy still contains the renewed 1941 film, so using a restoration does not avoid the film's copyright.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969,
+      1970
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office Public Records System",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Suspicion is Alfred Hitchcock's RKO film released on 14 November 1941, with Joan Fontaine as a wife who grows suspicious of the husband played by Cary Grant. Samson Raphaelson, Joan Harrison and Alma Reville wrote the screenplay from Francis Iles's 1932 novel Before the Fact, and Fontaine won the Academy Award for Best Actress. For an editor or essayist, one vivid thread is the use of Strauss's \"Wiener Blut\", heard light-hearted in its original version and as a threatening minor-key variation when the wife is suspicious.\n\nThe trap is assuming that a 1941 studio picture may have slipped out of copyright at its renewal date. This one did not: RKO General renewed it on 21 March 1969 as R457478, against original registration L10870. The film is protected in the US through the end of 2036. The novel behind it is a separate question that remains undetermined here, so an eventual answer on the book would not free the film.",
+  "faq": [
+    [
+      "Is Suspicion (1941) in the public domain in the US?",
+      "No. The Catalog of Copyright Entries shows the film's copyright was renewed by RKO General on 21 March 1969 (R457478). It is due to enter the US public domain on 1 January 2037. Using its footage or soundtrack before then needs permission unless an exception such as fair use applies."
+    ],
+    [
+      "Can I adapt the story instead of using the film?",
+      "Do not assume so. The source is Francis Iles's 1932 novel Before the Fact, whose US copyright status has not been determined here. Check that before adapting the book, and do not borrow scenes, dialogue or other material that first appears in the film."
+    ]
+  ]
+}

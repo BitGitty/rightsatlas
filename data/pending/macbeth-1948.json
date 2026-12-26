@@ -1,0 +1,110 @@
+{
+  "id": "macbeth-1948",
+  "title": "Macbeth",
+  "year": 1948,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry matched in the volume's full text: 'MACBETH. BY LITERARY CLASSICS PRODUCTIONS. 12 REELS © 7OCT48 ... NATIONAL TELEFILM ASSOCIATES, INC. (PWH); 14NOV75; R616961.' The 7 October 1948 date matches the US release date of Welles's film, and the renewal falls in its 28th-year window.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1975, vol. 29 nos. 1-2",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A US work published from 1931 through 1963 with notice and a renewed copyright has a term of 95 years from publication. For a 1948 film that runs through 31 December 2043.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack, including Jacques Ibert's music as heard in the film, is part of the renewed motion picture. This entry does not settle the separate status of Ibert's composition outside the film.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1975 (renewal R616961)",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Identifies Jacques Ibert as the film's composer.",
+          "source": "Wikipedia, Macbeth (1948 film)",
+          "url": "https://en.wikipedia.org/wiki/Macbeth_(1948_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Shakespeare's Macbeth was first published in the 1623 First Folio, so the play's text is long out of copyright. This covers the play only, not Welles's cuts, staging or adaptation as filmed.",
+          "source": "Folger Shakespeare Library, Macbeth",
+          "url": "https://www.folger.edu/explore/shakespeares-works/macbeth/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The uncut version was restored by the UCLA Film and Television Archive and the Folger Shakespeare Library and released in 1980. What new copyright, if any, that work or later video masters carry has not been established. The underlying film is protected in any copy.",
+          "source": "Wikipedia, Macbeth (1948 film)",
+          "url": "https://en.wikipedia.org/wiki/Macbeth_(1948_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Olive Films' 2016 Signature Blu-ray was announced with a new high-definition digital restoration and both the 107-minute 1948 cut and the 85-minute 1950 re-release.",
+          "source": "Blu-ray.com news, 7 September 2016",
+          "url": "https://m.blu-ray.com/news/newsitem.php?id=19784"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1975,
+      1976,
+      1977
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Macbeth”, ~1975, 1976, 1977)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Orson Welles made Macbeth at Republic Pictures, a low-budget studio better known for westerns, and shot it quickly on sets left over from those productions. He played the title role opposite Jeanette Nolan, with Dan O'Herlihy as Macduff and Roddy McDowall as Malcolm, and Jacques Ibert wrote the music. Republic later had the film cut and much of its soundtrack re-recorded with the actors in more natural voices, releasing that version in 1950. The uncut version, restored by the UCLA Film and Television Archive and the Folger Shakespeare Library, came out in 1980.\n\nThe trap for reusers is that a very old play does not make this film free. Shakespeare's text, first printed in 1623, is yours to stage, quote or adapt. Welles's film is not: National Telefilm Associates renewed it on 14 November 1975 (R616961), under the claimant line for a 1948 registration by Literary Classics Productions. Its images and recorded soundtrack stay protected in the United States through 2043. Look for the renewal under Literary Classics Productions, not just Welles or Republic.",
+  "faq": [
+    [
+      "Can I use clips from Welles's Macbeth in my own video?",
+      "Not as public-domain material. The film's copyright was renewed in 1975 and runs through the end of 2043, so you need permission from the current rights holder unless your use qualifies under an exception such as fair use."
+    ],
+    [
+      "Is the shorter 1950 version or an old copy free to use instead?",
+      "Do not treat it that way. The 1950 release is a cut and re-dubbed version of the same renewed 1948 film, so the protected pictures and performances are still in it. Shakespeare's play itself is free, and you can make your own production from its text."
+    ]
+  ]
+}
