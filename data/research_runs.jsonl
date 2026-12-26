@@ -1985,3 +1985,4 @@
 {"date": "2026-12-26", "id": "the-stolen-jools-1931", "result": "deferred", "reasons": ["machine: I'm verifying the song and copyright sources, then I'll assemble the dossier JSON."]}
 {"date": "2026-12-26", "id": "the-lady-refuses-1931", "result": "blocked", "reasons": ["print verified_pd but its evidence cites a renewal that exists — whether that renewal is invalid is a human call, not a verified fact"]}
 {"date": "2026-12-26", "id": "the-speckled-band-1931", "result": "refreshed", "reasons": []}
+{"date": "2026-12-26", "id": "the-stolen-jools-1931", "result": "refreshed", "reasons": ["now Clear: print", "now Clear: story"]}

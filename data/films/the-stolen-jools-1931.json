@@ -3,23 +3,29 @@
   "title": "The Stolen Jools",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-11-28",
+  "last_verified": "2026-12-26",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "1931 sound short, so it is not free by term alone. Its status depends on notice and renewal. A 1931 work's renewal window is 1958 (year 27) or 1959 (year 28). Volumes checked: only the 1958 and 1959 Catalog of Copyright Entries motion-picture volumes, and only their catalog pages (titles and years confirmed). Neither volume's renewal section has been searched in full for 'The Stolen Jools', so the title search is partial and no negative result is claimed. The Copyright Office public catalog was not searched.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1958",
+          "type": "cce_entry",
+          "note": "A 1931 work's renewal fell due in 1958 or 1959. In the OCR text of the 1958 volume, the S titles were read in both the January-June and July-December renewal sections. January-June: 'The Stolen Jools' would file between 'The Stolen Bride' (a series cross-reference) and 'Stop That Noise'. July-December: between 'Stolen Heaven' and 'The Stork Market'. No listing for 'The Stolen Jools' or 'The Slippery Pearls' appears in the S titles of either section.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1958, January-June and July-December renewal registrations",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
         },
         {
-          "type": "research_note",
-          "note": "Companion volume for the 1959 renewal year (year 28); not searched in full.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, Jan-Dec 1959",
+          "type": "cce_entry",
+          "note": "In the OCR text of the 1959 volume, the S titles were read in both renewal sections. January-June: 'The Stolen Jools' would file between 'Stepping Sisters' and 'Stone Age'. July-December: between 'Stepping Stones' and 'Stopping the Show'. No listing for 'The Stolen Jools' appears. The British title was checked too: no 'The Slippery Pearls' between 'Sky Bride' and 'Smart Woman' (January-June) or between 'Slide, Babe Slide' and 'Smilin' Through' (July-December).",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1959, January-June and July-December renewal registrations",
           "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "research_note",
+          "note": "The Cornell chart places in the public domain US works published from 1931 through 1963 with a notice but not renewed, and US works published from 1931 through 1977 without a notice. The original 1931 registration was not confirmed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
@@ -28,35 +34,54 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The recorded track is part of the sound film and would share the print's status. The songs in the film have not been checked as separate works; no composers, dates or renewals were identified, so no protection claim is made. This is a clearance risk, not a copyright finding: per Wikipedia, the Harry Fox Agency would not license sync rights unless the film itself was shown to be licensed, so Blackhawk Films deleted the song snippets from its reprint, while Thunderbird Films issued reprints with the music intact. Wikipedia names one song, 'I Love You So Much'. Identify and check the songs separately.",
-          "source": "Wikipedia, The Stolen Jools",
-          "url": "https://en.wikipedia.org/wiki/The_Stolen_Jools"
+          "note": "No renewal was found for the 1931 film, but songs performed in it can be separate works. A 2006 article reports three musical numbers, by Maurice Chevalier, Warner Baxter and Dorothy Lee, and says the prints then circulating lacked the songs. The songs' rights status was not checked here, and neither was the soundtrack of the linked copy.",
+          "source": "Film Threat, The Bootleg Files: The Stolen Jools (2006)",
+          "url": "https://filmthreat.com/uncategorized/the-bootleg-files-the-stolen-jools/"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "cce_entry",
+          "note": "The comic story is carried by the film itself. The S titles in both 1958 renewal sections (January-June and July-December) show no listing for the film.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958 renewal registrations",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The S titles in both 1959 renewal sections (January-June and July-December) show no listing for the film.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1959 renewal registrations",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
           "type": "research_note",
-          "note": "An original comic story: at the Screen Stars Annual Ball, Norma Shearer's jewels are stolen, and private detective Eddie Kane investigates. I found no source work. Wikipedia credits William C. McGann as director.",
-          "source": "Wikipedia, The Stolen Jools",
-          "url": "https://en.wikipedia.org/wiki/The_Stolen_Jools"
+          "note": "Norma Shearer's jewels are stolen from a Hollywood party, detective Eddie Kane is called in to investigate, and Mitzi Green turns up to reveal that she took them. The article names no earlier source work; no separate search for one was made.",
+          "source": "Film Threat, The Bootleg Files: The Stolen Jools (2006)",
+          "url": "https://filmthreat.com/uncategorized/the-bootleg-files-the-stolen-jools/"
         }
       ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out. The film was co-sponsored by Chesterfield cigarettes, so check brand references separately before using them in promotion or merchandise.",
+          "source": "AllMovie, The Stolen Jools",
+          "url": "https://www.allmovie.com/movie/the-stolen-jools-v299885"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
       "evidence": [
         {
           "type": "research_note",
-          "note": "No modern restoration with added material was identified. Per Wikipedia, another print was found in the United Kingdom in the 1990s under the British release title The Slippery Pearls.",
-          "source": "Wikipedia, The Stolen Jools",
-          "url": "https://en.wikipedia.org/wiki/The_Stolen_Jools"
+          "note": "No systematic search for modern restorations or added material was made. A 2006 article says the film was released in Britain as The Slippery Pearls, and indicates that Bert Lytell's appeal for donations is missing.",
+          "source": "Film Threat, The Bootleg Files: The Stolen Jools (2006)",
+          "url": "https://filmthreat.com/uncategorized/the-bootleg-files-the-stolen-jools/"
         }
       ]
     }
@@ -66,19 +91,19 @@
       1958,
       1959
     ],
-    "negative_result": null,
+    "negative_result": true,
     "diy_links": [
       {
-        "label": "US Copyright Office public records (not yet searched for “The Stolen Jools”)",
-        "url": "https://publicrecords.copyright.gov/"
-      },
-      {
-        "label": "CCE Motion Pictures and Filmstrips, Jan-Dec 1958 (archive.org)",
+        "label": "CCE Motion Pictures and Filmstrips, 1958 (archive.org)",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "CCE Motion Pictures and Filmstrips, Jan-Dec 1959 (archive.org)",
+        "label": "CCE Motion Pictures and Filmstrips, 1959 (archive.org)",
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      },
+      {
+        "label": "US Copyright Office public records",
+        "url": "https://publicrecords.copyright.gov/"
       }
     ]
   },
@@ -87,22 +112,17 @@
       "url": "https://archive.org/details/THESTOLENJOOLS",
       "label": "The Stolen Jools (1931), about 20 minutes, Internet Archive",
       "quality": "standard"
-    },
-    {
-      "url": "https://archive.org/details/TheStolenJools720p1931",
-      "label": "The Stolen Jools (1931), 720p upload, Internet Archive",
-      "quality": "hd"
     }
   ],
-  "editorial": "The Stolen Jools is a 1931 charity short released through Paramount on April 4, 1931. Per Wikipedia, it was distributed to raise funds for the National Vaudeville Artists Tuberculosis Sanitarium. The plot is a small whodunit: Norma Shearer's jewels vanish at the Screen Stars Annual Ball, and child performer Mitzi Green, who witnessed the robbery, solves the case. Its value to a creator is the cast. Wallace Beery, Buster Keaton, Edward G. Robinson, Joan Crawford, Fay Wray, Gary Cooper, and Laurel and Hardy all appear. Few other films gather so many 1931 Hollywood faces in one reel.\n\nThe rights trap is the music. Wikipedia reports that when Blackhawk Films reprinted the short, the Harry Fox Agency would not license sync rights unless the film itself was shown to be licensed. Blackhawk deleted the song snippets, and a Thunderbird Films print kept them. As a 1931 film, its print is not free by term alone. A 1931 work's renewal window is 1958 or 1959. I have not searched the renewal sections of those volumes in full or the Copyright Office catalog, so the print's status is unconfirmed. Check the renewal records yourself before relying on it. The songs have not been identified or checked as separate works, so clear or cut them separately.",
+  "editorial": "The Stolen Jools is a comedy short of about 20 minutes, produced by the Masquers Club of Hollywood and distributed by Paramount, with a release date of April 4, 1931. It raised funds for the National Vaudeville Artists tuberculosis sanitarium and was co-sponsored by Chesterfield cigarettes. Norma Shearer's jewels are stolen, detective Eddie Kane is called in, and young Mitzi Green eventually reveals that she took them. The draw for a creator is the roll call: Wallace Beery, Buster Keaton, Edward G. Robinson, Joan Crawford, Gary Cooper and Fay Wray are among those who turn up.\n\nThe renewal sections for both halves of 1958 and 1959 show no listing for the film, so we treat the picture and its story as free to reuse in the US. The music needs its own check. A 2006 article reports three musical numbers, by Maurice Chevalier, Warner Baxter and Dorothy Lee, and says the prints then circulating lacked them. If your copy has songs, identify and clear each one or mute it.",
   "faq": [
     [
-      "Is The Stolen Jools in the public domain?",
-      "Not confirmed. It is a 1931 film, so it depends on whether the copyright was renewed in 1958 or 1959. I have not searched the renewal sections of those volumes in full, and I have not searched the Copyright Office catalog. Use the links above to check before you reuse it."
+      "Can I reuse footage from The Stolen Jools?",
+      "We treat the 1931 film as public domain in the US: no renewal for it was found in the 1958 or 1959 film renewal sections. That finding does not cover every song that may be heard in it, trademarks such as sponsor branding, or material added by a later editor or distributor."
     ],
     [
-      "Can I use the song snippets in the film?",
-      "Treat them as a separate clearance risk. Their copyright status has not been checked. Per Wikipedia, Blackhawk Films cut them from its reprint after the Harry Fox Agency would not license sync rights. Use a print without the songs, or clear them."
+      "Can I keep the songs in the soundtrack?",
+      "Not without checking them. The rights status of the film's musical numbers was not established here. Identify each song in your copy and confirm its status, or remove it, before you distribute a version with sound."
     ]
   ]
 }
