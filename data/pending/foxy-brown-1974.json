@@ -1,0 +1,122 @@
+{
+  "id": "foxy-brown-1974",
+  "title": "Foxy Brown",
+  "year": 1974,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000862909, registered 2002-04-11: 'Foxy Brown. By American International Pictures, Inc.', a motion picture, claimant Orion Pictures Corporation (PWH). It renews LP0000044131, dated 1974-04-05.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7743767"
+        },
+        {
+          "type": "term_math",
+          "note": "Published in 1974 and registered as LP0000044131; copyright notice is inferred from that registration and the frames were not inspected. The 95-year term runs through the end of 2069, so the film is due to enter the US public domain on 1 January 2070.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "For copyrights secured from 1964 through 1977, the renewal term vests without a renewal application. The 2002 filing confirms the claim, but protection did not depend on it.",
+          "source": "17 U.S.C. 304, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000853112, 'Overture of Foxy Brown. From the AIP motion picture, Foxy Brown.', claimant Willie Hutch (A), registered 2002-01-02.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7734022"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000853107, 'Theme of Foxy Brown. From the AIP motion picture, Foxy Brown.', claimant Willie Hutch (A), registered 2002-01-02.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7734017"
+        },
+        {
+          "type": "research_note",
+          "note": "RE0000867661, registered 2002-06-26, covers the Motown soundtrack sound recording by Willie Hutch; the claimant is UMG Recordings, Inc. (PWH). This is a claim separate from the film's renewal.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Jack Hill wrote and directed the film. It was first intended as a sequel to Hill's Coffy, under the working title 'Burn, Coffy, Burn!', before AIP decided against a sequel. No earlier public-domain source was identified, and the story as filmed falls within the protected 1974 picture.",
+          "source": "Wikipedia, Foxy Brown (film)",
+          "url": "https://en.wikipedia.org/wiki/Foxy_Brown_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A restored Blu-ray from Arrow Video (2013, UK) and a Blu-ray from Olive Films (2015, US) are reported. What new material, if any, those editions add was not checked. The underlying film is protected either way.",
+          "source": "Wikipedia, Foxy Brown (film)",
+          "url": "https://en.wikipedia.org/wiki/Foxy_Brown_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      2001,
+      2002,
+      2003
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Foxy Brown”, ~2001, 2002, 2003)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/sinema-trailer_foxy-brown",
+      "label": "Foxy Brown (1974) trailer",
+      "quality": "Trailer only, 480p, under two minutes; its rights status has not been checked"
+    }
+  ],
+  "editorial": "Foxy Brown is Jack Hill's 1974 action picture for American International Pictures, with Pam Grier in the title role and songs written and performed by Willie Hutch. It began as a follow-up to Hill's Coffy under the working title \"Burn, Coffy, Burn!\" before AIP dropped the sequel idea. A creator might want Grier's performance, the 1970s imagery or Hutch's music, but the film is not free to reuse in the US. It was registered on 5 April 1974 and renewed in 2002, with Orion Pictures Corporation as claimant, and its term runs through 2069.\n\nThe trap to watch is the music. Hutch's cues, including the overture and theme, have their own renewal registrations in Hutch's name, and UMG Recordings is the claimant on the renewal for the Motown soundtrack recording. A license for footage should not be assumed to cover those songs or that album. Finding a full copy of the film uploaded to a public archive does not change any of this.",
+  "faq": [
+    [
+      "Can I use clips from Foxy Brown in my own video or film?",
+      "Not as public-domain material. The film is protected in the US through the end of 2069, so reuse needs permission from the rights holder or a valid exception such as fair use. The 2002 renewal names Orion Pictures Corporation as claimant; check current ownership before asking for a license."
+    ],
+    [
+      "Can I use Willie Hutch's songs from the film separately?",
+      "Not without clearance. Songs from the picture were renewed in Willie Hutch's name, and the Motown soundtrack recording has a separate renewal with UMG Recordings as claimant. Using a recording can require permission for both the composition and the sound recording."
+    ]
+  ]
+}
