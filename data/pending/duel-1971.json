@@ -1,0 +1,112 @@
+{
+  "id": "duel-1971",
+  "title": "Duel",
+  "year": 1971,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "term_math",
+          "note": "The film's original registration, LP43718, is dated 13 November 1971, the day it aired on ABC. Works copyrighted from 1964 through 1977 were renewed automatically and get a 28-year first term plus a 67-year renewal term, running to the end of the calendar year. Protection therefore lasts through 31 December 2066.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office record RE0000812444, dated 14 December 1999: renewal by Universal City Studios, Inc. of LP43718 (13 November 1971), titled 'The duel; motion picture'. The record gives the series title as 'Columbo'. It is read here as this film because separate Office recordations, including V3518D830, pair LP43718 with the title 'Duel'.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000812444&field_type=keyword&page_number=1&records_per_page=5"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office recordation V3518D830, a security interest document recorded 30 December 2004, lists the title 'Duel /(Movie of the week) LP43718 (1971)'.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=LP43718&field_type=keyword&page_number=1&records_per_page=50"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "term_math",
+          "note": "Billy Goldenberg's music for the 1971 film is treated here as dating from the same year as the film, which gives a 95-year term through the end of 2066. No separate registration for the music was searched.",
+          "source": "17 U.S.C. 304 and 305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Composer credit: Billy Goldenberg.",
+          "source": "Amblin film page",
+          "url": "https://amblin.com/movie/duel/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "term_math",
+          "note": "Richard Matheson's short story 'Duel' appeared in Playboy, April 1971, and was registered and later renewed. Its 95-year term runs through the end of 2066.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office record RE0000809481, dated 30 August 1999: renewal claimed by Richard Matheson as author for 'Duel' in Playboy, April 1971, original registration B663152 dated 8 March 1971.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000809481&field_type=keyword&page_number=1&records_per_page=5"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The original television version ran 74 minutes. Universal had Spielberg film several new scenes to expand it to 90 minutes for theatrical release. Later home video editions include Blu-ray and a 2023 4K release. The underlying film is itself still protected. What any later remaster adds was not assessed.",
+          "source": "Wikipedia, Duel (1971 film)",
+          "url": "https://en.wikipedia.org/wiki/Duel_(1971_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1998,
+      1999,
+      2000
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Duel”; the film's renewal is RE0000812444 and the story's is RE0000809481, both filed in 1999)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Duel is the television film Steven Spielberg directed, produced by Universal Television and first broadcast on ABC on 13 November 1971. Richard Matheson adapted it from his own short story in Playboy, Dennis Weaver plays David Mann, George Eckstein produced, and Billy Goldenberg wrote the music. It follows a motorist in rural California who is terrorized by the mostly unseen driver of a tanker truck, a 1957 Peterbilt 281 chosen by Spielberg.\n\nThe trap is assuming that an old TV movie slipped out of copyright through a missed renewal. A 1971 work did not need a renewal filing to stay protected, and Universal filed one anyway in 1999, as did Matheson for the story. The film and its source have separate renewal records, both with terms running through 2066, and the longer theatrical cut contains additional scenes shot for that release. A copy being available to stream or download somewhere online is not permission to reuse it.",
+  "faq": [
+    [
+      "Is Duel (1971) in the public domain in the US?",
+      "No. The film is protected through the end of 2066. Works copyrighted in 1971 were renewed automatically, and Copyright Office records also show a renewal filed in 1999. Using footage, stills from the film or its soundtrack generally requires permission from the rights holder unless a legal exception applies."
+    ],
+    [
+      "Can I make my own adaptation of the Duel story?",
+      "Not without a license, unless a legal exception applies. Richard Matheson's short story, published in Playboy in 1971, has its own copyright, renewed in 1999 in Matheson's name and running through 2066. Do not assume that permission for the film gives you the story rights, so check who controls both. The general idea of a driver menaced by a truck is not protected, but Matheson's specific expression of it is."
+    ]
+  ]
+}

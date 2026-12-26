@@ -1,0 +1,96 @@
+{
+  "id": "taxi-driver-1976",
+  "title": "Taxi Driver",
+  "year": 1976,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000898179, motion picture, registered 26 February 2004: 'Taxi driver. By Taxi Driver Productions.', claimant Columbia Pictures Industries, Inc. The record identifies it as a renewal of LP0000045485, dated 8 February 1976.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7778871"
+        },
+        {
+          "type": "term_math",
+          "note": "Published in 1976 with a copyright claim that was later renewed. A work published from 1964 through 1977 with notice has a term of 95 years from publication, so protection runs through 31 December 2071.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "For works copyrighted from 1964 through 1977, renewal is automatic and a renewal application is not a condition of the 67-year extension (17 U.S.C. 304(a)). A missing renewal filing could not have put this film in the public domain.",
+          "source": "17 U.S.C. 304, Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000893645, registered 5 January 2004, renews EP0000358731 (dated 11 May 1976): a piano arrangement of 'Theme from Taxi driver', naming Bernard Herrmann and Bert Dovo as authors. Claimants are Taxi Driver Productions, Inc. and Screen Gems-EMI Music, Inc. This record covers the theme arrangement; the recorded soundtrack is part of the protected 1976 film.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7774339"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Paul Schrader is credited with story and screenplay, and no earlier source work is listed in the credits consulted. The story as told in the 1976 film is protected along with the film.",
+          "source": "Il Cinema Ritrovato festival catalogue",
+          "url": "https://ilcinemaritrovato.it/en/film/taxi-driver/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Sony Pictures restored the film in 4K under the supervision of Grover Crisp, with work dating from spring 2010. It included a colour-matched version by Scott Ostrowsky supervised by cinematographer Michael Chapman, digital clean-up by MTI Film, and a new multi-track stereo soundtrack made from the original recordings. Scorsese approved the final version in January 2011. New material such as the remix may carry its own claim, on top of the protection of the underlying film.",
+          "source": "Berlinale 2011 programme",
+          "url": "https://berlinale.de/en/2011/programme/20116914.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      2003,
+      2004,
+      2005
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Taxi Driver”, ~2003, 2004, 2005)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Taxi Driver is Martin Scorsese's 1976 film from a Paul Schrader screenplay, produced by Michael and Julia Phillips and distributed in the United States by Columbia. Its music is by Bernard Herrmann; it was his final score. A filmmaker or video essayist may want its images, its dialogue or that theme, and all three remain under copyright. Columbia Pictures Industries registered a renewal for the film on 26 February 2004, and US protection runs through the end of 2071.\n\nThe trap here is the age-based shortcut. US works published before 1964 could fall into the public domain if nobody renewed them, but a 1976 release belongs to the group whose renewal became automatic, so a gap in the renewal records would not free it. The music has a paper trail of its own: an arrangement of the theme was separately renewed in January 2004 by Taxi Driver Productions and Screen Gems-EMI Music. Permission to use picture from the film should not be assumed to cover every use of the music. The Sony restoration, approved in 2011, also added a new stereo soundtrack.",
+  "faq": [
+    [
+      "Is Taxi Driver in the public domain?",
+      "No. The film was renewed in 2004 (RE0000898179), and as a 1976 publication it is protected in the US through 31 December 2071. No copy, old or restored, is free to reuse on the basis of age."
+    ],
+    [
+      "Can I use Bernard Herrmann's theme from Taxi Driver in my own project?",
+      "Not without permission or a legal exception such as fair use. A piano arrangement of the theme has its own renewal (RE0000893645), claimed by Taxi Driver Productions and Screen Gems-EMI Music, and the soundtrack recording in the film is also protected."
+    ]
+  ]
+}
