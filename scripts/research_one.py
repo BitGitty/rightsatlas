@@ -175,6 +175,14 @@ def recently_blocked(days=14, times=2) -> set:
     return {k for k, c in n.items() if c >= times}
 
 
+SHARD = (0, 1)   # 12-26: --shard k/n, so n cloud runs at once never pick the same title
+
+
+def mine(fid) -> bool:
+    import zlib
+    return zlib.crc32(_key(fid).encode()) % SHARD[1] == SHARD[0]
+
+
 def next_rows(count=1, only_id=None):
     """Queue rows worth researching next: unpublished, not already queued, not stuck;
     in-season titles first, then bright-line US titles, then by demand."""
@@ -194,7 +202,7 @@ def next_rows(count=1, only_id=None):
             have_ty.add((short(d.get("title")), int(d.get("year") or 0)))
         except (ValueError, TypeError):
             pass
-    todo = [r for r in rows if _key(r["id"]) not in done and r.get("renewal_truth") != "known_renewed"
+    todo = [r for r in rows if _key(r["id"]) not in done and mine(r["id"]) and r.get("renewal_truth") != "known_renewed"
             and (short(r.get("title")), int(r.get("year") or 0)) not in have_ty]
     # nearest holiday first, then bright-line US titles (term expiry is arithmetic), then demand
     todo.sort(key=lambda r: (
@@ -226,7 +234,7 @@ def enrich_films(count=1) -> list:
     out = []
     for _, url in rows:
         fid = url.rstrip("/").rsplit("/", 1)[-1]
-        if fid not in recent and (FILMS / f"{fid}.json").exists():
+        if fid not in recent and mine(fid) and (FILMS / f"{fid}.json").exists():
             out.append(json.loads((FILMS / f"{fid}.json").read_text(encoding="utf-8")))
         if len(out) >= count:
             break
@@ -246,7 +254,7 @@ def thin_films(count=1) -> list:
     for p in FILMS.glob("*.json"):
         d = _load(p)
         weak = sum(1 for L in d["layers"].values() if L.get("status") in ("undetermined", "likely_pd"))
-        if weak >= 3 and _key(d["id"]) not in skip:
+        if weak >= 3 and _key(d["id"]) not in skip and mine(d["id"]):
             thin.append(((_key(d["id"]) not in season, d.get("last_verified", ""), d["id"]), d))
     return [d for _, d in sorted(thin, key=lambda t: t[0])][:count]
 
@@ -645,6 +653,15 @@ def check() -> None:
     old["layers"]["print"]["evidence"][0]["note"] = "pre-1923, so the 95-year rule does not apply"
     assert any("95-year" in r for r in finish(old, verify=False)[1]), "pre-1923 + '95-year' must be blocked (t16)"
     assert not archive_ok("https://archive.org/search?query=foo"), "search URL is not a watch link"
+    global SHARD           # 12-26: 3 cloud runs at once: every title in exactly one shard
+    ids = [f"film-{i}" for i in range(300)]
+    owners = []
+    for k in range(3):
+        SHARD = (k, 3)
+        owners.append({i for i in ids if mine(i)})
+    SHARD = (0, 1)
+    assert sum(map(len, owners)) == 300 and len(set().union(*owners)) == 300, "shards must split, never overlap"
+    assert all(60 < len(o) < 140 for o in owners), "shards must be roughly even"
     _NET["ok"] = False     # 12-26: blocked network must block, never pass every link as "alive"
     linked = json.loads(json.dumps(good))
     linked["layers"]["print"]["evidence"] = [{"type": "registration", "url": "https://example.org/a", "note": "n"}]
@@ -693,6 +710,11 @@ def main() -> int:
     if "--check" in args:
         check()
         return 0
+    global SHARD
+    if "--shard" in args:
+        k, n_ = args[args.index("--shard") + 1].split("/")
+        SHARD = (int(k), int(n_))
+        print(f"shard {k}/{n_}")
     only = args[args.index("--id") + 1] if "--id" in args else None
     n = int(args[args.index("-n") + 1]) if "-n" in args else 1
     refresh = "--refresh" in args
