@@ -1,0 +1,132 @@
+{
+  "id": "brief-encounter-1945",
+  "title": "Brief Encounter",
+  "year": 1945,
+  "country": "UK",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1973 motion picture volume lists renewal R565646: 'Brief encounter. By Universal Pictures Company, Inc. 9 reels', original registration L650, renewed by Rank Film Distributors, Ltd. (PWH) on 17 December 1973. The OCR text garbles the original date as '220cth6' and splits the number in the index as 'R5 65646'.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1973",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "registration",
+          "note": "US record L 650, '\"Brief Encounter\" Prestige Release - 9 Reels', claimant Universal Pictures Co Inc, first published 22 October 1946; the record also carries the date 30 October 1946.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records include five later recordations titled 'Brief encounter /R565646', dated 1982 to 1985, which tie the renewal number to this title.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=R565646&page_number=1&records_per_page=50"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed has a term of 95 years after publication, running to the end of the calendar year. Counted from the 1946 US publication that is through 2041; counted from the November 1945 British release it would be through 2040.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Excerpts from Rachmaninoff's Piano Concerto No. 2, first published in 1901, recur throughout the film. As a composition published before 1931, it is public domain in the US. This does not free the film's recording of it.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "IMSLP lists the first edition of the concerto as Moscow: A. Gutheil, 1901.",
+          "source": "IMSLP",
+          "url": "https://imslp.org/wiki/Piano_Concerto_No.2,_Op.18_(Rachmaninoff,_Sergei)"
+        },
+        {
+          "type": "research_note",
+          "note": "The soundtrack performance is by pianist Eileen Joyce with the National Symphony Orchestra under Muir Mathieson. The recorded track is part of the renewed film and shares its protection.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brief_Encounter"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "'Tonight at 8:30, by Noel Coward. v.3', © 15 June 1936, D44638, renewed by the author on 18 June 1963 as R317219 (page 44). Volumes 1-2 were renewed separately as R316239-316240. The v.3 entry does not list the plays it contains. A 95-year term from 1936 runs through 2031.",
+          "source": "Catalog of Copyright Entries, Drama renewals, January-June 1963",
+          "url": "https://onlinebooks.library.upenn.edu/cce/cache/Drama-1963JanJun.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on Coward's 1936 one-act play Still Life, part of the Tonight at 8.30 cycle. It was first presented in London on 18 May 1936.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Still_Life_(play)"
+        },
+        {
+          "type": "research_note",
+          "note": "A Copyright Office termination notice, V3514D440 (2004), lists 'Still life' among titles under registration D44638, but its main title line calls that number 'Tonight at 8:30, vol. 1'. The 1963 renewal entry identifies D44638 as v.3; the notice record also carries a variant title reading 'vol. 3'. The notice links the play to D44638 but is not relied on here to confirm the volume number.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V3514D440&page_number=1&records_per_page=10"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The BFI Player page for the film credits 'Restoration supported by The David Lean Foundation' and listed the title as currently unavailable when checked. A restored copy still carries the protected film, and any newly added material may have its own protection.",
+          "source": "BFI Player",
+          "url": "https://player.bfi.org.uk/rentals/film/watch-brief-encounter-1945-online"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “R565646” or “Brief Encounter”",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1973 — renewal R565646",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      },
+      {
+        "label": "Drama renewals, January-June 1963 — Tonight at 8:30 (page 44)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/cache/Drama-1963JanJun.pdf"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Brief Encounter is David Lean's British romance with Celia Johnson and Trevor Howard, based on Noël Coward's one-act play Still Life, with Coward among the producers and Robert Krasker as cinematographer. Its station refreshment room, the platforms at Carnforth, and the surges of Rachmaninoff's Second Piano Concerto make it a tempting source for video essays, pastiche and remixes about restraint and missed chances.\n\nThe trap is that the film was renewed in the United States. Universal's Prestige release was published in October 1946, and Rank Film Distributors renewed that registration in December 1973 as R565646. A public-domain label on an online upload does not change this. Coward's Tonight at 8:30 volumes were separately renewed in 1963. The concerto as written is free to use in the US, so you can make or license a new recording of it, but you cannot lift Eileen Joyce's performance from the film's soundtrack on that basis.",
+  "faq": [
+    [
+      "Is Brief Encounter in the public domain in the US?",
+      "No. The film was renewed in 1973 (R565646) and remains protected, at least through 2040. Coward's source play is also protected, through 2031."
+    ],
+    [
+      "Can I use the Rachmaninoff music from Brief Encounter?",
+      "You can use the composition, Piano Concerto No. 2, first published in 1901, by performing it yourself or using a recording you have rights to. The performance on the film's soundtrack is part of the protected film."
+    ]
+  ]
+}
