@@ -486,12 +486,22 @@
    "film": "j-accuse-1919",
    "kind": "watch"
   },
+  "KeptHusbands": {
+   "ok": true,
+   "film": "kept-husbands-1931",
+   "kind": "watch"
+  },
   "kept-husbands-1931": {
    "ok": true,
    "film": "kept-husbands-1931",
    "kind": "watch"
   },
   "kept-husbands-4-k": {
+   "ok": true,
+   "film": "kept-husbands-1931",
+   "kind": "evidence"
+  },
+  "kept-husbands-1931-by-lloyd-bacon": {
    "ok": true,
    "film": "kept-husbands-1931",
    "kind": "evidence"
@@ -1140,6 +1150,11 @@
    "ok": true,
    "film": "the-prisoner-of-zenda-1922",
    "kind": "evidence"
+  },
+  "the-public-defender-1931": {
+   "ok": true,
+   "film": "the-public-defender-1931",
+   "kind": "watch"
   },
   "the-public-enemy-1931-james-cagney-joan-blondell-jean-harlow-dir.-william-a.-wellman-720p": {
    "ok": true,
