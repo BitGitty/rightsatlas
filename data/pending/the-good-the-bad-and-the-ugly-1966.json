@@ -1,0 +1,104 @@
+{
+  "id": "the-good-the-bad-and-the-ugly-1966",
+  "title": "The Good, the Bad and the Ugly",
+  "year": 1966,
+  "country": "IT",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000674687, registered 1994-09-19: 'The good, the bad, and the ugly; motion picture. By PEA (Produzioni Europee Associate)', claimant Alberto Grimaldi Productions, SA (PWH), type of work Motion Pictures. Record data was read through the Copyright Office's public records system.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7560199"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: the Cornell chart gives 95 years from publication for 1964-1977 works published with notice, including foreign works that complied with US formalities. Counting from the 1966 release, the term runs through the end of 2061. This applies the chart to the renewal record; the chart does not name the film, and the original registration and the notice on release prints were not examined.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Italy. The film, released there in December 1966, was about 29 years old on 1 January 1996 and still within its Italian term, and its full US term had not expired. The 1994 renewal predates URAA restoration. If a formality defect were shown in the original US copyright, URAA restoration for foreign works would be the relevant route, so a public domain claim should not rest on such a defect.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Ennio Morricone composed the score for this sound film. The music as heard in the picture is not free to reuse while the film is protected, and soundtrack album releases are separate recordings with their own rights. No separate registration for the score was examined.",
+          "source": "Wikipedia, soundtrack article",
+          "url": "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly_(soundtrack)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Screenplay by Age & Scarpelli, Luciano Vincenzoni and Sergio Leone, from a story by Vincenzoni and Leone. No earlier novel or play is identified as a source, so there is no older public domain text to adapt from in place of the film.",
+          "source": "Wikipedia, film article",
+          "url": "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2002 restoration re-inserted 14 minutes cut from the US release. Clint Eastwood and Eli Wallach returned to dub their lines, Simon Prescott voiced Lee Van Cleef's part, and other actors filled in for others who had died. The new voice recordings are additions separate from the 1966 film. Later home editions differ in cut and color correction.",
+          "source": "Wikipedia, film article, home media section",
+          "url": "https://en.wikipedia.org/wiki/The_Good,_the_Bad_and_the_Ugly"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1993,
+      1994,
+      1995
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office record for renewal RE0000674687 (1994)",
+        "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7560199"
+      },
+      {
+        "label": "US Copyright Office public records — search “The Good, the Bad and the Ugly” and “Il buono, il brutto, il cattivo”",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Sergio Leone's western, released in Italy in December 1966, closes what was promoted in the United States as the Dollars Trilogy, with Clint Eastwood, Eli Wallach and Lee Van Cleef and music by Ennio Morricone. Its standoffs, extreme close-ups and main theme are what editors, parodists and game makers most often want to borrow. None of the picture, the screenplay or the score is free to lift in the US.\n\nThe trap is assuming that an older Italian western slipped into the American public domain. A renewal for the motion picture, naming PEA (Produzioni Europee Associate), was registered on 19 September 1994 in the name of Alberto Grimaldi Productions, SA. Counting 95 years from 1966, protection runs through 2061. Editions also differ: the 2002 restoration put back footage cut for the US release and added newly recorded English dialogue, so a clip from a later disc can carry material that the 1966 film did not.",
+  "faq": [
+    [
+      "Is The Good, the Bad and the Ugly in the public domain in the United States?",
+      "No. The US Copyright Office records show a 1994 renewal for the motion picture (RE0000674687). On a 95-year term counted from 1966, it stays protected through the end of 2061. Clips, stills, dialogue and the music as used in the film need permission unless an exception such as fair use applies."
+    ],
+    [
+      "Can I use the theme music or a restored version if I cut it myself from a disc?",
+      "Not on the strength of public domain status. Morricone's music is not free to reuse, album recordings carry their own rights, and the 2002 restoration added new voice work. Copying from a copy-protected disc can also violate the anti-circumvention rules of the DMCA (17 U.S.C. 1201)."
+    ]
+  ]
+}
