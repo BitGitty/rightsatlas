@@ -1,0 +1,130 @@
+{
+  "id": "woman-in-the-moon-1929",
+  "title": "Woman in the Moon",
+  "year": 1929,
+  "country": "DE",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Frau im Mond premiered in Berlin on 15 October 1929. Works first published before 1931 are in the US public domain because their copyright has expired. This covers the 1929 film itself, not later music, subtitles or other additions.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Germany. Director Fritz Lang died in 1976, so the film was still protected there on 1 January 1996. A copyright restored under the URAA lasts only for the remainder of the term the work would otherwise have had, which for pre-1978 publications is generally 95 years. Any restored US copyright in this 1929 film has therefore also expired.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's Public Domain Day 2025 page reports that works from 1929 entered the US public domain on 1 January 2025 and notes that terms in other countries differ.",
+          "source": "Duke Center for the Study of the Public Domain",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2025/"
+        },
+        {
+          "type": "research_note",
+          "note": "Under section 65(2) of the German Copyright Act, a film's copyright ends 70 years after the death of the last survivor of the principal director, screenplay author, dialogue author and composer of music written for the film.",
+          "source": "dejure.org, § 65 UrhG",
+          "url": "https://dejure.org/gesetze/UrhG/65.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era credits the music score to Willy Schmidt-Gentner. The US status of any particular score edition or recording was not separately established.",
+          "source": "Silent Era, Progressive Silent Film List, Frau im Mond",
+          "url": "https://silentera.com/PSFL/data/F/FrauImMond1929.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Home video editions carry newly performed accompaniments: a piano accompaniment by Javier Pérez de Azpeitia on the 2016 Kino releases, and an accompaniment by Jon C. Mirsalis on the 2004 Kino DVD. Treat these recordings as separately protected and do not reuse them without permission.",
+          "source": "Silent Era, Woman in the Moon home video listing",
+          "url": "https://www.silentera.com/video/womanInTheMoonHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Thea von Harbou's novel Frau im Mond (Berlin: August Scherl, 1928). Works first published before 1931, including this novel and the 1930 English translation by Baroness von Hutten, are in the US public domain by expiry of term. This is a US conclusion only.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Publication details for the 1928 novel and the 1930 English editions, The Girl in the Moon (London) and The Rocket to the Moon (New York).",
+          "source": "The Encyclopedia of Science Fiction, Thea von Harbou",
+          "url": "https://sf-encyclopedia.com/entry/von_harbou_thea"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for Woman in the Moon or Frau im Mond, so no conclusion is drawn about marks on the title or imagery.",
+          "source": "RightsAtlas research",
+          "url": "https://silentera.com/PSFL/data/F/FrauImMond1929.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Eureka's Blu-ray presents a film restoration by the F. W. Murnau-Stiftung with original German intertitles, newly translated optional English subtitles and a documentary by Gabriele Jacobs. Do not assume that the new subtitles, the documentary or any new music are free to reuse.",
+          "source": "Eureka Entertainment, Frau im Mond (Blu-ray)",
+          "url": "https://eurekavideo.co.uk/movie/frau-im-mond-woman-in-the-moon/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1956,
+      1957
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1956 (check the renewal sections for Woman in the Moon, Frau im Mond and By Rocket to the Moon)",
+        "url": "https://archive.org/details/catalogofcopyrig3101213li"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1957 (check the renewal sections for the same titles)",
+        "url": "https://archive.org/details/catalogofcopyrig3111213li"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/WomanInTheMoon",
+      "label": "Film with English intertitles. The item description says the music is composed and copyrighted by Edward Rolf Boensnes, so strip the audio before reuse. Source edition not identified.",
+      "quality": "640x480"
+    }
+  ],
+  "editorial": "Fritz Lang's Frau im Mond opened at Berlin's Ufa-Palast am Zoo on 15 October 1929. It is based on Thea von Harbou's 1928 novel, rocketry figures Hermann Oberth and Willy Ley advised on the production, and it was released in the US in 1931 as By Rocket to the Moon. For a creator working on spaceflight history, retro science fiction or a new score, it offers a silent-era vision of a Moon voyage whose 1929 images are now free to use in the United States, as is the novel behind them.\n\nThe trap is assuming that a free film means a free file, or a film that is free everywhere. Home video editions can arrive with newly performed piano music and new English subtitles that you have not been cleared to copy. Germany is a different matter from the US: Lang died in 1976, and the German film term runs 70 years from the death of the last survivor of the principal director, screenplay author, dialogue author and composer of music written for the film, so protection there runs at least through 2046. A release that reaches German audiences needs its own clearance.",
+  "faq": [
+    [
+      "Can I use footage from Woman in the Moon in a US project?",
+      "Yes, the 1929 images are public domain in the US because their term has expired, even allowing for URAA restoration of foreign works. Leave out modern music, newly translated subtitles and bonus material unless you have permission. Use outside the US follows local law, and the film is still protected in Germany."
+    ],
+    [
+      "Can I use the music that comes with my copy?",
+      "Not on the strength of the film's status. Willy Schmidt-Gentner is credited with the music score, while home video releases carry newer performances, including accompaniments by Javier Pérez de Azpeitia and Jon C. Mirsalis. The safest route is to mute the track and use music you have created or licensed."
+    ]
+  ]
+}
