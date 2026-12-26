@@ -152,7 +152,7 @@
    "kind": "watch"
   },
   "halroachtworeeltalkies": {
-   "ok": true,
+   "ok": false,
    "film": "love-business-1931",
    "kind": "watch"
   },
@@ -552,7 +552,7 @@
    "kind": "watch"
   },
   "MFritzLangPublicDomainMovies": {
-   "ok": true,
+   "ok": false,
    "film": "m-1931",
    "kind": "watch"
   },
@@ -1268,6 +1268,15 @@
   }
  },
  "repaired": [],
- "dropped": [],
+ "dropped": [
+  {
+   "film": "love-business-1931",
+   "was": "halroachtworeeltalkies"
+  },
+  {
+   "film": "m-1931",
+   "was": "MFritzLangPublicDomainMovies"
+  }
+ ],
  "unrepaired_evidence": []
 }
