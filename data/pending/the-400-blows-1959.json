@@ -1,0 +1,113 @@
+{
+  "id": "the-400-blows-1959",
+  "title": "The 400 Blows",
+  "year": 1959,
+  "country": "FR",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000337134, registered 20 April 1987 to les Films du Carrosse, titled 'Les Quatre cents coups' (other title 'The 400 blows'). It renews PA0000110528, the registration for the film, which gives first publication as 3 June 1959. Look up the number in Copyright Office public records.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000337133, registered 20 April 1987 to les Films du Carrosse, renews PA0000023295, the English-subtitled version, with first publication given as 17 November 1959. The new matter named is the English subtitles.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: the Cornell chart gives a work first published abroad from 1931 through 1977 with US formalities, including notice and renewal, 95 years after publication, running to the end of the calendar year. For a 1959 publication that is through 31 December 2054.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "17 U.S.C. 104A restores US copyright in certain foreign works that had entered the US public domain for reasons such as failure to comply with formalities. The conclusion here rests on the 1987 renewals, and eligibility for restoration was not analyzed.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The film registration PA0000110528, renewed as RE0000337134, credits the music to Jean Constantin. The soundtrack as part of the film is not free. Separate rights in the musical compositions were not researched.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "PA0000110528 credits an original story by François Truffaut, with adaptation and dialogue by Marcel Moussy. The story and dialogue as embodied in the renewed film are not free.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register was searched for 'The 400 Blows' or 'Antoine Doinel', so no conclusion is drawn.",
+          "source": "RightsAtlas research",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A BFI Blu-ray announced in 2022 lists a new 4K restoration of the film and added material, including a new 20-minute presentation by Catherine Wheatley. New material can carry its own copyright. The underlying film remains protected whichever copy is used.",
+          "source": "Blu-ray.com news report on the BFI release",
+          "url": "https://m.blu-ray.com/news/newsitem.php?id=30355"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — look up RE0000337134, the 1987 renewal of the film",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records — look up RE0000337133, the 1987 renewal of the English-subtitled version",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The 400 Blows (Les Quatre Cents Coups) is François Truffaut's semi-autobiographical film, with Jean-Pierre Léaud as Antoine Doinel. Henri Decaë photographed it, Jean Constantin wrote the music, and Marcel Moussy shared the writing with Truffaut. It won Truffaut the Best Director award at Cannes in 1959.\n\nThe trap is assuming that an old French film slipped into the US public domain. This one did not. Two renewals were registered to les Films du Carrosse on 20 April 1987: one for the film and one for the English-subtitled version, a Janus Films release with subtitles by Herman G. Weinberg. In the United States the 1959 term runs through the end of 2054. A copy found online, with or without subtitles, is not thereby licensed for reuse.",
+  "faq": [
+    [
+      "Is The 400 Blows in the public domain in the United States?",
+      "No. Its US copyright was renewed in 1987, and the 95-year term runs through 31 December 2054. To reuse footage, music or dialogue you need permission from the rights holder, unless an exception such as fair use applies to your particular use."
+    ],
+    [
+      "Can I use the English subtitles, or add my own to a copy of the film?",
+      "The English-subtitled version, with subtitles by Herman G. Weinberg, was registered and its copyright renewed, so those subtitles are protected. Writing your own subtitles does not free the picture or soundtrack, and a translation of the dialogue generally needs the rights holder's permission too."
+    ]
+  ]
+}

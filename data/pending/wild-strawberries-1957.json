@@ -1,0 +1,102 @@
+{
+  "id": "wild-strawberries-1957",
+  "title": "Wild Strawberries",
+  "year": 1957,
+  "country": "SE",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000244278, registered 29 March 1985, is a motion picture renewal for 'Smultronstaellet' (other title 'Wild strawberries'), claimant A.B. Svensk Filmindustri (PWH). It renews PA0000146427 and gives 26 December 1957 for the original. This is the renewal of the 1957 film itself.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7140927"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000146427, registered 26 March 1982, records creation in 1957 and first publication on 26 December 1957. An English-subtitled copy was deposited in place of the original Swedish version under a grant of special relief.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11006164"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000337637, registered 1 May 1987, renews PA0000146430 (the version first published 23 June 1959). Its new matter is stated as English subtitles, so it covers that addition and is separate from the 1985 renewal of the film.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7234081"
+        },
+        {
+          "type": "research_note",
+          "note": "For works first published outside the US before 1978, the chart gives a term of 95 years after publication to works from 1931 through 1977 that complied with US formalities (notice, renewal). It gives the same term to works that did not comply but were not in the public domain in their home country on 1 January 1996, subject to special cases. Terms run to the end of the calendar year. Counted from the 1957 publication, the film is protected through 31 December 2052.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Erik Nordgren is credited as a composer, alongside other music credits that include Johann Sebastian Bach. The soundtrack as recorded is part of the renewed motion picture. An older composition heard in it may be free as a composition, but the film's recording of it is not thereby free.",
+          "source": "Ingmar Bergman Foundation",
+          "url": "https://www.ingmarbergman.se/en/production/wild-strawberries"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Ingmar Bergman Foundation credits the screenplay to Ingmar Bergman and lists no source work on that page.",
+          "source": "Ingmar Bergman Foundation",
+          "url": "https://www.ingmarbergman.se/en/production/wild-strawberries"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review of the Criterion Blu-ray quotes its notes describing a new 2K digital transfer from the original 35mm camera negative. The review also reports a remastered Swedish mono track, a 2001 commentary by Peter Cowie and other supplements. The transfer and added material do not release the underlying film, which is still protected.",
+          "source": "Blogcritics review of the Criterion Collection Blu-ray",
+          "url": "https://blogcritics.org/blu-ray-review-wild-strawberries-the-criterion-collection/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1984,
+      1985,
+      1986
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “Smultronstaellet”, RE0000244278 or RE0000337637)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Wild Strawberries (Smultronstället) is Ingmar Bergman's film for Svensk Filmindustri in which Victor Sjöström plays Professor Isak Borg, with Bibi Andersson, Ingrid Thulin and Gunnar Björnstrand. It opened in Sweden on 26 December 1957, won the Golden Bear at the Berlin Film Festival and was nominated for an Academy Award for its original screenplay. Gunnar Fischer's black-and-white photography makes it tempting material for video essays and remixes, but the film is not free to reuse in the United States.\n\nThe trap is in the renewal records. A 1987 renewal under the English title names only English subtitles as new matter, which can suggest that the Swedish film underneath was left unrenewed. It was not: a 1985 renewal, filed under the spelling “Smultronstaellet”, covers the 1957 original. Removing the subtitles therefore does not produce a public domain copy. On the 95-year term the film stays protected in the US through 2052.",
+  "faq": [
+    [
+      "Can I use clips or stills from Wild Strawberries if I remove the English subtitles?",
+      "Not on public domain grounds. The 1957 film has its own renewal (RE0000244278), apart from the renewal covering the English-subtitled version. Reuse needs permission from the rights holder or an exception such as fair use."
+    ],
+    [
+      "When does Wild Strawberries enter the US public domain?",
+      "On the 95-year term counted from its 1957 publication, the film becomes free on 1 January 2053. The English subtitles first published in 1959 run two years longer and become free on 1 January 2055."
+    ]
+  ]
+}
