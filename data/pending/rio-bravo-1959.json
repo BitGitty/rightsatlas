@@ -1,0 +1,116 @@
+{
+  "id": "rio-bravo-1959",
+  "title": "Rio Bravo",
+  "year": 1959,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000288112, registered 1986-03-03: 'Rio Bravo; motion picture. By Armada Production.' Claimant David Hawks (PWH). It renews LP0000016295, registered 1959-04-04 (in notice: 1958).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7184613"
+        },
+        {
+          "type": "research_note",
+          "note": "A US work of this period published with notice and renewed is protected for 95 years after publication. For Rio Bravo that runs into the 2050s.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000335727, registered 1987-04-13: the song 'Rio Bravo' from the picture, by Paul Francis Webster (words) and Dimitri Tiomkin (music). Claimant Warner Brothers, Inc. Renews EP0000127542 of 1959-02-13.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7232171"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000324582, registered 1987-01-20: 'My rifle, my pony, and me' from Rio Bravo, by Webster and Tiomkin. Claimant Warner Brothers, Inc. Renews EP0000127541 of 1959-02-13.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7221026"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000360749, registered 1987-12-07: 'Rio Bravo; screenplay' by Leigh Brackett, renewing A00000370852 of 1959-01-05. Claimant of record for this renewal is Mahoning National Bank.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7257076"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000337498, registered 1987-05-22: the text 'Rio Bravo' by Warner Brothers Pictures, Inc. (Dell movie classic no. 1018), renewing A00000403704 of 1959-04-07.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7233942"
+        },
+        {
+          "type": "research_note",
+          "note": "The screenplay by Jules Furthman and Leigh Brackett is based on a short story credited to B.H. McCampbell. The story's own registration status was not established.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rio_Bravo_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Bros. restored the film for a 2023 Ultra HD Blu-ray release, which carries an audio commentary by John Carpenter and Richard Schickel. What new copyrightable material the restoration itself contains was not established. The underlying film is protected either way.",
+          "source": "HD Report",
+          "url": "https://hd-report.com/2023/07/16/american-western-rio-bravo-1959-has-been-restored-for-release-on-4k-blu-ray-digital"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Rio Bravo”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Rio Bravo is Howard Hawks's 1959 Western, made under the Armada Productions name and distributed by Warner Bros., with John Wayne, Dean Martin, Ricky Nelson, Angie Dickinson and Walter Brennan. A creator might want its jailhouse standoff, the Martin and Nelson musical numbers, or Dimitri Tiomkin's “El Degüello” theme. The picture was renewed on 3 March 1986 as RE0000288112, with David Hawks as claimant, so footage from it is not free to reuse.\n\nThe trap is the date. A search aimed only at 1987, the usual renewal year for a 1959 registration, can miss the film's renewal: the Copyright Office record notes that the notice on the work reads 1958, and the renewal was filed in 1986. The 1987 entries under the same title include songs, a screenplay and a text, each a separate claim. Clearing a clip therefore does not by itself clear the music heard in it or the screenplay behind it.",
+  "faq": [
+    [
+      "Is Rio Bravo in the public domain because no 1987 film renewal turns up?",
+      "No. The motion picture was renewed earlier, on 3 March 1986, as RE0000288112. That record renews LP16295 and notes the 1958 date in the copyright notice."
+    ],
+    [
+      "Can I use the songs from Rio Bravo on their own?",
+      "Not without permission. For example, the title song and “My rifle, my pony, and me” by Paul Francis Webster and Dimitri Tiomkin were each renewed in 1987 in the name of Warner Brothers, Inc."
+    ]
+  ]
+}
