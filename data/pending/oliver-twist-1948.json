@@ -1,0 +1,105 @@
+{
+  "id": "oliver-twist-1948",
+  "title": "Oliver Twist",
+  "year": 1948,
+  "country": "UK",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, July-December 1975, renewal registrations, page 106: 'Oliver Twist. By Independent Producers, Ltd. 12 reels. © 25Oct48; LF146. Rank Film Distributors, Ltd. (PWH); 30Oct75; R616596.' The title, year and Rank renewal claimant match David Lean's film.",
+          "source": "Catalog of Copyright Entries, Third Series, vol. 29, parts 12-13, no. 2 (July-December 1975)",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in 1948 with notice and then renewed is protected for 95 years after publication. For this film the term runs through the end of 2043, with US public domain entry on 1 January 2044. Because a renewal is on record, the print's status here does not rest on URAA restoration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "US law defines motion pictures to include any accompanying sounds, so this finding treats the film's recorded soundtrack as covered by the film's renewed copyright (R616596). It does not separately trace any published or concert version of the film's music.",
+          "source": "17 U.S.C. § 101, definition of motion pictures",
+          "url": "https://www.law.cornell.edu/uscode/text/17/101"
+        },
+        {
+          "type": "research_note",
+          "note": "Arnold Bax is credited with the film's music.",
+          "source": "Wikipedia, Oliver Twist (1948 film)",
+          "url": "https://en.wikipedia.org/wiki/Oliver_Twist_(1948_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Works first published in the US before 1931 are in the public domain because their copyright has expired. Charles Dickens's novel dates from the 1830s, so its US term has long expired. This covers the novel only, not the film's screenplay, performances or designs.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Publication history: Oliver Twist was published in monthly instalments in Bentley's Miscellany from February 1837 to April 1839, and appeared in book form in three volumes from Richard Bentley in 1838, before the serialisation was complete.",
+          "source": "Wikipedia, Oliver Twist",
+          "url": "https://en.wikipedia.org/wiki/Oliver_Twist"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A Blu-ray set in the Imprint Collection lists Oliver Twist in 1080p with new interviews with Melanie Williams and Donald Wescott, plus featurettes and a trailer. The listing does not say this film was restored. New interviews are separate material, and the underlying film is still protected.",
+          "source": "Madman Entertainment product listing",
+          "url": "https://shop.madman.com.au/products/directed-by-david-lean-volume-one-imprint-collection-407-412-blu-ray"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1975,
+      1976
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, July-December 1975 (vol. 29, parts 12-13): see the renewal registrations for “Oliver Twist”, R616596",
+        "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+      },
+      {
+        "label": "US Copyright Office Public Records System",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "David Lean's Oliver Twist is a Cineguild production, produced by Ronald Neame and Anthony Havelock-Allan, with John Howard Davies as Oliver, Alec Guinness as Fagin, Robert Newton as Bill Sykes, Kay Walsh as Nancy, photography by Guy Green and music by Arnold Bax. It opened in London in June 1948. Its American release waited until 1951, after protests over the portrayal of Fagin, and that version was missing 12 minutes. For anyone adapting Dickens or studying how this story has been staged on screen, it is a key reference.\n\nThe trap is assuming that an old British film of a Victorian novel must be free in the United States. The novel is free, but the film is not. Its US copyright registration, dated 25 October 1948 in the name of Independent Producers, Ltd., was renewed by Rank Film Distributors on 30 October 1975. Protection runs through the end of 2043. You can build a new adaptation from Dickens's text, but footage, stills, soundtrack and the film's own inventions need permission or a sound fair use basis.",
+  "faq": [
+    [
+      "Can I use clips from the 1948 Oliver Twist in my video or documentary?",
+      "Not as public domain material. The US copyright was renewed in 1975 and runs through the end of 2043, so you need a licence or a use that qualifies as fair use. An online upload of the whole film does not change that."
+    ],
+    [
+      "Can I make my own Oliver Twist without permission?",
+      "You can adapt Charles Dickens's novel, which is in the US public domain. Work from the book, and do not copy what the 1948 film added, such as its dialogue changes, visual designs, performances or music. Check separately for any trademark that could affect your title or merchandise."
+    ]
+  ]
+}
