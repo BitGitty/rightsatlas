@@ -1,0 +1,118 @@
+{
+  "id": "beau-brummel-1924",
+  "title": "Beau Brummel",
+  "year": 1924,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The catalog gives the film a copyright date of 14 March 1924 (LP19998). A US work from 1924 has passed the end of its longest possible term, so the original film is public domain in the US whether or not it was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "registration",
+          "note": "Entry reads: BEAU BRUMMEL, 1924, 10 reels, from the play by Clyde Fitch; director Harry Beaumont, adaptation Dorothy Farnum; © Warner Brothers, 14 March 1924, LP19998.",
+          "source": "Catalog of Copyright Entries, Cumulative Series: Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, and music on a modern edition is separate from the 1924 picture. Silent Era describes a modern orchestral score on the 2009 Warner Archive DVD-R, and TCM's credits list music by Jimmy Schafer (2007). Do not reuse a modern score or recording without clearing it.",
+          "source": "Silent Era home video listing; TCM article",
+          "url": "https://silentera.com/video/beauBrummelHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "TCM credits: Music: Jimmy Schafer (2007).",
+          "source": "Turner Classic Movies",
+          "url": "https://www.tcm.com/articles/184985/beau-brummel-1924"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Clyde Fitch's play Beau Brummell. It appears in volume one of Plays by Clyde Fitch, published by Little, Brown in 1915, so that published text is public domain in the US by term.",
+          "source": "Internet Archive record for Little, Brown's 1915 Plays by Clyde Fitch",
+          "url": "https://archive.org/details/plays00fitcgoog"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a 127-minute Warner Archive DVD-R released on 16 June 2009 with a modern orchestral score. That added music can be protected even though the underlying 1924 picture is not.",
+          "source": "Silent Era home video listing",
+          "url": "https://silentera.com/video/beauBrummelHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1951 motion picture renewals (Online Books Page links to the scanned renewal pages)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1951r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1952 motion picture renewals (Online Books Page links to the scanned renewal pages)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1951 scan (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyri351213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1952 scan (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyrig361213lib"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/silent-beau-brummel",
+      "label": "Beau Brummel (1924), Internet Archive",
+      "quality": "640x480, about 127 minutes; rights in any accompanying music are not established"
+    },
+    {
+      "url": "https://archive.org/details/rec-20231224091210",
+      "label": "Beau Brummel (1924), larger file on Internet Archive",
+      "quality": "958x720, about 127 minutes; rights in any accompanying music are not established"
+    }
+  ],
+  "editorial": "Beau Brummel is Warner Brothers' 1924 film directed by Harry Beaumont, with Dorothy Farnum adapting Clyde Fitch's play. John Barrymore takes the title role, with a seventeen-year-old Mary Astor as Lady Margery, Carmel Myers as Lady Hester Stanhope and Willard Louis as the Prince of Wales. For an editor or essayist it offers a ten-reel Barrymore feature, listed as LP19998 with a date of 14 March 1924 and now past any possible US term.\n\nThe catch is the music. The picture is silent, but a disc or upload may carry a much newer score: the 2009 Warner Archive DVD-R has a modern orchestral accompaniment, and TCM credits music by Jimmy Schafer dated 2007. Lifting a scene with its soundtrack can therefore use protected material even though the 1924 images are free. Mute the copy and supply music you have rights to. Check which cut you have as well, since listed editions run from about 80 to about 127 minutes.",
+  "faq": [
+    [
+      "Can I use footage from Beau Brummel (1924) in my own video?",
+      "Yes, the original 1924 picture is public domain in the US. Remove the soundtrack unless you know who owns it and have permission, and do not assume that material added to a modern edition is free. This answer covers US law only."
+    ],
+    [
+      "Does this also free later films about Beau Brummel?",
+      "No. This entry covers only the 1924 Warner Brothers picture with John Barrymore, and nothing here clears any later film."
+    ]
+  ]
+}

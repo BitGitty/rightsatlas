@@ -1,0 +1,106 @@
+{
+  "id": "mr-deeds-goes-to-town-1936",
+  "title": "Mr. Deeds Goes to Town",
+  "year": 1936,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1963, renewal registrations for January-June: 'MR. DEEDS GOES TO TOWN, a photoplay in twelve reels by Columbia Pictures Corp. of California. © 8Apr36; LP6259. Columbia Pictures Corp. (PWH); 29Apr63; R314910.' The film was renewed. Its 95-year term from 1936 runs through the end of 2031.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the photoplay renewed as R314910, so it is treated as sharing the film's protected status. This entry covers the film and does not establish the separate status of any individual musical composition heard in it.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "TCM credits the music to Howard Jackson.",
+          "source": "Turner Classic Movies",
+          "url": "https://www.tcm.com/articles/64132/mr-deeds-goes-to-town"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Clarence Budington Kelland, 'Opera Hat', parts 1 and 2 (The American Magazine, April and May 1935): © 15Mar35, B255674, renewed 19Mar62, R292699; © 12Apr35, B259015, renewed 2May62, R294884. Claimant: Kelland, as author.",
+          "source": "U.S. Copyright Renewals, 1962 January - June (Project Gutenberg transcription)",
+          "url": "https://www.gutenberg.org/ebooks/11825"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "'Opera hat', parts in The American Magazine, June-September 1935: © 15May35, 14Jun35, 12Jul35 and 15Aug35 (B262101, B264549, B267770, B270744), renewed 26Dec62, R307027-307030. With the two earlier entries, all six parts were renewed. The 95-year term from 1935 runs through the end of 2030.",
+          "source": "U.S. Copyright Renewals, 1962 July - December (Project Gutenberg transcription)",
+          "url": "https://www.gutenberg.org/ebooks/11826"
+        },
+        {
+          "type": "research_note",
+          "note": "The Online Books Page lists all six installments of 'Opera Hat', April to September 1935, among The American Magazine's renewed contributions.",
+          "source": "The Online Books Page, University of Pennsylvania",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/cinfo/leslieamerican"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Sony's Blu-ray of 4 October 2016 is described as digitally restored and mastered in 4K, with a booklet essay by Jeremy Arnold, a commentary by Frank Capra Jr., a featurette and an advertising gallery. New material in such an edition can carry its own protection. The restored picture and sound remain subject to the copyright in the underlying 1936 film, so this layer does not make any part of the film free to reuse.",
+          "source": "Disc Dish",
+          "url": "https://www.discdish.com/2016/10/20/blu-ray-release-mr-deeds-goes-to-town-80th-anniversary"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1963,
+      1964,
+      1965
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1963 (archive.org): see the January-June renewal list for “Mr. Deeds Goes to Town”, R314910",
+        "url": "https://archive.org/details/catalogofcopyr3171213libr"
+      },
+      {
+        "label": "US Copyright Office public records: search for 1978-or-later records such as assignments",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Mr. Deeds Goes to Town is Frank Capra's Columbia comedy with Gary Cooper as Longfellow Deeds and Jean Arthur as Babe Bennett, written for the screen by Robert Riskin from Clarence Budington Kelland's serial \"Opera Hat.\" It earned five Academy Award nominations and won Capra the award for Best Director. It is not a public-domain film: Columbia registered it on 8 April 1936 (LP6259) and renewed it on 29 April 1963 (R314910), which keeps it protected in the United States through the end of 2031.\n\nThe trap is an Internet Archive upload of the whole feature that carries a Public Domain Mark. That label was attached to an uploaded copy and does not undo Columbia's renewal, so downloading it gives you no right to reuse it. Kelland's story is a second, separate property: all six installments from The American Magazine were renewed in 1962. The story's term ends a year before the film's, so from 2031 the serial can be adapted while Riskin's screen additions, Capra's images and the soundtrack still need permission.",
+  "faq": [
+    [
+      "Is Mr. Deeds Goes to Town in the public domain?",
+      "No. The film's copyright was renewed in 1963 as R314910 and runs through the end of 2031 in the United States, so it is due to enter the public domain on 1 January 2032. A Public Domain Mark on an online copy does not change that."
+    ],
+    [
+      "Can I adapt Kelland's \"Opera Hat\" instead of licensing the film?",
+      "Not yet without permission. All six 1935 magazine installments were renewed, and their term runs through the end of 2030. From 1 January 2031 you can work from the serial itself, but not from anything the 1936 film added to it."
+    ]
+  ]
+}
