@@ -1,0 +1,116 @@
+{
+  "id": "holiday-1938",
+  "title": "Holiday",
+  "year": 1938,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry: \"HOLIDAY, a photoplay in ten reels by Columbia Pictures Corp. of California. © 27May38; LP8052. Columbia Pictures Corp. (PWH); 12Apr66; R384013.\"",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1966 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in 1931-1963 with notice and a renewed copyright has a term of 95 years from publication. For this 1938 film, protection runs through the end of 2033, and it enters the US public domain on 1 January 2034.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The renewal entry covers the ten-reel photoplay (R384013). The soundtrack as recorded in the picture is treated here as part of that film. Rights in any individual musical compositions heard in it were not researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1966 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Philip Barry's source play, Holiday: A Comedy in Three Acts, was published by Samuel French in 1929, so its US term has expired. This covers the play, not the new material in the 1938 screen adaptation.",
+          "source": "Internet Archive record of the 1929 Samuel French edition",
+          "url": "https://archive.org/metadata/holidaycomedyint0000barr"
+        },
+        {
+          "type": "term_expiry",
+          "note": "US works published before 1931 are in the public domain through expiry of copyright, per the chart current as of 2026.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The 1938 screenplay by Donald Ogden Stewart and Sidney Buchman adapts Barry's 1928 play. The film is also a remake of a 1930 film of the same name.",
+          "source": "Wikipedia: Holiday (1938 film)",
+          "url": "https://en.wikipedia.org/wiki/Holiday_(1938_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "The earlier film version of Barry's play was released by Pathé Exchange on 3 July 1930.",
+          "source": "Wikipedia: Holiday (1930 film)",
+          "url": "https://en.wikipedia.org/wiki/Holiday_(1930_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Criterion's Blu-ray presents a new 4K digital restoration with extras including a conversation between Michael Schlesinger and Michael Sragow, an essay by Dana Stevens and a costume gallery. The restoration does not free the picture, which remains under the film's renewed copyright. New extras can carry their own rights.",
+          "source": "Blueprint: Review, 9 January 2020",
+          "url": "https://blueprintreview.co.uk/2020/01/holiday-1938-criterion/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1965,
+      1966,
+      1967
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1966 (archive.org): search inside for “R384013” to see the Holiday renewal",
+        "url": "https://archive.org/details/catalogofc19663201213libr"
+      },
+      {
+        "label": "US Copyright Office Public Records Portal: overview of online record collections and the years they cover",
+        "url": "https://www.copyright.gov/public-records/"
+      },
+      {
+        "label": "US Copyright Office Public Records System: records from 1978 to the present (it also covers 1898-1945, but not 1966)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Holiday is George Cukor's 1938 Columbia picture from Philip Barry's play, with Katharine Hepburn as Linda Seton and Cary Grant as Johnny Case. Donald Ogden Stewart and Sidney Buchman wrote the screenplay. Columbia registered the picture on 27 May 1938 (LP8052) and renewed it on 12 April 1966 (R384013), so the film is still under US copyright through the end of 2033. Clips, stills taken from the picture and its soundtrack should not be treated as free material.\n\nThe opening for creators is upstream. Barry's 1928 play, published by Samuel French in 1929, is out of US copyright, and the 1930 film version has also passed out of term. You can build a new adaptation from the play. The trap is working from memory of the Cukor picture: dialogue, scenes or business that Stewart and Buchman added are not released by the play's expiry. Check every borrowing against the 1929 text.",
+  "faq": [
+    [
+      "Can I use clips from the 1938 Holiday in my own video?",
+      "Not as public-domain material. Columbia renewed the copyright in 1966, and it runs through 31 December 2033. Without permission you would need to rely on an exception such as fair use, which depends on the particular use."
+    ],
+    [
+      "Can I stage or adapt Holiday without licensing the film?",
+      "Philip Barry's play, published in 1929, is in the US public domain, so you can adapt that text in the United States. Do not take material that first appears in the 1938 screenplay, and check the law separately for productions or distribution outside the US."
+    ]
+  ]
+}
