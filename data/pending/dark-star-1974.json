@@ -1,0 +1,107 @@
+{
+  "id": "dark-star-1974",
+  "title": "Dark Star",
+  "year": 1974,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "term_math",
+          "note": "US work with a first publication date of 1974-02-15 in the Copyright Office record, whose imprint reads 'c1974'. For works published 1964 through 1977 with notice, the term is 95 years after publication. Renewal for these works was automatic and terms run to the end of the calendar year (Copyright Office Circular 15A), so the term runs through 31 December 2069.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000070300, 'Dark star / produced and directed by John Carpenter', registered 1980-04-29. Date of first publication 1974-02-15, claimant Jack H. Harris, author Jack H. Harris Enterprises, Inc. as employer for hire, 83 minutes.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_10930066"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000864546, 'Dark star; music score for the motion picture', registered 2002-05-30 to claimant JTH Music (PWH), renewing EP0000328750 dated 1974-05-15. This renewal is for the music, not the motion picture.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7745404"
+        },
+        {
+          "type": "research_note",
+          "note": "John Carpenter composed the score. The song 'Benson Arizona', heard during the opening and closing credits, has music by Carpenter, lyrics by Bill Taylor and lead vocal by John Yager. Treat the song as protected and clear it along with the score.",
+          "source": "Wikipedia, Dark Star (film)",
+          "url": "https://en.wikipedia.org/wiki/Dark_Star_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "The film's registration PA0000070300 credits 'Original story and screenplay by John Carpenter & Dan O'Bannon'. The story as told in the film is covered by the film's 1974 publication term.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_10930066"
+        },
+        {
+          "type": "research_note",
+          "note": "O'Bannon is quoted as saying the ending was taken from Ray Bradbury's story 'Kaleidoscope', collected in The Illustrated Man (1951). Using Bradbury's story is a separate rights question that was not researched here.",
+          "source": "Wikipedia, Dark Star (film)",
+          "url": "https://en.wikipedia.org/wiki/Dark_Star_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for 'Dark Star' as used for this film, so no conclusion is drawn about an active mark."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Several home-video versions are reported, including a theatrical cut on videocassette from VCI Entertainment (1983), a director's cut on LaserDisc (1992) and a Blu-ray 'Thermostellar Edition' (2012). What each adds in new copyrightable material was not examined. The underlying film is protected in any version.",
+          "source": "Wikipedia, Dark Star (film)",
+          "url": "https://en.wikipedia.org/wiki/Dark_Star_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      2001,
+      2002,
+      2003
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Dark Star”, ~2001, 2002, 2003)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Dark Star began as John Carpenter and Dan O'Bannon's student project at the University of Southern California, a 16 mm film that was gradually expanded to feature length. It screened at Filmex in Los Angeles in March 1974 and reached theaters in January 1975 through Bryanston. Carpenter directed, produced and scored it and wrote it with O'Bannon, so a creator drawn to its science fiction comedy or its song 'Benson Arizona' is looking at early work by both writers.\n\nThe trap is the paper trail. The Copyright Office registration for the film is dated April 1980, years after release, and the 2002 renewal under the title Dark Star is for the music score, not the picture. Neither fact puts the film in the public domain. The Office record gives a 1974 publication date and a 1974 copyright imprint, and renewal was automatic for works of that period published with notice. The picture stays protected through 2069, and the music has its own renewal on file.",
+  "faq": [
+    [
+      "Is Dark Star in the public domain because no film renewal turns up?",
+      "No. It was published in 1974 with a copyright notice, according to the Copyright Office record, and works published from 1964 through 1977 with notice did not need a renewal filing to get the full term. The film is protected through 31 December 2069."
+    ],
+    [
+      "Can I reuse the music or 'Benson Arizona' on its own?",
+      "Not without permission. The motion picture's music score was renewed in 2002 by JTH Music (RE0000864546), and the song has its own contributors, including lyricist Bill Taylor. Clear the music separately from any footage."
+    ]
+  ]
+}
