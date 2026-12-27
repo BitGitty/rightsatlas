@@ -1,0 +1,109 @@
+{
+  "id": "camille-1936",
+  "title": "Camille",
+  "year": 1936,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "January-June 1964 renewal registrations, printed p. 56: 'CAMILLE, a photoplay in twelve reels by Metro-Goldwyn-Mayer Corp. © 25Dec36; L6845. Metro-Goldwyn-Mayer, Inc. (PWH); 27Dec63; R328941.' The OCR text renders the renewal number as R3Z28941.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1964",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed is protected for 95 years after publication. For a 1936 film the term runs through the end of 2031, with public domain entry on 1 January 2032.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The music on this sound film's track is treated here as sharing the status of the film, whose registration L6845 was renewed as R328941. This entry is for the photoplay; no separate renewal of the music as a composition was researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1964",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The music is credited to Herbert Stothart and Edward Ward.",
+          "source": "Wikipedia, Camille (1936 film)",
+          "url": "https://en.wikipedia.org/wiki/Camille_(1936_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source, La Dame aux Camélias by Alexandre Dumas fils, was first published as a novel in 1848 and staged as a play in 1852. Both are long out of US copyright by term. This does not extend to the 1936 film's own adaptation.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Publication date of the novel and premiere date of the play.",
+          "source": "Wikipedia, The Lady of the Camellias",
+          "url": "https://en.wikipedia.org/wiki/La_Dame_aux_Cam%C3%A9lias"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1936 photoplay, including the adaptation as filmed (writers credited as James Hilton, Zoë Akins and Frances Marion), falls under the renewed film registration.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1964",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1963,
+      1964,
+      1965
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Camille”, ~1963, 1964, 1965)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Camille is George Cukor's 1936 Metro-Goldwyn-Mayer picture with Greta Garbo as Marguerite Gautier, Robert Taylor as Armand Duval and Lionel Barrymore as Armand's father. James Hilton, Zoë Akins and Frances Marion are the credited writers, working from Alexandre Dumas fils. MGM registered it on 25 December 1936 as L6845 and renewed it on 27 December 1963 as R328941, so the film is still under US copyright through the end of 2031. Clips, frame grabs and the soundtrack are not free to reuse on the strength of the film's age.\n\nThe trap is that the story is old and this telling of it is not. A creator can go back to the 1848 novel or the 1852 play and stage, film or rewrite the courtesan and Armand from there, but dialogue, scenes and design choices that originate in the MGM version stay with that version. The title also points to more than one film: the 1921 Metro Pictures Camille with Alla Nazimova and Rudolph Valentino is out of US copyright by term, and its status says nothing about the Garbo picture.",
+  "faq": [
+    [
+      "Can I use clips or stills from the 1936 Camille in my own video?",
+      "Not as public domain material. MGM renewed the copyright in 1963, and the term runs through the end of 2031. Before 1 January 2032, plan on getting a license or make your own assessment of whether an exception such as fair use applies."
+    ],
+    [
+      "Can I adapt the story of Camille without permission?",
+      "You can adapt Dumas fils' 1848 novel or 1852 play, which are out of US copyright. Work from those texts or an old translation that is itself out of copyright, and do not borrow lines, scenes or other material that first appear in the 1936 film."
+    ]
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "the-lost-weekend-1945",
+  "title": "The Lost Weekend",
+  "year": 1945,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "January-June 1973 renewal registrations, printed p. 48: 'LOST WEEKEND, a photoplay in 11 reels by Paramount Pictures. © 10Aug45; L13636. Emka, division of Universal City Studios, Inc. (PWH); 29Dec72; R543365.'",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1973 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Works published 1931-1963 with notice and a renewed copyright get 95 years from publication. Applied to the 10 August 1945 registration and the 1972 renewal, protection runs through the end of 2040.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Miklos Rozsa composed the music. The recorded soundtrack is part of the sound film, whose copyright was renewed (R543365), so it is treated as protected with the picture. Separate registrations or renewals for the musical compositions were not searched.",
+          "source": "TCM article on The Lost Weekend (credits)",
+          "url": "https://www.tcm.com/articles/86528/the-lost-weekend"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Charles R. Jackson's novel The Lost Weekend. The renewal status of the book's own copyright was not confirmed: the book renewal records could not be searched. This does not mean the novel was not renewed.",
+          "source": "TCM article on The Lost Weekend (source credit)",
+          "url": "https://www.tcm.com/articles/86528/the-lost-weekend"
+        },
+        {
+          "type": "research_note",
+          "note": "Edition record for the novel: Farrar & Rinehart, New York, 1944, 244 pages.",
+          "source": "Open Library edition record",
+          "url": "https://openlibrary.org/books/OL6463991M.json"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Eureka's Masters of Cinema Blu-ray (released 25 June 2012) lists a new high-definition master officially licensed from Universal Pictures, plus an Alex Cox introduction and other extras. The underlying film is still protected. Whether the remaster adds separately protectable material was not determined.",
+          "source": "Eureka product page",
+          "url": "https://eurekavideo.co.uk/movie/the-lost-weekend/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1972,
+      1973,
+      1974
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Lost Weekend”, ~1972, 1973, 1974)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Lost Weekend is Billy Wilder's film of Charles R. Jackson's novel about a drinker, Don Birnam, played by Ray Milland, with Jane Wyman as Helen. Wilder wrote the screenplay with producer Charles Brackett, and Miklos Rozsa's score uses the wail of a theremin. A sneak preview in Santa Barbara drew laughter, yet the film went on to win Academy Awards for Best Picture, Director, Screenplay and Actor. Editors and documentary makers looking at it for its picture of alcoholism should plan on needing permission.\n\nThe trap is assuming that a black-and-white studio picture from 1945 has slipped out of copyright. This one was renewed: Paramount's film was registered on 10 August 1945, and Emka, a division of Universal City Studios, filed renewal R543365 on 29 December 1972. Under the 95-year term the film stays protected through 2040. A rights inquiry that stops at the Paramount name can miss that renewal claimant, so trace the current owner from Emka and Universal. Jackson's novel is a separate work, and its renewal status is not confirmed here.",
+  "faq": [
+    [
+      "Can I use clips or the whole film from The Lost Weekend without permission?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1972 (R543365) and runs through the end of 2040. Any use before then needs a license or a legal exception such as fair use, and a copy being available online does not change that."
+    ],
+    [
+      "If I license the film, does that also cover Charles Jackson's novel or let me make a new adaptation?",
+      "Do not assume so. The novel is a separate work from the film, and we have not confirmed whether its own copyright was renewed. Check the book's renewal records and the rights chain before adapting it, and do not borrow material that is new to the 1945 screenplay without clearing the film."
+    ]
+  ]
+}

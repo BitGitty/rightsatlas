@@ -1,0 +1,110 @@
+{
+  "id": "san-francisco-1936",
+  "title": "San Francisco",
+  "year": 1936,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry: SAN FRANCISCO, a photoplay in twelve reels by Metro-Goldwyn-Mayer Corp., © 22Jun36, L6457; renewed by Metro-Goldwyn-Mayer, Inc. (PWH), 25Jun63, R317202. The studio, length and year match the 1936 feature.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Works published from 1931 through 1963 with notice and a renewed copyright have a term of 95 years from publication. For a 1936 registration, protection runs through 31 December 2031, and the film enters the US public domain on 1 January 2032.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the twelve-reel photoplay renewed as R317202. This entry covers the film and is not evidence about any separate renewal of the songs as musical compositions.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The title song was written by Bronislaw Kaper and Walter Jurmann with lyrics by Gus Kahn. Its own registration and renewal were not checked, so clear the composition separately.",
+          "source": "Museum of the City of San Francisco",
+          "url": "https://sfmuseum.org/hist1/song.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Robert Hopkins is credited with the story and Anita Loos with the screenplay. The sources consulted name no earlier published novel or play that could be used as a free alternative source.",
+          "source": "Turner Classic Movies article on San Francisco (1936)",
+          "url": "https://www.tcm.com/articles/31573/san-francisco-1936"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as expressed in the film are covered by the renewed motion picture copyright.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film has two endings: the original release closes on a montage of 1936 San Francisco, and the 1948 re-release fades out on a long shot of the business district. What any particular modern restoration adds was not established. The underlying film is still protected whichever version is used.",
+          "source": "Wikipedia, San Francisco (1936 film)",
+          "url": "https://en.wikipedia.org/wiki/San_Francisco_(1936_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1963,
+      1964,
+      1965
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “San Francisco”, ~1963, 1964, 1965)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "San Francisco is MGM's 1936 disaster musical, directed by W. S. Van Dyke, with Clark Gable, Jeanette MacDonald and Spencer Tracy. Anita Loos wrote the screenplay from Robert Hopkins's story. The draw for many reusers is the earthquake climax, and the film won the Academy Award for Best Sound. Metro-Goldwyn-Mayer renewed the copyright on 25 June 1963 (R317202), so the picture, its soundtrack and its story as filmed remain protected in the US through 2031.\n\nThe trap here is the title song. “San Francisco,” by Bronislaw Kaper and Walter Jurmann with lyrics by Gus Kahn, became one of the city's two official songs in 1984. That civic status is not a license to use it. Lifting the performance from the film uses protected footage and audio, and a new recording still requires clearing the composition, whose renewal history was not checked for this entry.",
+  "faq": [
+    [
+      "Can I use the earthquake sequence in my documentary or video?",
+      "Not as public-domain footage. It is part of the film whose copyright was renewed in 1963, so you need permission from the current rights holder or a valid fair use basis. The film is due to enter the US public domain on 1 January 2032."
+    ],
+    [
+      "The song is an official city song. Can I record my own version?",
+      "Do not assume so. Official-song status does not put a composition in the public domain. Check the registration and renewal for the Kaper, Jurmann and Kahn song and obtain the licenses your use requires."
+    ]
+  ]
+}
