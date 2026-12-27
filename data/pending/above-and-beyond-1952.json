@@ -1,0 +1,97 @@
+{
+  "id": "above-and-beyond-1952",
+  "title": "Above and Beyond",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000043631, dated 1980-01-04, for the motion picture 'Above and beyond. By Loew's, Inc.'; claimant Metro-Goldwyn-Mayer, Inc. (PWH). It renews original registration LP0000002085, dated 1952-11-17.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6941107"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works published from 1931 through 1963 with notice and a renewed copyright a term of 95 years after publication. Counted from 1952, and running to the end of the calendar year, the term lasts through the end of 2047.",
+          "source": "Cornell University Library, copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Hugo W. Friedhofer's music cues from Above and Beyond were renewed separately on 1980-01-03 by Metro-Goldwyn-Mayer, Inc. as successor in interest to Loew's, Inc. A search of Copyright Office records returned 29 cue renewals, including RE0000044676 'Main title' and RE0000044559 'End title and cast'.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=From%20Above%20and%20beyond%20Friedhofer&records_per_page=100"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000043631 is for the motion picture and does not separately name the story or screenplay. The story and screenplay as filmed are treated here as covered by that film renewal.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6941107"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the story to Beirne Lay Jr. and the screenplay to Melvin Frank, Norman Panama and Lay, and says Lay wrote an outline before Frank and Panama took over scriptwriting. The cited article mentions no earlier publication of the story.",
+          "source": "Wikipedia, Above and Beyond (1952 film)",
+          "url": "https://en.wikipedia.org/wiki/Above_and_Beyond_(1952_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Above and Beyond”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Internet Archive (archive.org) — search for Catalog of Copyright Entries motion picture volumes",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Above and Beyond is MGM's 1952 dramatization of Col. Paul W. Tibbets and the Hiroshima mission flown in the Enola Gay. Robert Taylor plays Tibbets, Eleanor Parker plays Lucy Tibbets, and Melvin Frank and Norman Panama produced and directed. Beirne Lay Jr.'s story and Hugo Friedhofer's score both received Academy Award nominations. For a documentary maker or video essayist, it shows how a Hollywood studio presented the atomic bombing within a decade of the event.\n\nThe trap is assuming that a studio picture about a public historical event can be lifted freely. Loew's film was registered on 17 November 1952 as LP0000002085, and Metro-Goldwyn-Mayer renewed it on 4 January 1980 as RE0000043631. Friedhofer's cues were also renewed individually. The historical events are open to anyone to retell, but the film's footage, dialogue and music remain protected, with the 95-year term running through 2047.",
+  "faq": [
+    [
+      "Can I use clips from Above and Beyond because it depicts real events?",
+      "Not on that basis. Historical facts are not protected by copyright, but MGM's footage and script are, and the film's copyright was renewed in 1980. Using clips needs permission from the current rights holder or a use that qualifies as fair use."
+    ],
+    [
+      "Can I reuse Hugo Friedhofer's music from the film on its own?",
+      "No free use follows from separating it from the picture. Metro-Goldwyn-Mayer filed renewals in January 1980 for individual cues from the film, including the main title and the end title."
+    ]
+  ]
+}
