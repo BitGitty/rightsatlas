@@ -1,0 +1,104 @@
+{
+  "id": "the-ladykillers-1955",
+  "title": "The Ladykillers",
+  "year": 1955,
+  "country": "UK",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000160709, 'The Ladykillers. By Associated British Pathe, Ltd.', claimant E M I Films, Ltd. (PWH), dated 19 January 1983. The record lists LF0000000269, dated 10 December 1955, as the registration being renewed. The record fields were read through the Copyright Office public records API; the linked record page displays them only through its web application.",
+          "source": "US Copyright Office Public Records System, RE0000160709",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7058185"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright has a term of 95 years from publication. Counting from 1955, protection runs through the end of 2050.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, so the recorded soundtrack, including Tristram Cary's music as used in the film, shares the status of the renewed film. The story also has the gang playing records of Boccherini and Haydn. A compositional work by those composers is separate from the recording heard in this film, and the film's recording is not cleared by the composition's age.",
+          "source": "Wikipedia, The Ladykillers (1955 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Ladykillers_(1955_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "William Rose wrote the screenplay, which was nominated for the Academy Award for Best Original Screenplay. No earlier source work that would give a free route to the story was identified. The plot and characters as expressed in the film fall under the renewed copyright.",
+          "source": "Wikipedia, The Ladykillers (1955 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Ladykillers_(1955_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "StudioCanal made a 4K restoration from the original three-strip Technicolor camera negatives, with a cinema re-release on 23 October 2020 and home release on 9 November 2020. The underlying film is itself still protected. Any new material in the restored editions, such as the added documentary and commentary, can carry its own protection.",
+          "source": "British Comedy Guide, The Ladykillers 4K restoration",
+          "url": "https://www.comedy.co.uk/film/news/5955/the-ladykillers-4k-restoration"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists the collector's edition contents, including the documentary 'Investigating the Ladykillers' and an audio commentary by Philip Kemp.",
+          "source": "Film Stories",
+          "url": "https://filmstories.co.uk/news/the-ladykillers-getting-4k-re-release-and-disc-reissue/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Ladykillers”, ~1982, 1983, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Ladykillers is Alexander Mackendrick's Ealing Studios comedy from William Rose's screenplay. Alec Guinness's Professor Marcus rents rooms from Mrs. Wilberforce, played by Katie Johnson, and his gang, among them Peter Sellers and Herbert Lom, visit him there posing as the other members of a string quintet while they plan a robbery. Rose's screenplay won a BAFTA and was nominated for an Oscar, and Johnson won the BAFTA for Best British Actress. That premise and those characters are what a stage, remix or parody project would most likely want to borrow.\n\nThe trap is assuming that an old British comedy must have slipped into the US public domain. It did not: renewal RE0000160709 was recorded for E M I Films in January 1983, which keeps the film protected in the United States through the end of 2050. The picture, soundtrack and screenplay as filmed all need permission unless an exception such as fair use applies, and StudioCanal's 2020 restoration is no way around that.",
+  "faq": [
+    [
+      "Can I use clips from The Ladykillers in my video or release my own copy?",
+      "Not on public-domain grounds in the United States. The film's copyright was renewed in 1983 and runs through the end of 2050, so reuse needs a licence or a valid exception such as fair use."
+    ],
+    [
+      "There are copies on the Internet Archive, one marked CC0. Does that make it free?",
+      "No. A licence label added to an upload does not cancel the recorded renewal, and only the rights holder can dedicate the film to the public. One such copy describes itself as coming from a Blu-ray release."
+    ]
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "id": "henry-v-1944",
+  "title": "Henry V",
+  "year": 1944,
+  "country": "UK",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1972, renewal section: \"KING HENRY THE FIFTH, a photoplay in 137 min. by Two Cities Films & General Film Distributors. Appl. ti.: Henry V. © 5Jan45\"; renewed 13 September 1972 as R535806 by Rank Film Distributors, Ltd. (PWH). The same section cross-references \"HENRY V. See KING HENRY THE FIFTH.\"",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1972",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: a renewed pre-1978 copyright runs 95 years. Counted from the 5 January 1945 date in the renewal entry, it lasts through 31 December 2040, although the film opened in London in November 1944.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "William Walton's music as recorded on the soundtrack is part of the photoplay renewed as R535806 and shares its protected status. No separate registration or renewal for the music composition was searched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1972",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits William Walton as composer of the film's music.",
+          "source": "Turner Classic Movies, Henry V (1944)",
+          "url": "https://www.tcm.com/articles/111397/henry-v-1944"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Shakespeare's Henry V was first published as a quarto in 1600, so the play's text is free by expiry of term. This does not cover the 1944 film's screenplay adaptation, cuts or staging.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Folger: Henry V was first published as a quarto in 1600 as The Chronicle History of Henry the fift.",
+          "source": "Folger Shakespeare Library",
+          "url": "https://www.folger.edu/explore/shakespeares-works/henry-v/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Reports that the film was digitally restored to high definition and re-released in 2007. It does not say who did the work or what new material, if any, was added. The underlying film remains protected in either case.",
+          "source": "Wikipedia, Henry V (1944 film)",
+          "url": "https://en.wikipedia.org/wiki/Henry_V_(1944_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1971,
+      1972,
+      1973
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1972: see “King Henry the Fifth” in the renewal section (R535806)",
+        "url": "https://archive.org/details/catalogofc19723261213libr"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Laurence Olivier's Henry V is a Technicolor Shakespeare film from Two Cities Films, with Olivier directing and playing the king and William Walton writing the music. The battle of Agincourt was shot in Ireland. It opened in London in November 1944, reached the United States through United Artists in 1946, and brought Olivier an honorary Academy Award. Its images of a wartime Agincourt are what a documentary maker or video essayist would want to quote.\n\nThe trap is the title. The US renewal is filed under \"King Henry the Fifth\", with \"Henry V\" given as the application title and a copyright date of 5 January 1945, not 1944. A search for a 1944 \"Henry V\" can miss it and wrongly suggest the film lapsed. Rank Film Distributors renewed it on 13 September 1972 (R535806), so the picture and soundtrack remain protected in the US. Shakespeare's play is free to film, stage or quote; Olivier's version of it is not.",
+  "faq": [
+    [
+      "Can I use clips or Walton's music from the 1944 film in my own project?",
+      "Not on a public-domain basis. The film was renewed in the US in 1972, and counting 95 years from the 1945 copyright date, protection runs through 2040. You need permission or a use that qualifies under an exception such as fair use. The 1972 claimant was Rank Film Distributors; the current rights holder was not checked."
+    ],
+    [
+      "Can I make my own Henry V from Shakespeare's text?",
+      "Yes, the 1600-era play is in the public domain. Work from the play itself, and do not copy the film's screenplay cuts, staging, designs, footage or music."
+    ]
+  ]
+}
