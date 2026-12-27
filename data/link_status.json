@@ -437,7 +437,7 @@
    "kind": "watch"
   },
   "silent-go-west": {
-   "ok": true,
+   "ok": false,
    "film": "go-west-1925",
    "kind": "watch"
   },
@@ -484,11 +484,6 @@
   "Intolerance": {
    "ok": true,
    "film": "intolerance-1916",
-   "kind": "watch"
-  },
-  "it-1927": {
-   "ok": false,
-   "film": "it-1927",
    "kind": "watch"
   },
   "it-comedy-1927": {
@@ -1295,8 +1290,8 @@
  "repaired": [],
  "dropped": [
   {
-   "film": "it-1927",
-   "was": "it-1927"
+   "film": "go-west-1925",
+   "was": "silent-go-west"
   }
  ],
  "unrepaired_evidence": []
