@@ -3,17 +3,35 @@
   "title": "Algiers",
   "year": 1938,
   "country": "US",
-  "last_verified": "2026-11-06",
+  "last_verified": "2026-12-27",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "A 1938 film is public domain only if its notice or renewal is missing. A web search summary says the claimants did not renew in 1966, but I did not confirm this in a primary source. I read only the first 100,000 of about 837,000 characters of the 1966 CCE motion-picture volume (no ALGIERS entry in that portion). I did not search the 1965 or 1967 Catalog of Copyright Entries volumes to completion.",
-          "source": "Internet Archive, CCE Motion Pictures 1966",
+          "type": "registration",
+          "note": "Original registration in the 1938 motion-picture catalog (issue No. 8, p. 203), entry 5806: 'Algiers; from the novel by Detective Ashelbe', © Aug. 8, 1938, Walter Wanger Productions, Inc., New York. The class and registration number could not be read in the OCR. The renewal window therefore fell in 1965–1966.",
+          "source": "Catalog of Copyright Entries, Dramatic Compositions and Motion Pictures, 1938",
+          "url": "https://archive.org/details/catalogofcopyrig111libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "CCE, Third Series, Parts 12-13, Motion Pictures, vol. 19 (1965). The title-arranged Renewal Registrations lists were checked in the OCR text where Algiers would fall. In the January-June list (about pp. 54-55), Alcatraz Island is followed by Alpine Cabaret. In the July-December list (p. 115), Aladdin's Lantern is followed by Ali Baba Goes to Town. Neither has an Algiers entry. The January-June list does include renewals of other Walter Wanger productions, such as Blockade. The volume was not read in full.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, vol. 19, 1965",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "CCE, Third Series, Parts 12-13, Motion Pictures, vol. 20 (1966). The title-arranged Renewal Registrations lists were checked in the OCR text where Algiers would fall. In the January-June list (p. 35), Alfalfa's Aunt is followed by Alibi. In the July-December list (p. 89), Alfalfa's Double is followed by Ambush. Neither has an Algiers entry. The July-December list does include a renewal of another Walter Wanger production, Winter Carnival. The volume was not read in full.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, vol. 20, 1966",
           "url": "https://archive.org/details/catalogofc19663201213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in the US from 1931 through 1963 with notice and not renewed is in the US public domain. This covers the copyright in Algiers itself. It does not clear material taken from the French film Pépé le Moko; see the story and score layers.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         }
       ]
     },
@@ -22,9 +40,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a sound film, so the recorded track normally shares the film's status. Its status depends on the unresolved print question. I did not research the music credits.",
-          "source": "Internet Archive item metadata",
-          "url": "https://archive.org/details/Algiers_1938"
+          "note": "Music is credited to Vincent Scotto and Mohammed Igarbouchen. TCM's article says much of the French film's musical score was used in Algiers. The lapse of the Algiers copyright does not by itself clear compositions that came from the French film. Their US status was not established.",
+          "source": "Turner Classic Movies, article on Algiers",
+          "url": "https://www.tcm.com/articles/121579/algiers"
         }
       ]
     },
@@ -41,31 +59,50 @@
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was run for the title or for the character name Pépé le Moko.",
+          "source": "RightsAtlas research",
+          "url": "https://www.tcm.com/articles/121579/algiers"
+        }
+      ]
     },
     "restorations": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Target lists a limited-edition Film Masters Blu-ray with a release date of July 29, 2025, described as newly restored from a 5K scan of a 16mm print.",
+          "source": "Target product listing",
+          "url": "https://www.target.com/p/film-masters-algiers/-/A-1012488709"
+        },
+        {
+          "type": "research_note",
+          "note": "The release has a commentary by Karie Bible and Roy Windham and liner notes by Windham. These new additions can be protected. Whether the restoration work itself adds protectable authorship was not assessed.",
+          "source": "DVD and Blu-ray Release Report, May 2025",
+          "url": "https://dvdandblu-rayreleasereport.blogspot.com/2025/05/film-masters-selects-july-29-for.html"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
       1965,
-      1966,
-      1967
+      1966
     ],
-    "negative_result": null,
+    "negative_result": true,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “Algiers” (renewals ~1965, 1966, 1967)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries, motion pictures, 1965 renewals — search “Algiers”",
+        "url": "https://archive.org/details/catalogofc19653191213libr"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries, motion pictures, 1966 renewals — search “Algiers”",
+        "url": "https://archive.org/details/catalogofc19663201213libr"
       },
       {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
@@ -73,24 +110,24 @@
   "watch": [
     {
       "url": "https://archive.org/details/Algiers_1938",
-      "label": "Algiers (1938) — Internet Archive, directed by John Cromwell, 99 min",
-      "quality": "unverified"
+      "label": "Algiers (1938) — Internet Archive, 99 min, black and white",
+      "quality": "low resolution (320x240)"
     },
     {
       "url": "https://archive.org/details/algiers-1938_202503",
-      "label": "Algiers (1938) — Internet Archive, alternate upload",
-      "quality": "unverified"
+      "label": "Algiers (1938) — Internet Archive, alternate upload; its metadata says color, picture not checked",
+      "quality": "SD (496x384)"
     }
   ],
-  "editorial": "Algiers is Walter Wanger's 1938 United Artists remake of the French film Pépé le Moko, directed by John Cromwell and starring Charles Boyer and Hedy Lamarr. It was Lamarr's first American film. Several copies are on the Internet Archive, which makes it an obvious candidate for reuse.\n\nThe open question is whether the 1938 copyright was renewed in its 28th year. Secondary sources say it was not, but I have not confirmed that in the CCE, so the print is marked undetermined. The second trap is the story: the film is a remake, and the French film and novel behind it have their own rights, which a clean US print status would not cover.",
+  "editorial": "Algiers is Walter Wanger's 1938 production, directed by John Cromwell and photographed by James Wong Howe, with Charles Boyer as Pépé le Moko and Hedy Lamarr as Gaby. Wanger's company registered it on August 8, 1938. No renewal was found in the 1965 or 1966 motion-picture renewal lists, so the US copyright in the film itself lapsed. That does not make everything on screen free to reuse.\n\nThe trap is how closely it was built on Julien Duvivier's French Pépé le Moko. Cromwell used Casbah sequences from that picture and much of its music, and the story goes back to Henri La Barthe's novel. The missing American renewal does not by itself clear any of those French elements. Before reusing a street montage or a musical cue, find out whether it came from the French film.",
   "faq": [
     [
-      "Is the Internet Archive copy of Algiers safe to reuse?",
-      "Not yet confirmed. The print's status depends on whether the 1938 copyright was renewed. That has not been verified in a primary source, so check the full 1965–1967 CCE volumes first."
+      "Can I reuse footage from the Internet Archive copy of Algiers?",
+      "No renewal was found for the 1938 film itself. Be careful with Casbah sequences and music, because material of both kinds was taken from the French Pépé le Moko and has not been cleared here. The story and its French sources also need a separate check."
     ],
     [
-      "Does the remake status matter?",
-      "Yes. Algiers adapts Pépé le Moko, so the French film and the novel behind it may carry their own rights. Check them separately from the US print status."
+      "Can I copy the 2025 Film Masters Blu-ray?",
+      "Its new commentary and liner notes can be protected, so leave them out. Whether the restoration itself adds any protection was not assessed, the French material inside the film still needs checking, and breaking disc copy protection can violate the DMCA (17 U.S.C. 1201)."
     ]
   ]
 }
