@@ -1,0 +1,120 @@
+{
+  "id": "the-last-house-on-the-left-1972",
+  "title": "The Last House on the Left",
+  "year": 1972,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "copyright_gov_record",
+          "note": "Motion picture registration PA0000097631, registered 26 January 1981, first publication 25 August 1972. Title: \"The Last house on the left / produced by Sean S. Cunningham; written and directed by Wes Craven.\" The Night Company is the claimant, as employer for hire.",
+          "source": "US Copyright Office public records API, query PA0000097631",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=PA0000097631&field_type=keyword&records_per_page=50"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000830228, registered 23 August 2000 to The Night Company (PWH), is recorded as a renewal registration for PA0000097631. The Office record types the renewal entry as music, but the registration number it renews is the motion picture's.",
+          "source": "US Copyright Office public records API, query RE0000830228",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000830228&field_type=keyword&records_per_page=50"
+        },
+        {
+          "type": "research_note",
+          "note": "Apple TV's listing for the 1972 film carries the rights line \"© 1972 THE NIGHT CO.\" This is a distributor's listing. It does not show that the notice appears on the film's title card or on the copies first released.",
+          "source": "Apple TV, The Last House On the Left",
+          "url": "https://tv.apple.com/us/movie/the-last-house-on-the-left/umc.cmc.75enaynpai4ja5u42no1fw4jn"
+        },
+        {
+          "type": "term_math",
+          "note": "A work published with notice from 1964 through 1977 has a term of 95 years from publication. One published without notice in that period is in the public domain. This dossier treats the 1972 release as published with notice, but the notice on the original prints has not been inspected here. On that basis, the term for a 1972 publication runs into 2067.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_math",
+          "note": "Copyright terms of this kind run to the end of the calendar year in which they would otherwise expire, so the 95-year term runs through 31 December 2067.",
+          "source": "17 U.S.C. § 305, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/305"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "copyright_gov_record",
+          "note": "The film's registration record credits original music to David Alexander Hess.",
+          "source": "US Copyright Office public records API, query PA0000097631",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=PA0000097631&field_type=keyword&records_per_page=50"
+        },
+        {
+          "type": "research_note",
+          "note": "Recordation V3518D284 (an assignment, 3 September 2004) lists songs under EU376309, including \"Last house on the left\" credited to David A. Hess and \"Daddy, put your coat of many colors on\" credited to Hess and Steve Chapin. The songs have their own records, so clear music separately from the picture.",
+          "source": "US Copyright Office public records API, query EU376309",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=EU376309&field_type=keyword&records_per_page=50"
+        },
+        {
+          "type": "research_note",
+          "note": "Recordation V3518D285 (3 September 2004) is an assignment of copyright and administration rights from the Estate of Larry Shayne to Famous Music Corporation, Ensign Music Corporation and Para-Sac Music Corporation. Its many titles include \"Now you're all alone\" (EU376308), labelled as from Last House on the Left and written by David A. Hess.",
+          "source": "US Copyright Office public records API, query V3518D285",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V3518D285&field_type=keyword&records_per_page=50"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Craven based the film on Ingmar Bergman's The Virgin Spring (1960), which is itself an adaptation of the Swedish ballad \"Töres döttrar i Wänge\". The traditional ballad is old material that can be retold independently. Craven's screenplay, characters and dialogue are protected with the 1972 film. The US status of Bergman's film was not researched here.",
+          "source": "Wikipedia, The Last House on the Left (1972 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Last_House_on_the_Left_(1972_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Arrow's limited edition Blu-ray offers three cuts newly restored in 2K from original film elements, with a brand-new commentary alongside archival commentaries and other extras. New material can carry its own protection. A restored copy is not free to reuse while the underlying film is protected.",
+          "source": "Arrow Films product page",
+          "url": "https://www.arrowfilms.com/p/the-last-house-on-the-left-limited-edition-blu-ray/11698092"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1999,
+      2000,
+      2001
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “The Last House on the Left” or RE0000830228)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Wes Craven wrote, directed and edited The Last House on the Left, with Sean S. Cunningham producing. The film is based on Ingmar Bergman's The Virgin Spring. Shot in New York City, Long Island and rural Connecticut on a reported $90,000 budget, it is a natural target for anyone making a documentary or video essay about Craven or American independent horror.\n\nThe trap is the late paperwork. The film was first published on 25 August 1972 but not registered until 26 January 1981, and that gap can look like a forfeiture. The Copyright Office records show the registration to The Night Company and a renewal filed in 2000, and Apple TV's listing carries a 1972 rights line for The Night Co. We have not inspected the notice on the original prints. Treat the picture and its David Alexander Hess music as protected through 2067. Do not take an online copy as evidence that the film is free to reuse.",
+  "faq": [
+    [
+      "Is The Last House on the Left (1972) in the public domain?",
+      "Do not treat it as public domain. It was registered as PA0000097631 and a renewal for that registration was filed in 2000. Assuming it was released with a copyright notice, its 95-year term runs through the end of 2067. Reusing footage or music needs permission or a valid exception such as fair use."
+    ],
+    [
+      "Can I make my own version of the story?",
+      "You can build on the old Swedish ballad \"Töres döttrar i Wänge\" that lies behind Bergman's The Virgin Spring. You should not copy Craven's characters, scenes or dialogue, or Bergman's additions, without clearing them."
+    ]
+  ]
+}
