@@ -1,0 +1,104 @@
+{
+  "id": "the-breaking-point-1950",
+  "title": "The Breaking Point",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Entry returned by full-text search of this volume: 'BREAKING POINT. BY WARNER BROTHERS PICTURES, INC. © 15SEP50; LP337. WARNER BROTHERS, INC. (PWH); 19SEP77; R671974.' The film's registration was renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright is protected for 95 years after publication. For a 1950 publication, protection runs through 31 December 2045.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "This is a sound film, and its recorded track is treated here as sharing the status of the renewed motion picture (LP337, renewal R671974). Separate rights in individual musical compositions heard in the film were not researched.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Ernest Hemingway, 'To Have and Have Not', © 8Oct37, AI-23171; 15Oct37, A111144; renewed by Mary Hemingway (W), 22Oct64, R349056. The novel's 95-year term runs through 31 December 2032.",
+          "source": "U.S. Copyright Renewals, July-December 1964 (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/ebooks/11830"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's credits state that it is based on the novel 'To Have and Have Not' by Ernest Hemingway.",
+          "source": "UCLA Film & Television Archive event page",
+          "url": "https://cinema.ucla.edu/events/the-breaking-point-1950-under-my-skin-1950-04-12-14"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Bros. worked with YCM Laboratories to restore the film. It was not established whether that restoration adds separately protectable material. The underlying film remains protected either way.",
+          "source": "The Film Foundation, Out of the Vaults: The Breaking Point (1950)",
+          "url": "https://film-foundation.org/hfpa-breaking"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Breaking Point”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Breaking Point is Michael Curtiz's 1950 Warner Bros. drama from Ernest Hemingway's To Have and Have Not, produced by Jerry Wald, written by Ranald MacDougall and photographed by Ted McCord, with John Garfield, Patricia Neal, Phyllis Thaxter, Juano Hernandez and Wallace Ford. Howard Hawks had already filmed the book in 1944 with Humphrey Bogart and Lauren Bacall under the novel's own title. The Film Foundation describes the Curtiz version as faithful to Hemingway, which makes it the one to study if you care how the novel reaches the screen.\n\nIt is not free to reuse. Warner Brothers renewed the film's registration (LP337) on 19 September 1977 as R671974, so it stays protected in the US through 2045. The trap for adapters is that there are two separate clocks: Mary Hemingway renewed the novel in 1964, and its term ends after 2032. From 2033 you can work from Hemingway's book, but that gives you no right to Curtiz's scenes, MacDougall's additions or the performances in this film.",
+  "faq": [
+    [
+      "Can I use clips or upload The Breaking Point (1950)?",
+      "Not on a public-domain basis. The film's copyright was renewed in 1977 (R671974) and runs through 31 December 2045. Unless an exception such as fair use applies, you need permission from the rights holder."
+    ],
+    [
+      "Can I adapt To Have and Have Not instead of the film?",
+      "Not yet without permission. The 1937 novel was renewed in 1964 (R349056) and is protected in the US through 31 December 2032. After that, adapt from the novel itself and avoid material that first appeared in the 1944 or 1950 films unless that film is also free or you have a license."
+    ]
+  ]
+}
