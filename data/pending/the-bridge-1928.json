@@ -1,0 +1,147 @@
+{
+  "id": "the-bridge-1928",
+  "title": "The Bridge",
+  "year": 1928,
+  "country": "NL",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "De Brug premiered on 5 May 1928. Treating that release as publication, the 95-year US term ran through 31 December 2023, so the original film has been in the US public domain since 1 January 2024. The Cornell chart lists works first published abroad before 1931 as in the public domain, subject to a special case. It also notes a Ninth Circuit decision, Twin Books v. Walt Disney Co., concerning foreign publication without a copyright notice.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Netherlands. Joris Ivens, who directed, shot and edited the film, died on 28 June 1989, so it is treated here as still protected in the Netherlands on 1 January 1996 under a life-based term. A copyright restored under the URAA lasts only for the remainder of the term the work would have had if it had never entered the US public domain. For a 1928 publication that term is 95 years and ended with 2023, so any restored copyright has expired.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Biography giving Ivens's death in Paris on 28 June 1989.",
+          "source": "European Foundation Joris Ivens",
+          "url": "https://www.ivens.nl/en/biography"
+        },
+        {
+          "type": "research_note",
+          "note": "Dates the world premiere to 5 May 1928, in the eleventh programme of the Dutch Filmliga.",
+          "source": "Peter Bosma, Programming The Bridge (Joris Ivens 1928)",
+          "url": "https://peterbosma.info/programming-the-bridge-joris-ivens-1928/"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The score by Hans Brandts Buys performed at the May 1928 premiere is reported lost (the cited page spells the name \"Brandt Buyse\"). New scores were composed by John Cage (1981), Bob Zimmerman (1982) and Oscar van Dillen (2007). These later works and their recordings are not covered by the film's 1928 term.",
+          "source": "Peter Bosma, Programming The Bridge (Joris Ivens 1928)",
+          "url": "https://peterbosma.info/programming-the-bridge-joris-ivens-1928/"
+        },
+        {
+          "type": "research_note",
+          "note": "Biography of Johann Sebastian (\"Hans\") Brandts Buys (1905-1959), which lists film music for De Brug (Joris Ivens) under 1928.",
+          "source": "Eduard van Hengel, biographical notes on Hans Brandts Buys (in Dutch)",
+          "url": "https://www.eduardvanhengel.nl/hbb-biografische-notities"
+        },
+        {
+          "type": "research_note",
+          "note": "Records a further new composition by Mark Hamlyn for the ensemble Billi Brass, first performed for Koningsdag 2015.",
+          "source": "European Foundation Joris Ivens",
+          "url": "https://www.ivens.nl/en/423-new-music-version-the-bridge"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "A documentary study of a vertical lift bridge, with no underlying novel, play or other source identified in the credits consulted. Its visual content shares the 1928 film's US term, which ended with 2023.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Ivens for direction, cinematography and editing, with Capi as production; no literary source is listed.",
+          "source": "IDFA archive entry for De brug",
+          "url": "https://www.idfa.nl/en/film/1b889ae7-969a-44f9-9c39-20e7cd91a0cb/de-brug"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was run.",
+          "source": null,
+          "url": null
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "IDFA states its version was preserved from a nitrate copy of the MoMA and names Eye Film Institute Netherlands in connection with the screening copy.",
+          "source": "IDFA archive entry for De brug",
+          "url": "https://www.idfa.nl/en/film/1b889ae7-969a-44f9-9c39-20e7cd91a0cb/de-brug"
+        },
+        {
+          "type": "research_note",
+          "note": "Reports that the 2008 DVD version has no musical accompaniment. No protectable additions to that version were identified or ruled out.",
+          "source": "Peter Bosma, Programming The Bridge (Joris Ivens 1928)",
+          "url": "https://peterbosma.info/programming-the-bridge-joris-ivens-1928/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1955: motion picture renewals (both half-year volumes; search “The Bridge” and “De Brug”)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1956: motion picture renewals (both half-year volumes; search “The Bridge” and “De Brug”)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1956r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/DeBrug",
+      "label": "De Brug (1928), Joris Ivens",
+      "quality": "Listed as silent; 320x240 MP4, about 15 min 40 sec"
+    },
+    {
+      "url": "https://archive.org/details/de-brug-aka-the-bridge_1928",
+      "label": "De Brug AKA The Bridge (1928)",
+      "quality": "640x480 MP4, about 14 min; soundtrack not checked, so do not reuse any music on it without clearance"
+    }
+  ],
+  "editorial": "The Bridge (De Brug) is Joris Ivens's study of a vertical lift railway bridge over the Koningshaven in Rotterdam, with Ivens as director, cameraman and editor. It had its world premiere on 5 May 1928 in the eleventh programme of the Dutch Filmliga. For an editor or motion designer it offers black-and-white footage in which the bridge itself is the object of study. Its original images are in the US public domain: the 95-year term for a 1928 release ended with 2023, and URAA restoration could not extend it.\n\nThe trap is the music. The score by Hans Brandts Buys heard at the premiere is reported lost, and music written for the film since then includes work by John Cage, Bob Zimmerman, Oscar van Dillen and Mark Hamlyn. A copy with one of these on it is not free to reuse as it stands, so take the picture without the soundtrack or license the music. The US answer also does not settle use abroad: Ivens lived until 1989, and the film should not be assumed free in the Netherlands or elsewhere in Europe.",
+  "faq": [
+    [
+      "Can I use footage from The Bridge in my own video in the US?",
+      "Yes, the original 1928 images are in the US public domain. Leave off any added music unless you have cleared it, and check separately for new material in the particular edition you copy. For distribution outside the US, check each country's term."
+    ],
+    [
+      "Is there an official soundtrack I can use with it?",
+      "The score by Hans Brandts Buys performed at the 1928 premiere is reported lost, so it is not available to reuse. Later scores are separate modern works that need their own permission. The European Foundation Joris Ivens is reported to require that public performances be silent; that demand is distinct from the US copyright status of the images."
+    ]
+  ]
+}
