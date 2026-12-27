@@ -1,0 +1,107 @@
+{
+  "id": "duck-amuck-1953",
+  "title": "Duck Amuck",
+  "year": 1953,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000012245, registered 19 January 1979: 'Duck amuck. By The Vitaphone Corporation.' Claimant Warner Brothers, Inc. (PWH). It renews MP0000003316, whose original date is recorded as 1953-03-02 (in notice: 1951).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6909728"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "A second renewal under the same title and claimant, RE0000012251, also registered 19 January 1979. It renews MP0000005329, recorded as 1953-11-15 (in notice: 1951).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6909734"
+        },
+        {
+          "type": "research_note",
+          "note": "Works published from 1931 through 1963 with notice and a renewed copyright are protected for 95 years. Counted from the 1951 notice year, the term would run through 2046; counted from 1953, through 2048. It has not expired on either count.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Carl Stalling is credited with the music, with uncredited orchestration by Milt Franklyn. The recorded soundtrack is part of the renewed sound cartoon. Songs that Daffy sings in it were not researched individually.",
+          "source": "Wikipedia, Duck Amuck",
+          "url": "https://en.wikipedia.org/wiki/Duck_Amuck"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The story is credited to Michael Maltese, and no earlier source work was identified. It is protected as part of the renewed cartoon. Daffy Duck and Bugs Bunny are pre-existing Warner characters; Daffy first appeared in Porky's Duck Hunt (1937). The copyright status of the earlier character cartoons was not researched.",
+          "source": "Wikipedia, Duck Amuck",
+          "url": "https://en.wikipedia.org/wiki/Duck_Amuck"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "DAFFY DUCK, US Registration 1872619 (serial 74451033), is shown as live and renewed, owned by Warner Bros. Entertainment Inc. The goods listed are toys in International Class 028. Other registrations and classes were not checked.",
+          "source": "USPTO TSDR",
+          "url": "https://tsdr.uspto.gov/statusview/sn74451033"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Looney Tunes Platinum Collection: Volume 1 (Blu-ray, released 15 November 2011) includes Duck Amuck, with an audio commentary by Michael Barrier and Chuck Jones and a music-only track. Added material can carry its own protection, separate from the cartoon, which is itself still protected.",
+          "source": "Wikipedia, Looney Tunes Platinum Collection: Volume 1",
+          "url": "https://en.wikipedia.org/wiki/Looney_Tunes_Platinum_Collection:_Volume_1"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Duck Amuck”; renewals RE0000012245 and RE0000012251 are dated 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Duck Amuck is the 1953 Merrie Melodies cartoon, directed by Chuck Jones from a story by Michael Maltese, in which an unseen animator keeps redrawing Daffy Duck's scenery, costume and voice until the culprit turns out to be Bugs Bunny. Mel Blanc voices both. The Library of Congress added it to the National Film Registry in 1999, and anyone making work about animation, authorship or breaking the fourth wall has an obvious reason to quote it.\n\nIt is not free to reuse. Warner Brothers renewed it on 19 January 1979, in two records naming The Vitaphone Corporation. The trap is the date: those records give a 1951 notice year for registrations dated 1953, so a search limited to renewals due in 1980 and 1981 can miss them and wrongly suggest the copyright lapsed. Picture, soundtrack and story remain protected, and DAFFY DUCK is also a live registered trademark.",
+  "faq": [
+    [
+      "Is Duck Amuck in the public domain because it is so widely posted online?",
+      "No. The Copyright Office records show renewals registered in 1979, so the cartoon is still under US copyright. An online copy, including one carrying a public domain label, does not change that. Plan on permission from the rights holder unless your use qualifies as fair use."
+    ],
+    [
+      "When will Duck Amuck enter the US public domain?",
+      "Not before 1 January 2047. A 95-year term counted from the 1951 year recorded for the notice would end after 2046; counted from 1953, it would end after 2048. Trademark rights in Daffy Duck do not end on the copyright schedule."
+    ]
+  ]
+}

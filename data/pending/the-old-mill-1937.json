@@ -1,0 +1,96 @@
+{
+  "id": "the-old-mill-1937",
+  "title": "The Old Mill",
+  "year": 1937,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The Renewal Registrations section of the July-December 1964 issue (p. 121) lists THE OLD MILL, a motion picture in one reel by Walt Disney Productions, originally © 7 August 1937, M7800, renewed 19 October 1964 by Walt Disney Productions, R346879.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1964",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works published with notice from 1931 through 1963, with copyright renewed, a term of 95 years after publication, running through the end of the calendar year. Applied to this 1937 film, protection runs through 2032 and US public domain entry is 1 January 2033.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewal is for the motion picture (M7800, renewed as R346879). We treat the film's soundtrack as sharing that protected status; the entry does not mention the music separately.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1964",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The music is credited to Leigh Harline.",
+          "source": "Wikipedia, The Old Mill",
+          "url": "https://en.wikipedia.org/wiki/The_Old_Mill"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "We treat the story as told on screen as covered by the renewed motion picture copyright (R346879).",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1964",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Home media releases include the Walt Disney Treasures: Silly Symphonies DVD (2001) and a Blu-ray appearance on the Snow White and the Seven Dwarfs Diamond Edition (2009). We have not established what new material, if any, any particular transfer adds.",
+          "source": "Wikipedia, The Old Mill",
+          "url": "https://en.wikipedia.org/wiki/The_Old_Mill"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1964,
+      1965,
+      1966
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1964 — see Renewal Registrations in the July-December issue, p. 121",
+        "url": "https://archive.org/details/catalogofc19643181213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Old Mill is a Walt Disney Silly Symphony of 1937, directed by Wilfred Jackson and Graham Heid, with music by Leigh Harline, and distributed by RKO Radio Pictures. Wikipedia describes it as marking the first use of Disney's multiplane camera. It won the 1937 Academy Award for Best Short Subjects: Cartoons and was selected for the National Film Registry in 2015.\n\nThe trap is assuming that a Disney short this old, or a copy offered online, is free to reuse. Walt Disney Productions renewed the copyright (R346879, dated 19 October 1964; original registration M7800 of 7 August 1937), so the film remains protected in the US through the end of 2032. A public domain label on an uploaded copy does not undo that renewal.",
+  "faq": [
+    [
+      "Can I use footage or music from The Old Mill in my own project?",
+      "Not on a public domain basis in the US today. The film's copyright was renewed in 1964 and its term runs through the end of 2032. This dossier does not assess whether permission or a legal exception would cover a particular use."
+    ],
+    [
+      "When does The Old Mill enter the US public domain?",
+      "On 1 January 2033, when the 95-year term for this 1937 work has run. That date concerns copyright only; any trademark rights are a separate question."
+    ]
+  ]
+}
