@@ -1,0 +1,108 @@
+{
+  "id": "camille-1915",
+  "title": "Camille",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film released 27 December 1915. The Cornell chart puts US works published before 1931 in the public domain through expiry of term. This remains so although the copyright registration is dated 1917.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Registration entry: CAMILLE, ©1917, from the book by Alexandre Dumas; director Albert Capellani; World Film Corp. (Frances Marion, author); 14 February 1917; LU10180. A separate 1917 Camille for Fox Film Corp. is listed under its own entry.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives a release date of 27 December 1915, five reels, a Shubert Film Corporation production distributed by World Film, and the same LU10180 registration.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/C/Camille1915.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, and the 2011 Il Cinema Ritrovato listing gives the screening copy as mute. Any music recorded for or added to a modern copy is a separate work that may be protected. No particular scored edition was identified in this research.",
+          "source": "Il Cinema Ritrovato",
+          "url": "https://ilcinemaritrovato.it/film/camille-2/"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is La Dame aux camélias by Alexandre Dumas fils, a novel that Il Cinema Ritrovato's listing for this film dates to 1848. As a work published before 1931, its US term has expired. This does not cover later translations or adaptations.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Catalog record for an English version of La Dame aux camélias, giving the author's dates as 1824-1895.",
+          "source": "Project Gutenberg, ebook 1608",
+          "url": "https://www.gutenberg.org/ebooks/1608"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 35mm copy from the Národní filmový archiv with Czech intertitles was listed for Il Cinema Ritrovato in 2011. The listing mentions no restoration.",
+          "source": "Il Cinema Ritrovato",
+          "url": "https://ilcinemaritrovato.it/film/camille-2/"
+        },
+        {
+          "type": "research_note",
+          "note": "Reports 35mm prints at Gosfilmofond and the Národní filmový archiv, and unconfirmed holdings at Stiftung Deutsche Kinemathek and Norsk Filminstitutt.",
+          "source": "Clara Kimball Young site, Stanford",
+          "url": "https://web.stanford.edu/~gdegroat/CKY/reviews/camille.htm"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1942,
+      1943,
+      1944
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Online Books Page: Catalog of Copyright Entries scans, including the 1942–1944 Dramatic Compositions and Motion Pictures volumes (check by hand for renewal listings; the result for this 1915 release does not depend on them)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/to1949.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "This Camille is the five-reel silent that Albert Capellani directed from Frances Marion's adaptation of Dumas fils, with Clara Kimball Young as the heroine, Paul Capellani as Armand and Lucien Andriot behind the camera. It was a Shubert Film Corporation production released through World Film on 27 December 1915. World Film's copyright registration, LU10180, is dated 14 February 1917. The US term on the film has expired whichever of those dates you start from.\n\nThe practical problem is getting a copy. Prints are reported at Gosfilmofond and at the Czech Národní filmový archiv, and the Czech copy listed in the 2011 Il Cinema Ritrovato programme carries Czech intertitles. If you work from a later release, newly translated English titles or added music can carry their own copyright even though the 1915 images do not. Check the credits too: other films are also called Camille, including a 1917 Fox picture and the 1921 version with Nazimova.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1915 Camille?",
+      "Yes, the original film images are in the US public domain because their term has expired. That does not clear music, new or translated intertitles, or other material added to a particular modern copy, and it does not oblige an archive to supply you with its print."
+    ],
+    [
+      "Does its public domain status cover every Camille?",
+      "No. It applies to this 1915 film and to the Dumas source it adapts. Other films, translations and stage or screen adaptations of the story have their own rights histories and need to be checked one by one."
+    ]
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "id": "never-weaken-1921",
+  "title": "Never Weaken",
+  "year": 1921,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film released 22 October 1921. The Cornell chart lists works registered or first published in the US before 1931 as public domain through copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era records the release date of 22 October 1921, a 1921 copyright claim by Pathé Exchange, and the current rights status as public domain in the USA.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/N/NeverWeaken1921.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so the public-domain status of the pictures does not extend to music added later. Modern editions carry their own accompaniment, including a Robert Israel score performed by the Moravian Philharmonic Orchestra with members of the Robert Israel Orchestra (New Line DVD, 2005) and a Donald Sosin piano score (Kino DVD, 2005).",
+          "source": "Silent Era home video listing",
+          "url": "https://silentera.com/video/neverWeakenHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "A second Internet Archive upload says its uploader added a sound track to an earlier archive film. The item description does not identify the composer or recording, so its music should not be assumed free despite the licence label on the item.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/NeverWeaken"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The story as told in this 1921 film falls within the Cornell chart's public-domain category for US works published before 1931.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits a screen story by Hal Roach and Sam Taylor.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/N/NeverWeaken1921.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The official Harold Lloyd site states that Harold Lloyd images and the names of Lloyd's films are trademarks and/or service marks of Harold Lloyd Entertainment Inc. This is the owner's own claim. Trademark registration status for the title Never Weaken was not checked.",
+          "source": "haroldlloyd.com contact page notice",
+          "url": "https://haroldlloyd.com/contact/"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2005 New Line DVD was mastered from an archival 35mm print, was overseen by The Harold Lloyd Trust and carries a Robert Israel score. That added score is separate from the 1921 film and can be protected.",
+          "source": "Silent Era home video listing",
+          "url": "https://silentera.com/video/neverWeakenHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1948,
+      1949
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Part 14A renewals (literature, art, film), 1948: look for “Never Weaken”",
+        "url": "https://archive.org/details/catalogofcopyri3214lib"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Part 14A renewals (literature, art, film), 1949: look for “Never Weaken”",
+        "url": "https://archive.org/details/catalogofcopyri3314libr"
+      },
+      {
+        "label": "Online Books Page list of Catalog of Copyright Entries volumes: the 1948 and 1949 film renewals are in Part 14A (Renewals for Literature, Art, Film)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/to1949.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/Never_Weaken_1921",
+      "label": "Never Weaken (1921), silent copy at the Internet Archive",
+      "quality": "User upload, black and white, silent, 28 min 32 s; source print not stated"
+    }
+  ],
+  "editorial": "Never Weaken is a three-reel Harold Lloyd comedy from Hal Roach, directed by Fred Newmeyer and released on 22 October 1921 by Associated Exhibitors through Pathé. Lloyd's character drums up patients so that the young woman he loves, played by Mildred Davis, can keep her job, then mistakes her clergyman brother for a rival and decides to end it all. A girder lifts him out of an office and onto a construction site high above the city. It was the last short Lloyd made before moving permanently into features, and the high-rise sequence is the obvious draw for anyone cutting together silent-era peril, city construction or physical comedy.\n\nThe 1921 pictures and story are in the US public domain by age. The music on a copy you find may not be: Robert Israel and Donald Sosin each scored 2005 DVD releases, and one Internet Archive version carries an added track whose composer the item description does not name. Take the images from a silent source and supply your own score. Harold Lloyd Entertainment also claims the names of Lloyd's films as trademarks, so avoid packaging or promotion that suggests the estate made or endorsed your project.",
+  "faq": [
+    [
+      "Can I reuse footage of the girder sequence in my own video?",
+      "Yes, the 1921 images are in the US public domain by term, including for commercial use. Use a copy without added music, new titles or other new material, and do not present your project as endorsed by the Harold Lloyd estate. This answer covers US law only."
+    ],
+    [
+      "Can I upload a DVD or online copy with its music intact?",
+      "Not on the strength of the film's age. Scores added to modern editions, such as those by Robert Israel or Donald Sosin, are separate from the 1921 film and need their own permission. Mute the track and use music you have rights to. Bypassing a disc's copy protection can also violate the DMCA (17 U.S.C. 1201)."
+    ]
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "the-playhouse-1921",
+  "title": "The Playhouse",
+  "year": 1921,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Silent Era dates the copyright and release to 6 October 1921. Cornell's chart states that works published in the United States before 1931 are in the public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists the copyright as 6 October 1921, Joseph M. Schenck, LP17060, with release the same day, a Comique Film Corporation production distributed by Associated First National Pictures. It gives the current US status as public domain.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/P/PlayHouse1921.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so music on a modern copy is separate from the 1921 images. A review of the 2016 Lobster Films shorts set credits the score heard with The Playhouse to Neil Brand.",
+          "source": "Movies Silently, review of Buster Keaton: The Shorts Collection 1917-1923",
+          "url": "https://moviessilently.com/2016/05/09/unboxing-the-silents-buster-keaton-the-shorts-collection-1917-1923/"
+        },
+        {
+          "type": "research_note",
+          "note": "TCM's essay on the film lists a music credit for Robert Israel dated 1995. Do not treat that music as covered by the expiry of the 1921 film.",
+          "source": "TCM, essay by David Kalat",
+          "url": "https://www.tcm.com/articles/430452/the-play-house-1922-the-play-house-1921"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The scenario is credited to Buster Keaton and Eddie Cline, and no earlier literary source was identified in the pages consulted. As published in the 1921 film, it falls under Cornell's rule that US works published before 1931 are in the public domain.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the scenario to Keaton and Cline.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/P/PlayHouse1921.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The review of the 2016 set Buster Keaton: The Shorts Collection 1917-1923 describes new 2K restorations and 2K and 4K scans, a Lobster Films Kickstarter campaign to help fund the restoration, and music by several composers, including Neil Brand and Robert Israel.",
+          "source": "Movies Silently, review of the set",
+          "url": "https://moviessilently.com/2016/05/09/unboxing-the-silents-buster-keaton-the-shorts-collection-1917-1923/"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work covers only the new material appearing for the first time in that work. It does not extend to preexisting public domain material.",
+          "source": "U.S. Copyright Office, Circular 14, Copyright in Derivative Works and Compilations",
+          "url": "https://www.copyright.gov/circs/circ14.pdf"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1948,
+      1949
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Part 14A, Renewal Registrations: Literature, Art, Film, Vol. 2, Nos. 1-2 (1948). Search the motion picture titles under “Playhouse” and check that you have reached the July-December listings.",
+        "url": "https://archive.org/details/catalogofcopyri3214lib"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Part 14A, Renewal Registrations: Literature, Art, Film, Vol. 3, Nos. 1-2 (1949). Search the motion picture titles under “Playhouse”.",
+        "url": "https://archive.org/details/catalogofcopyri3314libr"
+      },
+      {
+        "label": "Online Books Page index of Catalog of Copyright Entries volumes through 1949",
+        "url": "https://onlinebooks.library.upenn.edu/cce/to1949.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/ThePlayhouse",
+      "label": "The Playhouse (1921), Internet Archive copy listed as silent",
+      "quality": "Standard definition (469x352)"
+    }
+  ],
+  "editorial": "The Playhouse (also titled The Play House) is a two-reel comedy that Buster Keaton made with co-director Eddie Cline, produced by Joseph M. Schenck and released through Associated First National on 6 October 1921. Its opening dream puts Keaton in role after role, with as many as nine of him in a single frame. According to Wikipedia's account of the filming, cameraman Elgin Lessley used a special matte box with movable strips in front of the lens, filmed one Keaton, rewound the film, opened the next segment and filmed again. For an editor, a video artist or a teacher of effects history, it is a vivid example of multiple exposure done in the camera.\n\nThe 1921 images and scenario are out of US copyright by age. The trap is the soundtrack. The film is silent, so music you hear on a copy was added separately: Neil Brand's score accompanies it in the Lobster Films restoration set of 2016, and TCM credits music by Robert Israel dated 1995. Check any copy for added music before reusing it. Lift the pictures, then supply music you have the right to use.",
+  "faq": [
+    [
+      "Can I reuse footage from The Playhouse in my own video?",
+      "Yes, as to the 1921 picture itself in the United States: its copyright term has expired. Take it without any added music, and check that your source has not added new titles, color or other material. This answer does not cover other countries or any trademark use of Keaton's name or likeness, which we have not determined."
+    ],
+    [
+      "Can I use the music from a restored Blu-ray or an online copy?",
+      "Not on the strength of the film's age. Modern scores such as Neil Brand's or Robert Israel's are separate from the 1921 film, so get permission before using them. If a disc is copy-protected and carries protected material such as a modern score, bypassing that protection can also raise a DMCA problem (17 U.S.C. 1201)."
+    ]
+  ]
+}
