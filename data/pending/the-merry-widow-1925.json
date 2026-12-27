@@ -1,0 +1,149 @@
+{
+  "id": "the-merry-widow-1925",
+  "title": "The Merry Widow",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film released by MGM, premiered 26 August 1925 in New York. Works published in the US before 1931 are out of copyright by expiry of term, so the renewal question does not affect the 1925 picture's current status.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Duke's Public Domain Day 2021 page says works from 1925 enter the US public domain on 1 January 2021 and lists The Merry Widow among the films.",
+          "source": "Duke Center for the Study of the Public Domain",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2021/"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era gives the 26 August 1925 premiere at the Embassy Theatre, New York, a ten-reel length and two-strip Technicolor sequences.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/M/MerryWidow1925.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Richard Koszarski's essay covers the production: Stroheim kept only the basic idea of the operetta, Thalberg put John Gilbert in the role over the director's protests, the film was Stroheim's greatest commercial success, and Stroheim never received a share of the profits.",
+          "source": "San Francisco Silent Film Festival, essay by Richard Koszarski",
+          "url": "https://silentfilm.org/the-merry-widow-2/"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so music on a modern copy is a separate work from the 1925 images. The Warner Archive Collection DVD-R of 2011 carries a theatre pipe organ score.",
+          "source": "Silent Era, home video page",
+          "url": "https://silentera.com/video/merryWidowHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Tobias Schwencke wrote a new score dated 2023, commissioned by ZDF in cooperation with ARTE, listed with a restored version of the film.",
+          "source": "2eleven music film listing",
+          "url": "https://www.2eleven.de/the-merry-widow-usa-19251.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts Franz Lehár's operetta Die lustige Witwe, first performed in Vienna in 1905 and first published there by Doblinger in 1906. A 1906 publication is past the US term. This covers the original operetta, not newer translations or arrangements.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "IMSLP records the first performance on 30 December 1905 at the Theater an der Wien and first publication by Doblinger in Vienna in 1906.",
+          "source": "IMSLP",
+          "url": "https://imslp.org/wiki/Die_lustige_Witwe_(Leh%C3%A1r,_Franz)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or characters, so no conclusion is drawn about marks on merchandise or branding."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Österreichisches Filmmuseum digitally restored the film in 3K from a 35mm black-and-white print. Its own project page lists this work under 2016–2017.",
+          "source": "Österreichisches Filmmuseum, film preservation projects since 2002",
+          "url": "https://www.filmmuseum.at/en/collections/film_collection/film_preservation/projects_since_2002"
+        },
+        {
+          "type": "research_note",
+          "note": "The 2eleven listing dates the 124-minute HD black-and-white restored version to 2022 and pairs it with Tobias Schwencke's 2023 score.",
+          "source": "2eleven music film listing",
+          "url": "https://www.2eleven.de/the-merry-widow-usa-19251.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work covers only the new material and does not extend to preexisting public-domain material. A new score or other original additions can be protected while the 1925 material stays free.",
+          "source": "US Copyright Office, Circular 14",
+          "url": "https://www.copyright.gov/circs/circ14.pdf"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1952: renewal registrations for July–December start at p. 149. For a film released in August 1925, the renewal window fell in 1952–1953. The renewal question does not affect the film's current public-domain status.",
+        "url": "https://archive.org/stream/catalogofcopyrig361213lib#page/149/mode/1up"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1953: renewal registrations for January–June start at p. 71",
+        "url": "https://archive.org/stream/catalogofcopyrig371213lib#page/71/mode/1up"
+      },
+      {
+        "label": "Online Books Page: guide to the 1953 Catalog of Copyright Entries, including motion picture renewals",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/the-merry-widow-1925-directed-by-erich-von-stroheim-starring-mae-murray-john-gil",
+      "label": "The Merry Widow (1925), Internet Archive upload, about 137 minutes (soundtrack rights not verified)",
+      "quality": "640x480 MP4"
+    },
+    {
+      "url": "https://archive.org/details/the-merry-widow-1925_202507",
+      "label": "The Merry Widow (1925), Internet Archive upload with two versions (soundtrack rights not verified)",
+      "quality": "1280x720 and 640x480 MP4"
+    }
+  ],
+  "editorial": "Erich von Stroheim made The Merry Widow for MGM, with Mae Murray as Sally O'Hara and John Gilbert as Prince Danilo, and kept only the basic idea of Lehár's operetta. Irving Thalberg put Gilbert in the role over the director's protests. Film historian Richard Koszarski calls it Stroheim's greatest commercial success, yet Stroheim never received the share of profits he had counted on.\n\nThe 1925 picture is out of US copyright by expiry of term, and Duke lists it among the works entering the public domain on 1 January 2021. The operetta it adapts was published in 1906. That gives a creator two silent-era stars and a famous source to cut from. The trap is the soundtrack: an added organ score or Tobias Schwencke's 2023 score does not become free with the images, so strip the audio or license it. Color footage also deserves a provenance check, since Duke's 2021 note described the film's two-tone Technicolor sequences as apparently lost.",
+  "faq": [
+    [
+      "Can I reuse footage from The Merry Widow (1925)?",
+      "Yes for the 1925 images, which are in the US public domain by expiry of term. Take them without the accompanying music unless you have cleared it, and check separately for new titles or other additions on a modern edition. This answer covers US law and the 1925 Stroheim film, not later screen versions."
+    ],
+    [
+      "Can I use the music that plays on my copy or an online upload?",
+      "Not on the strength of the film's age. The film is silent, so the accompaniment on a modern copy was added separately; an organ recording or a new composition can be protected even though the pictures are free. Lehár's original operetta is old enough to be free, but a particular modern arrangement or performance of it may not be."
+    ]
+  ]
+}
