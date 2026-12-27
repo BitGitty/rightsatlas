@@ -3,32 +3,62 @@
   "title": "Cyrano de Bergerac",
   "year": 1950,
   "country": "US",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-27",
   "byline": "José Ferrer won the Best Actor Oscar for Stanley Kramer's 1950 film of Rostand's play.",
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Renewal status not established. The Catalog of Copyright Entries volume for Jan-Jun 1977 Motion Pictures was read by a fetch tool. It found no 'Cyrano' entry in the parts it read, but it also reported that the volume has no renewal section. That makes the result useless as proof of non-renewal. The Jul-Dec 1977 and 1978 renewal volumes and the Copyright Office public records were not searched. The 1978 renewals volume exists on archive.org as catalogofcopyrig18libr (Part 8: Renewals, Jan-June 1978) but was not read.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, Jan-Jun 1977, archive.org",
+          "type": "cce_entry",
+          "note": "This scan binds both 1977 issues. In the July-December issue, the page scans of motion picture renewal registrations on pp. 276-286 were read, including the entries dated from November 16 through December 1977. No renewal of Cyrano de Bergerac or of LP521 appears on them. Pages 271-275, which hold lower registration numbers, were not read. Full-text searches of the whole scan for 'Cyrano' and 'LP521' returned no matches.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, 1977",
           "url": "https://archive.org/details/1977motionpictur3311213libr"
         },
         {
+          "type": "cce_entry",
+          "note": "Renewals for January-June 1978, listed by title with all classes interfiled. The page scan of p. 27, where 'Cyrano' would fall at the end of the C titles, has no entry for it. Full-text searches of the scan for 'Cyrano', 'Stanley Kramer' and 'LP521' returned no matches. The July-December 1978 renewals volume was not searched, because its scan could not be accessed.",
+          "source": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, January-June 1978",
+          "url": "https://archive.org/details/catalogofcopyrig18libr"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "A keyword search for 'Cyrano de Bergerac' returned 262 results, five of them renewal (RE) records: a James Forsyth play, Marius Constant music, a Heritage Press edition, a Hanna-Barbera motion picture renewing a 1974 registration, and UPA 'Mr. Magoo' music renewing a 1965 registration. None renews the 1950 film. A search for 'LP521' returned no renewal record, and searches for 'Cyrano de Bergerac Kramer' and 'Cyrano Kramer' returned no records. The second half of 1978 rests on these online records, since that print volume was not searched.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Original registration, confirmed on the page scan of p. 88 (July-December 1950 entries): Cyrano de Bergerac, Stanley Kramer Productions, released by United Artists; © Stanley Kramer Productions, Inc.; 16 November 1950; LP521.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, January-December 1950",
+          "url": "https://archive.org/details/catalogofcopyri341213libr"
+        },
+        {
           "type": "research_note",
-          "note": "The Internet Archive item description reads 'PD due to lack of copyright renewal.' That is the uploader's claim, not a primary record. Do not rely on it until the renewal volumes and the Copyright Office records have been searched.",
-          "source": "Internet Archive item metadata",
-          "url": "https://archive.org/details/cyrano-de-bergerac-1950-by-michael-gordon"
+          "note": "For a work copyrighted in 1950, renewal could be filed in the last year of the 28-year term, and the 1976 Act carried that period through December 31, 1978. For this November 16, 1950 registration, the period to check runs from November 16, 1977 through December 31, 1978.",
+          "source": "Cornell Legal Information Institute, 17 U.S.C. 305 and historical notes",
+          "url": "https://www.law.cornell.edu/uscode/text/17/305"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "renewal_absence_search",
+          "note": "This covers Dimitri Tiomkin's score as heard on the film's soundtrack, treated here as part of the film. The searches described for the film found no renewal of it, and a Copyright Office keyword search for 'Cyrano Tiomkin' returned no records. The 1977 music catalog volumes, and cue or song titles registered under other names, were not searched. Later recordings of the music need their own check.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "cce_entry",
+          "note": "In the January-June 1978 renewals volume, the page where the film title would fall (p. 27) has no entry for it, and a full-text search of the scan for 'Tiomkin' returned no matches. The July-December 1978 volume was not searched.",
+          "source": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, January-June 1978",
+          "url": "https://archive.org/details/catalogofcopyrig18libr"
+        },
+        {
           "type": "research_note",
-          "note": "Dimitri Tiomkin composed the score. It is a sound film, so the recorded track would normally share the film's own copyright status, which is itself unresolved. Separate publishing rights in the underlying music were not checked.",
+          "note": "Dimitri Tiomkin is credited with the music.",
           "source": "Wikipedia: Cyrano de Bergerac (1950 film)",
           "url": "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_(1950_film)"
         }
@@ -39,13 +69,19 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "The source is Edmond Rostand's French play Cyrano de Bergerac, which premiered at the Théâtre de la Porte Saint-Martin in December 1897. A play of that age is public domain in the US by term. This verified status covers the French play only. The film's screenplay is based on Brian Hooker's 1923 English translation, but this check did not confirm that translation's publication date, publisher or copyright record, so the translation is not cleared here. The film's own screenplay and dialogue changes are part of the film and share the print's unresolved status.",
-          "source": "Wikipedia: Cyrano de Bergerac (play)",
-          "url": "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_(play)"
+          "note": "The screenplay rests on Edmond Rostand's French play, written in 1897, and Brian Hooker's English translation, published by Henry Holt and Company in 1923. Both date from before 1931, and their US copyright terms have expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         },
         {
           "type": "research_note",
-          "note": "The film's article states that it uses poet Brian Hooker's 1923 English blank-verse translation as the basis for its screenplay. It does not give the translation's publisher or copyright status.",
+          "note": "Library scan record for Cyrano de Bergerac, listing Brian Hooker as creator, Henry Holt and Company as publisher and 1923 as the date.",
+          "source": "Internet Archive book metadata",
+          "url": "https://archive.org/details/bwb_S0-DNJ-517"
+        },
+        {
+          "type": "research_note",
+          "note": "The film uses Hooker's 1923 English blank-verse translation as the basis for its screenplay. Carl Foreman wrote the screenplay.",
           "source": "Wikipedia: Cyrano de Bergerac (1950 film)",
           "url": "https://en.wikipedia.org/wiki/Cyrano_de_Bergerac_(1950_film)"
         }
@@ -53,14 +89,33 @@
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for this title or character, so no conclusion is drawn about active marks.",
+          "source": "US Patent and Trademark Office",
+          "url": "https://www.uspto.gov/trademarks"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
       "evidence": [
         {
           "type": "research_note",
-          "note": "No restoration was identified. One Internet Archive copy appears to be a Blu-ray rip. Ripping a copy-protected disc can raise a DMCA issue under 17 U.S.C. 1201, and a faithful copy adds no new US copyright.",
+          "note": "UCLA Film & Television Archive restored and preserved the film from the 35mm nitrate original camera negative and an acetate fine grain master, with assistance from Paramount Pictures and funding from Myra Teitelbaum Reinhard. Whether any release of this restoration adds protectable material was not established.",
+          "source": "University of California: 8 films with UCLA ties named to National Film Registry for 2022",
+          "url": "https://www.universityofcalifornia.edu/news/8-films-ucla-ties-named-national-film-registry-2022"
+        },
+        {
+          "type": "research_note",
+          "note": "Colorized versions were registered as new matter by Turner Entertainment Company (PA0000484017, 1989) and Republic Pictures Corporation (PA0000779189, 1993). Both records cite the 1950 black-and-white film as LP521. Avoid colorized copies unless you have cleared the added material.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "One Internet Archive upload has a file name indicating a Blu-ray rip. The DMCA (17 U.S.C. 1201) bars circumventing access controls on works protected by copyright, so ripping a copy-protected disc that carries protected material can violate it.",
           "source": "Internet Archive item metadata",
           "url": "https://archive.org/details/cyrano-de-bergerac-1950-by-michael-gordon"
         }
@@ -72,18 +127,18 @@
       1977,
       1978
     ],
-    "negative_result": null,
+    "negative_result": "No renewal of the 1950 film (LP521, 16 November 1950) was found on pp. 276-286 of the July-December 1977 motion picture renewals, on the title page where it would fall in the January-June 1978 renewals volume, or in Copyright Office public records searches. The July-December 1978 renewals volume was not searched; that period rests on the online records.",
     "diy_links": [
       {
-        "label": "US Copyright Office public records, renewals (search 'Cyrano de Bergerac' and claimant Stanley Kramer Productions, 1977 and 1978; also check 1979 for a possible late filing)",
+        "label": "US Copyright Office public records (search 'Cyrano de Bergerac' and filter to renewals)",
         "url": "https://publicrecords.copyright.gov/"
       },
       {
-        "label": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977 (archive.org)",
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1977 (archive.org; see July-December renewals)",
         "url": "https://archive.org/details/1977motionpictur3311213libr"
       },
       {
-        "label": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, Jan-June 1978 (archive.org)",
+        "label": "Catalog of Copyright Entries, Part 8: Renewals, January-June 1978 (archive.org)",
         "url": "https://archive.org/details/catalogofcopyrig18libr"
       }
     ]
@@ -91,24 +146,19 @@
   "watch": [
     {
       "url": "https://archive.org/details/Cyrano_DeBergerac",
-      "label": "Cyrano De Bergerac (1950), Internet Archive copy, creator listed as Stanley Kramer",
-      "quality": "full feature, runtime 1:52:52, picture quality not checked"
-    },
-    {
-      "url": "https://archive.org/details/cyrano-de-bergerac-1950-by-michael-gordon",
-      "label": "Cyrano de Bergerac (1950), directed by Michael Gordon",
-      "quality": "full feature, about 1h53m, appears to be a Blu-ray rip"
+      "label": "Cyrano De Bergerac (1950), Internet Archive copy",
+      "quality": "full feature, about 1h53m, 640x480"
     }
   ],
-  "editorial": "Cyrano de Bergerac (1950) was produced by Stanley Kramer Productions and released by United Artists. Michael Gordon directed it, and Carl Foreman wrote the screenplay, which uses Brian Hooker's 1923 English blank-verse translation of Rostand's play as its basis. Dimitri Tiomkin wrote the score. José Ferrer won the Academy Award for Best Actor for the title role. A creator would want it for Ferrer's performance and for the verse dialogue.\n\nThe rights trap is the print. For a film published in 1950, the renewal window ran 1977 to 1978. This research did not find a renewal, but it did not prove there was none either. The one catalog volume read turned out to have no renewal section. The 1978 renewals and the Copyright Office records are unchecked. The 'PD due to lack of renewal' label on one Internet Archive upload is only an uploader's claim. The story layer is clear only for Rostand's 1897 French play. Hooker's English translation, which the screenplay is based on, was not separately cleared here. The score and the film's own screenplay follow the unresolved print.",
+  "editorial": "Cyrano de Bergerac (1950) is Stanley Kramer's production of Rostand's play, directed by Michael Gordon and released by United Artists. Carl Foreman wrote the screenplay using Brian Hooker's 1923 blank-verse translation, Dimitri Tiomkin wrote the music, and José Ferrer won the Academy Award for Best Actor in the title role. The film was registered on November 16, 1950 as LP521. No renewal turned up in the catalog pages or Copyright Office records searched, which points to an English-language feature and its soundtrack being open to reuse.\n\nThe practical trap is which copy you take. Colorized versions were registered in 1989 and 1993, and that added color is not covered by this finding. The film entered the National Film Registry in 2022, and UCLA has restored it with Paramount's assistance; anything a modern release adds may be protected. Trademark questions were not searched.",
   "faq": [
     [
-      "Was the 1950 Cyrano de Bergerac renewed?",
-      "Not confirmed either way. The Jan-Jun 1977 motion picture catalog had no renewal section, so it proves nothing. The 1978 renewals volume and the Copyright Office records still need searching. Do not treat the print as free until they are checked."
+      "Can I use clips of Ferrer's performance in my own video?",
+      "No renewal was found for the 1950 picture, so clips from the original black-and-white film and its soundtrack can be reused as far as US copyright in the film goes. Avoid colorized copies or other added material such as new music, and do not break disc copy protection to get them. Trademark and publicity questions were not researched here."
     ],
     [
-      "Can I reuse the source play or the translation?",
-      "The French play premiered in 1897 and is public domain in the US by term. Hooker's 1923 English translation was not confirmed here (publisher and copyright record not checked), so check it before reusing its text. None of this clears the 1950 film itself, its score or its screenplay changes."
+      "Can I stage or quote Hooker's English verse?",
+      "Yes, as far as US copyright goes: Hooker's translation was published by Henry Holt in 1923 and Rostand's French play dates to 1897, so both terms have expired. Other translations, such as later ones, are separate works and need their own check."
     ]
   ]
 }
