@@ -487,7 +487,7 @@
    "kind": "watch"
   },
   "it-1927": {
-   "ok": true,
+   "ok": false,
    "film": "it-1927",
    "kind": "watch"
   },
@@ -1293,6 +1293,11 @@
   }
  },
  "repaired": [],
- "dropped": [],
+ "dropped": [
+  {
+   "film": "it-1927",
+   "was": "it-1927"
+  }
+ ],
  "unrepaired_evidence": []
 }
