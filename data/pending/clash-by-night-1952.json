@@ -1,0 +1,104 @@
+{
+  "id": "clash-by-night-1952",
+  "title": "Clash by Night",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office record RE0000073603, dated 19 December 1980, Motion Pictures: \"Clash by night. By Wald-Krasna Productions, Inc., screenplay by Alfred Hayes, produced by Harriet Parsons, directed by Fritz Lang.\" Claimant: R K O General, Inc. (PWH). The names match the 1952 film. With the renewal, the 95-year term for this 1952 film runs through the end of 2047.",
+          "source": "U.S. Copyright Office Public Records System, RE0000073603",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6971079"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's copyright term chart gives works published from 1931 through 1963 with notice and a renewed copyright a term of 95 years after publication.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The recorded soundtrack, with Roy Webb's music, is part of the motion picture renewed as RE0000073603 and is treated here as sharing the film's status.",
+          "source": "U.S. Copyright Office Public Records System, RE0000073603",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6971079"
+        },
+        {
+          "type": "research_note",
+          "note": "A song from the film was also renewed on its own: RE0000056371 (Music, 4 April 1980), \"Don't get married 'til you fall in love. From Clash by night,\" claimants Imogen Carpenter and Billie Weber.",
+          "source": "U.S. Copyright Office public records data, RE0000056371",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=Clash%20by%20night&field_type=keyword&records_per_page=50"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Clifford Odets' source play was renewed twice over in 1969 by Nora Odets and Walt Whitman Odets: R456514 for the unpublished version registered 5 December 1941, and R459709 (16 April 1969) for the version published 18 February 1942 (D79348). Alfred Hayes' screenplay is also named in the film's 1980 renewal.",
+          "source": "Catalog of Copyright Entries, Dramas, 1969, renewal registrations",
+          "url": "https://archive.org/details/catalogofcop196932334libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Archive issued the film on Blu-ray in 2023. Reviews quoted on this page describe a restoration, a new lossless audio track, a commentary by Peter Bogdanovich that includes audio from a 1965 interview with Fritz Lang, and an original trailer. Added material such as the commentary can carry its own protection, and the underlying film remains under its renewed copyright.",
+          "source": "The Marilyn Report, 31 May 2023",
+          "url": "https://themarilynreport.com/2023/05/31/marilyn-brings-clash-by-night-to-blu-ray"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Clash by Night”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Clash by Night is Fritz Lang's 1952 drama for Wald-Krasna Productions, released through RKO, with Barbara Stanwyck, Paul Douglas, Robert Ryan and Marilyn Monroe. Alfred Hayes moved Clifford Odets' Broadway play from Staten Island to a California fishing town, and the production shot on location in Monterey. For an editor or essayist the draw is concrete: Stanwyck and Ryan under Lang's direction, Monroe in an early featured role, and Nicholas Musuraca's photography.\n\nThe film is not free to reuse. R K O General renewed it on 19 December 1980, and Odets' children had already renewed both the unpublished and published versions of the play in 1969. The song \"Don't get married 'til you fall in love\" has a separate renewal in the names of Imogen Carpenter and Billie Weber. Copies posted on the Internet Archive do not change any of this. Clearing a clip means dealing with the film rights, and a new stage or screen adaptation also has to account for the Odets play.",
+  "faq": [
+    [
+      "Is Clash by Night (1952) in the public domain?",
+      "No. The film's copyright was renewed in 1980 (RE0000073603), so its US term runs through the end of 2047. Do not treat an online upload as permission to reuse it."
+    ],
+    [
+      "Can I adapt Clifford Odets' play instead of using the film?",
+      "Not without permission at present. Both the 1941 unpublished registration and the 1942 published version were renewed in 1969. On a 95-year term, the 1941 text stays protected through 2036 and material first published in 1942 through 2037."
+    ]
+  ]
+}

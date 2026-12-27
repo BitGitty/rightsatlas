@@ -1,0 +1,97 @@
+{
+  "id": "the-bad-and-the-beautiful-1952",
+  "title": "The Bad and the Beautiful",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000043634, registered 4 January 1980: 'The Bad and the beautiful. By Loew's, Inc.', claimant Metro-Goldwyn-Mayer, Inc. It renews LP0000002123, registered 18 November 1952, so this is the 1952 MGM film.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6941110"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright has a term of 95 years from publication. Counting from 1952, protection runs through 31 December 2047.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000092208, registered 5 January 1981, covers 'The Bad and the beautiful; or, Love is for the very young. Theme of the film The Bad and the beautiful. Music & piano arr. David Raksin.' It renews EP0000071938 of 28 May 1953 and lists the arrangement as new matter. The claimant is Metro-Goldwyn-Mayer as successor to Loew's. This is separate from the film's own renewal.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6989684"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "TCM identifies two George Bradshaw stories to which MGM bought the rights: 'Of Good and Evil' (Cosmopolitan, February 1948) and 'Memorial to a Bad Man' (Ladies' Home Journal, February 1951). The film's version of the material is covered by the renewed film copyright. The renewal status of the magazine stories themselves has not been determined.",
+          "source": "Turner Classic Movies, 'The Big Idea: The Bad and the Beautiful'",
+          "url": "https://www.tcm.com/articles/615745/the-big-idea-the-bad-and-the-beautiful"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Bad and the Beautiful”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/trailer-for-the-bad-and-the-beautiful",
+      "label": "Theatrical trailer (not the feature; its rights status was not checked)",
+      "quality": "640x480, about 2 min 43 s"
+    }
+  ],
+  "editorial": "The Bad and the Beautiful is MGM's Hollywood story about Hollywood: Vincente Minnelli directing, John Houseman producing, Charles Schnee writing the screenplay, and Kirk Douglas as the producer Jonathan Shields, with Lana Turner, Walter Pidgeon, Dick Powell, Barry Sullivan and Gloria Grahame around him. Its working title was Tribute to a Bad Man, and it drew on George Bradshaw's magazine fiction, including a story about the theatre whose producer was modeled on Jed Harris. It won five Oscars without being nominated for Best Picture, which makes it an obvious source for anyone cutting an essay on studio-era moviemaking.\n\nThe trap is that this 1952 picture was renewed. Loew's work was registered on 18 November 1952, and the renewal entered on 4 January 1980 in Metro-Goldwyn-Mayer's name keeps it protected through 2047. A published music and piano arrangement of David Raksin's theme has its own renewal from 1981, so working from sheet music does not make the theme free to use. A full or colorized copy posted online is not evidence that the film is free to reuse.",
+  "faq": [
+    [
+      "Is The Bad and the Beautiful in the public domain?",
+      "No. The film was registered in 1952 and renewed in 1980 (RE0000043634). Its 95-year term runs through 31 December 2047, so clips, stills taken from the picture and the soundtrack need permission or a valid exception such as fair use."
+    ],
+    [
+      "Can I record my own version of David Raksin's theme?",
+      "Not as a public-domain work. It is the theme of a film still under copyright, and a published music and piano arrangement of it was separately renewed in 1981 (RE0000092208). A new recording or arrangement needs the appropriate music license."
+    ]
+  ]
+}
