@@ -1,0 +1,97 @@
+{
+  "id": "fury-1936",
+  "title": "Fury",
+  "year": 1936,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, January-June 1963, Renewal Registrations: 'FURY, a photoplay in nine reels by Metro-Goldwyn-Mayer Corp. © 1Jun36; L6390. Metro-Goldwyn-Mayer, Inc. (PWH); 4Jun63; R316835.' The 1936 copyright was renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and renewed is protected for 95 years after publication, and the term runs to the end of the calendar year (17 U.S.C. § 305). For this 1936 film that means through 31 December 2031, with US public-domain entry on 1 January 2032.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain; 17 U.S.C. § 305",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Franz Waxman is credited with the music. The recorded track is part of the sound film, whose copyright was renewed as R316835, so do not treat the music as free to lift from a copy of the film. No separate search for individual music registrations was made.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as expressed in the film fall under the film's renewed copyright.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The film was adapted by Bartlett Cormack and Fritz Lang from Norman Krasna's story 'Mob Rule'. The separate publication and registration history of that story was not established.",
+          "source": "Wikipedia, Fury (1936 film)",
+          "url": "https://en.wikipedia.org/wiki/Fury_(1936_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1963,
+      1964,
+      1965
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office Public Records Portal — for a 1963 renewal, use the Virtual Card Catalog (1870-1977) or the Catalog of Copyright Entries",
+        "url": "https://www.copyright.gov/public-records/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office Public Records System (1898-1945 and 1978 to present) — check for later assignments; it does not cover 1963",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Fury was Fritz Lang's first American film, made for Metro-Goldwyn-Mayer with Spencer Tracy and Sylvia Sidney and produced by Joseph L. Mankiewicz. Tracy plays Joe Wilson, an innocent man who is targeted by a lynch mob, survives the burning of the jail and then seeks revenge. Norman Krasna's story earned an Academy Award nomination, and the film was selected for the National Film Registry in 1995. For an essayist or documentary maker working on mob violence, the lynching sequence is the obvious draw.\n\nThat sequence is also where the rights trap sits. Internet Archive carries it as a standalone excerpt, and one upload is tagged with the Creative Commons Public Domain Mark 1.0 (https://archive.org/details/fury-lynching-sequence.-tracy-spencer-1900-1967-free-download-borrow-an). The Mark is a label saying a work is free of known copyright; it is not a CC0 waiver by a rights holder. The label does not match the record: the Catalog of Copyright Entries shows MGM's copyright dated 1 June 1936 (L6390) and renewed on 4 June 1963 (R316835). The US copyright runs through the end of 2031, so an excerpt needs permission or a use that qualifies on its own terms, such as fair use.",
+  "faq": [
+    [
+      "Is Fury (1936) in the public domain in the United States?",
+      "No. Metro-Goldwyn-Mayer renewed the copyright in 1963 (R316835). The film is due to enter the US public domain on 1 January 2032."
+    ],
+    [
+      "Can I reuse the lynching sequence from an Internet Archive upload because it carries a Public Domain Mark?",
+      "Do not rely on that mark. The excerpt comes from a film whose copyright was renewed, and an uploader's label does not cancel it. Get permission from the rights holder, or assess whether your particular use qualifies as fair use."
+    ]
+  ]
+}

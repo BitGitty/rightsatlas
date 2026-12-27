@@ -1,0 +1,115 @@
+{
+  "id": "a-tree-grows-in-brooklyn-1945",
+  "title": "A Tree Grows in Brooklyn",
+  "year": 1945,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion picture renewals, July-December 1972, p. 149: 'A Tree Grows in Brooklyn', a photoplay in 13 reels by Twentieth Century-Fox Film Corp., © 28 February 1945, L13224; renewed October 1972 by Twentieth Century-Fox Film Corp. (proprietor of a work made for hire), R536816.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1972",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright is protected for 95 years, through the end of the calendar year. Counting from the 1945 copyright date, the film stays protected through 31 December 2040.",
+          "source": "Cornell University Library, copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "This status rests on the renewal of the photoplay, R536816. No separate search was made for registrations of the score, individual music cues or songs.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1972",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The music is credited to Alfred Newman.",
+          "source": "Turner Classic Movies article",
+          "url": "https://www.tcm.com/articles/218012/a-tree-grows-in-brooklyn"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Betty Smith's novel 'A Tree Grows in Brooklyn', © 18 August 1943, A174890; renewed 28 January 1971 by Betty Smith Finch (author), R499309. With a 95-year term it stays protected through 31 December 2038.",
+          "source": "U.S. Copyright Renewals, 1971 January-June (Project Gutenberg transcription of the Copyright Office catalog)",
+          "url": "https://www.gutenberg.org/cache/epub/11843/pg11843.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's screenplay, credited to Frank Davis and Tess Slesinger, was adapted from Betty Smith's novel.",
+          "source": "Turner Classic Movies article",
+          "url": "https://www.tcm.com/articles/218012/a-tree-grows-in-brooklyn"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was made for the title or character names, so no conclusion is drawn about active marks.",
+          "source": "RightsAtlas research",
+          "url": "https://www.tcm.com/articles/218012/a-tree-grows-in-brooklyn"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Eureka's Masters of Cinema Blu-ray (UK, 22 July 2019) is reported to use a new 2K restoration taken from a 4K scan. Its listed extras include an audio commentary, featurettes, a 'Hollywood Star Time' episode dated 27 January 1946 and a booklet. The underlying film is still protected in the US.",
+          "source": "TheaterByte review of the Masters of Cinema Blu-ray",
+          "url": "https://theaterbyte.com/a-tree-grows-in-brooklyn-masters-of-cinema-blu-ray-review"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1972
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1972, Motion Pictures — open the July-December renewals (pp. 141-150) from the University of Pennsylvania index; this film is on p. 149, filed under T for “Tree”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1972r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "A Tree Grows in Brooklyn is Elia Kazan's first feature, made at Twentieth Century-Fox from Betty Smith's 1943 novel. Peggy Ann Garner plays Francie Nolan, with Dorothy McGuire as Katie Nolan, James Dunn as Johnny Nolan and Joan Blondell as Sissy. Dunn won the Academy Award for Best Supporting Actor and Garner received a special Oscar. A creator might want it for Leon Shamroy's black-and-white photography, Alfred Newman's music or those performances.\n\nThe film is not free to reuse in the US. Fox renewed the photoplay in October 1972 (R536816), which keeps it protected through 2040. The novel has its own renewal, filed in January 1971 in the name of Betty Smith Finch (R499309), and runs through 2038. The trap is treating the two as one clock: when the novel becomes free in 2039, a new adaptation can draw on Smith's book, but not on the dialogue, images or music that originate in Fox's film.",
+  "faq": [
+    [
+      "Can I use clips or stills from the 1945 film without permission?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1972 and lasts through 31 December 2040, so reuse needs a license or a valid exception such as fair use."
+    ],
+    [
+      "Can I adapt Betty Smith's novel instead?",
+      "Not without permission yet. The 1943 novel was renewed in 1971 and is protected in the US through 31 December 2038. After that, adapt from the book itself and leave out material that first appeared in the film."
+    ]
+  ]
+}
