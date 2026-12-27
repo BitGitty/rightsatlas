@@ -3,7 +3,7 @@
   "title": "The Navigator",
   "year": 1924,
   "country": "US",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-27",
   "byline": null,
   "layers": {
     "print": {
@@ -11,9 +11,21 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "Published 1924 (the Internet Archive record dates it September 28, 1924). Works published in 1924 entered the US public domain on January 1, 2020. Duke CSPD's Public Domain Day 2020 page lists Buster Keaton's The Navigator among the films.",
+          "note": "Released and registered in October 1924. Cornell's chart (current as of 1 January 2026) lists works published before 1931 as in the US public domain because their copyright term has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Duke CSPD's Public Domain Day 2020 page says works from 1924 would enter the US public domain on January 1, 2020, and lists Buster Keaton's The Navigator among the films.",
           "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2020",
           "url": "https://cspd.law.duke.edu/publicdomainday/2020/"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era reports the original registration as 14 October 1924 by Metro-Goldwyn Pictures Corporation, LP20689, with release on 13 October 1924. This was not checked against the Catalog of Copyright Entries.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/N/Navigator1924.html"
         }
       ]
     },
@@ -22,29 +34,52 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The film is silent, so the 1924 images carry no recorded soundtrack. Any music on a modern copy is a separate recording or composition and may be protected. Check the specific copy you use."
+          "note": "The film is silent. Music on modern editions is added later and may be protected. Silent Era credits Robert Israel with the scores on the Kino (2012), Cohen (2019) and Eureka (2020) Blu-rays, and says the 2012 Kino Blu-ray score was recorded in 1995.",
+          "source": "Silent Era, The Navigator home video",
+          "url": "https://silentera.com/video/navigatorHV.html"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "Silent Era credits a screen story and scenario by Clyde Bruckman, Joseph Mitchell and Jean Havez and names no earlier novel or play. That story reached the public in the 1924 film, and works published before 1931 are out of US copyright by term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
           "type": "research_note",
-          "note": "The Internet Archive record describes the plot but names no source work, and I did not confirm one. The story layer is left undetermined."
+          "note": "Writing credits for the screen story and scenario.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/N/Navigator1924.html"
         }
       ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
-    },
-    "restorations": {
-      "status": "undetermined",
       "evidence": [
         {
           "type": "research_note",
-          "note": "I did not confirm any specific modern restoration. The Internet Archive copy carries Portuguese subtitles, which are added material and may be protected even though the 1924 images are not. Check the specific copy you use."
+          "note": "No trademark register search was done for the title or for Buster Keaton's name and likeness. Copyright expiry does not settle trademark or publicity rights, so check these before using the name or image to sell or endorse something."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Eureka's Masters of Cinema box set presents the film from the Cohen Film Collection's 4K restoration, with a score composed and conducted by Robert Israel. A faithful restoration of the 1924 images adds no new US copyright, but added music and other new material can be protected.",
+          "source": "Eureka Entertainment product page",
+          "url": "https://eurekavideo.co.uk/movie/buster-keaton-the-navigator-seven-chances-battling-butler-limited-edition-three-film-box-set/"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a 2019 Cohen Media Group Blu-ray mastered from a third-generation 35mm safety duplicate in the Raymond Rohauer collection, with digital stabilization and clean-up and a Robert Israel score. It also says the 2012 Kino DVD added color tinting.",
+          "source": "Silent Era, The Navigator home video",
+          "url": "https://silentera.com/video/navigatorHV.html"
         }
       ]
     }
@@ -70,19 +105,24 @@
   "watch": [
     {
       "url": "https://archive.org/details/the-navigator-1924",
-      "label": "Internet Archive — The Navigator (1924), full film",
-      "quality": "Full feature, about 59 minutes, with Portuguese subtitles"
+      "label": "Internet Archive — The Navigator (1924), Portuguese-subtitled copy",
+      "quality": "About 60 minutes, 1456x1072 MP4, with added Portuguese subtitles"
+    },
+    {
+      "url": "https://archive.org/details/mymovie_202004",
+      "label": "Internet Archive — The Navigator (1924), English-intertitle copy",
+      "quality": "About 60 minutes, 640x480 MP4; has an audio track of unidentified origin, so replace it before reuse"
     }
   ],
-  "editorial": "The Navigator is a 1924 American silent comedy directed by Donald Crisp and Buster Keaton. Keaton plays Rollo, a millionaire who boards a ship he thinks is his way out of a rejected proposal. The ship belongs to the father of Betsy, who has also come aboard, and the two end up stranded at sea together. The Internet Archive record notes it was the most financially successful of Keaton's feature-length films made in-house for Metro or MGM.\n\nDuke's Center for the Study of the Public Domain lists it among the 1924 works that entered the US public domain on January 1, 2020, so the 1924 print is free to reuse. The rights trap is the copy, not the film. The Internet Archive copy carries Portuguese subtitles, and any modern copy may add its own music or other new material. Those additions can be protected even though the 1924 images are not. The story, trademark and restoration layers are not yet fully researched, so they stay undetermined.",
+  "editorial": "The Navigator is a 1924 silent comedy directed by Donald Crisp and Buster Keaton and distributed by Metro-Goldwyn. Keaton plays Rollo Treadway and Kathryn McGuire plays Betsy O'Brien, two people stranded at sea on a ship. That ship was a real 5,000-ton vessel, the Buford, which gives a creator full-scale deck, cabin and underwater diving-suit comedy to work with. The film was added to the National Film Registry in 2018.\n\nThe 1924 images and the screen story by Clyde Bruckman, Joseph Mitchell and Jean Havez are out of US copyright by term. The trap is the soundtrack on a good-looking copy. Editions from Kino, Cohen and Eureka carry Robert Israel's music, which does not become free just because the pictures under it are. Cut from the images, drop the added audio and subtitles, and supply music you have cleared. Trademark questions around the title and Keaton's name were not researched.",
   "faq": [
     [
       "Can I reuse footage from The Navigator in my own video?",
-      "Yes for the 1924 images. The print is in the US public domain. Check whether your copy has a modern score or added subtitles, and take only the film itself."
+      "Yes for the 1924 images, which are in the US public domain. Remove any modern score, added subtitles or tinting from your copy. Using Keaton's name or likeness to advertise or endorse something raises separate questions that were not researched here."
     ],
     [
-      "Can I use the music that plays on a copy I found online?",
-      "Not automatically. The film is silent, so any music on a modern copy is a separate recording or composition. Use music you have cleared, or music that is itself public domain."
+      "Can I rip the restored Blu-ray to get a cleaner picture?",
+      "A faithful restoration adds no new US copyright in the 1924 images, but the disc's score and other new material can be protected. Breaking a disc's copy protection can also violate the DMCA (17 U.S.C. 1201), so use an unprotected source."
     ]
   ]
 }

@@ -3,7 +3,7 @@
   "title": "The Wishing Ring",
   "year": 1914,
   "country": "US",
-  "last_verified": "2026-12-12",
+  "last_verified": "2026-12-27",
   "byline": null,
   "layers": {
     "print": {
@@ -11,15 +11,15 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "Released November 9, 1914 in the US by World Film Manufacturing Company (distributed as 'A Shubert Feature'), per Silent Era. Works first published in the US before 1931 are in the public domain due to copyright expiration (Cornell chart of US copyright terms). A 1914 publication falls in that group, so the film print is public domain in the US by term expiry.",
-          "source": "Silent Era Progressive Silent Film List",
-          "url": "https://silentera.com/PSFL/data/W/WishingRing1914.html"
-        },
-        {
-          "type": "term_expiry",
-          "note": "Cornell's chart of US copyright terms lists works first published in the US before 1931, with no conditions, as having no copyright term: public domain due to copyright expiration.",
+          "note": "The film was released in the US on November 9, 1914. Cornell's chart lists works first published in the US before 1931 as in the public domain due to copyright expiration, so the 1914 film print is public domain in the US by term.",
           "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
           "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era records a copyright of October 31, 1914 by World Film Manufacturing Company (LU3630) and a release on November 9, 1914, distributed by World Film as 'A Shubert Feature'.",
+          "source": "Silent Era Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/W/WishingRing1914.html"
         }
       ]
     },
@@ -28,7 +28,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The film is silent, so the images carry no soundtrack of their own. Any music on a modern copy is a separate recording or composition and may be protected by its own copyright or licence."
+          "note": "The film is silent, and music on modern editions is added material. Silent Era lists a Film Preservation Associates DVD (2003) with a score compiled by Rodney Sauer and performed by the Mont Alto Motion Picture Orchestra, and a Reel Classic DVD-R with a score composed and performed by Stuart Oderman. Those recordings are not cleared by the film's age.",
+          "source": "Silent Era home video listing",
+          "url": "https://silentera.com/video/wishingRingHV.html"
         }
       ]
     },
@@ -37,9 +39,15 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Silent Era credits the scenario to Maurice Tourneur, from the play 'The Wishing Ring' by Owen Davis. I could not confirm the play's publication date or its registration and renewal history, so the story layer is not marked as cleared.",
-          "source": "Silent Era Progressive Silent Film List",
-          "url": "https://silentera.com/PSFL/data/W/WishingRing1914.html"
+          "note": "The film is based on Owen Davis's play 'The Wishing Ring', which Playbill lists as opening at Daly's Theatre, New York, on January 20, 1910. A stage opening does not by itself show that the script was published, and no publication or registration record for the play text was confirmed.",
+          "source": "Playbill",
+          "url": "https://playbill.com/production/the-wishing-ringbroadway-dalys-theatre-1910"
+        },
+        {
+          "type": "research_note",
+          "note": "A further source is reported: a short story by Dorothea Deakin, described as the basis of Davis's play. Where and when the story was first published was not confirmed.",
+          "source": "Wikipedia, Dorothea Deakin",
+          "url": "https://en.wikipedia.org/wiki/Dorothea_Deakin"
         }
       ]
     },
@@ -48,43 +56,49 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "I found no active trademark tied to the title or its characters. This was not searched in a trademark database, so the layer stays undetermined."
+          "note": "No trademark database was searched, so the layer stays undetermined."
         }
       ]
     },
     "restorations": {
-      "status": "undetermined",
+      "status": "partially_protected",
       "evidence": [
         {
           "type": "research_note",
-          "note": "Silent Era says a print exists in the Library of Congress film archive (American Film Institute film collection) and that a 35mm blow-up negative was made from a British 16mm reduction print. I could not identify who made that negative or whether it added a new score or titles. If it did, those additions could be protected.",
-          "source": "Silent Era Progressive Silent Film List",
-          "url": "https://silentera.com/PSFL/data/W/WishingRing1914.html"
+          "note": "Kyle Westphal's essay says Kevin Brownlow bought a 16mm print that turned out to be the last surviving copy of the film, and that it was subsequently preserved by the Library of Congress and blown up to 35mm.",
+          "source": "Library of Congress, National Film Preservation Board essay",
+          "url": "https://www.loc.gov/static/programs/national-film-preservation-board/documents/wishing_ring.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Modern editions can add protectable material. The 2003 Film Preservation Associates DVD carries a Mont Alto Motion Picture Orchestra score. Silent Era also lists a 2017 Flicker Alley DVD-R of 'Before Hollywood, There Was Fort Lee, N.J.' that includes the film.",
+          "source": "Silent Era home video listing",
+          "url": "https://silentera.com/video/wishingRingHV.html"
         }
       ]
     }
   },
   "renewal_search": {
     "renewal_years": [],
-    "negative_result": "Renewal is irrelevant for this film. It was published in 1914, before 1923, and works from that period needed no renewal. Its copyright term has expired. No renewal search was run because none was needed.",
+    "negative_result": "No renewal search was run because the outcome does not depend on it. Cornell's chart places works first published in the US before 1931 in the public domain due to copyright expiration, with no renewal condition.",
     "diy_links": []
   },
   "watch": [
     {
       "url": "https://archive.org/details/silent-the-wishing-ring-an-idyll-of-old-england",
-      "label": "Internet Archive (full film)",
-      "quality": "Internet Archive copy (MP4 derivative of an AVI upload); the metadata lists Maurice Tourneur as director and Vivian Martin, Alec B. Francis, Chester Barnett and Gyp Williams in the cast. It gives no provenance or restoration notes."
+      "label": "Internet Archive: The Wishing Ring: An Idyll of Old England",
+      "quality": "About 60 minutes, 640x480, AVI original with an MP4 derivative. The metadata gives no source print, restoration or music credits, so do not assume any audio on it is free."
     }
   ],
-  "editorial": "The Wishing Ring: An Idyll of Old England is a silent comedy-drama released November 9, 1914 by World Film Manufacturing Company as a Shubert Feature. Maurice Tourneur directed it and wrote the scenario from Owen Davis's play. Vivian Martin plays Sally, the parson's daughter, Alec B. Francis the Earl of Bateson and Chester Barnett his son Giles. Silent Era's cast list also includes Johnny Hines as a happy boy and Gyp Williams as an orphaned dog. A creator gets an early Tourneur feature that survives, with a print in the Library of Congress film archive.\n\nThe film print is public domain in the US. It was published in 1914, and works first published in the US before 1931 are public domain due to copyright expiration (Cornell chart of US copyright terms). No renewal search was needed. Other layers are not cleared. The film adapts Owen Davis's play, and I could not confirm that play's publication or registration history, so check it before relying on the story. Any music on a modern copy is a separate work. Silent Era notes a 35mm blow-up negative made from a British 16mm reduction print, and a copy from that negative or another restoration may carry added material. Use the images with your own score or one you have cleared.",
+  "editorial": "The Wishing Ring: An Idyll of Old England is Maurice Tourneur's romantic comedy for World Film, shot in Fort Lee, New Jersey, and released on November 9, 1914. Vivian Martin plays a poor parson's daughter who schemes to reconcile an earl with his wayward son, played by Alec B. Francis and Chester Barnett, and a dog called Gyp Williams gets fourth billing. It survived through a 16mm print that Kevin Brownlow came across in a defunct film library and later bought, and it was then preserved by the Library of Congress. For a creator it offers a proscenium-and-curtain opening, open-air staging and Tourneur's layered deep compositions.\n\nThe 1914 film print is public domain in the US because its term has expired. The trap is the music: editions such as the 2003 Film Preservation Associates DVD carry modern scores that you may not lift along with the pictures. The story is a separate question. It comes from Owen Davis's 1910 stage play, reportedly based in turn on a Dorothea Deakin short story, and the publication history of neither text was confirmed here. Reuse the images with your own or separately cleared music, and research both texts before building a new adaptation from them.",
   "faq": [
     [
-      "Can I reuse the 1914 film footage of The Wishing Ring in the US?",
-      "Yes for the film print. It was published in 1914, and works first published in the US before 1931 are public domain due to copyright expiration (Cornell chart of US copyright terms). Check separately for any added score, titles or other new material in the copy you use."
+      "Can I put a clip of The Wishing Ring in my own video in the US?",
+      "Yes for the images from the 1914 film, whose US copyright term has expired. Mute or replace the music unless you have cleared it, since modern editions carry added scores, and leave out any other material an edition has added."
     ],
     [
-      "Is the story free to adapt too?",
-      "Not confirmed. The film is based on Owen Davis's play, and I could not verify that play's publication or registration history. Check it before making a new adaptation of the story itself."
+      "Can I write a new stage or screen version of the story?",
+      "That is not cleared here. The film adapts Owen Davis's 1910 play, which is reported to draw on a Dorothea Deakin short story, and the publication and copyright history of those texts was not confirmed. Check both before adapting from them."
     ]
   ]
 }
