@@ -1,0 +1,110 @@
+{
+  "id": "the-heiress-1949",
+  "title": "The Heiress",
+  "year": 1949,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry on printed page 122: 'The Heiress. By Paramount Pictures, Inc. © 28Dec49; […] EMKA Division of Universal City Studios, Inc. (PWH); 3Jan77; R650842.' The original registration number is omitted here because the searchable scan text prints it without a class prefix and it was not checked against the page image. The 28 December 1949 date matches the film's wide release date.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977 (archive.org)",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A US work published 1931–1963 with notice and renewed has a term of 95 years after publication. For a film published in 1949, that runs through the end of 2044.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's music is credited to Aaron Copland, who won the Academy Award for Best Scoring of a Dramatic or Comedy Picture for it. Any separate registrations or renewals for the music as a composition were not checked.",
+          "source": "Wikipedia, The Heiress (film)",
+          "url": "https://en.wikipedia.org/wiki/The_Heiress"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The motion picture was renewed on 3 January 1977 (R650842). This entry supports the film's renewal only; the score as heard on the soundtrack is treated here as part of that film.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977 (archive.org)",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Henry James's novel Washington Square dates from 1880, and works published in the US before 1931 are in the public domain. This covers the novel only, not the later stage adaptation or the film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's screenplay is by Augustus and Ruth Goetz, based on their 1947 stage play adapted from Washington Square. The screenplay as filmed is treated here as part of the renewed motion picture. The play's own renewal was not checked: no drama renewal volume or renewal database was searched for it.",
+          "source": "Wikipedia, The Heiress (film)",
+          "url": "https://en.wikipedia.org/wiki/The_Heiress"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Criterion Collection edition uses a 4K transfer from a 35mm duplicate negative and includes supplements, among them a conversation between Jay Cocks and Farran Smith Nehme and an essay by Pamela Hutchinson. The underlying film remains protected. The copyright status of the individual supplements was not checked.",
+          "source": "High-Def Watch review of the Criterion edition",
+          "url": "https://highdefwatch.com/post/the-heiress-the-criterion-collection-brilliant-classic-receives-a-brilliant-restoration"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1976,
+      1977,
+      1978
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “The Heiress” for related records",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — find the 1977 Motion Pictures volume (renewal R650842, page 122)",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records — search by title or author name",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Heiress is William Wyler's 1949 Paramount drama, written by Augustus and Ruth Goetz from their own stage play, which they adapted from Henry James's Washington Square. Olivia de Havilland plays Catherine Sloper, with Montgomery Clift as her suitor Morris Townsend and Ralph Richardson as her father, Dr. Austin Sloper. It won four Academy Awards, including Best Actress for de Havilland and a scoring award for Aaron Copland.\n\nThe film is not in the public domain. It was renewed on 3 January 1977, number R650842, in the name of the EMKA Division of Universal City Studios, and its term runs through the end of 2044. The trap is the source: James's novel is free to adapt, but that does not free the Goetzes' dialogue and dramatic changes as filmed, Copland's recorded score, or the film's footage. A new version should be built from the novel itself.",
+  "faq": [
+    [
+      "Can I use clips or stills from The Heiress (1949)?",
+      "Not as public-domain material. The film's copyright was renewed in 1977 and its term runs through the end of 2044. Use needs permission from the rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I write my own adaptation of the story?",
+      "You can adapt Henry James's 1880 novel Washington Square, which is in the public domain in the US. Do not borrow lines, scenes or changes that originate in the Goetzes' play or screenplay, or music from Copland's score."
+    ]
+  ]
+}
