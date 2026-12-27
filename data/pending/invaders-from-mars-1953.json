@@ -1,0 +1,171 @@
+{
+  "id": "invaders-from-mars-1953",
+  "title": "Invaders from Mars",
+  "year": 1953,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000084236, registered 2 March 1981: 'Invaders from Mars. By National Pictures Corporation.', claimant Wade H. Williams 3d (PWH). It renews LP0000002655, dated 8 April 1953.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000084236&field_type=keyword"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000125624, registered 27 July 1981: 'Invaders from Mars. By National Pictures Corporation.', claimant Richard L. Rosenfeld (PWH). It also renews LP0000002655. Two renewals with different claimants are therefore on record; this dossier does not judge the validity of either. A 1953 work published with notice and renewed has a 95-year term, running through the end of 2048.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7023099"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Original registration: 'INVADERS FROM MARS. National Pictures Corp. Released by Twentieth Century-Fox Film Corp., 1953. 77 min., sd., color'; © National Pictures Corp., 8 April 1953, LP2655. This identifies the renewed registration as the Menzies feature.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1953",
+          "url": "https://archive.org/details/catalogofcopyrig371213lib"
+        },
+        {
+          "type": "research_note",
+          "note": "Recorded document V1823P009, 'Assignment of rights', from Sara Alperson to Wade H. Williams 3d, citing LP2655. Executed 15 December 1980, recorded 29 December 1980.",
+          "source": "US Copyright Office public records, V1823P009",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V1823P009&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "Recorded document V1842P182, 'Sales agreement', between Richard L. Rosenfeld & Grafton House (first party) and Wade H. Williams 3d (second party), titled 'Invaders from Mars'. Executed 1 January 1976, recorded 7 April 1981.",
+          "source": "US Copyright Office public records, V1842P182",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V1842P182&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "Recorded document V2005P917, 'Agreement', between Edward L. Alperson, Jr. (first party) and Wade H. Williams 3d (second party), titled 'Invaders from Mars'. Executed 17 May 1983, recorded 31 May 1983.",
+          "source": "US Copyright Office public records, V2005P917",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V2005P917&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "Document V15035D376, an assignment recorded 29 May 2025, lists the film and cites LP0000002655 and RE0000084236. The data retrieved did not show the parties or execution date.",
+          "source": "US Copyright Office public records, V15035D376",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000084236&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "Document V15035D451, an exclusive license recorded 2 June 2025, lists the film and cites LP0000002655 and RE0000084236. The data retrieved did not show the parties or execution date.",
+          "source": "US Copyright Office public records, V15035D451",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000084236&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "Term rule: works published 1931 through 1963 with notice and renewed are protected for 95 years after publication.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The film was registered as a sound motion picture and that registration was renewed, so the recorded soundtrack as part of the film is treated as protected with it. No separate search for the music as a musical composition was made.",
+          "source": "US Copyright Office public records, RE0000125624",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7023099"
+        },
+        {
+          "type": "research_note",
+          "note": "The 1953 catalog entry credits the music to Raoul Kraushaar.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1953",
+          "url": "https://archive.org/details/catalogofcopyrig371213lib"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The story and dialogue as expressed in the film fall under the renewed motion picture copyright.",
+          "source": "US Copyright Office public records, RE0000125624",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7023099"
+        },
+        {
+          "type": "research_note",
+          "note": "Screenplay by Richard Blake, from a story treatment by John Tucker Battle based on a dream his wife recounted to him. The separate rights status of the treatment was not researched.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Invaders_from_Mars_(1953_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was made, so this dossier does not say whether any mark exists in the title or the Martian designs.",
+          "source": "Research for this dossier",
+          "url": "https://en.wikipedia.org/wiki/Invaders_from_Mars_(1953_film)"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Ignite Films restored the film in collaboration with the UCLA Film & Television Archive and the George Eastman Museum; the National Film and Sound Archive of Australia is also credited. The underlying film is still protected, and any new material in the edition may carry its own rights.",
+          "source": "UCLA Film & Television Archive",
+          "url": "https://cinema.ucla.edu/events/invaders-from-mars-04-09-23"
+        },
+        {
+          "type": "research_note",
+          "note": "The Ignite 4K and Blu-ray edition includes featurettes and a restoration trailer, plus the European observatory sequence and European ending.",
+          "source": "Film Freak Central disc review",
+          "url": "https://filmfreakcentral.net/2023/02/invaders-from-mars-1953/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1980,
+      1981,
+      1982
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Invaders from Mars”, ~1980, 1981, 1982)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/invaders-from-mars",
+      "label": "Invaders from Mars (1953) trailer only, not the feature",
+      "quality": "trailer"
+    }
+  ],
+  "editorial": "Invaders from Mars is William Cameron Menzies's 1953 science fiction feature, produced by National Pictures Corp. and released by Twentieth Century-Fox. Edward L. Alperson is the producer named in the copyright catalog. A boy, played by Jimmy Hunt, sees a saucer descend into the sandpit area behind his home, and people around him, including his parents, are turned into the Martians' instruments. That child's-eye paranoia and Menzies's design are what make it tempting to borrow from.\n\nThe trap is assuming that an independent production from the 1950s was never renewed. This one was, and twice over on the record: the April 1953 registration, LP2655, was renewed in March 1981 as RE0000084236 by claimant Wade H. Williams 3d, and again in July 1981 as RE0000125624 by claimant Richard L. Rosenfeld. The film is protected through 2048. Later documents are recorded too, including an assignment and an exclusive license from 2025, so neither 1981 claimant should be assumed to control the rights today. A second wrinkle is that there is more than one cut. The British release expanded the observatory sequence and replaced the American dream ending, and modern discs can carry that material alongside the restored feature.",
+  "faq": [
+    [
+      "Is Invaders from Mars (1953) in the public domain in the US?",
+      "No. Its copyright was renewed in 1981 (RE0000084236 and RE0000125624), and the 95-year term runs through the end of 2048. Copying clips, stills taken from the film or its soundtrack generally needs permission unless an exception such as fair use applies."
+    ],
+    [
+      "Who do I ask for a license?",
+      "Start with the Copyright Office public records. Two renewals name different claimants: Wade H. Williams 3d (RE0000084236) and Richard L. Rosenfeld (RE0000125624). Recorded documents involving Williams include V1823P009 (from Sara Alperson, recorded 1980), V1842P182 (with Rosenfeld and Grafton House, recorded 1981) and V2005P917 (with Edward L. Alperson, Jr., recorded 1983). Also obtain the 2025 assignment V15035D376 and exclusive license V15035D451, which cite RE0000084236, to see who the parties are and what was transferred. Confirm the present holder before relying on any one name. A restored edition may also require permission from whoever made the restoration."
+    ]
+  ]
+}

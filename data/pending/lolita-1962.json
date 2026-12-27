@@ -1,0 +1,113 @@
+{
+  "id": "lolita-1962",
+  "title": "Lolita",
+  "year": 1962,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Cornell's chart: a work published in the US from 1931 through 1963 with notice is in the public domain if its copyright was not renewed, and runs 95 years from publication if it was. No renewal search has been completed for this film, and its renewal status is unknown.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Renewals filed from 1978 onward are searched in the Copyright Office's Public Records System. A renewal for this film would fall in that period, so that database is the place to settle the question.",
+          "source": "The Online Books Page, Catalog of Copyright Entries guide",
+          "url": "https://onlinebooks.library.upenn.edu/cce/"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikimedia Commons tags a trailer for the film as public domain for non-renewal. That is an uploader-side licensing tag on the trailer, cites no renewal search result, and is not proof about the feature.",
+          "source": "Wikimedia Commons, Lolita (1962) trailer file",
+          "url": "https://commons.wikimedia.org/wiki/File:Lolita_(1962)_-_Trailer.webm"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Nelson Riddle scored the film and Bob Harris wrote the Lolita theme. The recorded soundtrack as part of the film follows the film's unresolved status. The compositions and any separate record releases may carry their own copyrights, which were not traced.",
+          "source": "TCM article on Lolita",
+          "url": "https://www.tcm.com/articles/12484/lolita"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts Vladimir Nabokov's novel, first published in Paris by Olympia Press in 1955, with a US edition from Putnam in 1958.",
+          "source": "Cornell University Library exhibition, Publishing Lolita",
+          "url": "https://exhibits.library.cornell.edu/lolita/feature/publishing-lolita"
+        },
+        {
+          "type": "research_note",
+          "note": "Standard Ebooks states that the 1955 novel will enter the US public domain on 1 January 2051.",
+          "source": "Standard Ebooks, Lolita",
+          "url": "https://standardebooks.org/ebooks/vladimir-nabokov/lolita"
+        },
+        {
+          "type": "research_note",
+          "note": "Stewart v. Abend: so long as a pre-existing work remains out of the public domain, unauthorized use of it through a derivative film is infringing. A derivative copyright covers only the new material.",
+          "source": "Stewart v. Abend, 495 U.S. 207 (1990)",
+          "url": "https://www.law.cornell.edu/supremecourt/text/495/207"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A restoration that faithfully reproduces an existing film does not gain new copyrightable material, while newly added material can be protected. No specific modern edition of this film was examined for additions.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2026",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2026/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1989,
+      1990
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records, renewals filed 1978 or later (search “Lolita”, 1989 and 1990)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/lolita1962",
+      "label": "Lolita (1962) trailer on the Internet Archive",
+      "quality": "Trailer only, black and white, about 1 minute"
+    }
+  ],
+  "editorial": "Stanley Kubrick's Lolita is a US–British production, made with producer James B. Harris and released by Metro-Goldwyn-Mayer. Kubrick shot the vast majority of it at Elstree Studios in England, with filming starting in November 1960, and the picture premiered at Loew's State in New York on June 13, 1962. Vladimir Nabokov received the screenplay credit for adapting their own novel, Nelson Riddle wrote the score, and Bob Harris supplied the main theme. For a video essayist or a documentary maker, it is primary footage for how a notorious book reached the screen under early-1960s censorship pressure.\n\nThe trap is the novel. Whatever the renewal records show for the film itself, which this dossier leaves undetermined, Lolita the book is still protected in the United States, with public domain entry given as January 1, 2051. Under Stewart v. Abend, a lapsed film copyright would not by itself let you reuse scenes, dialogue or characters that carry Nabokov's protected story. A trailer tagged as public domain online does not answer either question for the feature.",
+  "faq": [
+    [
+      "Can I upload or re-release the whole 1962 film?",
+      "Not on the strength of this dossier. The film's renewal status is undetermined, and the Nabokov novel it adapts is still protected, so plan on getting permission from the rights holders of both."
+    ],
+    [
+      "Can I use the trailer or short clips in a video essay?",
+      "A trailer copy is on the Internet Archive, and Wikimedia Commons tags a trailer as public domain for non-renewal, but that tag is not a verified Copyright Office finding and does not clear the novel or the music. Short clips used for criticism or commentary may qualify as fair use, which depends on how much you use and what you do with it."
+    ]
+  ]
+}
