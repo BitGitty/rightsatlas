@@ -1,0 +1,109 @@
+{
+  "id": "mon-oncle-antoine-1971",
+  "title": "Mon oncle Antoine",
+  "year": 1971,
+  "country": "CA",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000671494, dated 8 July 1999: 'Mon oncle Antoine; motion picture.' Claimant: National Film Board of Canada (PWH). It is a renewal of PA0000951250, which is the registration for this film.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7557408"
+        },
+        {
+          "type": "research_note",
+          "note": "PA0000951250, dated 9 July 1999, is titled 'Mon oncle antoine = Silent night', names the National Film Board of Canada production and Claude Jutra's film, lists the Board as employer for hire, and gives first publication as 20 October 1971. The renewal record shows a different date, 19 December 1971, beside this number; both fall in 1971.",
+          "source": "US Copyright Office Public Records System, search API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=PA0000951250&page_number=1&records_per_page=10"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Canada. A 1971 Canadian film was still within its Canadian term on 1 January 1996, and its full US term had not expired. Any loss of US copyright for failure to meet US formalities would therefore be covered by URAA restoration under 17 U.S.C. 104A. A renewal is also on record. With a 95-year term from 1971, US protection runs through the end of 2066.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.copyright.gov/title17/92chap1.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Sound film with music by Jean Cousineau. The soundtrack as released is part of the motion picture, which is under US copyright. Separate ownership of the musical composition was not researched.",
+          "source": "National Film Board of Canada film page",
+          "url": "https://nfb.ca/film/mon_oncle_antoine"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Canadian Encyclopedia describes the film as based on an autobiographical screenplay by Clément Perron and lists an Original Screenplay award for Perron. No earlier literary source is named. The screenplay as embodied in the film is not free to reuse.",
+          "source": "The Canadian Encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/mon-oncle-antoine"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out, and no active mark for the title or characters is known."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Criterion Collection released a two-disc collector's edition in 2008. What that edition adds, and who holds rights in any additions, was not confirmed. The underlying film remains protected in any edition.",
+          "source": "The Canadian Encyclopedia",
+          "url": "https://www.thecanadianencyclopedia.ca/en/article/mon-oncle-antoine"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1998,
+      1999,
+      2000
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Mon oncle Antoine”, ~1998, 1999, 2000)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Mon oncle Antoine is Claude Jutra's National Film Board of Canada feature, written by Clément Perron and photographed by Michel Brault. It is set on Christmas Eve in a small Quebec mining community, where Jacques Gagnon plays the boy Benoît and Jean Duceppe his uncle Antoine. A second thread follows Jos Poulin, who quits the asbestos mine after an argument with an English-speaking foreman and leaves to work in a logging camp. For an editor or essayist, it offers winter village life, mine labor and a coming-of-age story in one French-language film.\n\nThe trap is assuming that a Canadian government-agency film from 1971 slipped out of US copyright. The Copyright Office records show the National Film Board of Canada renewing it on 8 July 1999 (RE0000671494), with a registration for the film itself (PA0000951250) dated the next day. The picture, soundtrack and screenplay are not free to reuse in the United States, and the 95-year term runs through the end of 2066. Clips need permission or a defensible fair use.",
+  "faq": [
+    [
+      "Can I use clips from Mon oncle Antoine in my own video?",
+      "Not as public domain material. The film is under US copyright, with a renewal by the National Film Board of Canada on record, so reuse needs a license or must qualify as fair use. That covers the images, Jean Cousineau's music as heard on the soundtrack, and the dialogue."
+    ],
+    [
+      "It was made by the National Film Board of Canada. Doesn't that make it free, like US government films?",
+      "No. The US rule that denies copyright to federal government works applies to works of the United States government, not to those of a Canadian agency. The Board is recorded as the claimant for this film."
+    ]
+  ]
+}

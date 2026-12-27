@@ -1,0 +1,121 @@
+{
+  "id": "neighbours-1952",
+  "title": "Neighbours",
+  "year": 1952,
+  "country": "CA",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Canada (National Film Board of Canada production, 1952), listed by WIPO as a Berne party from 1928. Crown copyright in Canada covered the rest of the year of first publication plus 50 years, so a 1952 NFB film was still protected there on 1 January 1996. If US copyright had lapsed for a formality such as non-renewal, URAA restored it, provided the film was first published in an eligible country and not published in the US within 30 days of that first publication. The US release date is not established. A restored term would run for 95 years from 1952, through 31 December 2047.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Canada appears in WIPO Lex's Berne Convention table with a date of 10 April 1928.",
+          "source": "WIPO Lex, Berne Convention contracting parties",
+          "url": "https://www.wipo.int/wipolex/en/treaties/ShowResults?search_what=C&treaty_id=15"
+        },
+        {
+          "type": "research_note",
+          "note": "Reproduces Copyright Act s. 12: Crown copyright continues for the rest of the calendar year of first publication and for fifty years after it.",
+          "source": "Innovation, Science and Economic Development Canada, About copyright",
+          "url": "https://ised-isde.canada.ca/site/ised/en/terms-and-conditions/about-copyright"
+        },
+        {
+          "type": "research_note",
+          "note": "Works from 1931 through 1977 published solely abroad without US formalities, and not public domain at home on 1 January 1996, carry a term of 95 years from publication. The chart notes special cases.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "Searched on 27 December 2026: Copyright Office Public Records keyword queries 'neighbours mclaren', 'neighbors international film bureau' and 'neighbours national film board', with no date filter. The Copyright Office gives the online system's coverage as 1898-1945 and 1978 to the present, so it includes renewals recorded in 1979-1980 but not original registrations from 1952. No registration or renewal for this film was returned. The hits were records for a different film, 'Bird neighbours', and a 1997 registration titled 'Loops & other titles'. The Catalog of Copyright Entries and the Virtual Card Catalog were not checked.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The NFB credits Norman McLaren with the music and Clarke Daprato with sound. The soundtrack is treated here as part of the film, following the same restored-copyright analysis as the picture.",
+          "source": "National Film Board of Canada collection page",
+          "url": "https://collection.nfb.ca/film/neighbours_voisins"
+        },
+        {
+          "type": "research_note",
+          "note": "Describes the accompaniment as synthetic music drawn directly on the film base, plus sound effects.",
+          "source": "ACMI collection record",
+          "url": "https://www.acmi.net.au/works/70804"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The NFB credits list McLaren as director and producer, and the page names no literary source. The action is treated here as part of the film, with the same status as the picture.",
+          "source": "National Film Board of Canada collection page",
+          "url": "https://collection.nfb.ca/film/neighbours_voisins"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "An NFB blog post says the NFB completely restored this work in 2006 and released it in a seven-DVD Master's Edition box set. It was not established whether that restoration added separately protectable material.",
+          "source": "NFB Blog, Neighbours: The NFB's Second Oscar Winner (2011)",
+          "url": "https://blog.nfb.ca/?p=4942"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records: renewals recorded 1978 or later (search “Neighbours” and “Neighbors”, around 1979-1980)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (1891-1978) on archive.org: check for an original 1952 registration",
+        "url": "https://archive.org/details/copyrightrecords"
+      },
+      {
+        "label": "US Copyright Office Virtual Card Catalog (1870-1977)",
+        "url": "https://www.copyright.gov/vcc/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Neighbours is Norman McLaren's anti-war short for the National Film Board of Canada, in which two neighbours fall out over a flower growing on the line between their properties. McLaren animated live actors, Jean-Paul Ladouceur and Grant Munro, frame by frame, in a film that popularized the technique known as pixillation, and created its synthetic soundtrack by painting directly onto the film. It won an Academy Award for documentary short subject. According to the NFB, an American educational distributor removed a sequence it felt was too violent, and in 1967 McLaren decided to restore the film to its original length.\n\nThe trap is assuming that an old short with no renewal in sight is free to reuse. Neighbours is Canadian and was still protected at home on 1 January 1996, so a lapse in US formalities would likely have been reversed by the Uruguay Round Agreements Act, leaving US protection through 2047. One condition remains to be confirmed: restoration does not apply if the film was published in the US within 30 days of its first publication abroad. Treat picture, sound and action as protected and ask the NFB for a licence. The NFB's terms require written authorization for uses other than private ones.",
+  "faq": [
+    [
+      "Can I put clips from Neighbours in my own video?",
+      "Do not treat it as public domain. The picture and soundtrack are likely under restored US copyright, so get written permission from the National Film Board of Canada unless your use qualifies under an exception such as fair use."
+    ],
+    [
+      "I found no US renewal. Doesn't that make it free?",
+      "Not by itself. For a Canadian film still protected at home on 1 January 1996, URAA can restore a US copyright lost through non-renewal. The main condition still to check here is that it was not published in the US within 30 days of its first publication in Canada."
+    ]
+  ]
+}
