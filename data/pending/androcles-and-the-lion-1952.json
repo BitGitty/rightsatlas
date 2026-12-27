@@ -1,0 +1,103 @@
+{
+  "id": "androcles-and-the-lion-1952",
+  "title": "Androcles and the Lion",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000049410, dated 1980-02-11, claimant City Entertainment Corporation (PWH). Original registration LP0000002176, dated 1952-10-30. Title statement: 'Androcles and the lion. By R K O Pictures, Inc., screen adaptation by Chester Erskine & Ken Englund.' Record type: motion picture.",
+          "source": "US Copyright Office Public Records System, record voyager_6946886",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6946886"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed copyright secured before 1978 lasts 95 years and runs to the end of the calendar year. Counting from the 1952 registration, protection runs through 31 December 2047.",
+          "source": "US Copyright Office Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The recorded soundtrack of this sound film, with music credited to Friedrich Hollaender, is treated as sharing the status of the renewed motion picture (RE0000049410). No separate registration for the music was researched.",
+          "source": "US Copyright Office Public Records System, record voyager_6946886",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6946886"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Bernard Shaw's play 'Androcles and the Lion' was in print by 1916. US works published before 1931 are out of copyright by expiry of term. This covers Shaw's play, not the material added by the 1952 screen adaptation.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Library of Congress copy of 'Androcles and the lion', with the publisher statement 'New York, Brentano's 1916'.",
+          "source": "Internet Archive scan contributed by the Library of Congress",
+          "url": "https://archive.org/details/androcleslion00sha"
+        },
+        {
+          "type": "research_note",
+          "note": "London edition of 'Androcles and the lion; Overruled; Pygmalion', Constable and Co., dated 1916.",
+          "source": "Internet Archive book scan",
+          "url": "https://archive.org/details/androcleslionove00shawrich"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Androcles and the Lion”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "RKO's Androcles and the Lion is Gabriel Pascal's production of the Bernard Shaw play, directed by Chester Erskine from a screenplay by Erskine and Ken Englund. Jean Simmons, Victor Mature, Alan Young, Robert Newton and Maurice Evans lead the cast, with music by Friedrich Hollaender. The picture was registered on 30 October 1952 and renewed on 11 February 1980 in favor of City Entertainment Corporation, so its US copyright runs through the end of 2047.\n\nThe opening for a creator is Shaw's play, which is out of US copyright: you can stage, adapt or film the tailor Androcles and his lion from the early printed text. The trap is treating the 1952 movie as free because its source is. Footage, soundtrack and whatever Erskine and Englund added to Shaw remain protected, so work from the book and keep the film's dialogue changes, performances and images out of your version unless you have a license.",
+  "faq": [
+    [
+      "Can I use clips from the 1952 film without permission?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1980 (RE0000049410) and runs through 31 December 2047 in the US. Unless an exception such as fair use applies, you need a license from the current rights holder. The 1980 claimant may not be the owner today, so check later transfers in the Copyright Office records."
+    ],
+    [
+      "Can I make my own version of Androcles and the Lion?",
+      "Yes, in the US you can adapt Shaw's play, which was in print by 1916 and is out of copyright by term. Take your material from Shaw's text, not from the 1952 screenplay. This answer covers US copyright only."
+    ]
+  ]
+}
