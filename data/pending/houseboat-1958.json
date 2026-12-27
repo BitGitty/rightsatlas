@@ -1,0 +1,115 @@
+{
+  "id": "houseboat-1958",
+  "title": "Houseboat",
+  "year": 1958,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000292436, dated 10 April 1986: 'Houseboat. By Paramount Pictures Corporation & Scribe Productions', type Motion Pictures, claimant Paramount Pictures Corporation (PWH). It renews LP0000012426, registered 17 November 1958. The values were read from the Copyright Office public records data service; the record page itself returned HTTP 503 on 27 December 2026.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7188886"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office public records data response for RE0000292436: one hit, matching the film title, claimant, 1986 renewal date and original registration LP0000012426.",
+          "source": "US Copyright Office public records data service",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000292436&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed is protected for 95 years after publication, running to the end of the calendar year. For a 1958 film that runs through 2053, with public domain status from 1 January 2054.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000276593, dated 2 January 1986: 'Houseboat. m George Duning', a music registration noted 'Score', claimant Famous Music Corporation (PWH). It renews EU0000522229, registered 29 April 1958. The values were read from the Copyright Office public records data service; the record page itself returned HTTP 503 on 27 December 2026.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7173241"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office public records data response for RE0000276593: one hit, showing George Duning as author and Famous Music Corporation as claimant. The recorded soundtrack is also part of the renewed film.",
+          "source": "US Copyright Office public records data service",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000276593&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "The songs 'Almost in Your Arms' (sung by Sam Cooke) and 'Bing! Bang! Bong!' (sung by Sophia Loren) are credited to Jay Livingston and Ray Evans. Their separate song registrations and renewals were not checked.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Houseboat_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Betsy Drake wrote the original script, which was then rewritten; Drake was not credited. Melville Shavelson and Jack Rose received an Academy Award nomination for Best Story and Screenplay Written Directly for the Screen. No earlier published source for the story was identified.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Houseboat_(film)"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "The story and dialogue as they appear in the film are covered by the film's renewal, RE0000292436.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7188886"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1985,
+      1986,
+      1987
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Houseboat”, ~1985, 1986, 1987)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Houseboat is Melville Shavelson's 1958 comedy with Cary Grant as Tom Winters and Sophia Loren as Cinzia Zaccardi, produced by Jack Rose, released through Paramount and shot by Ray June in Technicolor and VistaVision. Betsy Drake wrote the original script, which was rewritten without credit to Drake, and the screenplay credited to Shavelson and Rose was nominated for an Academy Award. It is an obvious source for anyone cutting a piece on Grant, Loren or late-1950s studio romantic comedy.\n\nThe footage is not free to reuse. The film was registered on 17 November 1958, and Paramount Pictures Corporation renewed it on 10 April 1986 under RE0000292436, which keeps it protected in the US through 2053. George Duning's score has its own renewal, filed by Famous Music in January 1986. A full copy of the feature uploaded to the Internet Archive in 2024 does not change either record, so finding the film online is no permission to use it.",
+  "faq": [
+    [
+      "Can I use clips from Houseboat in my own video?",
+      "Not on a public-domain basis. The film's copyright was renewed in 1986 and runs through 2053. You need permission from the current rights holder, or a use that qualifies as fair use on its own facts."
+    ],
+    [
+      "Can I use the music or songs separately from the picture?",
+      "No public-domain route was found. George Duning's score was renewed in 1986 by Famous Music Corporation. The Livingston and Evans songs, including 'Almost in Your Arms', were not checked separately, so do not treat them as free."
+    ]
+  ]
+}
