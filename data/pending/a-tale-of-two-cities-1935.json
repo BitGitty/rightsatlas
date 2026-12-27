@@ -1,0 +1,104 @@
+{
+  "id": "a-tale-of-two-cities-1935",
+  "title": "A Tale of Two Cities",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips), 1962, renewal registrations: 'A TALE OF TWO CITIES, a photoplay in thirteen reels by Metro-Goldwyn-Mayer Corp. © 16Dec35; L6057. Metro-Goldwyn-Mayer, Inc. (PWH); 20Dec62; RZ07015.' The title, studio, year and length in reels identify this feature.",
+          "source": "Catalog of Copyright Entries, 1962, Motion Pictures and Filmstrips (archive.org scan)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and renewed has a term of 95 years from publication. Counting from the 1935 registration date, protection runs through 31 December 2030 and the film enters the US public domain on 1 January 2031.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Herbert Stothart is credited with the music. The recorded soundtrack is part of the sound film whose copyright was renewed (L6057, RZ07015), so it is treated as sharing the film's status. Separate registrations for individual music cues were not searched.",
+          "source": "Wikipedia, A Tale of Two Cities (1935 film)",
+          "url": "https://en.wikipedia.org/wiki/A_Tale_of_Two_Cities_(1935_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Charles Dickens's novel A Tale of Two Cities was published in 1859. US copyright has expired by term for works published that long ago. This covers the novel only, not the new expression in MGM's 1935 screenplay and film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Confirms the 1859 publication date and Dickens's authorship.",
+          "source": "Project Gutenberg eBook no. 98",
+          "url": "https://www.gutenberg.org/ebooks/98"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Archive issued the film on Blu-ray in 2021, from a new 2K master with a restored mono DTS-HD Master Audio track, plus extras including a 1942 Lux Radio Theatre broadcast. Whether the restoration work carries any separate new copyright was not determined. The film on the disc is still protected, and the extras have their own rights status.",
+          "source": "HighDefWatch review of the Warner Archive Blu-ray",
+          "url": "https://www.highdefwatch.com/post/love-and-revenge-take-the-lead-in-a-tale-of-two-cities-warner-archive"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962,
+      1963,
+      1964
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “A Tale of Two Cities”, ~1962, 1963, 1964)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Metro-Goldwyn-Mayer's 1935 A Tale of Two Cities was produced by David O. Selznick and directed by Jack Conway from a screenplay by W. P. Lipscomb and S. N. Behrman. Ronald Colman plays Sydney Carton opposite Elizabeth Allan's Lucie Manette, with Basil Rathbone, Edna May Oliver and Blanche Yurka in support and Herbert Stothart's music. It premiered in New York on December 15, 1935, and its storming of the Bastille, staged with a huge crowd, is an obvious draw for anyone cutting together images of revolution.\n\nThe trap is that the 1859 novel is free while this film is not. MGM's registration of December 16, 1935 (L6057) was renewed on December 20, 1962 (RZ07015), which keeps the picture protected through the end of 2030. You can write, stage or film your own version from Dickens's text today, but do not lift MGM's footage, soundtrack or the screenplay's own additions on the strength of the book's age.",
+  "faq": [
+    [
+      "Can I use clips from the 1935 A Tale of Two Cities in my own video?",
+      "Not as public-domain material. The copyright was renewed in 1962 and runs through December 31, 2030. Before then you need permission from the rights holder or a use that qualifies under an exception such as fair use."
+    ],
+    [
+      "Can I adapt the story of Sydney Carton without clearing the MGM film?",
+      "Yes, if you work from Dickens's 1859 novel, which is in the US public domain. Keep out dialogue, scenes, designs and music that originate in the 1935 film and are not in the book."
+    ]
+  ]
+}

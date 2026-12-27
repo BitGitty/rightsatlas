@@ -1,0 +1,96 @@
+{
+  "id": "beau-geste-1939",
+  "title": "Beau Geste",
+  "year": 1939,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal registration: 'BEAU GESTE, a photoplay in twelve reels by Paramount Pictures. © 15Sep39; LP9143, Emka, division of Universal City Studios, Inc. (PWH); 3Oct66; R394797.' The studio, date and reel-length description identify this as the 1939 Paramount film.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, 1966",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published 1931-1963 with notice and a renewed copyright is protected for 95 years from publication. For a 1939 film that runs through the end of 2034, so it enters the US public domain on 1 January 2035.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Alfred Newman is credited with the musical score. The recorded track is part of this sound film and is treated as sharing the renewed film's protection. No separate search was made for registrations or renewals of the music itself.",
+          "source": "Emanuel Levy review of Beau Geste (1939)",
+          "url": "https://emanuellevy.com/review/beau-geste-1939/"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "P. C. Wren's novel Beau Geste was published in 1924. Works published before 1931 are in the US public domain by expiry of term. This covers the novel, not material first added by the 1939 screenplay.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scanned copy of Percival Christopher Wren's Beau Geste, published by John Murray, dated 1924.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/beaugeste029435mbp"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Lorber released a Blu-ray on 7 April 2020, described in this review as a new 4K encoding, with a commentary by William Wellman Jr. and Frank Thompson. The underlying film is still protected, and the commentary is additional material that should not be assumed reusable.",
+          "source": "CineSavant review, Trailers From Hell",
+          "url": "https://trailersfromhell.com/cinesavant/beau-geste/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967,
+      1968
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, 1966 (look for “Beau Geste”, renewal R394797)",
+        "url": "https://archive.org/details/catalogofc19663201213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Paramount's 1939 Beau Geste, produced and directed by William A. Wellman, puts Gary Cooper, Ray Milland and Robert Preston in the French Foreign Legion as the Geste brothers, with Brian Donlevy as Sergeant Markoff, Susan Hayward as Isobel and a score by Alfred Newman. The film is still under copyright: it was registered as LP9143 on 15 September 1939 and renewed in October 1966 by Emka, a division of Universal City Studios, as R394797. It is due to enter the US public domain on 1 January 2035.\n\nThe usable material today is P. C. Wren's 1924 novel, which is out of US copyright. A new adaptation can take the Geste brothers and their Foreign Legion story from the book. The trap is taking them from Wellman's film instead: its footage, soundtrack and any dialogue or staging it added to the novel remain protected. Paramount had also released a silent film of the book in 1926, with Ronald Colman as Beau. That version is a separate work from the 1939 remake and old enough to be out of US copyright by term, although music or other additions on a modern copy of it need their own check.",
+  "faq": [
+    [
+      "Can I use clips from the 1939 Beau Geste in my project?",
+      "Not on public domain grounds. The copyright was renewed in 1966 and runs through the end of 2034, so reuse before then needs permission from the rights holder or a valid fair use argument."
+    ],
+    [
+      "Can I adapt the Beau Geste story without licensing the film?",
+      "In the United States, yes, if you work from Wren's 1924 novel, which is in the public domain. Do not copy anything that first appears in the 1939 film, and check the law separately for distribution outside the US. Trademark status for the title has not been determined."
+    ]
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "lifeboat-1944",
+  "title": "Lifeboat",
+  "year": 1944,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal R521439, dated 17 January 1972, for LIFEBOAT, a photoplay in 11 reels by Twentieth Century-Fox Film Corp., originally copyrighted 28 January 1944. The entry matches this film and the renewal falls before the 28th anniversary.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1972",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives a term of 95 years after publication for works published 1931-1963 with notice and renewed. For a 1944 film that term runs through the end of 2039.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the renewed photoplay, so it shares the film's protected status. This entry is for the film; no separate renewal of the music as a musical composition was searched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1972 (R521439)",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Hugo W. Friedhofer, with Emil Newman as musical director. The narrative portion of the film has no musical score.",
+          "source": "Wikipedia, Lifeboat (1944 film)",
+          "url": "https://en.wikipedia.org/wiki/Lifeboat_(1944_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as they appear on screen are covered by the renewed film copyright.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1972 (R521439)",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Jo Swerling wrote the bulk of the screenplay from a story by John Steinbeck that was never published. A short story version by Harry Sylvester and Alfred Hitchcock, crediting Steinbeck's original screen story, appeared in Collier's on 13 November 1943. The renewal status of that magazine version and the rights in Steinbeck's manuscript were not checked.",
+          "source": "Wikipedia, Lifeboat (1944 film)",
+          "url": "https://en.wikipedia.org/wiki/Lifeboat_(1944_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Eureka's Masters of Cinema dual-format edition (released 2012, listed as discontinued) advertises a new high-definition master licensed from Twentieth Century Fox, plus a making-of documentary, an interview excerpt, a booklet of new essays and Hitchcock's shorts Bon voyage and Aventure malgache. Added material can carry its own rights.",
+          "source": "Eureka Entertainment product page",
+          "url": "https://eurekavideo.co.uk/movie/lifeboat/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1971,
+      1972,
+      1973
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “Lifeboat”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Lifeboat is Alfred Hitchcock's 1944 survival drama for Twentieth Century-Fox, with Tallulah Bankhead, William Bendix, Walter Slezak, John Hodiak, Hume Cronyn and Canada Lee among those adrift. Jo Swerling wrote the bulk of the screenplay from a story John Steinbeck was paid to write and never published. For anyone studying or reworking confined-space suspense, it is a compact model: one boat, a small group of survivors and no musical score during the action.\n\nThe trap is assuming that a wartime film like this has lapsed. It has not: Twentieth Century-Fox renewed the copyright on 17 January 1972 (R521439), and the 95-year term runs through the end of 2039. Clips, stills taken from the film, the soundtrack and remake elements drawn from its script need permission or a solid fair use basis. Do not assume Steinbeck's story offers a separate free route: the Collier's version's renewal status and the rights in Steinbeck's manuscript were not checked here.",
+  "faq": [
+    [
+      "Is Lifeboat (1944) in the public domain in the US?",
+      "No. The film's copyright was renewed in 1972 (R521439), and its term runs through 31 December 2039. It is due to enter the US public domain on 1 January 2040."
+    ],
+    [
+      "Can I adapt John Steinbeck's story instead of using the film?",
+      "Do not treat it as free. Steinbeck's screen story was never published, and the version used on screen is covered by the renewed film copyright. A magazine version appeared in Collier's in November 1943; its renewal status was not checked here. Clear the rights before adapting any of these."
+    ]
+  ]
+}
