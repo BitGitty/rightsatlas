@@ -1,0 +1,116 @@
+{
+  "id": "the-high-sign-1921",
+  "title": "The High Sign",
+  "year": 1921,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was registered and released in the US in April 1921. The Cornell chart places US works published before 1931 in the public domain through expiry of copyright. As a pre-1923 work, its maximum 75-year term had run out by 1 January 1997.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists a copyright of 11 April 1921 by Metro Pictures Corporation, LP16388, a release of 12 April 1921, and a Comique Film Corporation production distributed by Metro.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/H/HighSign1921.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. Home video editions carry accompaniments recorded much later, including piano by Ben Model on Kino's 2011 and 2012 Blu-rays and music by various composers on the 2016 Kino shorts collection. These recordings are separate from the public-domain picture and should not be reused without permission.",
+          "source": "Silent Era, home video listing for The High Sign",
+          "url": "https://silentera.com/video/highSignHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The scenario by Buster Keaton and Eddie Cline reached the public in the 1921 film. US works published before 1931 are in the public domain through expiry of copyright. The film credits consulted name no earlier source work.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the scenario to Keaton and Cline and names no underlying novel, play or story.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/H/HighSign1921.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Cineteca di Bologna restored the film in 2016 with Cohen Film Collection at L'Immagine Ritrovata, working from material that included elements held at the Library of Congress. A faithful restoration of the public-domain picture adds no new US copyright, but any new material supplied with it can be protected.",
+          "source": "Il Cinema Ritrovato festival catalogue",
+          "url": "https://festival.ilcinemaritrovato.it/en/film/the-high-sign/"
+        },
+        {
+          "type": "research_note",
+          "note": "The 2016 Kino shorts collection was mastered from 2K and 4K scans of archival 35mm material, produced by Lobster Films, with newly credited music. Some films offer two optional soundtracks.",
+          "source": "Silent Era, home video listing for The High Sign",
+          "url": "https://silentera.com/video/highSignHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1948,
+      1949,
+      1950
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The High Sign”, ~1948, 1949, 1950)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/TheHighSign",
+      "label": "Internet Archive: The High Sign (about 20 and a half minutes; reuse of any soundtrack is not cleared)",
+      "quality": "640x480 MP4"
+    }
+  ],
+  "editorial": "The High Sign is a two-reel comedy that Buster Keaton directed and wrote with Eddie Cline, filmed in early 1920 and held back until April 1921. Keaton plays a man hired to kill the miser August Nickelnurser who ends up engaged as his bodyguard, with Joe Roberts leading a gang called the Blinking Buzzards. According to TCM, Keaton had doubts after a preview, reworked a banana-peel gag and persuaded producer Joseph Schenck to shelve the picture, so One Week was promoted as his first short.\n\nThe 1921 picture and its scenario are free to reuse in the US because their term has expired, which makes the gags and the original images available for clips, remixes and new accompaniment. The trap is the copy you take them from. Music on modern releases, such as Ben Model's piano score on Kino's 2011 Blu-ray, is a separate recording that the film's age does not free. Take the picture, leave the soundtrack, and commission or license your own music.",
+  "faq": [
+    [
+      "Can I use The High Sign in my own video, including a monetized one?",
+      "The 1921 picture and scenario are public domain in the US, so you can use them, including commercially. Remove any modern music unless you have a licence for it, and check other countries' rules separately if you distribute outside the US. Trademark questions have not been determined."
+    ],
+    [
+      "Can I just download the Internet Archive copy and use it as is?",
+      "Use its picture with care and replace the audio. The item page carries a Creative Commons Attribution 3.0 tag, but its metadata does not identify a source edition or credit any music, so the tag is not reliable clearance for a soundtrack."
+    ]
+  ]
+}
