@@ -1,0 +1,101 @@
+{
+  "id": "woodstock-1970",
+  "title": "Woodstock",
+  "year": 1970,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000791465, registered 15 December 1998, 'Woodstock. By Warner Brothers, Inc.', type motion picture. It renews LP0000041629, shown with the date 26 March 1970. The claimant is Warner Brothers, a division of Time Warner Entertainment Company, LP.",
+          "source": "U.S. Copyright Office Public Records, RE0000791465",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7673227"
+        },
+        {
+          "type": "term_math",
+          "note": "Published 1970, registered as LP41629 and renewed. The 95-year term runs to the end of 2065, so the 1970 film is due to enter the US public domain on 1 January 2066. Works from 1964-1977 were also renewed automatically.",
+          "source": "U.S. Copyright Office Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The recorded soundtrack is part of a sound film whose copyright was renewed, so it is not free through the film. The songs performed and any separately released recordings can carry their own copyrights and owners. These were not traced song by song.",
+          "source": "U.S. Copyright Office Public Records, RE0000791465",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7673227"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A documentary of the 1969 festival. No separate literary source was identified. The film's own footage, editing and arrangement follow the renewed film copyright. The historical events themselves are facts, which copyright does not protect.",
+          "source": "Wikipedia, Woodstock (film)",
+          "url": "https://en.wikipedia.org/wiki/Woodstock_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "US Registration 1154240 for the word mark WOODSTOCK (registered 12 May 1981) is shown as live and renewed. It covers entertainment services, namely the conducting of music productions. The current owner of record is Woodstock IP, LLC. It is not a registration for films as such, and other WOODSTOCK filings were not reviewed.",
+          "source": "USPTO TSDR, Registration 1154240",
+          "url": "https://tsdr.uspto.gov/statusview/rn1154240"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1994 director's cut is registered as PA0000699192, first published 29 June 1994, claimant Warner Brothers. The new matter claimed is editing and added cinematographic material. That claim is separate from the copyright in the 1970 film, which is also still protected.",
+          "source": "U.S. Copyright Office Public Records, PA0000699192",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11516203"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1997,
+      1998,
+      1999
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Woodstock”, ~1997, 1998, 1999)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Woodstock is Michael Wadleigh's documentary of the 1969 festival, made by Wadleigh-Maurice, Ltd. and released by Warner Bros. on 26 March 1970. It won the Academy Award for Best Documentary Feature, and Thelma Schoonmaker was nominated for its editing. Anyone making a film, exhibit or video essay about the festival is likely to want these performances and crowd scenes. They are not free to take: Warner's renewal, RE0000791465, was registered in 1998, and the 1970 film's term runs through the end of 2065.\n\nThe trap is assuming that a documentary of a public event, or a film old enough to have had a renewal window, must be open to reuse. The events are facts, but Wadleigh's footage of them is protected. The songs and recordings can involve further rights holders, so permission for picture alone may not clear a clip with music. The 1994 director's cut, which runs 224 minutes, has its own registration for new editing and added material. WOODSTOCK is also a live registered mark for music productions, which matters if you use the word to brand an event.",
+  "faq": [
+    [
+      "Is Woodstock (1970) in the public domain because it is a documentary or because it was not renewed?",
+      "No. Being a documentary does not remove copyright in the footage. The film's renewal was registered in 1998 as RE0000791465, and works of this period were renewed automatically in any case. The 1970 film is due to enter the US public domain on 1 January 2066."
+    ],
+    [
+      "Can I use a short performance clip from the film in my own video?",
+      "Not on public-domain grounds. You would need permission or a defensible fair use claim, and the song and the recorded performance may need clearance separately from the picture. The 1994 director's cut also has added material claimed in its own registration."
+    ]
+  ]
+}

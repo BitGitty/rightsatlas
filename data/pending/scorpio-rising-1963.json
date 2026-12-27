@@ -1,0 +1,120 @@
+{
+  "id": "scorpio-rising-1963",
+  "title": "Scorpio Rising",
+  "year": 1963,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "renewal_absence_search",
+          "note": "Keyword searches of the Copyright Office public records API on 2026-12-27. 'Kenneth Anger' returned 38 records, all read, with none for Scorpio Rising. '\"Puck Film Productions\"' returned none. '\"Scorpio Rising\"' returned 115 records, of which only the first 25 were read. Those 25 showed no renewal for the film and no claimant naming Anger or Puck, but they included recordations titled 'Scorpio rising' whose parties were not shown. This does not establish non-renewal.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "For a work first published with notice in 1963, the chart gives no remaining US term if it was not renewed and 95 years from publication if it was. This research did not confirm whether the film carried a notice, was registered or was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The Kenneth Anger Estate lists Scorpio Rising (1963) as its copyright, all rights reserved, and says it holds the rights to Anger's cinematic work. This is the estate's own claim; the listing gives no registration or renewal number.",
+          "source": "Kenneth Anger Estate, Licensing & Screenings",
+          "url": "https://www.kennethanger.net/licensing-screenings"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The soundtrack is made of 13 pop songs, including Bobby Vinton's 'Blue Velvet', Elvis Presley's '(You're the) Devil in Disguise', Ray Charles's 'Hit the Road Jack' and the Surfaris' 'Wipe Out'. Anger is reported to have paid $8,000 to clear them.",
+          "source": "Wikipedia, Scorpio Rising (film)",
+          "url": "https://en.wikipedia.org/wiki/Scorpio_Rising_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Sound recordings fixed before 15 February 1972 have federal protection against unauthorized use. For those outside the earlier transition bands, which end with 1956, protection runs to 15 February 2067. This covers the recordings; the renewal status of each song composition was not checked.",
+          "source": "US Copyright Office, Pre-1972 Sound Recordings",
+          "url": "https://www.copyright.gov/music-modernization/pre1972-soundrecordings/"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film incorporates footage from 'Last Journey to Jerusalem', an episode of The Living Bible. The article reports that the Lutheran Church sued Anger for copyright infringement and that the use was found to be fair use. That finding concerned Anger's use; nothing found in this research shows that it licenses later users. The copyright status of the footage was not checked.",
+          "source": "Wikipedia, Scorpio Rising (film)",
+          "url": "https://en.wikipedia.org/wiki/Scorpio_Rising_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "A review of the Fantoma disc notes that the film also features brief snippets of Marlon Brando and a Jesus-themed church film. Their rights status was not checked.",
+          "source": "Mondo Digital, Kenneth Anger review",
+          "url": "https://mondo-digital.com/anger"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The UCLA Film & Television Archive preserved the film from the original hand-painted 16mm Ektachrome A/B rolls and the original 16mm magnetic track, with funding from The Film Foundation.",
+          "source": "UCLA Newsroom, 2022 National Film Registry",
+          "url": "https://newsroom.ucla.edu/releases/7-films-ucla-ties-national-film-registry-2022"
+        },
+        {
+          "type": "research_note",
+          "note": "Fantoma's disc release includes an Anger commentary on Scorpio Rising. The commentary is added material, separate from the film itself.",
+          "source": "Mondo Digital, Kenneth Anger review",
+          "url": "https://mondo-digital.com/anger"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1990,
+      1991,
+      1992
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office Public Records System (search “Scorpio Rising” and “Kenneth Anger”)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/scorpio-rising_202401",
+      "label": "Internet Archive user upload; no rights statement seen, viewing reference only",
+      "quality": "User upload"
+    }
+  ],
+  "editorial": "Scorpio Rising is Kenneth Anger's roughly 28-minute film of motorcycle culture, with Bruce Byron in the lead, cut to 13 pop songs and laced with found footage that includes a religious film about Jesus. It premiered at the Gramercy Arts Theater in New York on 29 October 1963. A Los Angeles theater manager was convicted of obscenity in 1964 for showing it, a ruling later overturned, and the film was added to the National Film Registry in 2022.\n\nThe trap is the soundtrack. Anger is reported to have paid $8,000 to clear the songs, but nothing found in this research shows that the clearance extends to anyone reusing the film, and pre-1972 recordings such as those on its track carry their own federal protection. The picture is not cleared either: the Anger Estate claims copyright, and this research did not establish whether a notice and renewal support that claim. Treat both image and sound as needing permission unless a full records search shows otherwise for the image.",
+  "faq": [
+    [
+      "Can I reuse footage from Scorpio Rising in my own video?",
+      "Not on the strength of this research. The film's renewal status is undetermined and the Kenneth Anger Estate claims the rights, so contact the estate. The songs and the borrowed religious footage are separate material that needs its own rights check."
+    ],
+    [
+      "If the film turned out to be unrenewed, could I use it with its soundtrack?",
+      "No. An unrenewed film would not release the pop recordings on its track, which are protected separately. You would need to remove the audio or license each song and recording, and check the found footage too."
+    ]
+  ]
+}

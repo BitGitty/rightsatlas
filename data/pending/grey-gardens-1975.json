@@ -1,0 +1,131 @@
+{
+  "id": "grey-gardens-1975",
+  "title": "Grey Gardens",
+  "year": 1975,
+  "country": "US",
+  "last_verified": "2026-12-26",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "term_math",
+          "note": "First published 1975-09-27. US works copyrighted from 1964 through 1977 were renewed automatically, and if published with notice they run 95 years, here through the end of 2070. This research did not inspect the on-screen copyright notice on a 1975 print; the status assumes the notice was present.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office record PA0001337181: 'Grey Gardens /a Maysles Brothers film.', claimant Portrait Films, Inc., created 1975, first published 1975-09-27, registered 2003-05-29.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=PA0001337181&field_type=keyword&page_number=1&records_per_page=10"
+        },
+        {
+          "type": "research_note",
+          "note": "Recordation V3548D767: assignment from Portrait Films, Inc. to Albert Maysles, recorded 2007-11-13 (title field: 'Grey gardens. PA 1-33-181.'). Recordation V3557D937: assignment from Albert Maysles to Maysles Films, Inc., recorded 2007-11-13 (title field: 'Grey gardens & 10 other titles.').",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=Grey%20Gardens&field_type=keyword&page_number=1&records_per_page=50"
+        },
+        {
+          "type": "research_note",
+          "note": "Chart entry for US works published 1964 through 1977 with notice: term is 95 years after publication.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's soundtrack is treated here as sharing the status of the 1975 motion picture. Any pre-existing song or recording heard in it may carry a separate copyright, which was not traced.",
+          "source": "US Copyright Office Public Records System, motion picture record PA0001337181",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=PA0001337181&field_type=keyword&page_number=1&records_per_page=10"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A documentary about the Beales, whom Albert and David Maysles came into contact with in 1972. This research identified no older literary source for it. The later stage musical and the 2009 HBO film are separate works.",
+          "source": "Wikipedia, Grey Gardens (background only)",
+          "url": "https://en.wikipedia.org/wiki/Grey_Gardens"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "GREY GARDENS, Reg. No. 3599720, live and renewed; owner Eva Marie Beale. Covers jewelry, textile fabrics and retail store services.",
+          "source": "USPTO TSDR",
+          "url": "https://tsdr.uspto.gov/statusview/rn3599720"
+        },
+        {
+          "type": "research_note",
+          "note": "GREY GARDENS, Reg. No. 4139383, live and renewed; owner Eva Marie Beale. Covers dinnerware and dishes.",
+          "source": "USPTO TSDR",
+          "url": "https://tsdr.uspto.gov/statusview/rn4139383"
+        },
+        {
+          "type": "research_note",
+          "note": "GREY GARDENS, Reg. No. 4139384, live and renewed; owner Eva Marie Beale. Covers fragrances and skin lotions.",
+          "source": "USPTO TSDR",
+          "url": "https://tsdr.uspto.gov/statusview/rn4139384"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A digitally remastered version of the film was screened in 2015. A remaster does not release the underlying 1975 film, which is still protected.",
+          "source": "newportFILM event page",
+          "url": "https://newportfilm.com/films/grey-gardens-digitally-remastered/"
+        },
+        {
+          "type": "research_note",
+          "note": "A two-disc Criterion Collection edition in 2006 added previously unreleased footage as a new feature, The Beales of Grey Gardens.",
+          "source": "Wikipedia, Grey Gardens (background only)",
+          "url": "https://en.wikipedia.org/wiki/Grey_Gardens"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      2002,
+      2003,
+      2004
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Grey Gardens”, ~2002, 2003, 2004)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Grey Gardens is Albert and David Maysles's documentary about Edith Bouvier Beale and her daughter, Little Edie, directed with Ellen Hovde and Muffie Meyer. It premiered at the New York Film Festival on September 27, 1975, opened in US release in February 1976, and later inspired a stage musical by Doug Wright, Scott Frankel and Michael Korie and a 2009 HBO film with Jessica Lange and Drew Barrymore. A creator wanting Little Edie's outfits, speech or scenes on screen is reaching for this footage.\n\nThe trap is assuming that a 1970s documentary lapsed because nobody renewed it. Renewal was automatic for works of 1975, so a missing renewal entry proves nothing. Portrait Films also registered the film with the Copyright Office in 2003, and 2007 recordations show transfers from Portrait Films to Albert Maysles and from Albert Maysles to Maysles Films, Inc. Separately, Eva Marie Beale holds live GREY GARDENS trademarks for goods including jewelry, fabrics, dishes and fragrances, so merchandise raises a second clearance question.",
+  "faq": [
+    [
+      "Can I use clips from Grey Gardens because it was never renewed?",
+      "No. A 1975 US work did not need a renewal filing: renewal was automatic. If published with notice, as this dossier assumes without having inspected a print, it is protected through the end of 2070. Unless your use qualifies as fair use, get a license; check the Copyright Office records for the current owner, starting with the 2007 transfers involving Albert Maysles and Maysles Films."
+    ],
+    [
+      "Can I sell products under the name Grey Gardens?",
+      "Check the trademarks first. Eva Marie Beale holds live registrations for GREY GARDENS covering jewelry, textile fabrics, retail services, dinnerware and dishes, fragrances and skin lotions. A license for the film footage would not by itself give you rights under those marks."
+    ]
+  ]
+}
