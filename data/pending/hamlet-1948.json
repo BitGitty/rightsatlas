@@ -1,0 +1,103 @@
+{
+  "id": "hamlet-1948",
+  "title": "Hamlet",
+  "year": 1948,
+  "country": "UK",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion Pictures renewal R605048: 'Hamlet. By Two Cities Films, Ltd. 153 min. © 11May48; Le750. Rank Film Distributors, Ltd. (PWH); 13May75.' The US copyright was renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1975, Vol. 29 No. 1-2",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed work of this period, published with notice, has a term of 95 years from publication. Counting from 1948, protection runs through 31 December 2043.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the 1948 film, whose copyright was renewed as R605048.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1975",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "William Walton composed the music and was nominated for an Academy Award for the score. No separate registration or publication of the music was researched.",
+          "source": "Wikipedia, 21st Academy Awards",
+          "url": "https://en.wikipedia.org/wiki/21st_Academy_Awards"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Shakespeare's play was first published in quarto in 1603, with further texts in 1604 and 1623, far before the US cut-off for expiry by term. This covers the play only, not the film's abridgement, staging or performances.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Publication history of the play: first quarto 1603, second quarto 1604, First Folio 1623.",
+          "source": "Folger Shakespeare Library, Hamlet",
+          "url": "https://www.folger.edu/explore/shakespeares-works/hamlet/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1975,
+      1976,
+      1977
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Hamlet”, ~1975, 1976, 1977)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Laurence Olivier directed and starred in this black-and-white Hamlet for Two Cities Films, with Jean Simmons as Ophelia and music by William Walton. It won four Academy Awards, including Best Picture and Best Actor. Olivier cut the play hard, removing Fortinbras, Rosencrantz and Guildenstern to concentrate on the prince's psychology, which makes the film a tempting source for video essays, classroom edits and Shakespeare remixes.\n\nThe trap is to assume that a 1948 film of a centuries-old play is free to reuse. Rank Film Distributors renewed the US copyright on 13 May 1975 (R605048), so the film and its soundtrack remain protected in the United States through the end of 2043. Because that renewal is on record, the protection does not depend on the URAA restoration of foreign works. Shakespeare's text is free: you can stage it, film it or quote it, but you cannot lift Olivier's shots, performances or recorded music on the strength of the play's age.",
+  "faq": [
+    [
+      "Can I use clips from Olivier's Hamlet in my own video?",
+      "Not as public domain material. The US copyright was renewed in 1975 and runs through the end of 2043. Without permission from the rights holder, any use has to rest on an exception such as fair use, which is judged case by case. A free-to-watch upload online does not change this."
+    ],
+    [
+      "Can I make my own Hamlet, or copy Olivier's version of the script?",
+      "You can freely adapt Shakespeare's play, including making your own cuts. Work from an early text of the play, and do not copy what is specific to the 1948 film, such as its staging, images, performances or music. Modern scholarly editions may also contain protected notes and editorial material."
+    ]
+  ]
+}
