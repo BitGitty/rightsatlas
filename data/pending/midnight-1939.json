@@ -1,0 +1,113 @@
+{
+  "id": "midnight-1939",
+  "title": "Midnight",
+  "year": 1939,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, motion pictures, January-June 1966, renewal registrations: 'MIDNIGHT, a photoplay in 10 reels by Paramount Pictures. © 24Mar39; LP8737. Emka division of Universal City Studios, Inc. (PWH); 4Apr66; R383149.' The registration date matches the film's March 24, 1939 general US release.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1966",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed is protected for 95 years after publication. For a 1939 publication, protection runs through December 31, 2034, and the film enters the US public domain on January 1, 2035.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "17 U.S.C. 304 gives renewed copyrights a term of 95 years from the date copyright was secured, and section 305 runs terms to the end of the calendar year.",
+          "source": "US Copyright Office, Title 17, Chapter 3",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Music is credited to Frederick Hollander. The recorded soundtrack is part of the 1939 sound film, whose copyright was renewed, so it should not be reused separately from that status. Separate registrations for individual musical compositions were not researched.",
+          "source": "Wikipedia, Midnight (1939 film)",
+          "url": "https://en.wikipedia.org/wiki/Midnight_(1939_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Screenplay by Charles Brackett and Billy Wilder, from a story by Edwin Justus Mayer and Franz Schulz. The story and dialogue as expressed in the film are covered by the film's renewed copyright. No separately published version of the Mayer and Schulz story was identified or checked.",
+          "source": "Wikipedia, Midnight (1939 film)",
+          "url": "https://en.wikipedia.org/wiki/Midnight_(1939_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out, and no active mark tied to this film was identified during research.",
+          "source": "RightsAtlas research",
+          "url": "https://en.wikipedia.org/wiki/Midnight_(1939_film)"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review of the 2025 Criterion Blu-ray reports a new 4K restoration created by Universal from a 35mm nitrate composite fine-grain, which also served as the source for the remastered mono soundtrack. The underlying film is still protected.",
+          "source": "Cinema Sentries, review of the Criterion Collection Blu-ray, June 18, 2025",
+          "url": "https://cinemasentries.com/midnight-criterion-collection-blu-ray-review-cinderella-in-paris/"
+        },
+        {
+          "type": "research_note",
+          "note": "The Criterion edition's extras include input from Michael Koresky and David Cairns and an archival audio interview with director Mitchell Leisen.",
+          "source": "CineSavant review, June 21, 2025",
+          "url": "https://cinesavant.com/reviews/midnight-1939/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967,
+      1968
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1966, renewal registrations (January-June list; search for R383149 or LP8737)",
+        "url": "https://archive.org/details/catalogofc19663201213libr"
+      },
+      {
+        "label": "US Copyright Office public records overview (the online records system covers 1898-1945 and 1978-present, not the 1966 renewal filing)",
+        "url": "https://www.copyright.gov/public-records/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Midnight is Mitchell Leisen's 1939 Paramount screwball comedy, written for the screen by Charles Brackett and Billy Wilder from a story by Edwin Justus Mayer and Franz Schulz. Claudette Colbert plays Eve Peabody, opposite Don Ameche as Tibor Czerny, with John Barrymore and Mary Astor in the cast. Its masquerade plot and back-lot Paris make it an obvious source for anyone cutting a video essay on screwball comedy or on Wilder's writing. Leisen remade it as Masquerade in Mexico in 1945.\n\nThe trap is assuming that a studio comedy of this age has lapsed. It has not: Paramount's registration LP8737 of March 24, 1939 was renewed on April 4, 1966 by Universal's Emka division as R383149. The picture, its dialogue and its soundtrack stay protected in the US through the end of 2034. When checking catalogs, match the registration number, because other works with Midnight in their titles have their own renewal entries. Clips need permission or a defensible fair use, and a Criterion disc adds its own extras.",
+  "faq": [
+    [
+      "Can I use clips or stills from Midnight (1939) without permission?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1966 and runs through December 31, 2034. Until then you need a license or a use that qualifies as fair use. Universal's Emka division filed the renewal, so Universal is the place to start a rights inquiry, though current ownership should be confirmed."
+    ],
+    [
+      "Can I copy the Criterion Blu-ray, since the movie is from 1939?",
+      "Not on public-domain grounds. The 1939 film is still under copyright, the disc's extras can carry their own rights, and bypassing a technological measure that controls access to a protected work can violate 17 U.S.C. 1201."
+    ]
+  ]
+}
