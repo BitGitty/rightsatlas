@@ -1,0 +1,116 @@
+{
+  "id": "broken-arrow-1950",
+  "title": "Broken Arrow",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, July-December 1977, renewal entry R668847: 'Broken arrow', original registration LP440 of 21 July 1950, renewed 2 August 1977 by Twentieth Century-Fox Film Corporation (PWH). The OCR text garbles the 1950 date as '21J3u150', so a search for a clean date can miss the entry.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: 'Broken Arrow', Twentieth Century-Fox Film Corp., 21 July 1950, LP440. The entry describes a 93-minute sound color film based on Elliott Arnold's novel 'Blood Brother'.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1950",
+          "url": "https://archive.org/details/catalogofcopyri341213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office recordation V1942P035, recorded 12 October 1982, lists 'Broken arrow /R668847 (1977)', matching the renewal number in the Catalog.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=R668847&field_type=keyword&records_per_page=20&page_number=1"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and renewed is protected for 95 years after publication. For this 1950 film, that runs through 31 December 2045.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, and its recorded track is treated as sharing the status of the renewed motion picture (R668847). No separate registrations for the musical compositions were researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Elliott Arnold's novel 'Blood Brother', registered 21 February 1947 (A10916), was renewed by the author on 6 March 1974 (R572884). Its 95-year term runs through 31 December 2042.",
+          "source": "U.S. Copyright Renewals, 1974 January-June (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/cache/epub/11849/pg11849.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "A separate renewal, RE0000005873 (1 September 1978), covers a 1950 registration of 'Blood brother' by Elliott Arnold, illustrated by Dale Nichols.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000005873&field_type=keyword&records_per_page=10&page_number=1"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Lorber's Blu-ray, announced for 18 April 2017, was billed as carrying a new 2K restoration. The announcement also listed an audio commentary, but reviews of the released disc by ZekeFilm and NixPix report no commentary track. Whether the restoration work carries any separate protection has not been determined. The underlying film is itself still in copyright.",
+          "source": "Blu-ray.com release announcement",
+          "url": "https://m.blu-ray.com/news/newsitem.php?id=20740"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “R668847” for later recordations naming the renewal)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org): browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Broken Arrow is a color western directed by Delmer Daves, produced by Julian Blaustein for Twentieth Century-Fox, with James Stewart in the cast. It was registered on 21 July 1950 as LP440, and the catalog entry credits the screenplay to Michael Blankfort. A ZekeFilm review of the 2017 Blu-ray reports that its corrected print displays the name of Albert Maltz, so anyone reproducing the credits should check which version they are working from.\n\nThe trap here is assuming that an old Hollywood western was allowed to lapse. Fox renewed this one on 2 August 1977 as R668847, and the OCR of that catalog line mangles the 1950 date, which makes it easy to miss. The film is protected through 2045. Elliott Arnold separately renewed the source novel, Blood Brother, in 1974, so the story carries its own claim through 2042. Licensing or clearance work needs to address both the film and the novel.",
+  "faq": [
+    [
+      "Can I reuse clips or the soundtrack from Broken Arrow (1950)?",
+      "Not on a public-domain basis. The film was renewed in 1977 (R668847) and its term runs through 2045. Get permission from the current rights holder, or assess whether a specific use qualifies as fair use."
+    ],
+    [
+      "Can I adapt the novel Blood Brother myself instead of using the film?",
+      "Not without permission. Elliott Arnold renewed the 1947 novel in 1974 (R572884), and it stays protected through 2042."
+    ]
+  ]
+}

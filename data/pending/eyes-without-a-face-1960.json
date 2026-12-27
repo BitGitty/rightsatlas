@@ -1,0 +1,104 @@
+{
+  "id": "eyes-without-a-face-1960",
+  "title": "Eyes Without a Face",
+  "year": 1960,
+  "country": "FR",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country France (French-Italian co-production; Paris premiere 2 March 1960). The film was 36 years old on 1 January 1996, when URAA restoration took effect, and was still within its French term. It was not out of US copyright through expiry of a full term. A Notice of Intent to Enforce and a 1996 US registration were filed for it. A restored work keeps the term it would otherwise have had: 95 years from a 1960 publication, through the end of 2055.",
+          "source": "US Copyright Office Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records: V8001P339, a GATT Notice of Intent to Enforce recorded 10 April 1996 for 'Yeux sans visage = Eyes without a face', additional title 'Horror chamber of Dr. Faustus', filed by Teledis; and PA0000804396, a motion picture registration dated 15 July 1996, claimant Societe Teledis.",
+          "source": "US Copyright Office public records API, title query 'yeux sans visage'",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22yeux%20sans%20visage%22&field_type=title"
+        },
+        {
+          "type": "research_note",
+          "note": "The US release was retitled The Horror Chamber of Dr. Faustus, dubbed into English and edited, and distributed by Lopert Pictures in 1962. The 1996 restoration notice lists that title.",
+          "source": "Wikipedia, Eyes Without a Face (film)",
+          "url": "https://en.wikipedia.org/wiki/Eyes_Without_a_Face_(film)"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Maurice Jarre composed the music for this sound film. The recorded track in the film shares the film's restored status. Separate music publishing or soundtrack album rights were not researched.",
+          "source": "Wikipedia, Eyes Without a Face (film)",
+          "url": "https://en.wikipedia.org/wiki/Eyes_Without_a_Face_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Based on Jean Redon's novel Les Yeux sans visage, first published in 1959 by Fleuve Noir in France. A 1959 French novel is too recent to be out of US copyright by expiry of term. The novel's own US registration or restoration filings were not searched.",
+          "source": "Wikipedia, Jean Redon",
+          "url": "https://en.wikipedia.org/wiki/Jean_Redon"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A Criterion reissue announced for 14 October 2025 features a new 4K restoration from the original 35mm camera negative. Any new material in that edition, such as supplements and essays, carries its own rights. The underlying film is separately protected.",
+          "source": "ScreenAnarchy review by Shelagh Rowan-Legg, 13 October 2025",
+          "url": "https://screenanarchy.com/2025/10/eyes-without-a-face-blu-ray-review.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1987,
+      1988,
+      1989
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Eyes Without a Face”, ~1987, 1988, 1989)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Georges Franju's Les Yeux sans visage, adapted from Jean Redon's 1959 novel, follows Doctor Génessier and the surgery he pursues to give his daughter a new face. Pierre Brasseur and Alida Valli star, Boileau-Narcejac worked on the script, and Maurice Jarre wrote the music. Americans first met it in 1962 as The Horror Chamber of Dr. Faustus, dubbed, cut and released by Lopert Pictures on a double bill with The Manster. Its masked heroine and clinical surgery scene make it a tempting source for horror editors, video essayists and music-video makers.\n\nThe trap is treating an old foreign horror picture, or a copy marked public domain online, as free footage. Teledis filed a notice with the US Copyright Office in April 1996 to enforce restored copyright, naming both the French title and the Faustus title, then registered the film that July. On our analysis the US copyright was restored and runs through 2055. That covers the picture and its soundtrack, and the English release title offers no way around it. Get a license for clips, or rely on fair use only after weighing your specific use.",
+  "faq": [
+    [
+      "Can I use clips from Eyes Without a Face or The Horror Chamber of Dr. Faustus in my project?",
+      "Not as public-domain material. The film appears to be under restored US copyright through 2055, and the 1996 enforcement notice names both titles. Seek a license from the current rights holder, which may no longer be the 1996 filer, or get advice on whether your use qualifies as fair use."
+    ],
+    [
+      "An Internet Archive upload carries a Public Domain Mark. Does that make it free?",
+      "No. That mark is a label applied to the upload and is not a ruling on the film's status. Copyright Office records show a restoration notice from 1996 and a registration from the same year."
+    ]
+  ]
+}

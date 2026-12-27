@@ -1,0 +1,122 @@
+{
+  "id": "the-three-musketeers-1921",
+  "title": "The Three Musketeers",
+  "year": 1921,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film released in 1921 (New York premiere 28 August 1921). Works registered or first published in the US before 1931 are in the public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a copyright of 13 September 1921 by Douglas Fairbanks, LP16959, with Douglas Fairbanks Pictures Corporation as producer and United Artists as distributor.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/T/ThreeMusketeers1921.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era credits a musical score to Louis F. Gottschalk. Recordings on modern copies are separate from the silent picture and should be cleared separately.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/T/ThreeMusketeers1921.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Home-video editions carry different recordings, including Brian Bennison's synthesizer performance of the Gottschalk score (Kino, 1999 and 2004), a Ben Model score on virtual theatre organ (Undercrank, 2016) and a Mont Alto Motion Picture Orchestra score (Film Preservation Society, 2021).",
+          "source": "Silent Era, home video listings",
+          "url": "https://silentera.com/video/threeMusketeers1921-1HV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is based on Alexandre Dumas's novel The Three Musketeers, a work far older than the US pre-1931 term-expiry cutoff. This finding covers the original novel, not any particular modern translation.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The novel was first published in 1844, serialised in Le Siècle and then issued in book form.",
+          "source": "Wikipedia, The Three Musketeers",
+          "url": "https://en.wikipedia.org/wiki/The_Three_Musketeers"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A restoration was completed in May 2017 by the San Francisco Silent Film Festival, The Museum of Modern Art and the Film Preservation Society.",
+          "source": "San Francisco Silent Film Festival, preservation page",
+          "url": "https://silentfilm.org/preservation/the-three-musketeers/"
+        },
+        {
+          "type": "research_note",
+          "note": "The Film Preservation Society's 2021 Blu-ray features a new score created and performed by the Mont Alto Motion Picture Orchestra.",
+          "source": "Film Preservation Society",
+          "url": "https://filmpreservationsociety.org/inventory/the-three-musketeers-blu-ray-2021"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1948,
+      1949
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Online Books Page, Catalog of Copyright Entries: open Part 14A (Renewals for Literature, Art, Film) for 1948 and 1949. Check July–December 1948 and both halves of 1949 for “Three Musketeers”.",
+        "url": "https://onlinebooks.library.upenn.edu/cce/to1949.html"
+      },
+      {
+        "label": "Printed renewal registrations, Part 14A, 1949 (scan opens with January–June). Films are listed alphabetically among other works, not in a separate motion picture section.",
+        "url": "https://archive.org/details/catalogofcopyri3314libr"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/The_Three_Musketeers",
+      "label": "The Three Musketeers (1921), Douglas Fairbanks, directed by Fred Niblo. Clear any soundtrack separately.",
+      "quality": "DivX, h.264 and Ogg video files"
+    },
+    {
+      "url": "https://archive.org/details/1921thethreemusketeers_silentclassic",
+      "label": "The Three Musketeers (1921), Fairbanks version. Clear any soundtrack separately.",
+      "quality": "320x240 MP4"
+    }
+  ],
+  "editorial": "Douglas Fairbanks produced this adaptation of Dumas and starred in it as d'Artagnan, with Fred Niblo directing and United Artists distributing. Edward Knoblock is credited with the adaptation, Arthur Edeson photographed it, and the cast includes Adolphe Menjou as Louis XIII, Nigel De Brulier as Richelieu and Barbara La Marr as Milady. It premiered in New York on 28 August 1921. For anyone cutting a swashbuckling montage, a video essay on Fairbanks or a new musical accompaniment, the 1921 picture is free to use in the US because its term has expired.\n\nThe trap is the music on the copy you pick up. Silent Era credits a musical score to Louis F. Gottschalk, but home-video editions carry their own recordings, among them Ben Model's virtual theatre organ score and the Mont Alto Motion Picture Orchestra's score for the Film Preservation Society disc. At least one Internet Archive upload describes itself as a 95th anniversary DVD edition with a new score and digital restoration. Take the images, then supply music you have made or licensed.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1921 The Three Musketeers commercially?",
+      "Yes for the original 1921 picture in the US, where its copyright term has expired. Do not assume the same for music or other new material on a modern edition. Trademark questions have not been determined here, and this answer does not cover other countries."
+    ],
+    [
+      "Can I use the soundtrack from a DVD, Blu-ray or online copy?",
+      "Not without checking it. The film is silent, and the accompaniment on a modern copy is a separate recording that can be protected even though the images are free. Mute it and use your own or licensed music."
+    ]
+  ]
+}
