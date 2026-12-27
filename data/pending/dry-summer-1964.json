@@ -1,0 +1,150 @@
+{
+  "id": "dry-summer-1964",
+  "title": "Dry Summer",
+  "year": 1964,
+  "country": "TR",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Turkey. Article 29 of Law 5846 as published in 1951 gave cinematographic works 20 years from being made public, and Article 26 starts the count on the first day of the following year. A film made public in 1963 or 1964 therefore ran out in Turkey at the end of 1983 or 1984. It was not protected there through that term on 1 January 1996, and URAA restoration excludes works in the public domain in the source country through expiry of term.",
+          "source": "Resmi Gazete No. 7981, 13 December 1951, Law 5846, Articles 26 and 29",
+          "url": "https://www.resmigazete.gov.tr/arsiv/7981.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the Turkish release date as 16 December 1963. The film is also dated 1964, the year of its Berlin festival screening. The Turkish term analysis reaches the same result for either year.",
+          "source": "Wikipedia, Dry Summer",
+          "url": "https://en.wikipedia.org/wiki/Dry_Summer"
+        },
+        {
+          "type": "research_note",
+          "note": "Law 2936 of 1983, which amended Law 5846 before the 20-year term of a 1963 film would have ended, lists the articles it changes. Article 29 is not among them.",
+          "source": "Law 2936, Resmi Gazete No. 18210, 3 November 1983",
+          "url": "https://www.resmigazete.gov.tr/arsiv/18210.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Law 4110, published 12 June 1995, raised the film term to 70 years. The Additional Article 2 that it added applied the new film term to works made public after the law took effect, so it did not reach a 1963 or 1964 film.",
+          "source": "Law 4110, Resmi Gazete 22311 (Lexpera reproduction)",
+          "url": "https://www.lexpera.com.tr/resmi-gazete/metin/5846-sayili-fikir-ve-sanat-eserleri-kanununun-bazi-maddelerinin-degistirilmesine-iliskin-kanun-22311-1"
+        },
+        {
+          "type": "research_note",
+          "note": "Law 4630 of 2001, in force 3 March 2001, rewrote Additional Article 2. The new wording applies the law's protection to, among other things, all works by Turkish authors that existed in Turkey when the change took effect. Whether this revived Turkish protection for this film was not determined here. The change came after the 1 January 1996 restoration date and does not alter the film's source-country status on that date.",
+          "source": "Consolidated Law 5846, Additional Article 2 and table of amendment dates, mevzuat.gov.tr",
+          "url": "https://mevzuat.gov.tr/mevzuatmetin/1.3.5846.pdf"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "URAA eligibility requires that the work not be in the public domain in the source country through expiration of the term of protection. The restoration date for countries that were then members of Berne or the WTO was 1 January 1996.",
+          "source": "U.S. Copyright Office, Circular 38B",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "Turkey's entry lists Berne from 1 January 1952, with no UCC or bilateral relation. The United States adhered to Berne only on 1 March 1989. This indicates that a Turkish film first published in Turkey in 1963 or 1964 had no treaty basis for an original US copyright.",
+          "source": "U.S. Copyright Office, Circular 38A",
+          "url": "https://www.copyright.gov/circs/circ38a.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Music is credited to Manos Hatzidakis (also spelled Hadjidakis) and Yamacı. It has not been established whether any of it was composed or published separately from the film, or what US status such compositions would have. Clear the music before reusing the soundtrack on its own or in a new edit.",
+          "source": "Il Cinema Ritrovato catalogue entry",
+          "url": "https://ilcinemaritrovato.it/en/film/susuz-yaz/"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Turkey. The film is based on Necati Cumalı's Susuz Yaz. Cumalı died in 2001, so the literary work was still protected in Turkey on 1 January 1996. Assuming Cumalı was a Turkish national or domiciliary when writing it, and that it was first published in Turkey in 1962 with no US publication within 30 days, it meets the URAA conditions and its US term would run 95 years, through 2057.",
+          "source": "U.S. Copyright Office, Circular 38B (eligibility and term rules)",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Article 26 states that the protection terms for an original work and for its adaptations do not depend on each other. The end of the film's Turkish term therefore did not end the term of the underlying work.",
+          "source": "Resmi Gazete No. 7981, Law 5846, Article 26",
+          "url": "https://www.resmigazete.gov.tr/arsiv/7981.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the source as a 1962 work by Necati Cumalı. The publication year rests on this secondary source.",
+          "source": "Wikipedia, Dry Summer",
+          "url": "https://en.wikipedia.org/wiki/Dry_Summer"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives Cumalı's dates as 13 January 1921 to 10 January 2001.",
+          "source": "Wikipedia, Necati Cumalı",
+          "url": "https://en.wikipedia.org/wiki/Necati_Cumal%C4%B1"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The World Cinema Foundation restoration was carried out at Cineteca di Bologna's L'Immagine Ritrovata laboratory in May 2008, from the original camera and sound negatives provided by Ulvi Doğan, with a Murnau Stiftung interpositive for missing text. The opening credits were digitally reconstructed. The listed version is Turkish with English subtitles.",
+          "source": "Il Cinema Ritrovato catalogue entry",
+          "url": "https://ilcinemaritrovato.it/en/film/susuz-yaz/"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "Copyright in a derivative work covers only the additions, changes or other new material. New titles or subtitles in a restored edition may therefore need separate clearance, while restoration does not by itself renew protection in the earlier material.",
+          "source": "U.S. Copyright Office, Circular 6A",
+          "url": "https://www.copyright.gov/circs/circ06a.pdf"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records. A missing renewal would not show that a 1964 work is free, because renewal was automatic for works that secured US copyright in 1964-1977.",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office Circular 6A, on renewal and the automatic renewal rule",
+        "url": "https://www.copyright.gov/circs/circ06a.pdf"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/susuz-yaz_movie",
+      "label": "Susuz Yaz, Turkish-language upload on the Internet Archive",
+      "quality": "MP4, about 669 MB; third-party upload, source edition not stated"
+    }
+  ],
+  "editorial": "Dry Summer (Susuz Yaz) is Metin Erksan's Turkish film from a work by Necati Cumalı, with Hülya Koçyiğit, Erol Taş and Ulvi Doğan, who is also credited as a producer. It won the Golden Bear at Berlin in 1964, and the World Cinema Foundation restoration was carried out in Bologna in 2008. For US reuse, the key fact is that Turkey's 1951 law gave films only 20 years, so the film's Turkish term had run out before the 1996 date on which the United States restored many foreign copyrights.\n\nThe trap is Cumalı. The film's short Turkish term did not apply to the writer's work, and Cumalı lived until 2001. That work appears to have a restored US copyright, and the film is built on it, so free status for the picture does not by itself clear a screening, re-release, remake or re-edit that carries the story. Get advice and permission on the literary rights first. The music and any material added by the 2008 restoration also need their own check.",
+  "faq": [
+    [
+      "Can I reuse footage from Dry Summer in the US?",
+      "The original picture appears free of its own US copyright on the evidence cited here, but it adapts a Necati Cumalı work that is likely still protected. Footage that conveys the story may need permission from the holder of the literary rights. The music should be cleared separately, and this analysis covers US status only."
+    ],
+    [
+      "Didn't URAA restore this Turkish film?",
+      "Not on the texts cited here. URAA skips works whose term had already expired in the source country, and Turkey's 20-year term for this film ran out in the 1980s. The 1995 extension to 70 years applied to films made public after it took effect, and a 2001 change came after the US restoration date. The underlying story is a different matter."
+    ]
+  ]
+}
