@@ -1,0 +1,112 @@
+{
+  "id": "bwana-devil-1952",
+  "title": "Bwana Devil",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000055892, dated 31 March 1980: \"Bwana devil. By Gulu Picture Company.\" Claimant United Artists Television, Inc. (PWH). It renews LP0000002462. The record data was read from the Copyright Office public records API; this record page returned HTTP 503 when tried during research.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6953368"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration LP2462 to Gulu Picture Co., dated 13 March 1953 (year in notice: 1952). The entry describes Bwana Devil as an Arch Oboler production, 79 minutes, sound, color, 35mm, Natural Vision. The number matches the one the renewal cites.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1950-1959",
+          "url": "https://archive.org/details/Motionpict19591960librrich0008"
+        },
+        {
+          "type": "research_note",
+          "note": "API response showing the fields of RE0000055892: renewal date 1980-03-31, claimant, and the cross-reference to LP0000002462.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=RE0000055892&field_type=keyword&records_per_page=25&sort_order=asc&highlight=false&model="
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Gordon Jenkins is credited with the music. The catalog registers Bwana Devil as a sound film, and the recorded track is treated here as sharing the renewed film's status. No separate registration or renewal for the music compositions was researched.",
+          "source": "Turner Classic Movies, article by John M. Miller",
+          "url": "https://www.tcm.com/articles/333850/bwana-devil"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "The film was renewed as RE0000055892 in 1980.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6953368"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Arch Oboler is credited with the screenplay. TCM says Oboler used a property already under their control, described as a book called The Lions of Gulu and based on a true story of two man-eating lions. No publication or copyright record for that book was found or searched for. The screenplay as filmed is covered by the renewed film.",
+          "source": "Turner Classic Movies",
+          "url": "https://www.tcm.com/articles/333850/bwana-devil"
+        },
+        {
+          "type": "research_note",
+          "note": "The Tsavo lion attacks on a British railway project, beginning in 1898, are historical fact, and J. H. Patterson wrote their own account of them. The pages checked do not show that the film was adapted from Patterson's book.",
+          "source": "Field Museum",
+          "url": "https://www.fieldmuseum.org/blog/tsavo-lions"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino released a Blu-ray on 30 July 2024, restored in 3-D by 3-D Film Archive from 4K scans of the original left/right 35mm camera negatives. It carries 2D, Blu-ray 3-D and anaglyph versions, plus a featurette by Mike Ballew. The underlying film is still in copyright, so the restoration gives no free route to it. New material on the disc may carry its own rights.",
+          "source": "DVDBeaver review",
+          "url": "http://www.dvdbeaver.com/film10/blu-ray_review_145/bwana_devil_3D_blu-ray.htm"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Bwana Devil” or RE0000055892)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1950-1959 — original registration LP2462",
+        "url": "https://archive.org/details/Motionpict19591960librrich0008"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Bwana Devil is Arch Oboler's color 3-D feature about man-eating lions halting railway work in Africa, with Robert Stack, Barbara Britton and Nigel Bruce, photographed by Joseph F. Biroc and scored by Gordon Jenkins. It used the Natural Vision system associated with Milton and Julian Gunzburg and opened in two Los Angeles Paramount theaters in late November 1952. United Artists then bought it for a reported $1.75 million. A creator would want it as a primary artifact of the 1950s 3-D boom that it helped set off.\n\nThe trap is that copies online can look free when the film is not. An Internet Archive upload of it carries a Public Domain Mark, yet the Copyright Office records a renewal, RE0000055892, filed in 1980 by United Artists Television for the Gulu Picture Company film. Counting 95 years from the 1952 notice year, protection runs through the end of 2047. The real lion attacks at Tsavo are history anyone can retell, but Oboler's screenplay, the footage and the soundtrack need permission or a defensible exception such as fair use.",
+  "faq": [
+    [
+      "Is Bwana Devil in the public domain?",
+      "No. Its copyright was renewed in 1980 (RE0000055892, renewing LP2462). Based on the 1952 year in its notice, it is expected to enter the US public domain on 1 January 2048. A Public Domain Mark on an uploaded copy does not change that."
+    ],
+    [
+      "Can I make my own story about the Tsavo man-eating lions?",
+      "Yes, you can work from the historical events, which no one owns. Do not copy the dialogue, scenes, invented characters or music of Bwana Devil, and check the rights in any particular modern account you draw on."
+    ]
+  ]
+}
