@@ -1,0 +1,100 @@
+{
+  "id": "titicut-follies-1967",
+  "title": "Titicut Follies",
+  "year": 1967,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "U.S. Copyright Office renewal RE0000708483, registered 2 October 1995, for the motion picture 'Titicut follies.' Claimant: Bridgewater Film Company, Inc. (PWH).",
+          "source": "U.S. Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7591580"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "Registration PA0000581827, dated 10 September 1992: 'Titicut follies / director and producer, Frederick Wiseman'. Creation year 1967, first published 28 September 1967, claimant Bridgewater Film Company, Inc. (employer for hire).",
+          "source": "U.S. Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11427473"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: for a copyright secured in 1967, 17 U.S.C. 304(a) gives a 28-year first term plus a 67-year renewal term, and section 305 runs terms to the end of the calendar year. That is protection through 31 December 2062, with public-domain entry on 1 January 2063 under current law.",
+          "source": "17 U.S.C. chapter 3",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film has a recorded soundtrack, which is treated here as sharing the film's status under the 1995 renewal. Any song performed on camera may also carry a separate composition copyright, which was not researched title by title.",
+          "source": "U.S. Copyright Office public records (renewal RE0000708483)",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7591580"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A documentary about patient-inmates at Bridgewater State Hospital in Massachusetts. The Wikipedia article on the film names no earlier source work. Wiseman's film itself is covered by the renewal.",
+          "source": "Wikipedia, Titicut Follies",
+          "url": "https://en.wikipedia.org/wiki/Titicut_Follies"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The International Documentary Association lists Titicut Follies among Wiseman features restored in 4K, in a collaboration between Zipporah Films and the Library of Congress, the Harvard Film Archive, DuArt Film Lab and Goldcrest Post. Claims in restoration material were not researched. The underlying film is still protected whichever copy is used.",
+          "source": "International Documentary Association interview with Frederick Wiseman",
+          "url": "https://www.documentary.org/online-feature/nature-institution-will-have-changed-frederick-wiseman-describes-4k-restoration-33"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1994,
+      1995,
+      1996
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Titicut Follies”, ~1994, 1995, 1996)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Titicut Follies is Frederick Wiseman's documentary about Bridgewater State Hospital in Massachusetts and the patient-inmates held there, photographed by John Marshall. In January 1968 TIME reported that Superior Court Judge Harry Kalus had barred further showings in the state, calling the film \"a nightmare of ghoulish obscenities\", and had ordered Wiseman to surrender all prints and negatives. That order did not stand unchanged. In 1969 the Massachusetts Supreme Judicial Court (Commonwealth v. Wiseman, 356 Mass. 251) modified the decree to permit showings to limited audiences such as legislators, judges, lawyers, doctors, psychiatrists, social workers and students in related fields. The U.S. Supreme Court declined review in 1970 (398 U.S. 960), and general public exhibition stayed barred until a Superior Court ruling in 1991. For anyone making work about psychiatric confinement, prisons or the history of documentary, it is primary material of unusual force.\n\nThe trap is to read \"banned film from 1967\" as \"orphaned film\". It is not. Bridgewater Film Company renewed the copyright on 2 October 1995 (RE0000708483), and under current law the film stays protected through 2062. The years it spent restricted did not put it in the public domain. Clips need permission or a defensible fair-use case, and Zipporah Films, Wiseman's company, is the place to start for a license.",
+  "faq": [
+    [
+      "Is Titicut Follies in the public domain?",
+      "No. The U.S. Copyright Office records a 1995 renewal by Bridgewater Film Company, Inc. (RE0000708483). Under current law the film is protected through 31 December 2062."
+    ],
+    [
+      "The court ban was lifted, so can I reuse the footage?",
+      "Lifting the ban allowed the film to be shown to the general public; it did not remove the copyright. Contact Zipporah Films about a license, or get advice on whether your use qualifies as fair use. The people filmed were patients and staff of a state institution, and the court fight turned partly on patient privacy, so consider that separately from copyright."
+    ]
+  ]
+}
