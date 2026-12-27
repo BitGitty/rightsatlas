@@ -1,0 +1,110 @@
+{
+  "id": "abbott-and-costello-meet-dr-jekyll-and-mr-hyde-1953",
+  "title": "Abbott and Costello Meet Dr. Jekyll and Mr. Hyde",
+  "year": 1953,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000082572, registered 30 January 1981, class Motion Pictures, title 'Abbott & Costello meet Doctor Jekyll & Mister Hyde; motion picture.', claimant Universal City Studios, Inc. (PWH).",
+          "source": "US Copyright Office public records, RE0000082572",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records query that returns RE0000082572. Related recordations returned for the title cite the original registration number LP2722.",
+          "source": "US Copyright Office public records data service",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=Abbott%20Costello%20Jekyll&field_type=keyword&records_per_page=100"
+        },
+        {
+          "type": "research_note",
+          "note": "For US works published from 1931 through 1963 with notice and a renewed copyright, the term is 95 years after publication. For this 1953 film that runs through the end of 2048, so it is due to enter the US public domain on 1 January 2049.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, and its recorded soundtrack is treated here as sharing the status of the renewed motion picture (RE0000082572). Separate rights in individual music cues were not traced.",
+          "source": "US Copyright Office public records, RE0000082572",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Robert Louis Stevenson's 'The Strange Case of Dr. Jekyll and Mr. Hyde' is listed as public domain in the USA. That frees the novella, not the material this film added to it.",
+          "source": "Project Gutenberg eBook 43",
+          "url": "https://www.gutenberg.org/ebooks/43"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is described as inspired by Stevenson's 1886 novella, with a story by Sid Fields and Grant Garett and a screenplay by Lee Loeb and John Grant. Their new material as used in the film falls under the renewed picture.",
+          "source": "Wikipedia, film article",
+          "url": "https://en.wikipedia.org/wiki/Abbott_and_Costello_Meet_Dr._Jekyll_and_Mr._Hyde"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A Blu-ray release is reported in 'Abbott & Costello: The Complete Universal Pictures Collection' on 19 November 2019. No information was found on whether that transfer adds new copyrightable material. The underlying film is still protected in any edition.",
+          "source": "Wikipedia, film article",
+          "url": "https://en.wikipedia.org/wiki/Abbott_and_Costello_Meet_Dr._Jekyll_and_Mr._Hyde"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1980,
+      1981,
+      1982
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Abbott and Costello Meet Dr. Jekyll and Mr. Hyde”, ~1980, 1981, 1982)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Charles Lamont directed this Universal-International horror comedy, produced by Howard Christie, with Bud Abbott as Slim, Lou Costello as Tubby and Boris Karloff as Dr. Henry Jekyll. Stunt performer Eddie Parker played the masked Mr. Hyde without screen credit. Shooting ran from 26 January to 20 February 1953, the picture opened in Los Angeles that August, and its Hyde scenes earned it an X rating in Britain.\n\nThe trap here is the familiar source. Stevenson's Jekyll and Hyde novella is free to adapt in the US, but that does not release this film. Universal City Studios renewed the picture on 30 January 1981 (RE0000082572), which keeps it protected through 2048. A creator can go back to Stevenson for a new Jekyll story, but should not lift this film's footage, soundtrack, dialogue or comic business without permission.",
+  "faq": [
+    [
+      "Can I use clips from Abbott and Costello Meet Dr. Jekyll and Mr. Hyde in my own video?",
+      "Not as public-domain material. The film's copyright was renewed in 1981 (RE0000082572) and is due to expire at the end of 2048. Unless your use qualifies as fair use, you need permission from the rights holder."
+    ],
+    [
+      "Stevenson's book is public domain, so can I make my own Jekyll and Hyde comedy?",
+      "Yes, you can adapt the novella itself in the US. Build from Stevenson's text and your own ideas, and avoid copying what this film added, such as its characters Slim and Tubby, its scenes and its dialogue."
+    ]
+  ]
+}
