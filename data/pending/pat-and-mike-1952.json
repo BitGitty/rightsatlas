@@ -1,0 +1,110 @@
+{
+  "id": "pat-and-mike-1952",
+  "title": "Pat and Mike",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office record RE0000043673, dated 1980-01-10, motion picture 'Pat and Mike. By Loew's, Inc.', claimant Metro-Goldwyn-Mayer, Inc. (PWH). It renews LP0000001732, dated 1952-05-12. Retrieved by record number from the Copyright Office public records data.",
+          "source": "US Copyright Office public records, RE0000043673",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works of 1931 through 1963 that were published with notice and renewed a term of 95 years after the publication date. For this 1952 film the term runs through the end of 2047, so it is due to enter the US public domain on 1 January 2048.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000044447, dated 1980-01-03: 'Sweet Clarinade. From Pat and Mike. Music: David Raksin', claimant Metro-Goldwyn-Mayer, Inc. as successor in interest to Loew's, Inc. It renews EU0000275197, dated 1952-05-19.",
+          "source": "US Copyright Office public records, RE0000044447",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000044623, dated 1980-01-03: 'Net Ballbusch. From Pat and Mike', music by David Raksin, renewed for Metro-Goldwyn-Mayer, Inc. as successor in interest to Loew's, Inc.",
+          "source": "US Copyright Office public records, RE0000044623",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Ruth Gordon and Garson Kanin wrote the screenplay, and TCM says they wrote it specifically for their actor friends. No earlier source work was identified in the pages checked. The story as told in the film falls under the renewed film copyright (RE0000043673).",
+          "source": "Turner Classic Movies article on Pat and Mike",
+          "url": "https://www.tcm.com/articles/457/pat-and-mike"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review of the Warner Archive Collection Blu-ray, posted in August 2020, describes a new 4K scan and says the original camera negative was used. The review does not establish whether any separately protected material was added. The underlying film remains under copyright in any case.",
+          "source": "Nixpix review of the Warner Archive Blu-ray",
+          "url": "https://nixpixdvdmoviereviewsandmore.blogspot.com/2020/08/pat-and-mike-blu-ray-mgm-1952-warner.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Pat and Mike”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/PatAndMikeTrailer",
+      "label": "Pat and Mike trailer (not the feature; the item carries a Public Domain Mark whose accuracy was not verified)",
+      "quality": "Trailer only, about 1 minute, black and white with sound, 720x540 MP4"
+    }
+  ],
+  "editorial": "Pat and Mike is a 1952 Metro-Goldwyn-Mayer comedy directed by George Cukor and produced by Lawrence Weingarten, with Spencer Tracy and Katharine Hepburn in the leads. Ruth Gordon and Garson Kanin wrote it for the two stars, and David Raksin composed the music. A creator might want it for its sports-comedy material built around Hepburn's athletic ability, or for the Tracy and Hepburn pairing itself.\n\nThe film is not free to reuse in the United States. Loew's registration of 12 May 1952 (LP0000001732) was renewed in January 1980 for Metro-Goldwyn-Mayer, which keeps the picture protected through 2047. The music needs its own attention: Raksin cues from the film, including \"Sweet Clarinade\" and \"Net Ballbusch\", have separate renewals. A Public Domain Mark on an online upload, such as the one on the Internet Archive trailer, is not evidence about the feature.",
+  "faq": [
+    [
+      "Can I use clips from Pat and Mike in my own video?",
+      "Not as public domain material. The film's copyright was renewed (RE0000043673), and its 95-year term runs through 2047. You need permission from the current rights holder unless your use qualifies as fair use."
+    ],
+    [
+      "Can I reuse David Raksin's music from the film separately?",
+      "Do not assume so. Cues including \"Sweet Clarinade\" (RE0000044447) and \"Net Ballbusch\" (RE0000044623) were renewed in their own right in 1980, so a new recording of them also needs rights clearance."
+    ]
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "id": "the-passionate-friends-1949",
+  "title": "The Passionate Friends",
+  "year": 1949,
+  "country": "GB",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The index to the January–June 1976 motion picture catalog lists \"One woman’s story.\" under renewal number R632409, and lists the same number under Pinewood Films, Ltd. and Rank Film Distributors, Ltd. The full renewal entry was not located, so its filing date and original copyright date are not stated here.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, January–June 1976 (Project Gutenberg transcription)",
+          "url": "https://www.gutenberg.org/cache/epub/76915/pg76915.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office recordation V1893P419, dated 23 February 1982, is titled \"Passionate friends :a.k.a. One woman's story /R632409.\", which ties renewal R632409 to this film's two titles.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=R632409&page_number=1&records_per_page=100"
+        },
+        {
+          "type": "research_note",
+          "note": "The BFI record gives \"One Woman's Story\" as an alternative title of The Passionate Friends, names Pinewood Films, Cineguild and The Rank Organisation as production companies, and gives the United Kingdom as production country.",
+          "source": "BFI Collections Search",
+          "url": "https://collections-search.bfi.org.uk/web/Details/ChoiceFilmWorks/150040998"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's recorded music is treated as sharing the renewed film's status. The music is credited to Richard Addinsell. Separate rights in the musical compositions were not researched.",
+          "source": "Wikipedia, The Passionate Friends (1949 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Passionate_Friends_(1949_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "H. G. Wells's source novel The Passionate Friends was published in New York by Harper in 1913. US works published before 1931 are in the public domain through expiry. This frees the novel only, not the later screen adaptation.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scan of the 1913 Harper edition of the novel.",
+          "source": "Internet Archive, Cornell University Library copy",
+          "url": "https://archive.org/details/cu31924013568674"
+        },
+        {
+          "type": "research_note",
+          "note": "The screenplay is credited to Eric Ambler, Stanley Haynes and David Lean. Material new to the film stays under the film's renewed copyright.",
+          "source": "Wikipedia, The Passionate Friends (1949 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Passionate_Friends_(1949_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "BFI Player states \"Restoration supported by The David Lean Foundation.\" The page does not say what, if anything, the restoration added, so no separate claim in it was assessed. The underlying film remains protected either way.",
+          "source": "BFI Player",
+          "url": "https://player.bfi.org.uk/rentals/film/watch-the-passionate-friends-1949-online"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1976,
+      1977,
+      1978
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, January–June 1976: search the index for “One woman’s story” or R632409",
+        "url": "https://www.gutenberg.org/cache/epub/76915/pg76915.txt"
+      },
+      {
+        "label": "US Copyright Office public records: results for R632409",
+        "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=R632409&page_number=1&records_per_page=100"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Passionate Friends is David Lean's film of H. G. Wells's 1913 novel, made by Cineguild and starring Ann Todd, Claude Rains and Trevor Howard. Todd plays Mary Justin, caught between her marriage to Howard Justin (Rains) and an old romance with Steven Stratton (Howard). Lean took over direction from Ronald Neame, who is credited as producer. A filmmaker or essayist might want it for its director and three leads.\n\nThe trap is the title. The index to the January–June 1976 copyright catalog lists the renewal, R632409, under \"One woman's story\", so looking only for \"The Passionate Friends\" there can miss it. The film is therefore still protected in the US. A renewed work of this period gets 95 years from publication, which for a film released in 1949 runs into the 2040s. Wells's novel is free in the US, so a new adaptation can work from the 1913 text, but it cannot borrow the film's footage, soundtrack or newly written material without permission unless an exception applies.",
+  "faq": [
+    [
+      "Can I use clips from The Passionate Friends because I found no renewal under that title?",
+      "No. The renewal, R632409, is indexed under the title \"One Woman's Story\". Treat the film and its soundtrack as protected in the US into the 2040s, and get permission unless your use qualifies under an exception such as fair use."
+    ],
+    [
+      "Can I adapt H. G. Wells's The Passionate Friends myself?",
+      "In the US, yes, if you work from the 1913 novel, whose term has expired. Do not copy dialogue, scenes or other material that first appears in the film. Check the law separately for any other country where you plan to release your version."
+    ]
+  ]
+}
