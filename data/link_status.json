@@ -436,11 +436,6 @@
    "film": "girl-shy-1924",
    "kind": "watch"
   },
-  "silent-go-west": {
-   "ok": false,
-   "film": "go-west-1925",
-   "kind": "watch"
-  },
   "go-west-1925": {
    "ok": true,
    "film": "go-west-1925",
@@ -1288,11 +1283,6 @@
   }
  },
  "repaired": [],
- "dropped": [
-  {
-   "film": "go-west-1925",
-   "was": "silent-go-west"
-  }
- ],
+ "dropped": [],
  "unrepaired_evidence": []
 }
