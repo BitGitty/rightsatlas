@@ -1,0 +1,99 @@
+{
+  "id": "carefree-1938",
+  "title": "Carefree",
+  "year": 1938,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, July-December 1965, Renewal Registrations. The scan reads: \"CAREFREE, a photoplay in nire reels by RKO Radio Pictures. © 2Sep38; 18295. RKO General, Inc. (PWH); 19Nov65; R37 3947.\" Here \"nire\" is a scanning error for \"nine\" and \"R37 3947\" is renewal number R373947. The original registration number also appears to be garbled. The film's copyright was therefore renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1965 (Library of Congress Copyright Office), on Internet Archive",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in the US with notice in 1938 and renewed has a 95-year term. For this film that term runs through 31 December 2033.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The soundtrack as recorded in the film is part of the motion picture renewed by RKO General (R373947).",
+          "source": "Catalog of Copyright Entries, Motion Pictures, July-December 1965, Renewal Registrations",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Irving Berlin's songs are also separate musical works. Copyright Office records show Irving Berlin Inc. as claimant for \"Change Partners\", published 13 June 1938 (E pub. 69878), ahead of the film's 2 September 1938 copyright date. The renewal status of the individual songs is not established here.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=change%20partners%20berlin&field_type=keyword&records_per_page=25&highlight=false"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as expressed in the film are covered by the renewed motion picture copyright (R373947).",
+          "source": "Catalog of Copyright Entries, Motion Pictures, July-December 1965, Renewal Registrations",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits: screenplay by Allan Scott and Ernest Pagano; story and adaptation by Dudley Nichols and Hagar Wilde; based on an original idea by Marian Ainslee and Guy Endore.",
+          "source": "TCM article on Carefree by Margarita Landazuri",
+          "url": "https://www.tcm.com/articles/24018/carefree"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1965,
+      1966,
+      1967
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1965: see CAREFREE under Renewal Registrations in the July-December issue",
+        "url": "https://archive.org/details/catalogofc19653191213libr"
+      },
+      {
+        "label": "US Copyright Office public records (search “Carefree” for later assignments and related works)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Carefree is RKO's 1938 Fred Astaire and Ginger Rogers musical, directed by Mark Sandrich and produced by Pandro S. Berman, with songs by Irving Berlin. Astaire plays Tony Flagg and Rogers plays Amanda Cooper, with Ralph Bellamy as Stephen Arden. The numbers include \"Change Partners\", \"The Yam\" and \"I Used to Be Color Blind\". The last was planned as a color sequence, but the film was released in black and white.\n\nDo not treat this one as an orphaned old musical. RKO General renewed the film on 19 November 1965 as R373947, so the picture and its soundtrack remain protected through 2033. A search for the number \"R373947\" may miss the entry because the scan reads it as \"R37 3947\"; searching the title \"CAREFREE\" finds it in the July-December 1965 renewal registrations. Berlin's songs add a second layer as separate musical works: \"Change Partners\", for example, was registered to Irving Berlin Inc. Permission to use film footage should not be assumed to cover the songs.",
+  "faq": [
+    [
+      "Is Carefree (1938) in the public domain in the US?",
+      "No. Its 2 September 1938 copyright was renewed by RKO General on 19 November 1965 (R373947). The 95-year term runs through 2033, so the film is due to enter the US public domain on 1 January 2034."
+    ],
+    [
+      "Can I use an Irving Berlin song or a dance number from the film in my own video?",
+      "Not on a public-domain basis for the film footage. A clip uses the renewed film and its soundtrack, and the songs are separate musical works as well. Plan on clearing both the footage and the music unless an exception such as fair use applies to your particular use."
+    ]
+  ]
+}
