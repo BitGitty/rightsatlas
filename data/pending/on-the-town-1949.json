@@ -1,0 +1,103 @@
+{
+  "id": "on-the-town-1949",
+  "title": "On the Town",
+  "year": 1949,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1976, July-December renewals: \"ON THE TOWN. BY LOEW'S, INC. © 1DEC49; L2726. METRO-GOLDWYN-MAYER, INC. (PWH); 6DEC76; R648091.\" The archive.org item holds both 1976 half-year issues.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, 1976",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright has a term of 95 years from publication, running to the end of the calendar year. For a 1 December 1949 publication, that runs through 31 December 2044.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film was renewed as R648091, and its recorded soundtrack shares that status. Music written for the stage show may carry separate rights of its own.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1976",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Leonard Bernstein wrote the music for the 1944 stage show. His official site says Louis B. Mayer replaced almost all of that score for the film. The Academy lists Roger Edens and Lennie Hayton as winners for Scoring of a Musical Picture.",
+          "source": "Leonard Bernstein official site; see also https://www.oscars.org/oscars/ceremonies/1950",
+          "url": "https://leonardbernstein.com/works/view/8/on-the-town"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewed film registration covers what the film itself contributes, including its screen adaptation.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1976",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The film adapts the 1944 Broadway musical with book and lyrics by Betty Comden and Adolph Green, based on an idea of Jerome Robbins and growing out of the ballet Fancy Free. The show is still licensed for stage productions. Its own renewal records were not checked for this entry.",
+          "source": "Leonard Bernstein official site",
+          "url": "https://leonardbernstein.com/works/view/8/on-the-town"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1976,
+      1977,
+      1978
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “On the Town”, ~1976, 1977, 1978)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "On the Town is MGM's 1949 screen version of the Broadway show about sailors on shore leave, with Gene Kelly and Frank Sinatra. The idea began with Jerome Robbins and the ballet Fancy Free, which premiered in April 1944. The musical opened at the Adelphi Theatre that December with music by Leonard Bernstein and book and lyrics by Betty Comden and Adolph Green. Much of that music did not make the trip to Hollywood, and the film's scoring won an Academy Award for Roger Edens and Lennie Hayton.\n\nThis is not a public-domain title. Loew's copyright of 1 December 1949 was renewed by Metro-Goldwyn-Mayer on 6 December 1976 as R648091, which keeps the film protected through the end of 2044. The trap for a creator is treating the stage show and the movie as interchangeable: a license to perform the Broadway musical is not permission to use MGM's footage, soundtrack or added songs, and clearing the film does not by itself clear the show's music.",
+  "faq": [
+    [
+      "Can I use clips or the soundtrack from the 1949 film without permission?",
+      "Not on a public-domain basis. The film's copyright was renewed in 1976 and runs through 31 December 2044, so reuse needs a license from the current rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Who do I ask if I want to stage On the Town?",
+      "The stage musical is licensed separately from the film. Leonard Bernstein's official site names The Leonard Bernstein Office for first-class productions, Concord Theatricals for stock and amateur productions in the US and Canada, and Boosey & Hawkes for stock and amateur productions elsewhere and for concert performances worldwide."
+    ]
+  ]
+}
