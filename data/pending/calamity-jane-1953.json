@@ -1,0 +1,111 @@
+{
+  "id": "calamity-jane-1953",
+  "title": "Calamity Jane",
+  "year": 1953,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000082038, registered 1981-01-27: 'Calamity Jane. By Warner Brothers Pictures, Inc.', Motion Pictures, claimant Warner Brothers, Inc. (PWH). It renews LP0000004193 (record date 1954-11-23; year in notice 1953). With the renewal made, the 95-year term from 1953 publication runs through the end of 2048. The record can be found by RE number in the Copyright Office public records.",
+          "source": "US Copyright Office public records, RE0000082038",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000092935, registered 1981-01-05: 'Secret love. From the picture Calamity Jane', words Paul Francis Webster, music Sammy Fain; claimant Sammy Fain (A).",
+          "source": "US Copyright Office public records, RE0000092935",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000092937, registered 1981-01-05: 'The Deadwood Stage; or, Whip-crack-away. From Calamity Jane', Webster and Fain; claimant Sammy Fain (A). Renews EP0000075073 of 1953-10-20.",
+          "source": "US Copyright Office public records, RE0000092937",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000092936, registered 1981-01-05: 'Higher than a hawk, deeper than a well. From Calamity Jane', Webster and Fain; claimant Sammy Fain (A). Renews EP0000075072 of 1953-10-20.",
+          "source": "US Copyright Office public records, RE0000092936",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is credited as written by James O'Hanlon and is loosely based on the life of the historical Calamity Jane. The screenplay as expressed in the film falls under the renewed motion picture (RE0000082038). The historical person and the facts of that life are not owned by this film.",
+          "source": "Wikipedia, Calamity Jane (1953 film)",
+          "url": "https://en.wikipedia.org/wiki/Calamity_Jane_(1953_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or character name, so no conclusion is drawn about active marks.",
+          "source": "Research scope note",
+          "url": "https://www.uspto.gov/trademarks"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No specific modern restoration or its added material was confirmed. The underlying film is itself still under copyright, so an unrestored copy is not free to reuse either.",
+          "source": "US Copyright Office public records, RE0000082038",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1980,
+      1981,
+      1982
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Calamity Jane”, ~1980, 1981, 1982)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Calamity Jane is the Warner Bros. western musical with Doris Day in the title role and Howard Keel as Wild Bill Hickok, directed by David Butler, produced by William Jacobs and written by James O'Hanlon. Sammy Fain and Paul Francis Webster wrote the songs, including \"The Deadwood Stage\" and \"Secret Love\", which won the Academy Award for Best Original Song. A stage musical followed in 1961. It is not a public-domain title: Warner Brothers renewed the picture on January 27, 1981, as RE0000082038, which keeps it protected in the US through the end of 2048.\n\nThe trap for reusers is treating \"Secret Love\" or \"The Deadwood Stage\" as something separable and free. Both songs carry their own 1981 renewals, claimed by Sammy Fain as author, apart from the studio's renewal of the film. Clearing a film clip therefore does not by itself clear the music, and recording a new cover still involves the song copyright. What you can use is the history: a new work about the real Calamity Jane can draw on the facts of that life, provided it does not copy this film's script, songs or images.",
+  "faq": [
+    [
+      "Is Calamity Jane (1953) in the public domain?",
+      "No. Warner Brothers, Inc. renewed the film in 1981 (RE0000082038), and its US term runs through the end of 2048."
+    ],
+    [
+      "Can I use \"Secret Love\" from the film in my own project?",
+      "Not without permission unless an exception such as fair use applies. The song was renewed separately in 1981 (RE0000092935), so you need rights to the composition, and using the film's own recording or footage also requires rights to the picture."
+    ]
+  ]
+}
