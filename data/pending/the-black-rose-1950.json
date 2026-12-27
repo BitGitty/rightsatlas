@@ -1,0 +1,97 @@
+{
+  "id": "the-black-rose-1950",
+  "title": "The Black Rose",
+  "year": 1950,
+  "country": "UK",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures 1977 (OCR text, search-inside leaf 445): 'The Black rose', original 24Aug50, LP1772; renewed by Twentieth Century-Fox Film Corporation (PWH), 12Sep77, R671301. The OCR garbles the date and number as '24Aujg50; 1LP1772', so a plain text match on them can miss the entry. A renewed 1950 copyright runs 95 years, through the end of 2045.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: THE BLACK ROSE, Twentieth Century-Fox Film Corp., 1950; 24Aug50; LP1772. The entry describes it as produced by Twentieth Century-Fox Productions, London, 120 min., sound, color, and based on Thomas B. Costain's novel.",
+          "source": "Catalog of Copyright Entries, Cumulative Series: Motion Pictures 1950-1959",
+          "url": "https://archive.org/details/Motionpict19591960librrich0008"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film is a sound picture, and its recorded track, including the music credited to Richard Addinsell, is treated here as sharing the status of the renewed film (R671301). Separate ownership of the underlying compositions was not researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Thomas B. Costain's novel 'The black rose', original 23Aug45, A189446, was renewed by Ida R. Costain on 15Sep72, R535862. The 95-year term for the 1945 novel runs through the end of 2040.",
+          "source": "U.S. Copyright Renewals, 1972 July - December (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/ebooks/11846"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Black Rose”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/TheBlackRose1950Trailer",
+      "label": "Trailer for The Black Rose (1950), not the feature; the trailer's own rights status was not verified",
+      "quality": "720x540, 2 min 51 sec"
+    }
+  ],
+  "editorial": "The Black Rose is Henry Hathaway's Technicolor adventure with Tyrone Power as Walter of Gurnie, a Saxon who leaves Norman England and travels east, and Orson Welles as the Mongol general Bayan. Talbot Jennings adapted Thomas B. Costain's 1945 novel, Jack Cardiff photographed it, Richard Addinsell wrote the music, and the production worked in England and Morocco. Medieval pageantry, desert marches and Welles in full command make it tempting material for video essays and compilation work.\n\nIt is not public domain. Twentieth Century-Fox registered the film on 24 August 1950 (LP1772) and renewed it on 12 September 1977 (R671301), which carries the US copyright through 2045. The trap is that the scanned catalog text garbles the original date and registration number, so an automated search can report no renewal when one is printed there. The novel was renewed separately in 1972 by Ida R. Costain (R535862), so it needs its own clearance. An online upload of the feature is not evidence that it is free to reuse.",
+  "faq": [
+    [
+      "Can I reuse footage or music from The Black Rose because it is on the Internet Archive?",
+      "Not on that basis. The film's copyright was renewed in 1977 (R671301) and runs through 2045 in the US, and the recorded soundtrack is treated the same way. Use beyond what fair use or another exception allows needs permission from the rights holder."
+    ],
+    [
+      "When does the story become free to adapt?",
+      "Costain's 1945 novel was renewed in 1972 and stays protected in the US through 2040. The 1950 film's own additions to the story remain protected through 2045, so an adaptation made from the novel after 2040 should not borrow what is new in the film."
+    ]
+  ]
+}

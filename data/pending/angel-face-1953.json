@@ -1,0 +1,116 @@
+{
+  "id": "angel-face-1953",
+  "title": "Angel Face",
+  "year": 1953,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000073598, dated 1980-12-19, claimant R K O General, Inc. (PWH), for the motion picture 'Angel face', by R K O Radio Pictures, screenplay by Frank Nugent and Oscar Millard, story by Chester Erskine, produced and directed by Otto Preminger. The record was read through the Copyright Office public records API; the record page itself returned HTTP 503 on the research date. The renewal does not quote the original LP number, so the match rests on title, credits and timing.",
+          "source": "US Copyright Office public records, RE0000073598",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6971074"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office public records API keyword search for the phrase \"angel face\", registrations, page 2. This is where the text of RE0000073598 was read.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22angel+face%22&field_type=keyword&type_of_record=registration&records_per_page=100&page_number=2"
+        },
+        {
+          "type": "research_note",
+          "note": "Original registration: 'ANGEL FACE. RKO Radio Pictures, 1952' with notice line '© RKO Radio Pictures, inc.; 31Dec52; LP2259'. The term therefore runs from 1952, not from the 1953 release.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1953, vol. 7, no. 1-2",
+          "url": "https://archive.org/details/catalogofcopyrig371213lib"
+        },
+        {
+          "type": "research_note",
+          "note": "A work of this period published with notice and renewed is protected for 95 years, running to the end of the calendar year. Counted from 1952, protection lasts through 31 December 2047.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The catalog entry describes a sound film and credits the music to Dimitri Tiomkin. The recorded track is treated as sharing the renewed film's status. No separate music registrations or renewals were searched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1953, entry LP2259",
+          "url": "https://archive.org/details/catalogofcopyrig371213lib"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The catalog entry credits the story to Chester Erskine and the screenplay to Frank Nugent and Oscar Millard, and names no earlier published source. The story and screenplay as expressed in the film fall under the renewed film copyright. No separate literary registration was searched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1953, entry LP2259",
+          "url": "https://archive.org/details/catalogofcopyrig371213lib"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Archive Collection Blu-ray, street date 27 June 2023, with an audio commentary by Eddie Muller. The commentary is added material with its own protection. A faithful transfer adds no new copyright, but the underlying film is still protected by its renewal.",
+          "source": "Trailers From Hell, CineSavant review by Glenn Erickson",
+          "url": "https://trailersfromhell.com/angel-face/"
+        },
+        {
+          "type": "research_note",
+          "note": "Describes the disc's picture as a 2023 1080p HD master from a 4K scan of the best preservation elements.",
+          "source": "McBastard's Mausoleum, Warner Archive Blu-ray review",
+          "url": "https://mcbastardsmausoleum.blogspot.com/2023/06/angel-face-1953-warner-archive-blu-ray.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1980,
+      1981,
+      1982
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Angel Face”, ~1980, 1981, 1982)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Angel Face is Otto Preminger's black-and-white noir for RKO, with Robert Mitchum and Jean Simmons, from a story by Chester Erskine, a screenplay by Frank Nugent and Oscar Millard, and music by Dimitri Tiomkin. The Copyright Office's own catalog summarizes it as the tragedy of a young psychopath whose infatuation with the family chauffeur leads to murder and suicide. A creator might want its fatal-attraction plot, Simmons and Mitchum on screen together, or Tiomkin's music, but none of the footage or soundtrack is free to lift.\n\nThe trap is the date. The film opened in February 1953, but RKO's copyright was registered on 31 December 1952 (LP2259), so its renewal fell due in 1980. RKO General filed it on 19 December 1980 as RE0000073598. Anyone who counts from the release year can look in the wrong place, find nothing and wrongly assume the copyright lapsed. Counted from 1952, the 95-year term runs through the end of 2047.",
+  "faq": [
+    [
+      "Is Angel Face in the public domain in the United States?",
+      "No. It was registered in 1952 and renewed in 1980 by RKO General (RE0000073598). Its 95-year term runs through 31 December 2047, so it is due to enter the public domain on 1 January 2048."
+    ],
+    [
+      "Can I use clips or music from the Warner Archive Blu-ray?",
+      "Not on a public-domain basis. The film and its soundtrack are still under the renewed copyright, and Eddie Muller's commentary is separate added material. Get permission from the current rights holder, which this research did not identify, or assess whether your use qualifies as fair use. Copying from a copy-protected disc can also violate 17 U.S.C. 1201."
+    ]
+  ]
+}

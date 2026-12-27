@@ -1,0 +1,103 @@
+{
+  "id": "the-hasty-heart-1949",
+  "title": "The Hasty Heart",
+  "year": 1949,
+  "country": "GB",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "Catalog of Copyright Entries, 1950 motion pictures (Wikisource transcription): The Hasty Heart, © Warner Bros. Pictures, Inc.; 14Jan50 (in notice: 1949); LP2929.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1950",
+          "url": "https://en.wikisource.org/wiki/Page:Catalog_of_Copyright_Entries_1950_Motion_Pictures_And_Filmstrips_Jan-Dec_3D_Ser_Vol_4_Pts_12-13.djvu/33"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1977 motion pictures volume indexes 'The Hasty heart' under renewal number R650852, page 122. The same number appears in the index list for Warner Brothers Pictures, Inc. The publication date on the original registration is 14 January 1950.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures 1977, vol. 31",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works published 1931 through 1963 with notice and renewed a term of 95 years after publication. Counted from the 1949 year in the notice, protection runs at least through 31 December 2044.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, and this research treats the soundtrack as part of the renewed picture. Jack Beaver is credited with the music. Separate rights in the compositions were not researched.",
+          "source": "Wikipedia, The Hasty Heart (film credits)",
+          "url": "https://en.wikipedia.org/wiki/The_Hasty_Heart"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on John Patrick's 1945 play. Copyright Office records show a registration for the play (D pub. 93325, John Patrick, first published 1 May 1945), and a 2003 recordation (V3492D161) identifies the play by renewal number R517895.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22hasty%20heart%22&field_type=title&page_number=1&records_per_page=100"
+        },
+        {
+          "type": "research_note",
+          "note": "Ranald MacDougall's screenplay has its own later registration, PA0000125778, made on 19 January 1982 with Warner Brothers, Inc. as claimant.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22hasty%20heart%22&field_type=title&page_number=1&records_per_page=100"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1976,
+      1977,
+      1978
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “The Hasty Heart”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1977 (archive.org) — the index lists renewal R650852",
+        "url": "https://archive.org/details/1977motionpictur3311213libr"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Hasty Heart puts Richard Todd, Ronald Reagan and Patricia Neal in a military hospital in Burma, where the men around a dying Scottish soldier try to befriend him. Vincent Sherman directed from Ranald MacDougall's screenplay of John Patrick's 1945 play. Warner Bros. had bought the film rights from Patrick and made the picture in London with Associated British. Todd's performance earned an Academy Award nomination for Best Actor.\n\nThe trap is the date. The film is usually dated 1949 and its notice says 1949, but the Copyright Office catalog dates its publication 14 January 1950 (LP2929). The 1977 renewal index lists it as R650852, so the picture is still protected in the United States. Patrick's play is a separate layer with its own renewal, so permission or expiry for one should not be assumed to cover the other.",
+  "faq": [
+    [
+      "Is The Hasty Heart (1949) in the public domain in the US?",
+      "No. Warner Bros. Pictures registered it as LP2929, and the 1977 Catalog of Copyright Entries indexes its renewal as R650852. Counting from the 1949 notice year, protection lasts at least through the end of 2044."
+    ],
+    [
+      "Can I adapt the story if I don't use any footage from the film?",
+      "Not freely on the strength of this research. The source is John Patrick's 1945 play, which Copyright Office records identify with renewal R517895. A new stage, screen or audio adaptation should be cleared with the holder of the play's rights."
+    ]
+  ]
+}
