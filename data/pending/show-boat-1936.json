@@ -1,0 +1,104 @@
+{
+  "id": "show-boat-1936",
+  "title": "Show Boat",
+  "year": 1936,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry matched for this title: 'SHOW BOAT, a photoplay in twelve reels by Universal Productions. © 13May36; L6347. Metro-Goldwyn-Mayer, Inc. (PWH); 15May63; R315829.' The studio and 1936 registration date identify it as this film.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1963 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed is protected for 95 years after publication. For this 1936 film, the term runs through the end of 2031.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Duke lists 'Can't Help Lovin' Dat Man' and 'Ol' Man River' (Kern and Hammerstein, from the stage musical Show Boat) among the 1927 compositions that entered the US public domain in 2023. This covers the compositions, not the performances recorded for the 1936 film.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        },
+        {
+          "type": "research_note",
+          "note": "Kern and Hammerstein wrote new songs for the 1936 film, including 'I Have the Room Above Her', 'Ah Still Suits Me' and 'Gallivantin' Aroun''. They are not covered by the expiry of the 1927 songs. Treat them, and the film's recorded soundtrack, as protected.",
+          "source": "Playbill, The DVD Shelf (Steven Suskin, 29 June 2014)",
+          "url": "https://playbill.com/article/the-dvd-shelf-only-make-believe-game-changing-musical-show-boat-on-film-com-323064"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Edna Ferber's novel Show Boat is listed among the 1926 works that entered the US public domain on 1 January 2022. The novel is free. Material first added in the 1936 film remains covered by the film's renewed copyright.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2022",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2022/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Criterion announced a Blu-ray and DVD for 31 March 2020 from a new 4K digital restoration, with extras including a commentary, interviews and an essay. The underlying film is still protected. Any new material in the edition may carry its own rights.",
+          "source": "Playbill, announcement of the Criterion Collection release",
+          "url": "https://playbill.com/article/historic-1936-show-boat-film-to-get-blu-ray-release-from-the-criterion-collection"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1963,
+      1964,
+      1965
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "James Whale, the director of Frankenstein, made this Show Boat for Universal with Irene Dunne as Magnolia, Allan Jones, Charles Winninger as Cap'n Andy, Helen Morgan as Julie and Paul Robeson as Joe. Kern and Hammerstein wrote new material for it, including 'Ah Still Suits Me' for Robeson's character. MGM later acquired the rights from Universal and made its own version, released in 1951. On 15 May 1963 MGM renewed the 1936 film's registration (R315829), so the picture stays protected in the US through 2031.\n\nThe trap is that much of what people associate with Show Boat is already free while this film is not. Ferber's 1926 novel is in the public domain, and so are the 1927 compositions 'Ol' Man River' and 'Can't Help Lovin' Dat Man'. You can adapt the novel or make your own recording of those songs. That gives you no right to lift Robeson's performance of 'Ol' Man River' from the 1936 film, or any other picture or sound from it. The songs written for the film should not be treated as free just because the stage hits are.",
+  "faq": [
+    [
+      "Can I use the clip of Paul Robeson singing 'Ol' Man River' from the 1936 film?",
+      "Not on public-domain grounds. The 1927 composition is free, but the clip is part of a film whose copyright was renewed in 1963 and runs through 2031. Get permission from the rights holder, or assess whether your particular use qualifies as fair use."
+    ],
+    [
+      "Can I stage or record something based on Show Boat without a license?",
+      "You can work from Edna Ferber's 1926 novel, and you can make your own arrangements and recordings of 1927 compositions such as 'Ol' Man River' and 'Can't Help Lovin' Dat Man'. Do not copy material that first appeared in the 1936 film, including its new songs. The status of the full stage libretto and of any Show Boat trademarks was not established here."
+    ]
+  ]
+}

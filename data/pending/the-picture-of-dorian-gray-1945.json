@@ -1,0 +1,97 @@
+{
+  "id": "the-picture-of-dorian-gray-1945",
+  "title": "The Picture of Dorian Gray",
+  "year": 1945,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1972 Motion Pictures volume lists the renewal: The Picture of Dorian Gray, a photoplay in 11 reels by Loew's, original date 6 March 1945, renewed 6 March 1972, R524740. The OCR text garbles the title in this entry as 'DORTAN GRAY' and shows the registration number as '113198' (LP13198), so a title search can miss the full entry. With a 95-year term, protection runs through 31 December 2040.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1972",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: The Picture of Dorian Gray, Loew's Inc., 6 March 1945, LP13198, presented by Metro-Goldwyn-Mayer.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1940-1949",
+          "url": "https://archive.org/details/motionpict19401949librrich"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the sound film renewed under R524740. This finding covers the film's recording and does not decide the status of each older song or composition heard in it.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1972",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Oscar Wilde's source novel appeared in Lippincott's Monthly Magazine in July 1890 and as an expanded book in April 1891. Both are before 1931, so the US term has expired. This applies to Wilde's text, not to the new material in the 1945 screenplay and film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1972,
+      1973,
+      1974
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records, 1978 or later (search “The Picture of Dorian Gray”; the 1972 renewal itself is in the printed catalog)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/ThePictureOfDorianGray",
+      "label": "Trailer for the 1945 film (not the feature)",
+      "quality": "640x480 MP4, about 2.5 minutes; the item's public-domain tag has not been verified"
+    }
+  ],
+  "editorial": "Albert Lewin wrote and directed this MGM adaptation of Oscar Wilde's novel, produced by Pandro S. Berman, with Hurd Hatfield as Dorian, George Sanders as Lord Henry Wotton, Donna Reed as Gladys Hallward, and Angela Lansbury, who sings \"Goodbye, Little Yellow Bird\" as Sibyl Vane. Its visual highlights include Harry Stradling's Oscar-winning black-and-white photography, Technicolor inserts of Dorian's portrait, Henrique Medina's painting of the young Dorian and Ivan Albright's painting of the corrupted one.\n\nThe trap is that Wilde's novel is free in the US while this film is not. Loew's registered it on 6 March 1945 (LP13198) and renewed it on 6 March 1972 (R524740), which keeps it protected through 2040. The renewal is easy to miss because the scanned text of the renewal entry misreads the title as \"Dortan Gray.\" Adapt from Wilde's text, and do not lift footage, frames, soundtrack or the film's own additions without permission.",
+  "faq": [
+    [
+      "Can I use clips or stills from the 1945 film because the story is public domain?",
+      "Not on that basis. The film's copyright was renewed in 1972 and runs through 31 December 2040 in the US. Use of its footage or frames needs permission or a defensible exception such as fair use."
+    ],
+    [
+      "Can I make my own adaptation of The Picture of Dorian Gray?",
+      "Yes, in the US you can work from Wilde's 1890 magazine text or 1891 book. Keep out anything that originates in the 1945 film, including its screenplay changes, visual designs and recorded music."
+    ]
+  ]
+}
