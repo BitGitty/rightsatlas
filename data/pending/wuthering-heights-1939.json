@@ -1,0 +1,97 @@
+{
+  "id": "wuthering-heights-1939",
+  "title": "Wuthering Heights",
+  "year": 1939,
+  "country": "US",
+  "last_verified": "2026-12-27",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1966 renewal registrations: 'WUTHERING HEIGHTS, a photoplay in eleven reels by Samuel Goldwyn', original 1939 registration (April), renewed 16 May 1966 by Frances Howard Goldwyn (PCW & PWH). The day and the registration numbers are partly garbled in the OCR text.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1966",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work first published in the US from 1931 through 1963 with notice and a renewed copyright is protected for 95 years after publication. For this 1939 film the term runs through 2034, and it is due to enter the US public domain on 1 January 2035.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Alfred Newman is credited with the music. The recorded track is part of the sound film, whose copyright was renewed in 1966, so it is not free to reuse from a copy of the film. No separate search was made for registrations of the music as a standalone composition.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1966 (film renewal)",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source novel by Emily Brontë, published under the pen name Ellis Bell by Thomas Cautley Newby in London in 1847, is long out of US copyright by term. This covers the novel only, not the 1939 screenplay's own dialogue, scenes or changes.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Library scan record of the Thomas Cautley Newby edition of Wuthering Heights, dated 1847.",
+          "source": "Internet Archive item record",
+          "url": "https://archive.org/details/wutheringheights01bron"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967,
+      1968
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Wuthering Heights”, ~1966, 1967, 1968)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Samuel Goldwyn's Wuthering Heights, directed by William Wyler from a screenplay credited to Charles MacArthur and Ben Hecht, put Merle Oberon and Laurence Olivier on the moors as Cathy and Heathcliff and was released through United Artists in 1939. It drew eight Academy Award nominations, and Gregg Toland won for its black-and-white cinematography. Its copyright did not lapse: Frances Howard Goldwyn renewed it on 16 May 1966, so the picture and its soundtrack remain protected through 2034.\n\nThe trap is that Emily Brontë's 1847 novel is free while this version of it is not. You can adapt Heathcliff and Cathy from the book, including the later generation that the film leaves out by covering only 16 of the 34 chapters. You cannot lift Wyler's frames, Toland's photography as it appears on screen, Alfred Newman's recorded music, or dialogue and scenes that originated in the 1939 screenplay. Check any line or image you want to borrow against the novel itself.",
+  "faq": [
+    [
+      "Can I use clips or stills from the 1939 Wuthering Heights in my project?",
+      "Not as public domain material. The film's copyright was renewed in 1966 and its US term runs through 2034. Get a licence from the current rights holder, or assess whether your particular use qualifies as fair use. An online store listing for the film carries the line '© 1939 The Samuel Goldwyn, Jr. Family Trust', which is a starting point for tracing rights but not proof of current ownership."
+    ],
+    [
+      "Can I make my own adaptation of Wuthering Heights?",
+      "Yes, if you work from Emily Brontë's 1847 novel, which is in the US public domain. Do not copy material that is new in the 1939 film, such as its screenplay dialogue, staging or music. Later adaptations have their own copyrights as well."
+    ]
+  ]
+}
