@@ -57,8 +57,15 @@ def mail(text):
 
 
 def main(dry=False):
-    out = subprocess.run(["gh", "run", "list", "--workflow=site.yml", "--limit", "6", "--json", "databaseId,conclusion"],
-                         cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=120)
+    for _ in range(2):                                  # 12-27: gh hung 120 s on 4 of 10 runs, fine when retried
+        try:
+            out = subprocess.run(["gh", "run", "list", "--workflow=site.yml", "--limit", "6", "--json", "databaseId,conclusion"],
+                                 cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=60)
+            break
+        except subprocess.TimeoutExpired:
+            log("gh run list timed out (60 s)")
+    else:
+        return 1                                        # UNKNOWN, never "all clear"
     if out.returncode:
         log(f"gh failed: {out.stderr.strip()[:200]}")
         return 1                                        # UNKNOWN, never "all clear"
