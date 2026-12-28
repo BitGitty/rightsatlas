@@ -1,0 +1,105 @@
+{
+  "id": "barbara-frietchie-1924",
+  "title": "Barbara Frietchie",
+  "year": 1924,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Registered 16 September 1924 and released 26 September 1924. US works published before 1931 are in the public domain because their copyright has expired, so this does not depend on whether the film was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: BARBARA FRIETCHIE, presented by Regal Pictures, Inc., released through Producers Distributing Corp., 1924, 8 reels, from the play by Clyde Fitch, director Lambert Hillyer; © Regal Pictures, Inc.; 16Sep24; LP20577.",
+          "source": "Library of Congress, Catalog of Copyright Entries, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so music on a modern copy is separate from the picture. Silent Era lists a 2011 Grapevine Video DVD with a theatre organ score performed by Blaine Gale, which should be treated as protected. It describes the 2009 TeleVista and 2012 Alpha Video editions as likely using compiled preexisting recordings, whose rights were not established.",
+          "source": "Silent Era, home video listing for Barbara Frietchie (1924)",
+          "url": "https://www.silentera.com/video/barbaraFrietchieHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was registered as taken from Clyde Fitch's play. An edition of the play, Barbara Frietchie, the Frederick Girl, is dated 1900, and its record notes a 1927 renewal notice in the name of Richard W. Fitch. A work first published that long ago is past the longest term it could have had, renewed or not.",
+          "source": "Internet Archive record for the published play; term rule per the Cornell University Library chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Published edition of Fitch's four-act play, dated 1900 in the item record (New York: Life Publishing Company / S. French).",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/barbarafrietchie00fitc"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era credits the scenario to Lambert Hillyer and Agnes Christine Johnston, from Fitch's play adaptation of John Greenleaf Whittier's poem.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/B/BarbaraFrietchie1924.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era lists DVD editions from TeleVista (2009), Grapevine Video (2011) and Alpha Video (2012). The listing identifies no restoration with new titles, colorization or added footage. The added music is covered under the score layer.",
+          "source": "Silent Era, home video listing for Barbara Frietchie (1924)",
+          "url": "https://www.silentera.com/video/barbaraFrietchieHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1951: check the Motion Pictures and Filmstrips renewal listings (the Copyright Office online public records, 1978 onward, do not cover filings from this year)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1951r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1952: check the Motion Pictures and Filmstrips renewal listings (the Copyright Office online public records, 1978 onward, do not cover filings from this year)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Barbara Frietchie is a silent Civil War drama directed by Lambert Hillyer, with Florence Vidor in the title role, Edmund Lowe as William Trumbull and George A. Billings as Abraham Lincoln. Regal Pictures made it under Thomas H. Ince's supervision, with Henry Sharp as cinematographer, and Producers Distributing Corporation released it on 26 September 1924. Hillyer and Agnes Christine Johnston wrote the scenario from Clyde Fitch's stage play, which drew on John Greenleaf Whittier's poem.\n\nFor a creator, the 1924 picture and its Fitch source are both free of US copyright by age, which makes its wartime drama and its screen Lincoln available to re-edit or quote. The catch is the soundtrack on disc: Grapevine Video's 2011 DVD carries a theatre organ score performed by Blaine Gale, so strip the audio or commission your own. Check which film you have, too, because Metro registered a five-reel Barbara Frietchie in 1915.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1924 Barbara Frietchie?",
+      "Yes, the original 1924 picture is in the US public domain because its term has expired. That does not clear music added to a modern edition, such as the organ score on the Grapevine Video DVD, and trademark questions have not been determined."
+    ],
+    [
+      "Where can I get a copy?",
+      "Silent Era lists DVD editions from TeleVista, Grapevine Video (marked out of print) and Alpha Video. Wikipedia reports 16mm prints at the UCLA Film and Television Archive and George Eastman House, and an incomplete print at the National Archives of Canada."
+    ]
+  ]
+}

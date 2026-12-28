@@ -1,0 +1,112 @@
+{
+  "id": "dorothy-vernon-of-haddon-hall-1924",
+  "title": "Dorothy Vernon of Haddon Hall",
+  "year": 1924,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released in 1924, with copyright dated 16 April 1924. The Cornell chart places US works published before 1931 in the public domain by expiry. A 95-year term for a 1924 work ran through the end of 2019.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era records the copyright as 16 April 1924, The Mary Pickford Company, LP20113, and lists the US rights status as public domain.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/D/DorothyVernonOfHaddonH1924.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so music on a modern copy is separate from the picture. Silent Era says each of the three DVD editions it lists is likely accompanied by a soundtrack compiled from preexisting recordings. Rights in those recordings have not been traced.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/dorothyVernonHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "A screening of the restored print had live music by Ethan Uslan. That modern accompaniment is not made free by the film's term expiry.",
+          "source": "Moviediva review",
+          "url": "https://moviediva.com/reviewpages/mddorothyvernon/"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Charles Major's novel Dorothy Vernon of Haddon Hall, published by Macmillan in 1902. That is before 1931, and the Cornell chart at https://guides.library.cornell.edu/copyright/publicdomain places US works published before 1931 in the public domain by expiry.",
+          "source": "Internet Archive scan of the Macmillan edition, dated 1902",
+          "url": "https://archive.org/details/dorothyvernonofh00majoiala"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The cited page asserts that 'Mary Pickford ®' is a registered trademark and an unregistered service mark of the Mary Pickford Foundation. It also claims that the Foundation is the sole owner of all rights to use Mary Pickford's name, voice, signature, photograph or likeness. These are the Foundation's own claims and have not been checked against the trademark register or state publicity law. No trademark register search was carried out for the film title either. Term expiry of the film does not settle these questions.",
+          "source": "Mary Pickford Foundation film page",
+          "url": "https://marypickford.org/filmography/dorothy-vernon-of-haddon-hall-feature/"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review describes a restored, tinted print from the Royal Belgian Film Archive, reconstructed from one Russian and one French nitrate print, with English intertitles provided by the Academy of Motion Picture Arts and Sciences. The underlying 1924 images remain free. Any new material added in restoration may be protected.",
+          "source": "Moviediva review",
+          "url": "https://moviediva.com/reviewpages/mddorothyvernon/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1951: open both Motion Pictures volumes (Parts 12-13) and check the renewal registrations for “Dorothy Vernon of Haddon Hall”. Renewal no longer affects status, because even a renewed 1924 copyright expired at the end of 2019.",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1951r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1952: check the renewal registrations in both Motion Pictures volumes (Parts 12-13)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/silent-dorothy-vernon-of-haddon-hall",
+      "label": "Internet Archive: user upload of the film",
+      "quality": "AVI and MP4 files; source print and soundtrack rights not documented"
+    }
+  ],
+  "editorial": "Dorothy Vernon of Haddon Hall is a 1924 feature from Mary Pickford's own production operation, released through United Artists. Pickford plays the title role, Marshall Neilan directed, Waldemar Young adapted Charles Major's novel, and Charles Rosher photographed it. For anyone cutting a video essay on Pickford or looking for silent-era footage, the 1924 images and the 1902 novel behind them are both free of US copyright through expiry of their terms.\n\nThe trap is in the copy you pick up. A restored, tinted print from the Royal Belgian Film Archive, rebuilt from Russian and French nitrate, carries English intertitles provided by the Academy of Motion Picture Arts and Sciences, and DVD editions are likely to have music laid over the silent picture. Take the 1924 images, and clear or replace any added music, titles or other new material. The Mary Pickford Foundation also makes its own trademark and likeness claims over Pickford's name and image, which have not been checked here.",
+  "faq": [
+    [
+      "Can I reuse footage from Dorothy Vernon of Haddon Hall in my own video?",
+      "Yes as to copyright in the original 1924 picture, which is in the US public domain because its term has expired. That does not cover music added to a modern copy or new material in a restoration. The Mary Pickford Foundation claims trademark and sole name and likeness rights for Pickford; those claims have not been checked. This answer is about US rights only."
+    ],
+    [
+      "Can I use the soundtrack from a DVD or online copy?",
+      "Not on the strength of the film's age. The film is silent, and any accompaniment on a later copy is a separate work or recording with its own rights. Use your own music or music you have cleared."
+    ]
+  ]
+}
