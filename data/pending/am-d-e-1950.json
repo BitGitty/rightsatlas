@@ -1,0 +1,115 @@
+{
+  "id": "am-d-e-1950",
+  "title": "Amédée",
+  "year": 1950,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: France. Director and co-adapter Gilles Grangier died on 27 April 1996, so he was alive on 1 January 1996 and the French term for the film had not expired on that date. If its US copyright was lost for failure to comply with formalities such as renewal, 17 U.S.C. 104A restored it on 1 January 1996 for the remainder of the term it would otherwise have had, which for a 1950 publication runs through 2045. This assumes the film was not published in the US within 30 days of its first publication abroad; no US release was identified, but that point was not exhaustively checked.",
+          "source": "17 U.S.C. 104A (Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "French release on 15 February 1950; directed by Gilles Grangier; production company Les Films Carnot.",
+          "source": "French Wikipedia, Amédée (film)",
+          "url": "https://fr.wikipedia.org/wiki/Am%C3%A9d%C3%A9e_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Gilles Grangier was born on 5 May 1911 and died on 27 April 1996.",
+          "source": "French Wikipedia, Gilles Grangier",
+          "url": "https://fr.wikipedia.org/wiki/Gilles_Grangier"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Partial check of the OCR text: only the renewal entries at the end of the volume, in its July-December 1977 part, were examined, specifically R659401 to R678006 and R678487 to R682921. No entry for Amédée appears in those ranges. The entries between them, the January-June renewals and the rest of the volume were not checked for this result.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Partial check of the January-June 1978 issue: only the opening portion of the OCR text (about 39,900 of some 2,985,000 characters) was examined. It runs alphabetically from '2 Detective Mystery Novels Magazine' to 'The American Ceramic Society Bulletin'. No Amédée entry appears where the title would sort, between 'Amazing Stories, July 1950' and 'America the Beautiful'. A filing under a different title would not be caught by this check.",
+          "source": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, January-June 1978",
+          "url": "https://archive.org/details/catalogofcopyrig18libr"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "Copyright Office public records queried on 28 December 2026. A title search for 'Amedee' returned 68 hits, including 3 RE renewal records, all for other works. A keyword search for 'Amédée' returned 283 hits, including 4 RE records that were not inspected. This is not a complete check.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Sound film with music by Jean Marion. The recorded soundtrack is treated as sharing the film's restored status. The song 'Neuf fois sur dix' (music Henri Betti, lyrics André Hornez), sung by Rellys, is also a musical work with its own rights, which need separate clearance.",
+          "source": "French Wikipedia, Amédée (film)",
+          "url": "https://fr.wikipedia.org/wiki/Am%C3%A9d%C3%A9e_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Credits give the adaptation to Robert Beauvais and Gilles Grangier and the dialogue to Beauvais. The film's French Wikipedia page names no underlying play or novel, but the 'adaptation' credit means a prior source cannot be ruled out.",
+          "source": "French Wikipedia, Amédée (film)",
+          "url": "https://fr.wikipedia.org/wiki/Am%C3%A9d%C3%A9e_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Amédée”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Amédée is a French comedy from Les Films Carnot, directed by Gilles Grangier and released on 15 February 1950. Rellys plays the title character, a beauty-salon employee who is injected with too strong a dose of a truth serum and tells the truth to customers, to his wife and to the tax collector, among others. Robert Beauvais wrote the dialogue and shared the adaptation credit with Grangier, and Jean Marion wrote the music.\n\nThe trap here is reading a blank renewal record as permission. No US renewal for the film turned up in the limited portions of the catalog volumes and Copyright Office records checked, but this is a French film whose director was still alive on 1 January 1996, the date US copyright was restored to eligible foreign works. Treat the picture and soundtrack as protected in the US through 2045 unless you can show that restoration does not apply, for instance through US publication within 30 days of the first release abroad. The song “Neuf fois sur dix”, which Rellys sings, needs its own clearance.",
+  "faq": [
+    [
+      "I found no US renewal for Amédée. Can I upload or reuse it?",
+      "Not on that basis. As a French film still protected at home on 1 January 1996, it is likely covered by URAA restoration even without a renewal, with a US term running through 2045. Get permission from the rights holder, or establish that an exception such as fair use applies."
+    ],
+    [
+      "Can I use the song “Neuf fois sur dix” from the film on its own?",
+      "Do not assume so. It is credited to composer Henri Betti and lyricist André Hornez, and it is a musical work separate from the film. Clear the composition, and also the recording if you take the audio from the film."
+    ]
+  ]
+}
