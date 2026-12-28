@@ -2546,3 +2546,4 @@
 {"date": "2026-12-28", "id": "boy-meets-girl-1938", "result": "queued", "reasons": []}
 {"date": "2026-12-28", "id": "the-unknown-soldier-1955", "result": "queued", "reasons": []}
 {"date": "2026-12-28", "id": "the-lucky-corral-1936", "result": "blocked", "reasons": ["crash TypeError: '<' not supported between instances of 'NoneType' and 'int'"]}
+{"date": "2026-12-28", "id": "-", "result": "idle", "reasons": ["topic list empty and no thin pages: add new topics"]}
