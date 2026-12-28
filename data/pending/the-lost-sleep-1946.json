@@ -1,0 +1,78 @@
+{
+  "id": "the-lost-sleep-1946",
+  "title": "The Lost Sleep",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "cce_entry",
+          "note": "The motion picture renewal sections for both halves of 1973 were read in the OCR text of this volume. No entry for Lost Sleep or The Lost Sleep was seen. This was not a reading of the whole volume, OCR errors could hide an entry, and the page images were not checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1973, Vol. 27",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The motion picture renewal sections for both halves of 1974 were read in the OCR text of this volume. No entry for Lost Sleep or The Lost Sleep was seen. This was not a reading of the whole volume. The archive.org record warns that \"this book has very light text\", so OCR could have missed or garbled an entry, and the page images were not checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1974, Vol. 28",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        },
+        {
+          "type": "research_note",
+          "note": "No original registration was seen under this title. In the L section of the cumulative Motion Pictures 1940-1949 catalog, there is no entry for Lost Sleep or The Lost Sleep where it would fall alphabetically, between The Lost Sheep and The Lost Trail. The film's maker, release date and copyright notice have not been confirmed, so the search results cannot yet be tied to an identified work.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1940-1949 (Project Gutenberg text)",
+          "url": "https://www.gutenberg.org/ebooks/58237.txt.utf-8"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1973 (Vol. 27): check the renewal sections for both halves of the year against the page images",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1974 (Vol. 28): check the renewal sections for both halves of the year against the page images (the scan has very light text)",
+        "url": "https://archive.org/details/catalogofcopyrig3281213li"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Lost Sleep is listed here as a US title from 1946, but its maker, cast, running time and release date have not been confirmed. No entry under this title was seen in the cumulative Catalog of Copyright Entries for motion pictures, 1940 to 1949: the alphabetical run goes from The Lost Sheep (1941) to The Lost Trail (1945) without it. No renewal was seen in the OCR text of the renewal sections of the 1973 and 1974 volumes either. OCR can miss or garble entries, especially in the lightly printed 1974 scan, and the page images were not checked.\n\nThe trap is reading that empty renewal search as clearance. A US work published with notice in 1946 and never renewed is in the public domain, but that rule has to be applied to an identified film, and a copy in hand may carry a different release title or date. Before reusing The Lost Sleep, check the title card and copyright notice on the copy itself, then search the records again under any company name, series name or alternate title it shows. The picture, music, underlying story and any later additions all remain undetermined.",
+  "faq": [
+    [
+      "Can I reuse footage from The Lost Sleep?",
+      "Not on the strength of this record. No renewal was seen in the OCR text of the 1973 or 1974 renewal sections, but OCR can miss entries and the page images were not checked. No original registration was seen under the title either, and the film's publication details are unconfirmed. The print is therefore rated undetermined."
+    ],
+    [
+      "What would settle its status?",
+      "A copy or a reliable record showing the producer, the release date, the copyright notice and any alternate or series title. With those details, the registration and renewal records can be checked against the right work, and the music and story can be assessed separately."
+    ]
+  ]
+}
