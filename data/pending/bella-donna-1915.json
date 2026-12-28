@@ -1,0 +1,110 @@
+{
+  "id": "bella-donna-1915",
+  "title": "Bella Donna",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released in November 1915. The Copyright Office states that all works published in the United States before January 1, 1931, are in the public domain. No renewal question changes that result for this film.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "registration",
+          "note": "Entry reads: BELLA DONNA, © 1915, © Famous Players Film Co, (Hugh Ford, author); title, descr, & 15 prints, 12Nov15; LU6988.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a silent film that Silent Era lists as presumed lost. The research found no information about an original musical accompaniment. Any music later paired with stills or surviving material needs its own rights check.",
+          "source": "Silent Era",
+          "url": "https://silentera.com/PSFL/data/B/BellaDonna1915.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source novel is Robert Hichens's Bella Donna. This New York (A. L. Burt) edition is catalogued with the date [1909]. Its US term has expired.",
+          "source": "Internet Archive library scan of Bella Donna: A Novel",
+          "url": "https://archive.org/details/belladonnanovel00hichrich"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is credited as adapting both the novel and James Bernard Fagan's stage version. Silent Era names Fagan's play adaptation as the source.",
+          "source": "Silent Era",
+          "url": "https://silentera.com/PSFL/data/B/BellaDonna1915.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Fagan died on 17 February 1933. No published edition of the play script was located or checked. Before reusing text from a particular script edition, check that edition's publication date.",
+          "source": "Wikipedia, J. B. Fagan",
+          "url": "https://en.wikipedia.org/wiki/J._B._Fagan"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark database search was carried out, and this research identified no active mark connected to the film. The title is shared with other works, including later films."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is listed as presumed lost, and the research found no restoration or home-video release of the 1915 version.",
+          "source": "Silent Era",
+          "url": "https://silentera.com/PSFL/data/B/BellaDonna1915.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1942,
+      1943
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1942, Dramatic Compositions and Motion Pictures, including list of renewals. A renewal for this film would have been due between November 1942 and November 1943. The film's term has expired whether or not it was renewed.",
+        "url": "https://archive.org/details/catalogofcopyrig15libr"
+      },
+      {
+        "label": "Online Books Page index of the Catalog of Copyright Entries through 1949. Use Part 1, Group 3 (Dramatic Compositions and Motion Pictures) to find the 1943 listings.",
+        "url": "https://onlinebooks.library.upenn.edu/cce/to1949.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Bella Donna is a five-reel Famous Players production, made in association with the Charles Frohman Company and distributed by Paramount in November 1915. Edwin S. Porter and Hugh Ford directed Pauline Frederick as Ruby Chepstow, the Bella Donna of the title, with Thomas Holding and Julian L'Estrange in the cast and exteriors shot in Florida. It draws on Robert Hichens's novel and James Bernard Fagan's stage adaptation. Its US copyright has expired, but the film is listed as presumed lost, so what a creator can actually work with is the story and whatever period material can be traced and cleared.\n\nThe trap is the shared title. Famous Players-Lasky registered another Bella Donna in March 1923, from the same Hichens novel, and the Internet Archive has a film item labelled Bella Donna (1934). Neither is this picture. A clip or still found under the title should be matched to its year and cast before use, and the expiry of the 1915 copyright does nothing to clear a 1934 film.",
+  "faq": [
+    [
+      "Can I reuse the 1915 Bella Donna?",
+      "The 1915 film's US copyright has expired, so the picture itself is free to reuse in the United States. It is listed as presumed lost, and this research found no copy to watch or download. Music, trademark use and any later added material are separate questions that are not cleared here."
+    ],
+    [
+      "Can I adapt the story myself?",
+      "You can work from Robert Hichens's novel, which is in the US public domain. If you want dialogue or staging from James Bernard Fagan's play, check the publication history of the exact script you are using, and do not borrow new material from later screen versions without clearing them."
+    ]
+  ]
+}

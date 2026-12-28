@@ -1,0 +1,99 @@
+{
+  "id": "anna-karenina-1915",
+  "title": "Anna Karenina",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Fox film released and registered in April 1915. The Copyright Office states that all works published in the United States before January 1, 1931, are in the public domain. The film is therefore public domain by expiry whether or not it was renewed.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "registration",
+          "note": "Anna Karenina, 5 reels, director J. Gordon Edwards, adaptation Clara S. Beranger, registered to William Fox in April 1915 as LP5114. A separate April 1915 entry, LU4994, also names William Fox.",
+          "source": "Catalog of Copyright Entries, Cumulative Series: Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is presumed lost. No original score and no modern scored edition was identified. Any music later paired with stills or with footage claimed to be from this film would need its own clearance.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/A/AnnaKarenina1915.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Leo Tolstoy's novel, published in book form in 1878, decades before the 1931 cutoff the Copyright Office gives for works published in the United States. This covers Tolstoy's story, not every later translation or adaptation.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Publication history of the novel: serial installments 1875-1877, book form 1878.",
+          "source": "Wikipedia, Anna Karenina",
+          "url": "https://en.wikipedia.org/wiki/Anna_Karenina"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration was identified. The film is considered lost, with no prints located in any film archive.",
+          "source": "Wikipedia, Anna Karenina (1915 film)",
+          "url": "https://en.wikipedia.org/wiki/Anna_Karenina_(1915_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1942,
+      1943
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1942, Dramatic Compositions and Motion Pictures (includes list of renewals; check the motion picture renewals for “Anna Karenina”)",
+        "url": "https://archive.org/details/catalogofcopyrig15libr"
+      },
+      {
+        "label": "Online Books Page index of the Catalog of Copyright Entries: find the 1943 Part 1, Group 3 (Dramatic Compositions; Motion Pictures) volume and check its renewals",
+        "url": "https://onlinebooks.library.upenn.edu/cce/to1949.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "This Anna Karenina is a five-reel Fox production released in April 1915, directed by J. Gordon Edwards from Clara S. Beranger's adaptation of Tolstoy. Betty Nansen played Anna, with Edward José as Karenin and Richard Thornton as Vronsky. William Fox registered it that month, and the copyright has since expired by age. For a researcher or documentary maker, it is an American treatment of the novel from 1915, with its director and adaptation credits preserved in the Catalog of Copyright Entries.\n\nThe practical problem is finding anything to reuse: the film is presumed lost. A clip labeled as a silent Anna Karenina needs to be identified before you rely on this record. The Internet Archive, for example, hosts a silent version dated 1918 and credited to director Márton Garas, which is a different film. The 1935 MGM Anna Karenina also has its own registration. Neither is covered by the conclusion here about the Fox picture.",
+  "faq": [
+    [
+      "Can I reuse the 1915 Anna Karenina?",
+      "The Fox film itself is public domain in the US because its term has expired, and Tolstoy's novel is free as well. The film is presumed lost, so we know of no surviving copy to license or download. Music, later translations and any added material in a modern product must be checked separately."
+    ],
+    [
+      "Is the silent Anna Karenina on the Internet Archive this film?",
+      "The silent item we checked, identifier silent-anna-karenina, is dated 1918 and credited to director Márton Garas. It is not the 1915 Fox production, and this record does not clear it."
+    ]
+  ]
+}
