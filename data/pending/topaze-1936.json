@@ -1,0 +1,135 @@
+{
+  "id": "topaze-1936",
+  "title": "Topaze",
+  "year": 1936,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: France. Topaze is Marcel Pagnol's French production, released in France on 29 May 1936. French protection for an audiovisual work runs 70 years after the last of its listed co-authors dies, and Pagnol, its writer and director, died in 1974, so the film was still protected in France on 1 January 1996. None of the sources consulted records a US publication within 30 days of the French release. A 1936 work whose US term had been kept alive would run 95 years, so it had not expired by full term. If US protection had lapsed for missing formalities such as renewal, URAA restored it through 31 December 2031.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "17 U.S.C. 104A: a restored copyright lasts for the remainder of the term the work would have had if it had never entered the US public domain.",
+          "source": "17 U.S.C. 104A, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "French Intellectual Property Code, articles L123-1 and L123-2 (English translation): 70 years after the death of the last survivor among the scenario author, dialogue author, composer of specially written music and main director.",
+          "source": "WIPO Lex, French Intellectual Property Code",
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/23227"
+        },
+        {
+          "type": "research_note",
+          "note": "Film record giving the 29 May 1936 French release, French production and Les Films Marcel Pagnol as production company.",
+          "source": "French Wikipedia, Topaze (film, 1936)",
+          "url": "https://fr.wikipedia.org/wiki/Topaze_(film,_1936)"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The January-June and July-December renewal lists were read in the OCR text at the point where Topaze or Topaz would sort alphabetically, and neither title appears there. The whole volume was not read. A missing renewal would not put the film in the public domain, because URAA restoration cures it for an eligible French work.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Vol. 17, Nos. 1-2, Jan-Dec 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The January-June and July-December renewal lists were read in the OCR text at the point where Topaze or Topaz would sort alphabetically, and neither title appears there. The whole volume was not read. As with 1963, a missing renewal does not defeat URAA restoration.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Vol. 18, Nos. 1-2, Jan-Dec 1964",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: France. Vincent Scotto wrote the music for the film, and the recorded track is treated as part of the 1936 film. Scotto died in 1952 and Pagnol in 1974, so the film and its track were still protected in France on 1 January 1996 and had not expired in the US by full term. The track therefore follows the film's restored US term through 31 December 2031.",
+          "source": "US Copyright Office, Circular 38B",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Vincent Scotto with the music of the 1936 version.",
+          "source": "Marcel Pagnol official site, Topaz 2nd version (1936)",
+          "url": "https://www.marcel-pagnol.com/en/film/topaz-2nd-version-1936/"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Pagnol's stage play Topaze, published in Paris by Fasquelle by 1930. Works published before 1931 are public domain in the US by expiry of term. This covers the French play text, not the film's screenplay additions or later translations and adaptations.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scan of the Fasquelle edition of Topaze, pièce en quatre actes, dated 1930.",
+          "source": "Internet Archive book record",
+          "url": "https://archive.org/details/topazepiceenquat00pagn"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: France. The play remains protected in France, but URAA restores only the remainder of the US term a work would otherwise have had. For a publication of 1930 or earlier that term has run out, so restoration does not keep the play protected in the US.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration of the 1936 version was identified in the pages consulted. The 2008 Vision Globale restoration listed by Il Cinema Ritrovato is of Pagnol's 1951 Fernandel version, not this film.",
+          "source": "Il Cinema Ritrovato, Topaze",
+          "url": "https://ilcinemaritrovato.it/en/film/topaze/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1963,
+      1964
+    ],
+    "negative_result": "No entry for Topaze or Topaz appears at its alphabetical position in the January-June or July-December motion picture renewal lists for 1963 or 1964. Only portions of these volumes were read. The film is French, so URAA restoration would cure a missed renewal.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records, 1978 onward (does not cover the 1963–1964 renewal filings; search “Topaze” for later records)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Topaze is Marcel Pagnol filming his own stage play. He wrote, directed and produced this 1936 version through Les Films Marcel Pagnol, with Alexandre Arnaudy in the title role, Sylvia Bataille and Pierre Asso in the cast, Albert Assouad behind the camera and music by Vincent Scotto. Pagnol's official site says he made it because he felt betrayed by Louis Gasnier's earlier adaptation with Louis Jouvet. He later returned to the play once more with Fernandel.\n\nFor a reuser, the play and the film part company. Pagnol's French text, published by 1930, is free to use in the United States. The 1936 film is not: finding no renewal in the 1963 and 1964 catalog lists does not help, because URAA restores eligible French films, and this one should stay protected through the end of 2031. France is a separate matter, where Pagnol's 1974 death keeps both works in copyright well beyond that.",
+  "faq": [
+    [
+      "Can I use clips from the 1936 Topaze because no renewal turns up?",
+      "Not on that basis. It is a French film that was still protected at home in 1996, so URAA restored any US copyright lost through missed formalities. Plan on needing permission for US use through 31 December 2031."
+    ],
+    [
+      "Can I adapt the play Topaze myself?",
+      "In the United States, you can work from Pagnol's original French play, published by 1930. Do not borrow new dialogue, staging or music from the 1936 film, and check later translations and adaptations separately. The play is still protected in France."
+    ]
+  ]
+}

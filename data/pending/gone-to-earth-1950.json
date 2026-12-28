@@ -1,0 +1,146 @@
+{
+  "id": "gone-to-earth-1950",
+  "title": "Gone to Earth",
+  "year": 1950,
+  "country": "GB",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: United Kingdom. The 1950 British film by Michael Powell and Emeric Pressburger was still protected there on 1 January 1996, and its full US term had not expired. It reached the US in 1952 in a re-cut as The Wild Heart, well over 30 days after the 1950 British release. A US lapse for non-renewal is therefore the kind of formality failure that 17 U.S.C. 104A restores. The restored term runs for the rest of the 95 years from 1950, through the end of 2045.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "UK film copyright lasts until 70 years from the end of the calendar year of the death of the last of the principal director, screenplay author, dialogue author and composer of specially created music.",
+          "source": "Copyright, Designs and Patents Act 1988, s.13B",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/13B"
+        },
+        {
+          "type": "cce_entry",
+          "note": "This volume includes motion picture renewals for 1977. Searches of its OCR index with archive.org's search-inside tool for the phrases \"gone to earth\" and \"wild heart\" returned no matches. A control search for \"earth\" returned hits in one run but failed with a server error in a repeat. The OCR text file was not downloaded or read from end to end, so this is an indexed search and does not prove that the volume has no entry.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "This volume lists renewals for January-June 1978. Searches of its OCR index with archive.org's search-inside tool for the phrases \"gone to earth\" and \"wild heart\" returned no matches. A control search for \"earth\" returned hits in one run but failed with a server error in a repeat. The OCR text file was not downloaded or read from end to end, so this is an indexed search and does not prove that the volume has no entry.",
+          "source": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, Jan-June 1978",
+          "url": "https://archive.org/details/catalogofcopyrig18libr"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "A keyword search for \"Gone to Earth\" in the Copyright Office public records returned 36 hits. Its two RE renewal records are for The Wild Heart (RE0000019337) and a Barclay James Harvest sound recording. No renewal for the 1950 film under its own title appeared.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "The American version was renewed: RE0000019337, \"The Wild heart; motion picture. By Vanguard Films, Inc.\", registered 7 May 1979, claimant American Broadcasting Companies, Inc. Do not treat The Wild Heart as a free substitute for the British cut.",
+          "source": "US Copyright Office record RE0000019337",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6916820"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: United Kingdom. The music by Brian Easdale, as recorded on the soundtrack of this sound film, follows the film. It was still protected in the UK on 1 January 1996, and its full US term had not expired. Any US formality lapse would be restored under 17 U.S.C. 104A. This entry does not assess separate publications or recordings of the music.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Brian Easdale, credited with the film's music, died on 30 October 1995.",
+          "source": "Wikipedia: Brian Easdale",
+          "url": "https://en.wikipedia.org/wiki/Brian_Easdale"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts Mary Webb's novel Gone to Earth, published in 1917. Works published in the US before 1931 are in the US public domain, and the novel has a 1917 US publication on record.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "registration",
+          "note": "US book registration A 470198 for Gone to Earth, claimant E. P. Dutton & Company, first published 5 July 1917.",
+          "source": "US Copyright Office card catalog record",
+          "url": "https://publicrecords.copyright.gov/detailed-record/card_catalog_CC18981937DUTTON_E_P_CO_F-M.0199"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg offers the text of Webb's novel and marks it public domain in the USA.",
+          "source": "Project Gutenberg eBook 7055",
+          "url": "https://www.gutenberg.org/ebooks/7055"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A new 4K restoration was made in 2026 by Walt Disney Studios in association with The Film Foundation, with the participation of the British Film Institute, the George Eastman Museum and the Museum of Modern Art. The underlying film is treated here as restored US copyright.",
+          "source": "The Film Foundation, NYFF64 Revivals announcement",
+          "url": "https://www.film-foundation.org/nyff-64"
+        },
+        {
+          "type": "research_note",
+          "note": "Kino Lorber's 2019 Blu-ray pairs Gone to Earth with The Wild Heart and adds audio commentaries by Samm Deighan and Troy Howarth. Those additions are separate material from the 1950 film.",
+          "source": "ZekeFilm Blu-ray review",
+          "url": "https://www.zekefilm.org/2019/07/10/the-wild-heart-1952-gone-to-earth-1950-blu-ray-review/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": "No renewal for the 1950 film under the title Gone to Earth turned up in indexed searches of the 1977 Motion Pictures catalog volume and the January-June 1978 Renewals volume, or in a Copyright Office public records keyword search. The catalog volumes were not read from end to end, and no July-December 1978 catalog volume was searched. The 1952 American re-cut, The Wild Heart, was renewed (RE0000019337, 7 May 1979). Because the film is British, a missing renewal does not by itself make it free in the US.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Gone to Earth”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Gone to Earth is Michael Powell and Emeric Pressburger's Technicolor adaptation of Mary Webb's 1917 novel, with Jennifer Jones as Hazel Woodus alongside David Farrar and Cyril Cusack. Much of it was shot on location around Much Wenlock in Shropshire, with Christopher Challis behind the camera and music by Brian Easdale. David O. Selznick went to court over the film and lost, but found that he could still alter it for the US. His version, The Wild Heart, came out through RKO in 1952 with a prologue spoken by Joseph Cotten and added scenes by Rouben Mamoulian.\n\nThe trap for a reuser is reading a missing renewal as freedom. No renewal turned up under the British title in the searches made, but this is a British film, and US law restored many foreign copyrights that had lapsed for want of formalities. On that basis the 1950 picture and its soundtrack are treated here as protected in the US through 2045, while The Wild Heart has its own renewal from 1979. Webb's novel is the open route: it is in the US public domain, so you can adapt the book afresh without borrowing the film's images, dialogue, music or inventions.",
+  "faq": [
+    [
+      "Can I use clips from Gone to Earth because no renewal was found?",
+      "Not on that basis. The film is British and appears to fall under the URAA restoration of foreign copyrights, so plan on needing permission for its picture and soundtrack in the US. The American cut, The Wild Heart, also has a renewal on record. No free stream is listed here for that reason."
+    ],
+    [
+      "Can I make my own adaptation of the story?",
+      "Yes, in the US you can work from Mary Webb's 1917 novel, which is in the public domain there. Take your material from the book itself, not from what the 1950 film or The Wild Heart added to it. Check the law separately for any other country where you plan to release."
+    ]
+  ]
+}
