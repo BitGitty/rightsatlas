@@ -1,0 +1,110 @@
+{
+  "id": "canyon-passage-1946",
+  "title": "Canyon Passage",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Film renewal: 'CANYON PASSAGE. By Universal Pictures Company, Inc. 10 reels. © 18JUL46; L447. Universal Pictures (PWH); 4SEP73; R558111.' The 1946 copyright was renewed, so the 95-year term runs through the end of 2041.",
+          "source": "Catalog of Copyright Entries, 1973 Motion Pictures volume (archive.org)",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "For works published 1931-1963 with notice and renewed, the term is 95 years after publication. For this 1946 film, that means US public domain on 1 January 2042.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "This is a sound film, and its recorded track is part of the motion picture renewed as R558111. This entry does not establish who controls the individual song compositions, including 'Ole Buttermilk Sky', which need their own clearance.",
+          "source": "Catalog of Copyright Entries, 1973 Motion Pictures volume (archive.org)",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Ernest Haycox, 'Canyon passage. Pt. 1-8' (The Saturday Evening Post, 13 January to 3 March 1945), renewed by Jill Marie Haycox on 6 March 1972, R524381-524388.",
+          "source": "US Copyright Renewals, January-June 1972 (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/cache/epub/11845/pg11845.txt"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "Haycox, 'Canyon passage', new and additional text, © 9 March 1945, A186727, renewed by Jill Marie Haycox on 2 August 1972, R533619.",
+          "source": "US Copyright Renewals, July-December 1972 (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/cache/epub/11846/pg11846.txt"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Venice Classics 2022 listing credits a restoration to Universal Pictures and The Film Foundation, with lab work by Universal Studio Post. It does not say what new material, if any, the restoration adds. The underlying 1946 film is still protected in any version.",
+          "source": "La Biennale di Venezia, Venice Classics 2022",
+          "url": "https://www.labiennale.org/it/cinema/2022/venezia-classici/canyon-passage-i-conquistatori"
+        },
+        {
+          "type": "research_note",
+          "note": "Panamint Cinema's UK Region B Blu-ray is described as using a high definition master restored by Universal Studios from original film materials.",
+          "source": "Panamint Cinema product page",
+          "url": "https://panamint.co.uk/canyon-passage-blu-ray"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974,
+      1975
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Canyon Passage”, ~1973, 1974, 1975)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Canyon Passage is a Technicolor Western set in the Oregon Territory of 1856, directed by Jacques Tourneur and produced by Walter Wanger for release through Universal. Ernest Pascal wrote the screenplay from Ernest Haycox's novel. Dana Andrews, Brian Donlevy and Susan Hayward star, and Hoagy Carmichael plays the balladeer Hi Linnet. Carmichael's 'Ole Buttermilk Sky', with lyrics by Jack Brooks, was nominated for the Academy Award for Best Original Song.\n\nThis is not a public domain title. Universal renewed the film on 4 September 1973 (R558111), and Haycox's story was separately renewed by Jill Marie Haycox in 1972, both as the eight-part Saturday Evening Post serial and as a 1945 text with new material. The serial's term ends first, with 2040, and the film's runs through 2041. When Haycox's 1945 text becomes free, that will not release Tourneur's images, the recorded soundtrack or anything the screenplay added.",
+  "faq": [
+    [
+      "Can I use clips or stills from Canyon Passage as public domain footage?",
+      "No. The film's copyright was renewed in 1973 (R558111), and its US term runs through the end of 2041. Reuse needs permission from the rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I adapt Ernest Haycox's Canyon Passage without touching the film?",
+      "Not freely yet. The 1945 Saturday Evening Post serial and the 9 March 1945 text were both renewed in 1972, so an adaptation needs permission from whoever now holds Haycox's rights."
+    ]
+  ]
+}
