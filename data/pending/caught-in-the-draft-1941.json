@@ -1,0 +1,111 @@
+{
+  "id": "caught-in-the-draft-1941",
+  "title": "Caught in the Draft",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1968, renewal registrations: 'CAUGHT IN THE DRAFT, a photoplay in eight reels by Paramount Pictures. © 23May41; L11050. Emka Division of Universal City Studios, Inc. (PWH); 7Jun68; R436086.' The title, studio and 1941 date match this film.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13 (1968)",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        },
+        {
+          "type": "term_math",
+          "note": "Copyright secured in 1941 and renewed in 1968. A pre-1978 copyright renewed this way has a 95-year total term running to the end of the calendar year, so it lasts through 31 December 2036.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "This is a sound film, and its recorded soundtrack is treated here as sharing the status of the renewed photoplay (R436086).",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13 (1968)",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The song 'Love Me as I Am', by Frank Loesser and Louis Alter, is identified as from this Paramount film on a 1941 Bluebird record by Vaughn Monroe. The song's own registration and renewal were not checked, so clear it separately.",
+          "source": "Internet Archive, 78 rpm record metadata",
+          "url": "https://archive.org/details/78_love-me-as-i-am_vaughn-monroe-and-his-orchestra-marilyn-duke-and-vaughn-monroe-fran_gbia0110963b"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The writing is credited to Harry Tugend and Wilkie C. Mahoney, and the page consulted names no earlier novel, play or other source. The story and dialogue as filmed are part of the renewed photoplay (R436086).",
+          "source": "Wikipedia, Caught in the Draft (credits only)",
+          "url": "https://en.wikipedia.org/wiki/Caught_in_the_Draft"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title or for performers' names. Copyright status does not settle trademark or publicity rights, including any use of Bob Hope's or Dorothy Lamour's name or likeness.",
+          "source": "RightsAtlas research note",
+          "url": "https://en.wikipedia.org/wiki/Caught_in_the_Draft"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Lorber's KL Studio Classics Blu-ray (2021) uses a new 4K master and adds an audio commentary by Michael Schlesinger and Stan Taffel. Newly added material can carry its own protection, and the underlying film is still under copyright.",
+          "source": "The Movie Isle, Blu-ray review",
+          "url": "https://themovieisle.com/2021/02/24/blu-ray-review-kino-lorbers-caught-in-the-draft-kl-studio-classics/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969,
+      1970
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Caught in the Draft”, ~1968, 1969, 1970)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Caught in the Draft is a Paramount service comedy directed by David Butler, with Bob Hope as Don Bolton, a movie star who cannot stand loud noises, alongside Dorothy Lamour, Lynne Overman and Eddie Bracken. B. G. DeSylva produced it, Karl Struss photographed it and Victor Young wrote the music. For anyone making work about Hollywood, Hope or Army life in 1941, it is an appealing source of clips. Those clips are not free: the copyright dated 23 May 1941 was renewed on 7 June 1968 as R436086, and it runs through the end of 2036.\n\nThe trap is that full-length copies are posted on the Internet Archive, and one of them is tagged with a public-domain license. An uploader's tag does not undo a recorded renewal. The renewal claimant was Emka, a division of Universal City Studios, not Paramount, so a permission request that stops at the studio named on the film may go to the wrong company. Universal is the sensible place to start asking.",
+  "faq": [
+    [
+      "Is Caught in the Draft in the public domain in the US?",
+      "No. The Catalog of Copyright Entries records its renewal on 7 June 1968 (R436086). The 95-year term runs through 31 December 2036, so copying, posting or reusing footage before then needs permission unless an exception such as fair use applies."
+    ],
+    [
+      "I found a free copy online marked public domain. Can I use it?",
+      "Do not rely on that mark. It was added to an upload and conflicts with the renewal record. Buying or streaming an authorized copy lets you watch the film but does not give you the right to reuse it; for that, seek a license, starting with Universal, whose Emka division claimed the renewal."
+    ]
+  ]
+}
