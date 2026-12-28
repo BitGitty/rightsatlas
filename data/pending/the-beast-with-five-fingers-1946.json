@@ -1,0 +1,110 @@
+{
+  "id": "the-beast-with-five-fingers-1946",
+  "title": "The Beast with Five Fingers",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewed. Catalog of Copyright Entries, Motion Pictures, January-June 1974, renewal registrations: 'The Beast with five fingers. By Warner Brothers Pictures, Inc. 10 reels. © 8Feb47; L819. United Artists Television, Inc. (PWH); 27Feb74; R571691.' The original copyright date is in 1947, so look for that date rather than 1946. A renewed work of this period has a 95-year term from publication, running to the end of the calendar year. Counted from the registered 1947 date, that is 31 December 2042.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, January-June 1974",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: The Beast with Five Fingers, © Warner Bros. Pictures, Inc., 8 February 1947, LP819. The number and date match the 1974 renewal.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1940-1949",
+          "url": "https://archive.org/details/Motionpict19401949librrich0010"
+        },
+        {
+          "type": "research_note",
+          "note": "Term rule: a work published in the US from 1931 through 1963 with notice, and renewed, is protected for 95 years after publication. Terms run through the end of the calendar year.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film was renewed as R571691 on 27 February 1974. It is a sound film, and this finding treats the Max Steiner score as recorded on its soundtrack as covered with the film. The renewal entry does not mention the music separately. This does not decide the status of any older music quoted in the score.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, January-June 1974",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        },
+        {
+          "type": "research_note",
+          "note": "The current statutory definition of motion pictures includes their accompanying sounds, if any.",
+          "source": "17 U.S.C. § 101, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/101"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "W. F. Harvey's short story 'The Beast with Five Fingers' was published in 1919. Works published in the US before 1931 are in the public domain because their term has expired. This covers the 1919 story, not what the film added to it.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The New Decameron, Volume the First (Oxford: B. H. Blackwell, 1919), includes W. F. Harvey's 'The Beast with Five Fingers'.",
+          "source": "Internet Archive scan of The New Decameron, vol. 1",
+          "url": "https://archive.org/details/newdecameron00oxfo"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A Warner Archive Blu-ray dated 29 October 2024 is described as using a new 4K restoration from the original camera negative, and it includes an audio commentary. The underlying film is itself still protected, so this disc is not a source of free material.",
+          "source": "10K Bullets review of the Warner Archive Blu-ray",
+          "url": "https://10kbullets.blogspot.com/2024/11/the-beast-with-five-fingers-warner.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1974
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, January-June 1974: see the renewal registrations for “The Beast with five fingers” (R571691)",
+        "url": "https://archive.org/details/catalogofcopyrig3281213li"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1940-1949: see the original 1947 registration (LP819)",
+        "url": "https://archive.org/details/Motionpict19401949librrich0010"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Beast with Five Fingers is a Warner Bros. picture directed by Robert Florey, with Peter Lorre as Hilary Cummins, Victor Francen as Francis Ingram, and music by Max Steiner. The copyright catalog credits the screenplay to Curt Siodmak and notes that the film is from William Fryer Harvey's story.\n\nThe trap is the date. The film is usually listed as 1946, but the copyright registration is dated 8 February 1947 (LP819), and United Artists Television renewed it on 27 February 1974 (R571691). A search limited to 1946 entries can miss it and wrongly suggest the film lapsed. Counted from the registered date, protection for the picture and its soundtrack runs through 2042. W. F. Harvey's 1919 story is free to adapt in the US, provided you work from the story and take nothing that the film added.",
+  "faq": [
+    [
+      "Can I use clips from The Beast with Five Fingers in my own project without permission?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1974 (R571691), and counted from the registered 1947 date it runs through 31 December 2042. That includes the soundtrack. Without a license you would need another legal basis, such as fair use, which depends on how you use the material."
+    ],
+    [
+      "Can I make my own version of Harvey's story?",
+      "Yes. W. F. Harvey's short story was published in 1919 and is in the public domain in the US. Do not borrow characters, plot changes, dialogue, imagery or music that originate in the Warner film."
+    ]
+  ]
+}
