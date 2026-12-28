@@ -142,11 +142,16 @@
    "kind": "watch"
   },
   "algiers-1938_202503": {
-   "ok": false,
+   "ok": true,
+   "film": "algiers-1938",
+   "kind": "watch"
+  },
+  "catalogofcopyrig111libr": {
+   "ok": true,
    "film": "algiers-1938",
    "kind": "evidence"
   },
-  "catalogofcopyrig111libr": {
+  "turner_video_52": {
    "ok": true,
    "film": "algiers-1938",
    "kind": "evidence"
@@ -1167,7 +1172,7 @@
    "kind": "watch"
   },
   "10354thechroniclesofamericathepilgrimsmosvwr": {
-   "ok": false,
+   "ok": true,
    "film": "the-pilgrims-1924",
    "kind": "evidence"
   },
@@ -1287,19 +1292,7 @@
    "kind": "evidence"
   }
  },
- "repaired": [
-  {
-   "film": "algiers-1938",
-   "was": "algiers-1938_202503",
-   "now": "turner_video_52",
-   "kind": "evidence"
-  }
- ],
+ "repaired": [],
  "dropped": [],
- "unrepaired_evidence": [
-  {
-   "film": "the-pilgrims-1924",
-   "was": "10354thechroniclesofamericathepilgrimsmosvwr"
-  }
- ]
+ "unrepaired_evidence": []
 }
