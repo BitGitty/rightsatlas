@@ -1,0 +1,147 @@
+{
+  "id": "zaza-1915",
+  "title": "Zaza",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film dates from 1915. The Cornell chart lists US works first published before 1931 as public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Variety's review of 8 October 1915 says the film was shown at New York's Strand that week. Moving Picture World also reviewed it on 16 October 1915.",
+          "source": "Stanford, Pauline Frederick site, Zaza (1915) trade reviews",
+          "url": "https://web.stanford.edu/~gdegroat/PF/reviews/zaza.htm"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era gives 11 November 1915 as the release date, delayed from 4 October by the Famous Players studio fire of 11 September 1915. That date conflicts with the October trade reviews. The same listing says the film is presumed lost.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/Z/Zaza1915.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No original score or composer for this silent film was identified. The Silent Era listing gives no music information.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/Z/Zaza1915.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Ruggero Leoncavallo made an opera, Zazà (1900), from the play. No link between the opera's music and this film was found.",
+          "source": "Wikipedia, Zaza (play)",
+          "url": "https://en.wikipedia.org/wiki/Zaza_(play)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The French play is verified as old enough to be free in the US. The Library of Congress catalog lists the five-act play by Pierre Berton and Charles Simon, printed in Paris by E. Fasquelle in 1904 and registered that year (D 4648, 25 February 1904). This finding does not extend to David Belasco's English adaptation.",
+          "source": "Library of Congress, Dramatic Compositions Copyrighted in the United States, 1870 to 1916, vol. 2 (OCR text)",
+          "url": "https://archive.org/download/dramaticcomposit0002vari/dramaticcomposit0002vari_djvu.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "A Spanish translation of the Berton and Simon play, Zazá: comedia en cinco actos en prosa, was printed in 1912. It is not Belasco's text.",
+          "source": "Internet Archive, 1912 printed edition of Zazá",
+          "url": "https://archive.org/details/zazcomediaencinc12712bert"
+        },
+        {
+          "type": "research_note",
+          "note": "The play was first staged at the Théâtre du Vaudeville in Paris in May 1898. David Belasco's version was staged in Washington in December 1898 and in New York in January 1899.",
+          "source": "Wikipedia, Zaza (play)",
+          "url": "https://en.wikipedia.org/wiki/Zaza_(play)"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is credited as taken from David Belasco's adaptation of the Berton and Simon play.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/Z/Zaza1915.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Belasco's English adaptation is undetermined. No pre-1931 publication or US registration of that text was confirmed. No Belasco entry for Zaza was found in the parts of the 1870 to 1916 catalog that were read. That was a partial check of OCR text and does not show that the text was never published or registered.",
+          "source": "Library of Congress, Dramatic Compositions Copyrighted in the United States, 1870 to 1916, vol. 2 (OCR text)",
+          "url": "https://archive.org/download/dramaticcomposit0002vari/dramaticcomposit0002vari_djvu.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "The publication history matters. Under 17 U.S.C. 303, a work created before 1978 that was neither copyrighted nor in the public domain on 1 January 1978 received the section 302 term, which could not end before 31 December 2002. If it was published on or before that date, the term could not end before 31 December 2047.",
+          "source": "17 U.S.C. 303",
+          "url": "https://www.law.cornell.edu/uscode/text/17/303"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was made.",
+          "source": "Research scope note",
+          "url": "https://silentera.com/PSFL/data/Z/Zaza1915.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is presumed lost. The pages consulted identify no restoration or home-video edition of the 1915 version.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/Z/Zaza1915.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1942,
+      1943,
+      1944
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Dramatic Compositions and Motion Pictures, 1942 (check by hand for a “Zaza” renewal; not checked for this dossier)",
+        "url": "https://archive.org/details/catalogofcopyrig15libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Dramatic Compositions and Motion Pictures, 1943 (check by hand; not checked for this dossier)",
+        "url": "https://archive.org/details/catalogofcopyrig161libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Dramatic Compositions and Motion Pictures, 1944 (check by hand; not checked for this dossier)",
+        "url": "https://archive.org/details/catalogofcopyrig171libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Zaza is a five-reel silent drama from the Famous Players Film Company, made in association with the Charles Frohman Company and distributed by Paramount. Edwin S. Porter and Hugh Ford directed Pauline Frederick in the title role, with Julian L'Estrange also in the cast. The film is credited to David Belasco's adaptation of the French play by Pierre Berton and Charles Simon. Variety's review of 8 October 1915 says it was shown at New York's Strand that week. Silent Era instead gives a release date of 11 November, delayed by a fire at the Famous Players studio that September, which conflicts with the trade reviews. According to Stanford's Pauline Frederick site, the film survived that fire in a vault but now appears to be lost.\n\nThe 1915 picture and the French play are old enough to be free in the US. Belasco's English adaptation is a separate question: this research did not establish whether or when its text was published or registered, so its status is undetermined. The shared title is another trap. Zaza was filmed again in 1923 with Gloria Swanson and later with Claudette Colbert, and footage or stills from those productions are not material from this one. The Colbert version is too recent to be free through age alone, and its copyright status was not researched here.",
+  "faq": [
+    [
+      "Can I adapt the story of Zaza?",
+      "You can work from the French play by Berton and Simon, which was printed and registered in 1904 and is old enough to be free in the US. Do not assume the same for David Belasco's English adaptation, whose status is undetermined. Do not borrow plot changes, dialogue or designs that first appeared in a later version without checking its rights. Music and recordings connected with Zaza need their own clearance check."
+    ],
+    [
+      "Where can I watch or download the 1915 film?",
+      "No copy was found. Silent Era lists the film as presumed lost. Check the year and cast of anything offered as Zaza, because the title was filmed more than once."
+    ]
+  ]
+}

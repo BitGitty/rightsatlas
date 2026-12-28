@@ -1,0 +1,154 @@
+{
+  "id": "les-diaboliques-1955",
+  "title": "Les Diaboliques",
+  "year": 1955,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000199196, dated 1983-12-30: renewal for 'Les Diaboliques. By Filmsonor.', claimant European Films for America (PWH). It refers back to PA0000205308. The record was read through the Copyright Office public-records API.",
+          "source": "US Copyright Office public records, RE0000199196",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7096674"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000205308: Filmsonor's registration, dated 1983-12-30, for the sound, black-and-white film, with creation given as 1955, first publication as 1955-02-15 and 'Diabolique' as another title. An English-subtitled version was deposited in place of the original French version under special relief. The record was read through the public-records API.",
+          "source": "US Copyright Office public records, PA0000205308",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11064979"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000834233, dated 1996-11-25: a registration under GATT/URAA restoration for the French-language film, claimants Cogelda and Vera Films, author Henri-Georges Clouzot. It gives first publication as 1954, which conflicts with the 1955-02-15 date in PA0000205308. The record was read through the public-records API.",
+          "source": "US Copyright Office public records, PA0000834233",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11651450"
+        },
+        {
+          "type": "research_note",
+          "note": "This dossier relies on 1955. The 1983 registration gives a full date, 15 February 1955, and the 1983 renewal refers to that registration. The French premiere is also reported as 29 January 1955. The 1996 record gives only the year 1954, and the pages checked for this dossier did not explain the difference. The conflict is not resolved. If 1954 were correct, the 95-year term would end on 31 December 2049, not 2050. The renewal window would also have closed at the end of 1982, making the 30 December 1983 renewal late. Protection would then depend on URAA restoration.",
+          "source": "Wikipedia, Les Diaboliques (film), for the premiere date",
+          "url": "https://en.wikipedia.org/wiki/Les_Diaboliques_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "A first-term renewal had to be filed within the year before the original 28-year term expired, and under 17 U.S.C. 305 terms run to the end of the calendar year. For a 1955 publication, that window ran to the end of 1983.",
+          "source": "17 U.S.C. 304 (see also 17 U.S.C. 305), Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        },
+        {
+          "type": "research_note",
+          "note": "A work first published abroad from 1931 through 1977 in compliance with US formalities, including notice and renewal, is protected for 95 years after publication. On the 1955 date and the 1983 renewal, that runs through 31 December 2050.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "General restoration rules: an eligible foreign work must still be protected in its source country and be in the US public domain for a reason such as failure to comply with formalities, including failure to renew. It must have had an author who was a national or domiciliary of an eligible country, and, if published, must not have been published in the US within 30 days of first publication abroad. For countries in the Berne Convention or WTO on 1 January 1996, restoration took effect that day. A restored work gets the remainder of the term it would otherwise have had. So if the 1983 renewal or original formalities failed, an eligible film would still be protected for 95 years from first publication. The US publication timing was not established here.",
+          "source": "US Copyright Office, Circular 38B",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "French law treats the director as a co-author of an audiovisual work and measures the term from the death of the last collaborator, for 70 years. Clouzot, the film's director, died in 1977 (Wikidata lists 1907–1977: https://www.wikidata.org/wiki/Special:Search?search=Henri-Georges+Clouzot). On that basis the film was still protected in France on 1 January 1996.",
+          "source": "Wikipedia, Copyright law of France",
+          "url": "https://en.wikipedia.org/wiki/Copyright_law_of_France"
+        },
+        {
+          "type": "research_note",
+          "note": "A Notice of Intent to Enforce a copyright restored under the URAA (V8002P306, recorded 1996-11-25) was filed for 'Les diaboliques = Diabolique', naming Cogelda & Vera Films and Interama, Inc.",
+          "source": "US Copyright Office public records, V8002P306",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6861739"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film was registered as a sound motion picture and that registration was renewed, so the recorded soundtrack is treated here as sharing the film's protected status. Georges Van Parys is credited with the music. Separate rights in the composition were not traced, so do not treat the music as free to extract or re-record.",
+          "source": "Wikipedia, Les Diaboliques (film)",
+          "url": "https://en.wikipedia.org/wiki/Les_Diaboliques_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the 1952 novel Celle qui n'était plus by Pierre Boileau and Thomas Narcejac.",
+          "source": "Wikipedia, Les Diaboliques (film)",
+          "url": "https://en.wikipedia.org/wiki/Les_Diaboliques_(film)"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "A 95-year US term from a 1952 publication would run through 2047. This assumes the novel meets the URAA eligibility conditions or was otherwise kept in copyright. No renewal or restoration record specific to the 1952 book was checked.",
+          "source": "US Copyright Office, Circular 38B",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Recordation V2448P239 (recorded 1989) names Anne Lederer, beneficiary of the Estate of Charles Lederer, and FloBeckLo, Inc. as parties. It concerns the Boileau-Narcejac novel, a play by Dorothy and Michael Blankfort, and the Filmsonor film, among other titles. The public record does not state the type of document.",
+          "source": "US Copyright Office public records, V2448P239",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_1621979"
+        },
+        {
+          "type": "research_note",
+          "note": "Recordation V2555P134 (recorded 1990) names Dorothy Blankfort, Mildred Traube and FloBeckLo, Inc. as parties. Its title information covers the novel, the Blankfort play Monique and the film. The public record does not state the type of document.",
+          "source": "US Copyright Office public records, V2555P134",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_1863416"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2017 article lists these features for the Criterion Blu-ray: a new digital restoration with uncompressed mono sound, selected-scene commentary by Kelley Conway, a video introduction by Serge Bromberg, an interview with Kim Newman, the theatrical trailer and an essay by Terrence Rafferty. The added commentary, interviews and writing can carry their own protection. The underlying film is itself still protected.",
+          "source": "What to Watch, Diabolique Blu-ray release",
+          "url": "https://whattowatch.com/movie-talk/diabolique-1955-blu-ray-release-prepare-to-be-chilled-again-as-the-ground-breaking-french-horror-classic-gets-a-hd-restoration-476539"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Les Diaboliques”, ~1982, 1983, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Les Diaboliques is Henri-Georges Clouzot's 1955 French thriller, with Simone Signoret, Véra Clouzot, Paul Meurisse and Charles Vanel, adapted from Pierre Boileau and Thomas Narcejac's 1952 novel Celle qui n'était plus. It is not available for free reuse in the United States. Filmsonor registered it on 30 December 1983, and a renewal naming European Films for America as claimant carries the same date, just before the window for a 1955 work closed at the end of that year. On the 1955 publication date, the US term runs through 2050.\n\nThe trap for a reuser is that there is more than one set of papers. In 1996 Cogelda and Vera Films registered a claim under the URAA, and a notice to enforce a restored copyright was also recorded, although the Copyright Office already held the 1983 renewal. The 1996 registration gives first publication as 1954, not 1955. This dossier relies on the fuller 1955 date in the 1983 registration, but the conflict affects both the end of the term and whether the renewal was timely. The novel has its own trail, including documents recorded in 1989 and 1990 that name FloBeckLo and also concern a Blankfort play and the film. Anyone planning a clip license, remake or stage version should trace the current chain of title for both film and story, and should not assume that one permission covers both.",
+  "faq": [
+    [
+      "Can I use clips or stills from Les Diaboliques because it is an old French film?",
+      "Not on public-domain grounds in the US. The film's copyright was renewed in 1983, and on the 1955 publication date it runs through 31 December 2050. A 1996 registration gives 1954, which would end the term a year earlier. Use needs a license or a separate legal basis such as fair use. This also applies to the soundtrack and the English-titled Diabolique version."
+    ],
+    [
+      "Can I remake the story if I avoid using any footage?",
+      "Avoiding footage does not clear the story. The film is based on Boileau and Narcejac's 1952 novel, which is likely still protected in the US, and Copyright Office records show later documents concerning interests in the novel, a related play and the film. Clear the underlying rights before adapting it."
+    ]
+  ]
+}

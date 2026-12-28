@@ -1,0 +1,104 @@
+{
+  "id": "mr-arkadin-1955",
+  "title": "Mr. Arkadin",
+  "year": 1955,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Spain is taken as the source country on a working assumption: the film is reported to have premiered in Madrid in March 1955, before the London premiere of Confidential Report that August. The date on which copies were first distributed was not established. The film was a co-production of France, Spain and Switzerland. Its composer, Paul Misraki, was French; France and Spain have both been Berne Convention members since 1887 (Wikipedia's list of parties). Misraki was still living on 1 January 1996, so we infer that the film's term had not expired in its source country by then; the Spanish statute itself was not checked. A 95-year US term counted from 1955 runs through 2050. The first US release came in 1962, well outside the 30 days after first publication abroad that would bar restoration. Any US loss of copyright for failure to give notice or to renew would therefore be cured by URAA restoration. No US renewal search was performed, and this conclusion does not depend on one.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works of 1931-1977 published abroad without complying with US formalities a term of 95 years from publication. This applies if they were not republished in the US within 30 days and were not in the public domain in the source country as of 1 January 1996.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Reports the French, Spanish and Swiss co-production, the Madrid and London premieres and the first US release in 1962. It says the 95-minute US release version is often wrongly thought to be in the public domain.",
+          "source": "Wikipedia, Mr. Arkadin",
+          "url": "https://en.wikipedia.org/wiki/Mr._Arkadin"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Paul Misraki (1908-1998) was a French composer, and Mr. Arkadin appears among their film scores. The score as heard in this sound film is treated as sharing the film's restored status. Separate publishing or recording rights in the music were not checked.",
+          "source": "Wikipedia, Paul Misraki",
+          "url": "https://en.wikipedia.org/wiki/Paul_Misraki"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The main inspiration for the plot was Man of Mystery, an episode of the radio series The Lives of Harry Lime first broadcast on 11 April 1952. The article also says Harry Alan Towers had bought the Harry Lime character rights for the series. A novel credited to Welles appeared in French in 1955 and in English in 1956; Welles denied writing it, and Maurice Bessy is generally considered its author. The US status of the radio scripts and the novel was not determined.",
+          "source": "Wikipedia, Mr. Arkadin",
+          "url": "https://en.wikipedia.org/wiki/Mr._Arkadin"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A comprehensive version was compiled in 2006 by Stefan Drössler of the Munich Film Museum and Claude Bertemes of the Cinémathèque municipale de Luxembourg, and is included in a Criterion Collection release. New material and new editorial work may carry their own protection. The underlying 1955 footage is treated as protected too.",
+          "source": "Wikipedia, Mr. Arkadin",
+          "url": "https://en.wikipedia.org/wiki/Mr._Arkadin"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Mr. Arkadin”, ~1982, 1983, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Mr. Arkadin, also released as Confidential Report, is Orson Welles's story of a tycoon who says he cannot remember his own past and has it investigated. Welles directed it and co-produced it with Louis Dolivet, with Michael Redgrave, Katina Paxinou and Akim Tamiroff in the cast and music by Paul Misraki. It survives in competing edits: Spanish-language versions, Confidential Report, the Corinth version that Peter Bogdanovich tracked down in 1961, a 95-minute US release and a 2006 reconstruction. For an editor or essayist, the differences between these cuts are a subject in themselves.\n\nThe trap is the US cut's reputation as a public-domain title. A copy circulating freely, or a missing American renewal, does not settle the question for a European co-production first released abroad. Copyright restoration under the Uruguay Round Agreements Act applies to such a film if it meets the statutory conditions, and our analysis is that this one does, which points to US protection through the end of 2050. Treat the picture and Misraki's music as protected, clear the radio and novel sources separately, and do not assume that an online upload gives you permission to reuse it.",
+  "faq": [
+    [
+      "Can I reuse footage from a cheap DVD or online copy of the US version of Mr. Arkadin?",
+      "Not on the assumption that it is public domain. Our analysis is that the film's US copyright was restored if it had ever lapsed, so reuse needs permission or a defence such as fair use. A restored copyright can carry special rules for people who were already using the work before the restoration law was enacted."
+    ],
+    [
+      "When does the US copyright in Mr. Arkadin end?",
+      "On a 95-year term counted from 1955, it runs through 31 December 2050. You may see 2068 quoted: that figure is counted from Misraki's death in 1998, which is not how the US term for this film is measured."
+    ]
+  ]
+}

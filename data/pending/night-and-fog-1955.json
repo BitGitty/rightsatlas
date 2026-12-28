@@ -1,0 +1,104 @@
+{
+  "id": "night-and-fog-1955",
+  "title": "Night and Fog",
+  "year": 1955,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office record RE0000208991 (record ID voyager_7106469): 'Nuit et brouillard', Motion Pictures, registered 13 April 1984, claimant Argos Films (PWH). The record data read does not state the original registration number.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7106469"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000158520: 'Nuit et brouillard = Night and fog', a Como-Films, Argos-Films, Cocinor co-production, claimant Argos Films, registered 15 November 1982, France, first published 7 February 1956. This is a separate registration from the renewal.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11018253"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: a work first published abroad in 1956 with US formalities met is protected for 95 years from publication, which runs through 31 December 2051. The Cornell chart gives the same 95-year term for foreign works published without US formalities unless they were public domain in the source country on 1 January 1996.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Hanns Eisler composed the soundtrack music. The recorded track is part of the 1956 sound film, whose copyright was renewed (RE0000208991), so do not treat it as free.",
+          "source": "Wikipedia, Night and Fog (1956 film)",
+          "url": "https://en.wikipedia.org/wiki/Night_and_Fog_(1956_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The commentary was written for the film by Jean Cayrol, with help from Chris Marker, and is spoken by Michel Bouquet. It is part of the protected film. Archival stills and stock footage drawn from other sources may each have a separate rights status.",
+          "source": "Wikipedia, Night and Fog (1956 film)",
+          "url": "https://en.wikipedia.org/wiki/Night_and_Fog_(1956_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A shot of a French police officer, altered because of French censorship, was restored to its original form for a 2003 DVD release. What new protectable material particular modern editions add has not been confirmed. The underlying film is protected in any case.",
+          "source": "Wikipedia, Night and Fog (1956 film)",
+          "url": "https://en.wikipedia.org/wiki/Night_and_Fog_(1956_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Nuit et brouillard”, RE0000208991, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Night and Fog is Alain Resnais's short documentary on the Nazi concentration camps, commissioned by the Comité d'histoire de la Deuxième Guerre mondiale and the Réseau du souvenir. It sets colour footage of the abandoned sites against black-and-white archival material, with a commentary by Jean Cayrol, a Mauthausen-Gusen survivor, spoken by Michel Bouquet over music by Hanns Eisler. French censors objected to a still showing a French police officer guarding the Pithiviers camp, and the officer's cap was partly obscured. The West German embassy also asked for the film to be withdrawn from Cannes in 1956.\n\nThe trap for reusers is assuming that a much-taught documentary full of wartime images must be free. It is not: Argos Films filed a US renewal for Nuit et brouillard in April 1984, and a 1956 publication stays protected through 2051. That covers the film you would be copying, including its colour photography, editing, commentary and soundtrack. If you need one of the historical images, trace it to the archive that holds it and clear that source on its own terms rather than lifting it from Resnais's film.",
+  "faq": [
+    [
+      "Can I use clips from Night and Fog in my own video?",
+      "Not as public-domain material. The film's US copyright was renewed by Argos Films and runs through 2051. You need permission from the rights holder unless your use qualifies as fair use, which is judged case by case."
+    ],
+    [
+      "Are the archival photos and footage in the film free to reuse?",
+      "Not automatically, in either direction. The film draws on stills and stock footage from various archives, including the Dutch Rijksinstituut voor Oorlogsdocumentatie. Check each item's status with its source; the film's renewal does not settle who, if anyone, holds rights in the original image."
+    ]
+  ]
+}
