@@ -1,0 +1,145 @@
+{
+  "id": "berlin-alexanderplatz-1931",
+  "title": "Berlin Alexanderplatz",
+  "year": 1931,
+  "country": "DE",
+  "last_verified": "2026-12-28",
+  "byline": "Directed by Phil Jutzi; screenplay by Alfred Döblin and Hans Wilhelm",
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Germany; premiere in Berlin on 8 October 1931, and this analysis treats 1931 as the year of first publication. Co-screenwriter Alfred Döblin died in 1957, so under a life-plus-70 term the film had not expired in Germany on 1 January 1996. Circular 38b requires that, and also requires that a published work was not published in the United States within 30 days of first publication; this research did not establish the film's US release history. A restored work gets the rest of the term it would otherwise have had, generally 95 years from the year of first publication for pre-1978 works. For 1931 that runs through 31 December 2026, so the original film is due to enter the US public domain on 1 January 2027.",
+          "source": "US Copyright Office, Circular 38b, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records show a Notice of Intent to Enforce a restored copyright, V8004P701, recorded 21 January 1997 for 'Berlin-Alexanderplatz.', naming Phil Jutzi as director and filed by TaurusFilm, GmbH & Company (a Kirch Gruppe company). This is an owner's claim of restoration, not a renewal. It does not show who holds the rights today.",
+          "source": "US Copyright Office public records API, record V8004P701",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=Berlin%20Alexanderplatz&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "Premiere on 8 October 1931 at the Capitol in Berlin; a German censorship decision dated 30 September 1931 is listed; original length 2395 m, 88 minutes.",
+          "source": "filmportal.de, Berlin - Alexanderplatz",
+          "url": "https://filmportal.de/en/node/5029"
+        },
+        {
+          "type": "research_note",
+          "note": "Section 65(2) of the German Copyright Act measures a film's term from the death of the last survivor among the principal director, screenplay author, dialogue author and composer of music made for the film, plus 70 years. Composer Allan Gray died in 1973 (en.wikipedia.org/wiki/Allan_Gray_(composer)), so on that rule the film stays protected in Germany at least through 2043. German transitional rules and the death dates of all other contributors were not researched.",
+          "source": "UrhG § 65, as published by dejure.org",
+          "url": "https://dejure.org/gesetze/UrhG/65.html"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Searched through archive.org's search-inside index for this volume, whose scan holds both the January-June and July-December 1958 issues. The query 'Alexanderplatz' returned no matches; a control query for 'renewal' returned hits, including renewal registration headings. This relies on OCR indexing; the volume was not read through. A missing renewal does not put a restored foreign work in the public domain.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1958 (search-inside query)",
+          "url": "https://ia600603.us.archive.org/fulltext/inside.php?item_id=catalogofcopyrig3121213li&doc=catalogofcopyrig3121213li&path=/15/items/catalogofcopyrig3121213li&q=Alexanderplatz"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Searched through archive.org's search-inside index for this volume, whose scan holds both the January-June and July-December 1959 issues. The query 'Alexanderplatz' returned no matches; a control query for 'renewal' returned hits, including renewal registration headings. This relies on OCR indexing; the volume was not read through. A missing renewal does not put a restored foreign work in the public domain.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1959 (search-inside query)",
+          "url": "https://ia600702.us.archive.org/fulltext/inside.php?item_id=catalogofcopyrig3131213li&doc=catalogofcopyrig3131213li&path=/21/items/catalogofcopyrig3131213li&q=Alexanderplatz"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film with music by Allan Gray, conducted by Artur Guttmann. The soundtrack as part of the 1931 film is treated as sharing the film's restored US term through 31 December 2026. Separately published songs or sheet music, and any later re-recording, were not researched.",
+          "source": "filmportal.de credits",
+          "url": "https://filmportal.de/en/node/5029"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Registration A for. 5753 records Berlin Alexanderplatz, published by S. Fischer Verlag, first published 10 October 1929.",
+          "source": "US Copyright Office public records, registration A for. 5753",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=Berlin%20Alexanderplatz&field_type=keyword"
+        },
+        {
+          "type": "term_expiry",
+          "note": "The chart lists works from before 1931 as in the US public domain through expiry of copyright. Applied to the 1929 German novel, that puts it in the US public domain. The screenplay material that is new to the 1931 film is treated as following the film's restored term through 31 December 2026. Later translations of the novel are separate works and are not covered by this finding.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Döblin died on 26 June 1957.",
+          "source": "Wikipedia, Alfred Döblin",
+          "url": "https://en.wikipedia.org/wiki/Alfred_D%C3%B6blin"
+        },
+        {
+          "type": "research_note",
+          "note": "German copyright ends 70 years after the author's death. For Döblin's writing, that means protection in Germany through 2027, whatever its US status.",
+          "source": "UrhG § 64, as published by dejure.org",
+          "url": "https://dejure.org/gesetze/UrhG/64.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This research did not confirm any restoration of the 1931 film with new protectable material. Any new subtitles, score or added footage on a modern edition would need its own check. Rainer Werner Fassbinder's later Berlin Alexanderplatz (registration PA0000358791, 1987) is a different, separately registered work.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=Berlin%20Alexanderplatz&field_type=keyword"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1958,
+      1959
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "Printed Catalog of Copyright Entries, Motion Pictures, 1958 (scan on archive.org): search inside for “Alexanderplatz” and check the renewal registrations",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
+      },
+      {
+        "label": "Printed Catalog of Copyright Entries, Motion Pictures, 1959 (scan on archive.org): search inside for “Alexanderplatz” and check the renewal registrations",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      },
+      {
+        "label": "US Copyright Office online public records, for 1978 and later filings only (not the 1958-1959 renewals)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/berlin-alexanderplat-1931-1080p",
+      "label": "Berlin Alexanderplatz (1931), Internet Archive user upload",
+      "quality": "1080p MP4, about 84 minutes against an original of 88; no subtitle file; source not stated. The film's restored US copyright runs through 31 December 2026."
+    }
+  ],
+  "editorial": "Phil Jutzi's Berlin Alexanderplatz puts Heinrich George on screen as Franz Biberkopf, with Maria Bard as Cilly, Margarete Schlegel as Mieze and Bernhard Minetti as Reinhold. Alfred Döblin co-wrote the screenplay from his own novel with Hans Wilhelm, Nicolas Farkas photographed it, and Allan Gray wrote the music. Allianz-Tonfilm's picture premiered at the Capitol in Berlin on 8 October 1931. For a creator, it offers an early German sound version of the novel made with its author's hand in the script.\n\nThe trap is the date. Finding no renewal in the 1958 and 1959 catalog searches does not make this German film free: the analysis here is that its US copyright was restored under the URAA, and TaurusFilm recorded a notice of intent to enforce it in 1997. That restored term runs through 31 December 2026, and the original film is due to enter the US public domain on 1 January 2027. That change would not cover new material in later editions or Fassbinder's separate adaptation, and it says nothing about Germany, where the film's term runs longer, at least through 2043 on the current film-term rule.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1931 film in the United States?",
+      "Not on the strength of public-domain status before 1 January 2027: the film's restored copyright runs through 31 December 2026. From 1 January 2027 the original 1931 picture and its soundtrack are due to be out of US copyright by term. Check any modern edition for added subtitles, music or other new material, and check other countries separately."
+    ],
+    [
+      "Is Döblin's novel free to adapt?",
+      "In the United States, the German text published in 1929 is out of copyright by term. That does not extend to later translations or to other adaptations such as Fassbinder's. In Germany, Döblin's writing remains protected through 2027."
+    ]
+  ]
+}
