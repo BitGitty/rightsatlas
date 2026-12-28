@@ -1,0 +1,111 @@
+{
+  "id": "813-1920",
+  "title": "813",
+  "year": 1920,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released 14 November 1920. The Cornell chart places works published in the US before 1931 in the public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists a 14 November 1920 release, production by the Christie Film Company, distribution by Robertson-Cole, and copyright registration LP15867 to Robertson-Cole Distributing Corporation. The registration was not checked against the Catalog of Copyright Entries.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/E/EightThirteen1920.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "813 is a silent film. No modern edition or accompanying score was identified in this research. Music added to any copy that surfaces would need its own rights check.",
+          "source": "Wikipedia, 813 (film)",
+          "url": "https://en.wikipedia.org/wiki/813_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was adapted from Maurice Leblanc's 813. An English translation by Alexander Teixeira de Mattos carries the notice 'Copyright, 1910, by Maurice Leblanc'. The Cornell chart places works published in the US before 1931 in the public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Text of the English translation, with the 1910 copyright notice and a translator's note dated August 1910. Project Gutenberg marks the eBook public domain in the USA.",
+          "source": "Project Gutenberg eBook #34758",
+          "url": "https://www.gutenberg.org/ebooks/34758"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits a scenario by W. Scott Darling drawn from Maurice Leblanc's 813.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/E/EightThirteen1920.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "813 is considered a lost film, with no holdings located in archives. Wikipedia reports this, citing the Library of Congress American Silent Feature Film Survival Catalog. No restoration was identified.",
+          "source": "Library of Congress American Silent Feature Film Survival Catalog, as cited by Wikipedia, 813 (film)",
+          "url": "https://en.wikipedia.org/wiki/813_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era gives the film's survival status as unknown.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/E/EightThirteen1920.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1947,
+      1948
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Part 14A renewals, January–December 1947, including motion pictures (search by hand for “813”; renewal status does not change the film's expired status)",
+        "url": "https://archive.org/details/catalogofcopyrig3114libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Part 14A renewals, January–June 1948 (the scan's title page shows this range, although the item is labelled January–December; July–December 1948 is not covered)",
+        "url": "https://archive.org/details/catalogofcopyri3214lib"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "813 is a six-reel Arsène Lupin mystery released on 14 November 1920. Al Christie produced it for the Christie Film Company, Scott Sidney and Charles Christie directed, W. Scott Darling wrote the scenario from Maurice Leblanc's 813, and Robertson-Cole distributed it. Wedgwood Nowell plays Lupin, with Wallace Beery as Baron Ribeira and Ralph Lewis as Robert Castleback.\n\nThe film's US copyright has expired, as has the copyright in the 1910 English translation of the story by Alexander Teixeira de Mattos. The practical obstacle is that there is no known footage: the film is considered lost, with no holdings located in archives, according to the Library of Congress survival catalog as cited by Wikipedia. Silent Era lists its survival status as unknown. Anyone adapting the story can work from the 1910 translation. A newer translation can carry its own copyright in its new material. New music or other original material added to a rediscovered print would also need its own rights check, and trademark questions about the Lupin name have not been resolved here.",
+  "faq": [
+    [
+      "Can I watch or download 813 (1920)?",
+      "No copy is known to be available. The film is considered lost, with no holdings located in archives, according to the Library of Congress survival catalog as cited by Wikipedia; Silent Era lists its survival status as unknown. The expired US copyright does not supply a print."
+    ],
+    [
+      "Can I make my own adaptation of the story?",
+      "In the US, Alexander Teixeira de Mattos's 1910 English translation of Leblanc's 813 is free to adapt; Project Gutenberg hosts it as eBook #34758. Do not borrow from newer translations or later adaptations without checking their rights, and check trademarks before using the Lupin name in branding."
+    ]
+  ]
+}

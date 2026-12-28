@@ -1,0 +1,98 @@
+{
+  "id": "5-fingers-1952",
+  "title": "5 Fingers",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office record RE0000057214, \"Five fingers.\", motion picture, renewal dated 1980-03-14, claimant Twentieth Century-Fox Film Corporation (PWH). It renews original registration LP0000001678 of 1952-02-22.",
+          "source": "US Copyright Office public records, RE0000057214",
+          "url": "https://www.copyright.gov/public-records/"
+        },
+        {
+          "type": "research_note",
+          "note": "A work first published from 1931 through 1963 with notice and renewed has a term of 95 years from publication. For this 1952 film, protection runs through the end of 2047.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Bernard Herrmann composed the score. The recorded track is part of the sound film renewed under RE0000057214, so do not treat the music as free to lift from any copy. Separate registrations or renewals for the music cues were not fully checked.",
+          "source": "TCM article on 5 Fingers",
+          "url": "https://www.tcm.com/articles/246652/5-fingers-five-fingers"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on L. C. Moyzisch's book Operation Cicero. The film's screen adaptation is covered by the renewed film copyright. The separate US status of the book, including its German-language original, was not determined.",
+          "source": "TCM article on 5 Fingers",
+          "url": "https://www.tcm.com/articles/246652/5-fingers-five-fingers"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "An AI-colorized copy circulates on the Internet Archive. Colorization does not remove the underlying film copyright. No studio or archive restoration was confirmed.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/5-fingers-1952"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “5 Fingers”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "5 Fingers is Joseph L. Mankiewicz's black-and-white spy picture for Twentieth Century-Fox, with James Mason as the agent code-named Cicero and Danielle Darrieux opposite him. It draws on L. C. Moyzisch's book Operation Cicero, about Elyesa Bazna's sale of secrets to the Germans from Turkey. Otto Lang produced, and Bernard Herrmann wrote the score.\n\nThe film is not in the US public domain. Fox renewed it in 1980 as \"Five fingers\" (RE0000057214), so a title search for the numeral alone can miss the record. Protection runs through the end of 2047. The trap is that copies are easy to find on the Internet Archive, including one tagged with a Public Domain Mark and another that has been AI-colorized. Neither an uploader's tag nor added color cancels Fox's renewal. The historical Cicero affair is open to new tellings, but the film's dialogue, scenes and music are not yours to take.",
+  "faq": [
+    [
+      "Can I use clips or the whole film from a free online copy?",
+      "Not on the strength of the copy being free to download. The film was renewed in 1980 and remains protected through the end of 2047, so reuse needs permission from the rights holder unless an exception such as fair use applies."
+    ],
+    [
+      "Can I make my own film or story about the spy Cicero?",
+      "Historical facts are not protected by copyright, so you can research and retell the Bazna affair in your own way. Do not copy the film's screenplay or invented material, and check the rights in Moyzisch's book before adapting its text."
+    ]
+  ]
+}
