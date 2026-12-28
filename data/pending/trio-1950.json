@@ -1,0 +1,116 @@
+{
+  "id": "trio-1950",
+  "title": "Trio",
+  "year": 1950,
+  "country": "UK",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry: 'Trio. By General Film Distributors, Ltd.', original date 4 September 1950 (LP959), renewed 18 November 1977 by Rank Film Distributors, Ltd. (PWH), R682742. Wikipedia's article on the film lists General Film Distributors as its UK distributor.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977 (vol. 31)",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed 1950 copyright runs 95 years, through the end of 2045.",
+          "source": "17 U.S.C. chapter 3 (sections 304 and 305), US Copyright Office",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "This dossier treats the recorded soundtrack of this sound film as sharing the status of the film, whose copyright was renewed in 1977 (R682742).",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977 (vol. 31)",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to John Greenwood. No separate registration or renewal for the composition was checked.",
+          "source": "Turner Classic Movies article on Trio",
+          "url": "https://www.tcm.com/articles/384976/trio-1950"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "'Mr Know-All' is listed as published in Good Housekeeping in September 1924. A 1924 publication is out of US copyright by term. The publication date comes from Wikipedia's list of Maugham's works.",
+          "source": "Cornell University Library copyright term chart; date from https://en.wikipedia.org/wiki/List_of_works_by_W._Somerset_Maugham",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "'The Verger' was originally published as 'The Man Who Made His Mark'. That title is listed as appearing in International Magazine in June 1929. A 1929 publication is out of US copyright by term.",
+          "source": "Cornell University Library copyright term chart; earlier title from https://www.tcm.com/articles/384976/trio-1950; date and magazine from https://en.wikipedia.org/wiki/List_of_works_by_W._Somerset_Maugham",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "'Sanatorium' was first published in Hearst's International Combined with Cosmopolitan in December 1938 and collected in Creatures of Circumstance (1947). Its US renewal status has not been established here, so the story layer as a whole stays undetermined.",
+          "source": "literatura.us bibliographic note on 'Sanatorium'",
+          "url": "https://www.literatura.us/idiomas/maugham/sanato.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Network released a Region 2 DVD on 21 May 2007. The listing does not describe a restoration or any newly added material.",
+          "source": "Silver Sirens DVD listing",
+          "url": "https://www.silversirens.co.uk/dvds-blu-ray/trio-1950-dvd-network-2007/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — records from 1978 onward (search “Trio”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Trio is a British anthology of three W. Somerset Maugham stories: 'The Verger', 'Mr Know-All' and 'Sanatorium'. Ken Annakin directed the first two and Harold French the third, with Antony Darnborough producing and Maugham appearing on screen to introduce the tales. Maugham shares the screenplay credit with Noel Langley and R. C. Sherriff. The cast includes Jean Simmons, Michael Rennie, Nigel Patrick and James Hayter, and the film received an Academy Award nomination for Best Sound Recording.\n\nThe trap is the gap between the stories and the film. 'Mr Know-All' dates from 1924 and 'The Verger' traces to a 1929 publication, so those early texts are out of US copyright by term. The film made from them is not: Rank Film Distributors renewed it on 18 November 1977 (R682742), which keeps it protected in the US through 2045. A new adaptation of either early story should work from the old text and borrow nothing added by the 1950 screenplay. 'Sanatorium', from 1938, needs its own rights check.",
+  "faq": [
+    [
+      "Can I reuse clips or the soundtrack from Trio (1950) in the US?",
+      "Not on a public-domain basis. The film's copyright was renewed in 1977 (R682742) and runs through the end of 2045, and this dossier treats the recorded soundtrack the same way. Get permission from the current rights holder or rely on an exception such as fair use."
+    ],
+    [
+      "Can I adapt the Maugham stories myself?",
+      "'Mr Know-All' (1924) and 'The Verger' (published in 1929 as 'The Man Who Made His Mark') are out of US copyright by term in those early forms. Check any later revised text for new material. The status of 'Sanatorium' (1938) is not settled here. Rules outside the US differ."
+    ]
+  ]
+}

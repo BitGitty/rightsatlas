@@ -1,0 +1,93 @@
+{
+  "id": "billy-the-kid-1941",
+  "title": "Billy the Kid",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion picture renewals, January-June 1968: 'BILLY THE KID, a photoplay in ten reels by Loew's. Suggested by the book The saga of Billy the Kid by Walter Noble Burns. © 28May41; L10528. Metro-Goldwyn-Mayer, Inc. (PWH); 29May68; R436512.' This is the 1941 film, renewed in time. A 95-year term from 1941 runs through 31 December 2036.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1968",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewal R436512 covers the photoplay, and its recorded soundtrack is treated here as sharing that status. Separate registrations for individual songs or cues were not searched.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1968",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Walter Noble Burns's The Saga of Billy the Kid, the book named in the film's renewal entry, was published in 1926. Its US term has expired. This does not free the material the 1941 film added to it.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Edition record: The saga of Billy the Kid, Walter Noble Burns, Doubleday, Page & Company, Garden City, N.Y., 1926.",
+          "source": "Open Library",
+          "url": "https://openlibrary.org/books/OL6688664M"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film, described as suggested by the Burns book, was renewed as R436512, so its own screen story and dialogue remain protected.",
+          "source": "Catalog of Copyright Entries, 1968 motion picture renewals",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969,
+      1970
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1968: see the January-June renewal section for “Billy the Kid” (R436512)",
+        "url": "https://archive.org/details/catalogofc19683221213libr"
+      },
+      {
+        "label": "Online Books Page: 1968 copyright renewals, with links to the catalog's renewal sections",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1968r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "MGM's Billy the Kid is a 1941 Technicolor western with Robert Taylor in the title role and Brian Donlevy as Jim Sherwood. Frank Borzage started the production and David Miller, who had not directed a feature before, took it over in January 1941. The picture is not free to reuse: its copyright notice date is 28 May 1941 (L10528), and Metro-Goldwyn-Mayer renewed it on 29 May 1968 as R436512. Its term runs through the end of 2036.\n\nThe trap is the source credit. Walter Noble Burns's The Saga of Billy the Kid dates from 1926 and its US copyright has expired, so a creator can adapt the book directly. That freedom does not carry over to MGM's frames, soundtrack, dialogue or the story material the 1941 film added. Work from Burns's text, and do not treat a scene as free merely because it appears in a film suggested by that book.",
+  "faq": [
+    [
+      "Can I use clips from the 1941 Billy the Kid in my video?",
+      "Not on public domain grounds. The film's copyright was renewed in 1968 (R436512) and lasts through 31 December 2036. Unless an exception such as fair use applies, you need permission from the current rights holder."
+    ],
+    [
+      "Can I make my own Billy the Kid story from the same book?",
+      "Yes, you can draw on Walter Noble Burns's 1926 book, whose US copyright term has expired. Take material from the book itself and not from the 1941 film, whose additions are still protected. Trademark questions have not been determined here."
+    ]
+  ]
+}
