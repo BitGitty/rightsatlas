@@ -1,0 +1,116 @@
+{
+  "id": "trilby-1915",
+  "title": "Trilby",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US works first published before 1931 are in the public domain due to copyright expiration. The 1915 release date of this film, given in the next note, falls within that rule.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era reports a copyright entry dated 13 September 1915 in the name of Equitable Motion Pictures Corporation, number LU6353, and release on 20 September 1915. It also records US rereleases in 1917 and 1920.",
+          "source": "Silent Era, Progressive Silent Film List: Trilby (1915)",
+          "url": "https://silentera.com/PSFL/data/T/Trilby1915.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so music on a modern copy is separate from the picture. Silent Era lists a Reel Classic DVD with a score composed and performed by Stuart Oderman, and an Alpha Video DVD likely carrying music compiled from existing recordings. Clear any soundtrack separately or remove it.",
+          "source": "Silent Era home video listing for Trilby",
+          "url": "https://silentera.com/video/trilbyHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US works first published before 1931 are in the public domain due to copyright expiration. George du Maurier's novel Trilby, identified in the next note as an 1894 work, falls within that rule.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Identifies the source material as George du Maurier's 1894 novel and also credits Paul M. Potter's play.",
+          "source": "Wikipedia, Trilby (1915 film)",
+          "url": "https://en.wikipedia.org/wiki/Trilby_(1915_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era records a 35mm positive of the 1920 rerelease version in the George Eastman Museum film archive. No search for trademarks or restorations was exhaustive.",
+          "source": "Silent Era, Progressive Silent Film List: Trilby (1915)",
+          "url": "https://silentera.com/PSFL/data/T/Trilby1915.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era says both DVD editions it lists have likely been mastered from reduction prints, with source material likely originating from the 1920 rerelease version. The listing describes no restoration.",
+          "source": "Silent Era home video listing for Trilby",
+          "url": "https://silentera.com/video/trilbyHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1942,
+      1943,
+      1944
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Trilby”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/trilby-1915",
+      "label": "Trilby (1915), Internet Archive upload with music, about 60 minutes (version not stated)",
+      "quality": "640x480 MP4"
+    }
+  ],
+  "editorial": "Maurice Tourneur's Trilby was the first production of the Equitable Motion Pictures Corporation, distributed by World Film in September 1915. Clara Kimball Young plays Trilby O'Farrell and Wilton Lackaye plays Svengali. Ben Carré handled the art direction, and Clarence L. Brown is credited as assistant director and editor. For a creator, it offers period footage of a Svengali story whose picture and source novel are both out of US copyright.\n\nCheck which Trilby you have. The 1915 release kept Trilby's death. The film was reissued in 1917 and 1920, and Wikipedia reports that in 1917 the ending was altered with new footage so that she lives. Silent Era identifies the George Eastman Museum print as the 1920 rerelease version, so do not label a copy as the 1915 original without checking its ending. The rights trap is the music: a score added for DVD or an online upload is not freed by the age of the pictures under it.",
+  "faq": [
+    [
+      "Can I reuse footage from Trilby (1915) in my own project?",
+      "Yes, as to the picture itself: its US copyright term has expired. Do not copy the accompanying music without clearing it, since modern scores and recordings can be separately protected. Trademark and restoration questions have not been settled here."
+    ],
+    [
+      "Does the surviving film have the original ending?",
+      "Do not assume so. The 1915 release ended with Trilby's death, while a 1917 alteration let her live. Silent Era identifies the George Eastman Museum print as the 1920 rerelease version, so check the ending of any copy you use."
+    ]
+  ]
+}
