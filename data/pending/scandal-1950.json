@@ -1,0 +1,103 @@
+{
+  "id": "scandal-1950",
+  "title": "Scandal",
+  "year": 1950,
+  "country": "JP",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Japan: a Shochiku production first released there on 30 April 1950. A Tokyo District Court judgment of 28 January 2008 held that Japanese copyright in the film runs to 31 December 2036, which indicates it was still protected at home on 1 January 1996. A 95-year US term counted from 1950 publication has not expired. The first US release reported is in 1964, well outside the 30-day window after Japanese publication. URAA restoration under 17 U.S.C. 104A therefore appears to apply, with US protection through the end of 2045.",
+          "source": "U.S. Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Report of Tokyo District Court case Heisei 19 (wa) 16775, Shochiku v. Cosmo Coordinate, decided 28 January 2008. The court held that copyright in Scandal and The Idiot lasts until 31 December 2036, based on director Akira Kurosawa's death in 1998 and the 38-year post-mortem term applied under the older law. This is a secondary account of the judgment, and the outcome of any appeal in this particular case was not confirmed.",
+          "source": "Japanese legal blog report of the judgment (in Japanese)",
+          "url": "https://k-houmu-sensi2005.hatenablog.com/entry/20080211/1202749410"
+        },
+        {
+          "type": "research_note",
+          "note": "For works first published abroad from 1931 through 1977 without compliance with US formalities or republication in the US, and not in the public domain in the home country on 1 January 1996, the chart gives a US term of 95 years after publication.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the Japanese release date of 30 April 1950, Shochiku as production company and distributor, and a first US release in 1964.",
+          "source": "Wikipedia, Scandal (1950 film)",
+          "url": "https://en.wikipedia.org/wiki/Scandal_(1950_film)"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Fumio Hayasaka is credited with the music. The recorded soundtrack is part of the Japanese sound film and is treated here as sharing the film's restored status. Any pre-existing tunes heard in the film need to be assessed separately from this recording of them.",
+          "source": "Wikipedia, Scandal (1950 film)",
+          "url": "https://en.wikipedia.org/wiki/Scandal_(1950_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay is credited to Akira Kurosawa and Ryuzo Kikushima. The article says Kurosawa conceived the film as a protest against the increasing popularity of tabloid journalism in Japan. No earlier source work was identified in the article.",
+          "source": "Wikipedia, Scandal (1950 film)",
+          "url": "https://en.wikipedia.org/wiki/Scandal_(1950_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — 1978 or later (search “Scandal”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the renewal volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Scandal is Akira Kurosawa's 1950 Shochiku film about the tabloid press. A magazine called Amour photographs an artist (Toshiro Mifune) with a classical singer (Yoshiko Yamaguchi) and invents a romance. The artist sues, and his down-and-out lawyer (Takashi Shimura) accepts a bribe from the magazine's editor to throw the case. Kurosawa wrote it with Ryuzo Kikushima, and Fumio Hayasaka composed the music.\n\nThe trap is assuming that an old Japanese film with no visible US renewal is free. A US renewal search does not settle this one, because works first published in Japan could have US copyright restored in 1996 if they were still protected at home. In 2008 the Tokyo District Court, in a case Shochiku brought against the company Cosmo Coordinate, held that Japanese copyright in Scandal lasts through 2036. On that basis the picture, script and soundtrack should all be treated as protected in the United States, through the end of 2045. License the material, or rely on a use such as fair use that you can defend on its own facts.",
+  "faq": [
+    [
+      "Can I reuse clips or the whole film of Scandal (1950) in the US?",
+      "Not on a public-domain basis. The film appears to have had its US copyright restored under the URAA, with protection through the end of 2045. That covers the images, the screenplay and the recorded soundtrack. Get permission from the rights holder, or assess whether your particular use qualifies as fair use."
+    ],
+    [
+      "Aren't Japanese films made before 1953 in the public domain?",
+      "Do not apply that rule to this film. In the Scandal case, the Tokyo District Court held in January 2008 that copyright runs to the end of 2036, measured from Kurosawa's death in 1998. A free copy found online is not evidence that the film is free to reuse."
+    ]
+  ]
+}
