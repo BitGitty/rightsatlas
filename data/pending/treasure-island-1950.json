@@ -1,0 +1,116 @@
+{
+  "id": "treasure-island-1950",
+  "title": "Treasure Island",
+  "year": 1950,
+  "country": "GB",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1977: 'TREASURE ISLAND. © 2May50; LP598. Walt Disney Productions (PWH); 5Jul77; R665895.' The film was registered in 1950 and renewed in 1977, so the 95-year term runs through the end of 2045.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1977 (archive.org)",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office public records list later recordations (1979, 1986, 1996) under the title 'Treasure Island /R665895 (1977)', matching the renewal number to this title.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=R665895"
+        },
+        {
+          "type": "research_note",
+          "note": "A work from 1931 through 1963 that was published with notice and renewed has a term of 95 years after publication.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The music by Clifton Parker, as recorded on the film's soundtrack, is part of the motion picture renewed under R665895. This finding covers the soundtrack as used in the film; separate rights in the musical compositions were not researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1977 (archive.org)",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Clifton Parker is credited with the film's music.",
+          "source": "Wikipedia, Treasure Island (1950 film)",
+          "url": "https://en.wikipedia.org/wiki/Treasure_Island_(1950_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Robert Louis Stevenson's novel Treasure Island was published as a book in 1883, so its US copyright has expired. This covers the novel only, not material first added by the 1950 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg offers the novel as public domain in the USA and dates it to 1883.",
+          "source": "Project Gutenberg eBook 120",
+          "url": "https://www.gutenberg.org/ebooks/120"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film was cut for a 1975 reissue to obtain a G rating, and the removed material was restored on later video releases. No separate copyright claim in a restoration was researched.",
+          "source": "D23, Treasure Island (film)",
+          "url": "https://d23.com/a-to-z/treasure-island-film/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Treasure Island”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — Motion Pictures, 1977 volume with the R665895 renewal",
+        "url": "https://archive.org/details/1977motionpictur3311213libr"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Walt Disney's 1950 Treasure Island, directed by Byron Haskin, was the studio's first live-action feature with no animation. Bobby Driscoll plays Jim Hawkins opposite Robert Newton's Long John Silver. It was made in Britain, with interiors at Denham Film Studios and exterior work that included Cornwall, Devon and Bristol, and RKO Radio Pictures distributed it.\n\nThe trap is that Stevenson's novel is free while Disney's film of it is not. Walt Disney Productions renewed the film's 1950 registration on 5 July 1977 (R665895), which keeps the picture and its soundtrack protected in the US through 2045. You can adapt Jim, Silver and the voyage from the 1883 book, but do not lift footage, stills, Clifton Parker's music or details that originate in this screen version.",
+  "faq": [
+    [
+      "Is Disney's 1950 Treasure Island in the public domain in the US?",
+      "No. The film was renewed in 1977 under R665895, and its 95-year term runs through the end of 2045. Its British production does not change the fact that this US renewal is on record."
+    ],
+    [
+      "Can I make my own Treasure Island adaptation?",
+      "Yes, you can work from Robert Louis Stevenson's novel, which is in the public domain in the US. Take characters and plot from the book, not from Disney's script, costumes, images or music. Trademark questions about how you title or market a new work were not researched here."
+    ]
+  ]
+}
