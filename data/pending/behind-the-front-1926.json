@@ -1,0 +1,111 @@
+{
+  "id": "behind-the-front-1926",
+  "title": "Behind the Front",
+  "year": 1926,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Registered 24 February 1926 (LP22417) by Famous Players-Lasky Corp. Works published or registered in the US before 1931 are out of copyright by term. This applies to the 1926 film even though it was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Duke's Center for the Study of the Public Domain states that copyrighted works from 1926 entered the US public domain on 1 January 2022.",
+          "source": "Duke CSPD, Public Domain Day 2022",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2022/"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry: 'BEHIND THE FRONT, a photoplay in six reels by Famous Players-Lasky Corp. © 24Feb26, L22417. R109237, 24Mar53, Paramount Pictures Corp. (PWH)'. The renewed term has since expired.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1953 renewals",
+          "url": "https://archive.org/details/catalogofcopyrig371213lib"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so the images carry no recorded soundtrack. The feature-length Internet Archive upload has a musical score, with no composer or recording identified in its record. Any score added to a modern copy needs its own clearance.",
+          "source": "Internet Archive item record, Bill Sprague Collection",
+          "url": "https://archive.org/metadata/BillSpragueCollectionBehindTheFront1926"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Hugh Wiley's story 'The Spoils of War', described here as a Saturday Evening Post story. The issue and date of first publication were not confirmed, so the story's own status as a standalone text is left open.",
+          "source": "Jim Lane's Cinedrome, Cinevent 51, Day 1, Part 2",
+          "url": "https://jimlanescinedrome.com/cinevent-day-1-part-2"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No modern restoration or commercial edition with added material was confirmed. The Silent Era listing reports 16mm and 8mm reduction positives in private collections.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/B/BehindTheFront1926.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1953,
+      1954,
+      1955
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1953 volume (contains the R109237 renewal entry for “Behind the Front”)",
+        "url": "https://archive.org/details/catalogofcopyrig371213lib"
+      },
+      {
+        "label": "US Copyright Office Public Records System",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/BillSpragueCollectionBehindTheFront1926",
+      "label": "Feature-length copy, about 64 minutes, with music (Bill Sprague Collection)",
+      "quality": "704x480 MP4"
+    },
+    {
+      "url": "https://archive.org/details/200306_Behind_the_Front_R4",
+      "label": "Last reel only, scanned from a warped, tinted 16mm reduction print",
+      "quality": "2048x1536 master, 640x480 MP4, about 13 minutes"
+    }
+  ],
+  "editorial": "Behind the Front is a six-reel Famous Players-Lasky war comedy, directed by A. Edward Sutherland and released by Paramount in February 1926. Wallace Beery and Raymond Hatton play a man and the pickpocket who stole his watch; both end up enlisting and become best friends in the trenches of the First World War. Mary Brian and Richard Arlen are also in the cast. It is potential source footage for anyone working on First World War comedy or screen buddy pairings.\n\nParamount renewed the copyright on 24 March 1953 (R109237), and that renewed term has now run out: the film images have been public domain in the US since 1 January 2022. The music is the trap. The feature-length copy on the Internet Archive carries a score whose composer and recording are not identified, so strip it and use music you have cleared. Hugh Wiley's source story, The Spoils of War, is a separate work whose first publication we have not dated, so check it before adapting from Wiley's text rather than from the film.",
+  "faq": [
+    [
+      "Can I reuse footage from Behind the Front?",
+      "Yes, the 1926 film images are public domain in the US by expiry of term. That does not clear music added to a copy, new material in a modern edition, or Hugh Wiley's story as a separate text. This answer covers US law only."
+    ],
+    [
+      "The film's copyright was renewed. Does that keep it protected?",
+      "No. Paramount Pictures Corp. renewed it in 1953 under number R109237, but renewal only extended the term, which has since expired. One Internet Archive record gives the number as R109257; the Catalog of Copyright Entries text reads R109237."
+    ]
+  ]
+}

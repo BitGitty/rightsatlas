@@ -1,0 +1,121 @@
+{
+  "id": "captain-blood-1924",
+  "title": "Captain Blood",
+  "year": 1924,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released in 1924. Cornell's chart lists US works published before 1931 as in the public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists the copyright registration as 11 September 1924 by The Vitagraph Company of America, LP20561, with release on 21 September 1924.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/C/CaptainBlood1924.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so check any music on a modern copy separately from the 1924 pictures. Silent Era's review of an unidentified, discontinued DVD-R says it is likely accompanied by a soundtrack compiled from preexisting music recordings. The rights in those recordings were not determined.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/captainBloodHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The George Eastman Museum's May 2023 screening of the Library of Congress restoration was scheduled with live piano accompaniment by Philip C. Carli.",
+          "source": "George Eastman Museum",
+          "url": "https://www.eastman.org/event/film-screenings/captain-blood"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts Rafael Sabatini's novel Captain Blood, published in 1922. Cornell's chart lists US works published before 1931 as in the public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The novel was collected in book form in 1922 from stories that appeared in Premier Magazine in 1920-21.",
+          "source": "Wikipedia, Captain Blood (novel)",
+          "url": "https://en.wikipedia.org/wiki/Captain_Blood_(novel)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2018 Giornate del Cinema Muto catalogue lists a 35mm copy of 8,232 feet (original length 10,680 feet) with English titles, from the Library of Congress Packard Center. The page does not say whether any new material was added.",
+          "source": "Le Giornate del Cinema Muto 2018 catalogue",
+          "url": "https://giornatedelcinemamuto.it/anno/2018/en/captain-blood/index.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The George Eastman Museum described the film to be shown at its May 2023 screening as the Library of Congress's new restoration.",
+          "source": "George Eastman Museum",
+          "url": "https://www.eastman.org/event/film-screenings/captain-blood"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1951 — see the Motion Pictures and Filmstrips renewal registrations and look for “Captain Blood”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1951r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1952 — see the Motion Pictures and Filmstrips renewal registrations and look for “Captain Blood”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "US Copyright Office Public Records System (for records from 1978 onward, not for a 1951–1952 renewal)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/CAPTAINBLOODJ.WarrenKerriganAbridgedSilentVitagraphFeatureAbridgement",
+      "label": "Abridged version of the Vitagraph feature with J. Warren Kerrigan (the item's 1922 date does not match the 1924 release)",
+      "quality": "Heavily abridged, about 28 minutes; not the full feature"
+    }
+  ],
+  "editorial": "Vitagraph's Captain Blood is the 1924 screen version of Rafael Sabatini's pirate novel, directed by David Smith, with J. Warren Kerrigan as Peter Blood and Jean Paige as Arabella Bishop. Vitagraph released it on 21 September 1924 at a listed length of 11 reels. Its US copyright term has run out, and so has the novel's, which gives a creator both a silent swashbuckler to cut from and a source story to adapt afresh.\n\nThe trap is choosing the right copy. The Internet Archive item linked here is a heavily shortened version of about 28 minutes. A much longer Library of Congress 35mm copy, 8,232 feet against an original 10,680, was listed for Pordenone in 2018, and the George Eastman Museum announced a new Library of Congress restoration for 2023. We have not established whether either carries any new protected material or how to license access to it. Check music on any modern copy separately. The 1935 Errol Flynn Captain Blood is a separate, later film, and nothing in this entry clears it.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1924 Captain Blood?",
+      "The 1924 pictures are out of US copyright by term, so you can copy and edit them in the United States. Do not assume the same for music or other material added to a modern copy, and check trademark questions separately if you plan to brand a product with the name."
+    ],
+    [
+      "Does this also free the Errol Flynn version of Captain Blood?",
+      "No. The Flynn film dates from 1935 and is a different work from the 1924 Vitagraph picture. The public domain status of the 1922 novel lets you adapt the novel itself in the United States, but this entry does not clear the 1935 film's footage, score or other creative material."
+    ]
+  ]
+}

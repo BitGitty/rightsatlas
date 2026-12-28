@@ -1,0 +1,122 @@
+{
+  "id": "la-boh-me-1926",
+  "title": "La Bohème",
+  "year": 1926,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film that premiered in New York on 24 February 1926. The Cornell chart places US works published before 1931 in the public domain through expiration of copyright. The 95-year term for a 1926 publication ran out at the end of 2021.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain (Hirtle chart)",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Records a New York premiere on 24 February 1926 and a copyright claim of 30 August 1926 by Metro-Goldwyn-Mayer Pictures Corporation, LP23076. Lists a surviving 16mm reduction positive.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/B/Boheme1926.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "William Axt's piano arrangement to accompany the film was published in New York by Photo Play Music, dated [1926]. A 1926 US publication is past its term. IMSLP also reports that it was published without a copyright notice.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain (Hirtle chart)",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Catalog entry for the 1926 Axt piano arrangement written to accompany the film.",
+          "source": "IMSLP",
+          "url": "https://imslp.org/wiki/La_Boh%C3%A8me_(Axt,_William)"
+        },
+        {
+          "type": "research_note",
+          "note": "The 2010 Warner Archive DVD-R carries a modern score for piano and cello. That newer music and its recording are separate from the 1926 material and should be treated as protected.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/bohemeHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film draws on Henri Murger's Scènes de la vie de Bohème (book form 1851) and Puccini's opera La Bohème (1896). Both predate 1931, so the original works are past their US term. Modern translations, editions and recordings are separate works.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain (Hirtle chart)",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "States that the film was suggested by Murger's novel and Puccini's opera.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/B/Boheme1926.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Warner Archive DVD-R was prepared from a 16mm reduction print, originally for laserdisc and Turner Classic Movies, and crops part of the picture. The review describes a modern score but no restoration.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/bohemeHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The 2020 Berlinale screened a 35mm print courtesy of the Packard Humanities Institute. The programme page does not describe restoration work or any new rights claim.",
+          "source": "Berlinale 2020 programme",
+          "url": "https://www.berlinale.de/en/2020/programme/202002250.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1953,
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “La Bohème”, ~1953, 1954, 1955)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "King Vidor's La Bohème put Lillian Gish, as the seamstress Mimi, opposite John Gilbert's struggling playwright Rodolphe in an MGM production from Irving Thalberg. Renée Adorée plays Musette, Hendrik Sartov photographed it, and Gish designed her own gowns while Adorée's came from Erté of Paris. It premiered in New York on 24 February 1926. Its US term has expired, so the silent images and intertitles are free to reuse, including Gish's much-praised death scene.\n\nThe trap is the music. Puccini's opera was still under copyright when the film was made, MGM's version was billed as drawing on Henri Murger's stories, and the film's own score is credited to William Axt and David Mendoza. A modern disc may carry something else again: the 2010 Warner Archive DVD-R has a newer piano-and-cello score. Strip that soundtrack before reusing footage from it, and do not assume that a recording of Puccini is free just because the 1896 composition is. Ripping a copy-protected disc can also raise a separate problem under 17 U.S.C. 1201.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1926 La Bohème?",
+      "Yes, the original 1926 picture and intertitles are in the US public domain because the term has expired. Music added to a later edition is not covered by that, so remove it or license it. This answer is about US rights only."
+    ],
+    [
+      "Can I use Puccini's music with the film?",
+      "The 1896 opera as a composition is past its US term, but a particular modern recording, arrangement or performance can be protected. Use your own performance of the original score or license a recording. The film's 1926 accompaniment by Axt is a different work from Puccini's opera."
+    ]
+  ]
+}

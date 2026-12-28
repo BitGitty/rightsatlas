@@ -1,0 +1,109 @@
+{
+  "id": "the-enchanted-cottage-1924",
+  "title": "The Enchanted Cottage",
+  "year": 1924,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released and copyrighted in the United States in 1924. US works published before 1931 are in the public domain through expiry of the copyright term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era reports a copyright of 24 March 1924 by Inspiration Pictures, Incorporated, LP20022, with release the same day. It also reports that a print exists in the Library of Congress film archive.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/E/EnchantedCottage1924.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, but modern editions add music. The 2024 Lorusso and Grapevine editions have a score arranged by Rodney Sauer and performed by the Mont Alto Motion Picture Orchestra. A 2014 Grapevine DVD has a score by David Knudtson. The expiry of the film's copyright does not by itself clear this added music or its recordings.",
+          "source": "Silent Era home video reviews",
+          "url": "https://silentera.com/video/enchantedCottageHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Arthur Wing Pinero's play The Enchanted Cottage, a fable in three acts, published in London by Heinemann in 1922. As a work published before 1931, its US copyright term has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scan of the 1922 Heinemann edition. The item record notes a visible copyright notice with a stated date of 1922.",
+          "source": "Internet Archive, University of Toronto scan",
+          "url": "https://archive.org/details/theenchantedcott00pineuoft"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era reports that the 2024 Lorusso Blu-ray was mastered from an archival 35mm print held by the Library of Congress and carries a Mont Alto Motion Picture Orchestra score. The added score is separate from the 1924 film, and the film's expired copyright does not by itself clear it.",
+          "source": "Silent Era home video reviews",
+          "url": "https://silentera.com/video/enchantedCottageHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1951: check the renewal listings for “The Enchanted Cottage” (both half-year sections)",
+        "url": "https://archive.org/details/catalogofcopyri351213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1952: check the renewal listings for “The Enchanted Cottage” (both half-year sections)",
+        "url": "https://archive.org/details/catalogofcopyrig361213lib"
+      },
+      {
+        "label": "US Copyright Office public records: registrations and renewals from 1978 onward only. It cannot show the 1951–1952 renewal filings, so an empty result here does not mean “not renewed”.",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/TheEnchantedCottageRobertson1924RichardBarthelmessMayMcAvoy",
+      "label": "Internet Archive: 1924 film, about 78 minutes, presented by Silent Hall of Fame (source print and music rights not stated)",
+      "quality": "640x480 MP4"
+    }
+  ],
+  "editorial": "John S. Robertson's The Enchanted Cottage, released in March 1924 by Associated First National, was an Inspiration Pictures production starring Richard Barthelmess and May McAvoy. Barthelmess plays Oliver Bashforth, a war pilot who comes home badly injured, withdraws from his family and finds his way to a cottage. McAvoy plays Laura Pennington, a plain governess. Their marriage of companionship turns into something stranger when the couple are transformed, while his visiting family sees them unchanged. Josephine Lovett wrote the scenario from Arthur Wing Pinero's play, and George Folsey photographed it.\n\nFor a creator, both the 1924 film and Pinero's 1922 printed play are out of US copyright, which leaves the images and the fable open to reuse or a new adaptation. The trap is in the copy you pick up. The 2024 editions mastered from the Library of Congress 35mm print carry a Mont Alto Motion Picture Orchestra score, and a 2014 Grapevine DVD carries music by David Knudtson; neither score is cleared by the film's age. RKO's 1945 version, directed by John Cromwell with Dorothy McGuire and Robert Young, is a separate film that this entry does not clear, so do not borrow its dialogue, performances or music on the strength of the 1924 status.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1924 The Enchanted Cottage?",
+      "Yes, the 1924 picture is in the US public domain because its term has expired. Strip any modern music unless you have permission for it, and check any titles or other material a particular edition has added. This answer covers US law only."
+    ],
+    [
+      "Can I write my own adaptation of the story?",
+      "You can adapt Pinero's 1922 published play, which is out of US copyright. Work from that text or the 1924 film, not from the 1945 RKO version, whose new material is not covered by this entry. Trademark status has not been determined."
+    ]
+  ]
+}

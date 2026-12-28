@@ -1,0 +1,121 @@
+{
+  "id": "brown-of-harvard-1926",
+  "title": "Brown of Harvard",
+  "year": 1926,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released in 1926. US works first published before 1931 are out of copyright by expiry of term (Cornell chart as of 1 January 2026), so no renewal question affects the 1926 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Sources differ on the release date: Silent Era gives 2 May 1926, while the AFI Catalog (https://catalog.afi.com/Film/3102-BROWN-OFHARVARD), as reported in search-result text because the page refused direct access, gives 5 April 1926. Silent Era also names Metro-Goldwyn-Mayer companies as producer and distributor, records that a print exists, and lists the film as public domain in the US.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/B/BrownOfHarvard1926.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1926 release is silent, so the public domain images carry no recorded soundtrack of their own. Music added to a modern copy is a separate work and recording that may be protected. The soundtracks on the online copies and the home video edition have not been cleared.",
+          "source": "Wikipedia, Brown of Harvard (1926 film)",
+          "url": "https://en.wikipedia.org/wiki/Brown_of_Harvard_(1926_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Rida Johnson Young's play Brown of Harvard, which opened on Broadway in 1906 and was printed in an edition dated 1909. Publications of that date are before 1931 and out of US copyright by expiry of term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scanned edition of Brown of Harvard, a play in four acts, by Rida Johnson Young, New York, S. French, dated 1909.",
+          "source": "Internet Archive item record",
+          "url": "https://archive.org/details/brownofharvardpl01youn"
+        },
+        {
+          "type": "research_note",
+          "note": "Playbill lists the Princess Theatre production, with Rida Johnson Young as playwright, opening on 26 February 1906 and running 101 performances.",
+          "source": "Playbill production record",
+          "url": "https://playbill.com/production/brown-of-harvardbroadway-princess-theatre-1906"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era lists an Alpha Video DVD-R edition (ALP 8471D, released 2022) with English intertitles. No restoration with new protectable material was identified, and the disc's soundtrack and any added content were not examined.",
+          "source": "Silent Era home video listing",
+          "url": "https://www.silentera.com/video/brownOfHarvardHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1953,
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (1978 or later; renewals filed in 1953–1955 would not be expected here)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org): look for the Motion Pictures renewal-year volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (later assignments and other recorded documents)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/1926-brown-of-harvard",
+      "label": "Brown of Harvard (1926), with a Portuguese-language item description",
+      "quality": "640x480 MP4, about 85 minutes"
+    },
+    {
+      "url": "https://archive.org/details/brown-of-harvard-1926",
+      "label": "Brown of Harvard (1926), alternate upload",
+      "quality": "480x360 MP4, about 85 minutes"
+    }
+  ],
+  "editorial": "Brown of Harvard is a Metro-Goldwyn-Mayer silent from 1926, directed by Jack Conway from Rida Johnson Young's stage play. Sources differ on the release date: the AFI Catalog gives 5 April 1926 and Silent Era gives 2 May 1926. William Haines plays Tom Brown, with Jack Pickford as Doolittle and Mary Brian as Mary Abbott. Silent Era's cast list includes Marion Morrison, later known as John Wayne, as a football double.\n\nThe film's images and the play behind it are out of US copyright by age. The trap is the sound: this is a silent picture, so music heard on a copy found online or on disc was added separately and may belong to someone else. Mute it and supply your own accompaniment or one you have licensed. Check the title card and date of any source too, because earlier films called Brown of Harvard were also made.",
+  "faq": [
+    [
+      "Can I reuse footage from Brown of Harvard (1926) in my own video?",
+      "Yes, as to US copyright in the original 1926 picture, which has expired. Do not carry over music or other material added to a modern copy unless you have cleared it. Trademark status has not been determined, and using a performer's name or likeness to advertise something can raise separate rights questions."
+    ],
+    [
+      "Can I adapt the story or remake it?",
+      "Rida Johnson Young's play and the 1926 film are both out of US copyright by term, so you can draw on their plot and characters in the United States. Rights in other countries follow their own rules and should be checked separately."
+    ]
+  ]
+}
