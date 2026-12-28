@@ -1,0 +1,111 @@
+{
+  "id": "graustark-1925",
+  "title": "Graustark",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "All works published in the United States before 1 January 1931 are in the public domain. This covers the 1925 film whether or not its copyright was renewed.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "registration",
+          "note": "Silent Era records the copyright as © 31 August 1925 by Joseph M. Schenck Productions, LP21782, and the film as seven reels.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/G/Graustark1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a silent film. Any modern score or music recording is a separate work from the 1925 images and must be cleared separately. The cited programme page for the 2022 screening names no score or accompanist.",
+          "source": "Le Giornate del Cinema Muto 2022 programme",
+          "url": "https://giornatedelcinemamuto.it/anno/2022/en/graustark/index.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is adapted from George Barr McCutcheon's 1901 novel.",
+          "source": "Le Giornate del Cinema Muto 2022 programme",
+          "url": "https://giornatedelcinemamuto.it/anno/2022/en/graustark/index.html"
+        },
+        {
+          "type": "term_expiry",
+          "note": "All works published in the United States before 1 January 1931 are in the public domain, which includes a novel published in 1901.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg distributes the novel (eBook 5142) and marks it public domain in the USA.",
+          "source": "Project Gutenberg",
+          "url": "https://gutenberg.org/ebooks/5142"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2022 Pordenone presentation was a 48-minute DCP sourced from the Library of Congress. Reels 1 and 3 are missing and reels 2 and 5 are shortened, so newly created titles fill the plot gaps. The 1925 footage is public domain; new titles or other added material may be protected.",
+          "source": "Le Giornate del Cinema Muto 2022 programme",
+          "url": "https://giornatedelcinemamuto.it/anno/2022/en/graustark/index.html"
+        },
+        {
+          "type": "research_note",
+          "note": "This page states that a George Eastman House copy on six 28 mm reels, reported as the 1925 film, is actually the 1915 version with Francis X. Bushman and Beverly Bayne.",
+          "source": "Norma Talmadge research page, web.stanford.edu",
+          "url": "https://web.stanford.edu/~gdegroat/NT/oldreviews/graustark.htm"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952: see “Motion pictures and filmstrips”, Renewals, in both half-year volumes",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953: see “Motion Pictures and Filmstrips”, Renewals, in both half-year volumes",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Graustark is a 1925 silent romance distributed by First National, with Norma Talmadge as Princess Yetive and Eugene O'Brien as Grenfall Lorry. Dimitri Buchowetzki directed, Frances Marion wrote the scenario from George Barr McCutcheon's 1901 novel, and Tony Gaudio photographed it. Joan Crawford, then billed as Lucille LeSueur, appears as a lady-in-waiting. For a creator, it offers Talmadge in a romance whose 1925 footage and source novel are both free to reuse in the US.\n\nThe practical trap is the surviving copy. The Library of Congress material lacks reels 1 and 3, reels 2 and 5 are shortened, and the version shown at Pordenone in 2022 bridges the gaps with newly created titles. Do not lift those titles, or any modern music, along with the old images. Check which film you have, too: there is a separate 1915 version with Francis X. Bushman and Beverly Bayne. A Norma Talmadge research page on web.stanford.edu states that a George Eastman House copy reported as the 1925 picture is actually that 1915 version.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1925 Graustark?",
+      "Yes, in the US the 1925 footage is in the public domain because its term has expired. Its copyright is recorded as 31 August 1925, LP21782. Newly created titles and music added to a modern presentation are separate material that may be protected, and trademark status has not been determined."
+    ],
+    [
+      "Is the complete film available?",
+      "Not from the Library of Congress material, which is missing reels 1 and 3 of the seven-reel film and has shortened reels 2 and 5. The 2022 Pordenone presentation ran 48 minutes. We have not verified an Internet Archive copy of this film."
+    ]
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "rififi-1955",
+  "title": "Rififi",
+  "year": 1955,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "US Copyright Office record RE0000190556, dated 31 May 1983: 'Du Rififi chez les hommes; or, Rififi. Film. By Henri Berard.' Claimant Henri Berard. The record labels its link to PA0000171084 (shown there with the date 1 April 1955) 'Renewal registration for'. The database types the record as 'Music' although its title says 'Film'. Search the public records for RE0000190556 to see it.",
+          "source": "US Copyright Office public records, RE0000190556",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "Data address that returned the full RE0000190556 record, including the 'Renewal registration for: PA0000171084' link.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000190556"
+        },
+        {
+          "type": "research_note",
+          "note": "PA0000171084, registered 20 January 1983, claimant Henri Berard: 'Du Rififi, chez les hommes / un film de Jules Dassin', a motion picture first published 1 April 1955, with the imprint 'A United Motion Picture Organization release'.",
+          "source": "US Copyright Office public records API, PA0000171084",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=PA0000171084"
+        },
+        {
+          "type": "research_note",
+          "note": "V3531D126, recorded 19 October 2005 with an execution date of 3 March 1999, names Berard's heirs and Gaumont SA and cites 'PA 171-084 (1983) & No. 190-556'.",
+          "source": "US Copyright Office public records API, V3531D126",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V3531D126"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed has a term of 95 years from publication.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright terms under sections 302 through 304 run to the end of the calendar year in which they would otherwise expire. For a 1955 publication, the 95-year term therefore runs through the end of 2050.",
+          "source": "17 U.S.C. 305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Georges Auric composed the film's music. The theme song was written by lyricist Jacques Larue and composer Philippe-Gérard. Magali Noël plays Viviane, who sings it.",
+          "source": "Wikipedia, Rififi",
+          "url": "https://en.wikipedia.org/wiki/Rififi"
+        },
+        {
+          "type": "research_note",
+          "note": "The US definition of motion pictures includes their accompanying sounds, so the soundtrack as used in the film is part of the motion picture.",
+          "source": "17 U.S.C. 101",
+          "url": "https://www.copyright.gov/title17/92chap1.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Songs tied to the film have their own renewal records: RE0000115021 (1982, 'Le Rififi', claimants Jacqueline Larue, Patrick Larue and M. Philippe Gerard), RE0000227369 (1984, 'Rififi', new words by Jack Lawrence) and RE0000227377 (1984, 'Hello to the blues', English words by Jack Lawrence). These cover songs, not the film.",
+          "source": "US Copyright Office public records API, search for the title",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=rififi&page_number=1&records_per_page=100"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The source is Auguste Le Breton's novel Du rififi chez les hommes, published in Paris by Gallimard in 1953.",
+          "source": "Open Library edition records",
+          "url": "https://openlibrary.org/works/OL2443587W/editions.json"
+        },
+        {
+          "type": "research_note",
+          "note": "Auguste Le Breton was born on 18 February 1913 and died on 31 May 1999.",
+          "source": "French Wikipedia, Auguste Le Breton",
+          "url": "https://fr.wikipedia.org/wiki/Auguste_Le_Breton"
+        },
+        {
+          "type": "research_note",
+          "note": "French economic rights last for 70 years after the author's death, counted from 1 January of the following year. This is a legal commentary, not the text of the French code.",
+          "source": "Village de la Justice, Le droit moral et les droits patrimoniaux en droit d'auteur",
+          "url": "https://www.village-justice.com/articles/droit-moral-les-droits-patrimoniaux-droit-auteur-entre-protection-auteur,55778.html"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country France. Le Breton was alive on 1 January 1996, so the 1953 novel had not fallen into the French public domain through expiry. If US formalities such as renewal were missed, 17 U.S.C. 104A would restore the US copyright, provided its other conditions are met. The condition on US publication within 30 days of first publication abroad was not checked. A 95-year term from 1953 runs through the end of 2048.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.copyright.gov/title17/92chap1.html"
+        },
+        {
+          "type": "research_note",
+          "note": "US Copyright Office public records (renewals filed 1978 or later), search \"rififi\", run on 28 December 2026: all 83 hits were reviewed. The six RE records are the film (RE0000190556), three songs (RE0000115021, RE0000227369, RE0000227377), Rififi in Tokyo (RE0000492585) and a different Le Breton novel, Du rififi chez les femmes (RE0000234890). None is a renewal of the 1953 novel, which would fall in 1980-1981. A renewal filed in a form this search does not match would not show.",
+          "source": "US Copyright Office public records API, search for \"rififi\"",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=rififi&page_number=1&records_per_page=100"
+        },
+        {
+          "type": "research_note",
+          "note": "Documents recorded in 2005 name Le Breton's heirs and Editions Gallimard (for the novel) and Stone Village Pictures, showing that rights in the novel were still being dealt in.",
+          "source": "US Copyright Office public records API, search for the title",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=rififi&page_number=1&records_per_page=100"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A limited US release starting 21 July 2000 used a new 35 mm print with new, more explicit subtitles. Criterion released a DVD on 24 April 2001, and released the film on Blu-ray and again on DVD on 14 January 2014.",
+          "source": "Wikipedia, Rififi",
+          "url": "https://en.wikipedia.org/wiki/Rififi"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work covers the material its author contributed, not the preexisting material. New subtitles and disc extras can therefore carry their own protection, separate from the film's.",
+          "source": "17 U.S.C. 103(b)",
+          "url": "https://www.copyright.gov/title17/92chap1.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Rififi”, ~1982, 1983, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Rififi (Du rififi chez les hommes) is Jules Dassin's French crime film from Auguste Le Breton's novel, released in France in April 1955 with music by Georges Auric. It is not free to reuse in the United States. Henri Berard, one of its producers, renewed the US copyright in 1983, and a 95-year term from 1955 runs through the end of 2050. Anyone wanting to quote the heist, rescore it or post the whole picture needs permission or a fair-use case.\n\nThe trap is in the Copyright Office database. The film's renewal, RE0000190556, is typed as \"Music\", and there are separate renewals for songs called \"Le Rififi\" and \"Rififi\". It is easy to read it as one more song and conclude that the picture lapsed. The record itself links it to the film's registration, PA0000171084. A document recorded in 2005 between Berard's heirs and Gaumont cites both numbers, so Gaumont is a sensible first place to ask about the film. The novel and the songs may need their own clearances.",
+  "faq": [
+    [
+      "Can I upload Rififi or use clips from it because it dates from 1955?",
+      "Not on the strength of its age. The US copyright in the film was renewed in 1983 and runs through the end of 2050. Copies being available online does not change that. Get permission, or make sure your use qualifies as fair use."
+    ],
+    [
+      "Is the Rififi theme song cleared if I license the film?",
+      "Do not assume so. Songs connected with the film have their own renewal records, including ones claimed by the Larue family with Philippe-Gérard and by Jack Lawrence for new or English words. Clear the song, its lyrics and any particular recording separately, and ask what a film license covers."
+    ]
+  ]
+}
