@@ -1,0 +1,108 @@
+{
+  "id": "abe-lincoln-in-illinois-1940",
+  "title": "Abe Lincoln in Illinois",
+  "year": 1940,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "January–June renewal registrations: ABE LINCOLN IN ILLINOIS, a photoplay in twelve reels by Max Gordon Plays & Pictures Corp., original copyright 22 January 1940; renewed by RKO General, Inc. (PWH) on 22 June 1967, R412548.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1967",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed has a term of 95 years after publication, running to the end of the calendar year. For a 1940 publication the term runs through 2035, so the film enters the US public domain on 1 January 2036.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "R412548 renews the photoplay. The quoted entry does not name the music. Treating the score as recorded on the soundtrack as protected with the film is our reading, and it does not establish the status of any separately registered or published music.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1967",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Roy Webb for the film's music.",
+          "source": "Turner Classic Movies article",
+          "url": "https://www.tcm.com/articles/18768/abe-lincoln-in-illinois"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "January–June renewal registrations: Abe Lincoln in Illinois, a play in twelve scenes by Robert Emmet Sherwood with a foreword by Carl Sandburg, original copyright 11 February 1939 (DP62336), renewed on 29 June 1966 (R388556) by Madeline H. Sherwood (W) and Charles Scribner's Sons (PWH of C. Sandburg). Its 95-year term runs through 2034.",
+          "source": "Catalog of Copyright Entries, Third Series, Dramas and Works Prepared for Oral Delivery, 1966",
+          "url": "https://archive.org/details/catalogofcop196632034libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the screenplay to Robert E. Sherwood and Grover Jones, and notes that Sherwood's play won the Pulitzer Prize.",
+          "source": "Turner Classic Movies article",
+          "url": "https://www.tcm.com/articles/18768/abe-lincoln-in-illinois"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A September 2022 review gives 13 September 2022 as the release date of a Warner Archive Blu-ray with a new 1080p master from a 4K scan of the best surviving nitrate elements and, as an extra, an audio-only Lux Radio Theater broadcast dated 22 April 1940. Whether the new master carries any separately protectable material has not been established. The underlying film is still under copyright in any case.",
+          "source": "Geek Vibes Nation Blu-ray review",
+          "url": "https://geekvibesnation.com/abe-lincoln-in-illinois-blu-ray-review"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1967
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1967: see the January–June renewal registrations for the film (R412548)",
+        "url": "https://archive.org/details/catalogofc19673211213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Dramas 1966: see the January–June renewal registrations for Sherwood's play (R388556)",
+        "url": "https://archive.org/details/catalogofcop196632034libr"
+      },
+      {
+        "label": "US Copyright Office online public records: covers 1898–1945 and 1978 to present, so it will not show the 1966 or 1967 renewals. Use it only for later records such as assignments",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Abe Lincoln in Illinois is John Cromwell's film of Robert E. Sherwood's Pulitzer-winning play, with Raymond Massey as Lincoln, Ruth Gordon as Mary Todd and Gene Lockhart as Stephen Douglas. RKO released it in February 1940. Massey and cinematographer James Wong Howe both received Oscar nominations, but audiences stayed away and the studio took a heavy loss. That commercial failure did not lead to a lapsed copyright: RKO General renewed the picture in June 1967.\n\nThe trap for a reuser is that there are two renewals with two different end dates. Sherwood's play was renewed in 1966 by Madeline H. Sherwood and Charles Scribner's Sons, and its term runs out a year before the film's. From 1 January 2035 the 1939 play text is due to be free in the US, while the film, including its recorded soundtrack, stays protected until 1 January 2036. Until then, clips, stills taken from the picture and the film's dialogue call for permission or a solid exception such as fair use. The facts of Lincoln's life and his speeches published in the nineteenth century are open to anyone who works from historical sources instead of this script.",
+  "faq": [
+    [
+      "Can I use clips from Abe Lincoln in Illinois in my video?",
+      "Not as public-domain material. The film's copyright was renewed (R412548) and its term runs through 2035, so you need permission or a use that qualifies under an exception such as fair use."
+    ],
+    [
+      "Can I stage or adapt Sherwood's play instead?",
+      "Not without permission yet, unless an exception applies. The play was renewed separately (R388556) and is protected in the US through 2034. You can write your own Lincoln drama from historical sources, without borrowing Sherwood's dialogue, invented scenes or structure."
+    ]
+  ]
+}
