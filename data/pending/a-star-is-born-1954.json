@@ -1,0 +1,128 @@
+{
+  "id": "a-star-is-born-1954",
+  "title": "A Star Is Born",
+  "year": 1954,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "Catalog of Copyright Entries, Motion Pictures 1950-1959: A Star Is Born, Transcona Enterprises, released by Warner Bros. Pictures, 182 min., sound, color, CinemaScope; © Warner Bros. Pictures, Inc., 16 October 1954, LP5396. The catalog defines the © date as the start of the copyright term, which for a published work is the publication date given in the application.",
+          "source": "Library of Congress, Copyright Office, Catalog of Copyright Entries (Internet Archive)",
+          "url": "https://archive.org/details/Motionpict19591960librrich0008"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000136425, registered 1 September 1982: 'A Star is born. By Warner Brothers Pictures, Inc.', type Motion Pictures, claimant Warner Brothers, Inc. (PWH). This falls in the 28th year of a copyright dating from 16 October 1954, which is the renewal year.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office public records data showing the RE0000136425 fields. The record as returned does not print the original LP number; the match rests on title, studio, work type and renewal year.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&field_type=title&records_per_page=10&query=%22a%20star%20is%20born%20by%20warner%20brothers%20pictures%22"
+        },
+        {
+          "type": "term_math",
+          "note": "Copyright dating from 1954 and renewed in 1982, so the total term is 95 years, running to the end of the calendar year: through 31 December 2049. The film is due to enter the US public domain on 1 January 2050.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "'The Man That Got Away' has its own renewals: RE0000116259 and RE0000116267, both registered 6 January 1982, claimants Ira Gershwin and Harold Arlen; and RE0000116206, registered 25 January 1982, claimant Harold Arlen. All three are type Music and name A Star Is Born in the title.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=%22the%20man%20that%20got%20away%22&field_type=title&records_per_page=100"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000118713, registered 7 January 1982, is the renewal of the 'Selections from A Star is born' publication (words: Ira Gershwin, music: Harold Arlen), type Music, claimants Ira Gershwin and Harold Arlen.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&field_type=title&records_per_page=10&query=%22selections%20from%20a%20star%20is%20born%22"
+        },
+        {
+          "type": "research_note",
+          "note": "Library of Congress account naming Harold Arlen as composer and Ira Gershwin as lyricist, and discussing 'The Man That Got Away' in the 1954 film.",
+          "source": "Library of Congress, In The Muse blog",
+          "url": "https://blogs.loc.gov/music/2018/10/a-star-is-born-once-again/"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Moss Hart's screenplay was adapted from the screenplay by Alan Campbell, Dorothy Parker and Robert Carson and the story by Carson and William A. Wellman.",
+          "source": "Turner Classic Movies, The Essentials",
+          "url": "https://www.tcm.com/articles/26781/the-essentials-a-star-is-born-54"
+        },
+        {
+          "type": "research_note",
+          "note": "Classic Film Museum v. Warner Bros., 597 F.2d 13 (1st Cir. 1979): the 1937 film's copyright was not renewed and expired in 1965. The court affirmed a ruling that the film could be freely used without Warner's authority, and that the status of the common-law copyright in the underlying work was of no consequence. The ruling concerns the 1937 film, not the new material in the 1954 version.",
+          "source": "US Court of Appeals for the First Circuit",
+          "url": "https://law.resource.org/pub/us/case/reporter/F2/597/597.F2d.13.78-1456.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Ronald Haver's 176-minute reconstruction, which Warner authorized in 1983 for theatrical reissue through Warner Classics, combined recovered footage, footage from the shorter cut, and still photographs for sequences that could not be found. Any new protectable material in it is separate from the 1954 film, and the 1954 footage remains under the film's renewed copyright.",
+          "source": "Turner Classic Movies, Behind the Camera",
+          "url": "https://www.tcm.com/articles/26783/behind-the-camera-a-star-is-born-54"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1981,
+      1982,
+      1983
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “A Star Is Born”, ~1981, 1982, 1983)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "George Cukor's A Star Is Born is the Transcona Enterprises production that Warner Bros. released in 1954, with Judy Garland as Esther Blodgett, James Mason as Norman Maine, a screenplay by Moss Hart, and songs by Harold Arlen and Ira Gershwin that include \"The Man That Got Away.\" It was copyrighted as of 16 October 1954, registration LP5396, and Warner renewed it in 1982 as RE0000136425. The film is still under copyright, with its term running through 2049. \"The Man That Got Away\" also has its own music renewals, filed in January 1982.\n\nThe trap is the title. The 1937 A Star Is Born lost its copyright for want of renewal, and in 1979 the First Circuit affirmed that it could be used without Warner's permission. That result does not carry over to the Garland picture, its songs or what Hart added. If you want footage you can reuse on the strength of non-renewal, check that the copy is the 1937 film. Ronald Haver's 1983 reconstruction of the 1954 version, which fills missing sequences with stills, gives no way around the studio's renewal.",
+  "faq": [
+    [
+      "Is the 1954 A Star Is Born in the public domain?",
+      "No. Its copyright dates from 1954 (registration LP5396), and it was renewed in 1982 (RE0000136425). Its 95-year term runs through 2049. The non-renewed film of the same title is the 1937 version."
+    ],
+    [
+      "Can I use \"The Man That Got Away\" or other material from the film if I record it myself?",
+      "Making your own recording does not clear the song. \"The Man That Got Away\" was renewed in its own right in 1982: RE0000116259 and RE0000116267 (6 January, Ira Gershwin and Harold Arlen) and RE0000116206 (25 January, Harold Arlen). Get a music license for it. Using the film's own soundtrack also requires permission for the film."
+    ]
+  ]
+}

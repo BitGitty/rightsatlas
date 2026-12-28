@@ -1,0 +1,117 @@
+{
+  "id": "barbed-wire-1927",
+  "title": "Barbed Wire",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released by Paramount in 1927. Duke's Center for the Study of the Public Domain states that works from 1930 entered the US public domain on 1 January 2026. This 1927 film is older, and its copyright term has expired.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2026",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era records the original copyright as 10 September 1927, Paramount Famous Lasky Corporation, LP24408, and reports that a print exists.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/B/BarbedWire1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so music on a modern copy is a separate work and recording. Grapevine Video's edition carries a music score by Christopher Congdon, which the film's term expiry does not release.",
+          "source": "Grapevine Video product page",
+          "url": "https://url.grapevinevideo.com/barbed_wire.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "States that the film is based on the 1923 novel The Woman of Knockaloe by Hall Caine.",
+          "source": "Wikipedia, Barbed Wire (1927 film)",
+          "url": "https://en.wikipedia.org/wiki/Barbed_Wire_(1927_film)"
+        },
+        {
+          "type": "term_expiry",
+          "note": "The source is Hall Caine's novel The Woman of Knockaloe, published in 1923. Duke's Center for the Study of the Public Domain states that works from 1930 entered the US public domain on 1 January 2026. The 1923 novel is older, and its US term has expired.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2026",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
+        },
+        {
+          "type": "research_note",
+          "note": "Scan record of the Dodd, Mead (New York) edition of The Woman of Knockaloe, dated 1923.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/womanofknockaloe00cain_0"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Il Cinema Ritrovato lists a copy from Cinematek, Brussels, described as a provisional restoration from a Gosfilmofond of Russia element, with French and Dutch intertitles and a provisional translation of the Russian titles.",
+          "source": "Il Cinema Ritrovato",
+          "url": "https://ilcinemaritrovato.it/en/film/barbed-wire/"
+        },
+        {
+          "type": "research_note",
+          "note": "Circular 14 lists translations as derivative works. Copyright in a derivative work covers only the new material and does not extend to preexisting or public domain material.",
+          "source": "US Copyright Office, Circular 14",
+          "url": "https://www.copyright.gov/circs/circ14.pdf"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954 — Motion Pictures and Filmstrips (Parts 12-13), July-December: check the Renewals section for “Barbed Wire”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955 — Motion Pictures and Filmstrips (Parts 12-13), both half-year issues: check the Renewals sections for “Barbed Wire”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/barbed-wire_1927",
+      "label": "Barbed Wire (1927) on the Internet Archive",
+      "quality": "MP4, 640x480, about 79 minutes. The item states no license or source, so treat any soundtrack as not cleared."
+    }
+  ],
+  "editorial": "Barbed Wire is a Paramount drama of the First World War, directed by Rowland V. Lee, who replaced Mauritz Stiller early in production, and produced by Erich Pommer. Pola Negri plays Mona Moreau, a Frenchwoman whose farm is turned into a prisoner-of-war camp, and Clive Brook plays a German prisoner of war held there. Jules Furthman and Lee adapted it from Hall Caine's The Woman of Knockaloe, moving the story from the Isle of Man to France and replacing the lovers' suicide with a happy ending.\n\nFor a reuser, the 1927 picture and Caine's 1923 novel are both out of US copyright by age. The catch is what comes attached to a particular copy. Grapevine Video's release has a score by Christopher Congdon, and a Brussels Cinematek copy listed by Il Cinema Ritrovato has French and Dutch intertitles. Neither added music nor new translations become free because the film did. Start from the images and original titles, and supply music you have the right to use.",
+  "faq": [
+    [
+      "Can I use footage from Barbed Wire in my own video?",
+      "The 1927 picture is public domain in the US by expiry of its term. Remove any added soundtrack unless you have permission for it, and check that the copy you use has no newly written or translated titles or other added material. This answer covers US law only."
+    ],
+    [
+      "Can I use the copies of Barbed Wire on the Internet Archive as they are?",
+      "Not without checking what has been added. The item linked here states no license or source. A separate upload taken from an American Movie Classics broadcast includes the channel's host segments, which are not part of the 1927 film."
+    ]
+  ]
+}
