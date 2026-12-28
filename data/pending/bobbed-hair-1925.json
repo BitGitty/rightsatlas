@@ -1,0 +1,103 @@
+{
+  "id": "bobbed-hair-1925",
+  "title": "Bobbed Hair",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Warner Bros. film released 25 October 1925. US works first published before 1931 are in the public domain because their copyright term has expired, so no renewal question remains for the 1925 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain (Peter B. Hirtle chart)",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a copyright registration of 8 July 1925 by Warner Brothers Pictures, Incorporated, LP21639, a release date of 25 October 1925, and US public-domain status.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/B/BobbedHair1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so the free 1925 images carry no recorded soundtrack. Music added to a modern copy is a separate work and recording that can be protected, and needs its own clearance. The 2022 Giornate del Cinema Muto programme page consulted names no composer or score.",
+          "source": "Le Giornate del Cinema Muto 2022, Bobbed Hair",
+          "url": "https://giornatedelcinemamuto.it/anno/2022/en/bobbed-hair/index.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is the composite novel Bobbed Hair by 20 authors, serialised in Collier's Weekly from 10 January to 21 February 1925 and published by G.P. Putnam's Sons in 1925. US publications from before 1931 are out of copyright by expiry of term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain (Peter B. Hirtle chart)",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the Collier's serialisation dates, the 1925 Putnam edition, and Lewis Milestone's scenario based on the composite novel.",
+          "source": "Le Giornate del Cinema Muto 2022, Bobbed Hair",
+          "url": "https://giornatedelcinemamuto.it/anno/2022/en/bobbed-hair/index.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2022 Giornate del Cinema Muto listing describes an incomplete, tinted 14-minute DCP with Spanish titles from Filmoteca de Catalunya, Barcelona. The page does not establish whether that copy contains any newly created material.",
+          "source": "Le Giornate del Cinema Muto 2022, Bobbed Hair",
+          "url": "https://giornatedelcinemamuto.it/anno/2022/en/bobbed-hair/index.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952 (Online Books Page): open Parts 12-13, Motion Pictures and Filmstrips, and check the Renewals pages in both half-year volumes for “Bobbed Hair”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953 (Online Books Page): open Parts 12-13, Motion Pictures and Filmstrips, and check the Renewals pages in both half-year volumes for “Bobbed Hair”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      },
+      {
+        "label": "US Copyright Office public records page: links to the pre-1978 Catalog of Copyright Entries and Virtual Card Catalog",
+        "url": "https://www.copyright.gov/public-records/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Bobbed Hair is a 1925 Warner Bros. silent comedy directed by Alan Crosland, with Marie Prevost as Connemara Moore, a young woman whose choice between two suitors is tied to whether she will bob her hair. Kenneth Harlan and Louise Fazenda co-star, and Lewis Milestone wrote the scenario. The source is a literary jape, as the Giornate del Cinema Muto essay calls it: a novel written by 20 authors, among them Alexander Woollcott, Louis Bromfield and Carolyn Wells, serialised in Collier's in early 1925 and published by Putnam that year. For anyone working on flappers, haircuts or Jazz Age comedy, both the film and the novel are out of US copyright.\n\nThe practical trap is the material itself. The Giornate del Cinema Muto listed only an incomplete 14-minute tinted copy in 2022, from Filmoteca de Catalunya with Spanish titles, and its programme essay said the surviving footage appears to include most of the first reel and some later elements. Expired copyright does not give you a file or oblige an archive to supply one. If you license or copy a modern transfer, check the archive's terms and clear any added music or newly written titles separately. The novel is the fuller route to the story.",
+  "faq": [
+    [
+      "Can I reuse the 1925 film Bobbed Hair in my own project?",
+      "The 1925 images and the source novel are in the US public domain because their terms have expired. Music or other new material added to a modern copy is not covered by that, and trademark status has not been determined. Rules outside the US can differ."
+    ],
+    [
+      "Does the whole film survive, and where can I get it?",
+      "A complete copy was not confirmed. The 2022 Giornate del Cinema Muto listing was for an incomplete 14-minute DCP from Filmoteca de Catalunya in Barcelona. A title search of the Internet Archive for “Bobbed Hair” turned up no copy of the film."
+    ]
+  ]
+}

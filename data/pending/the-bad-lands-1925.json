@@ -1,0 +1,104 @@
+{
+  "id": "the-bad-lands-1925",
+  "title": "The Bad Lands",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Published in 1925. Duke's Center for the Study of the Public Domain states that copyrighted works from 1925 entered the US public domain on 1 January 2021.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2021",
+          "url": "https://cspd.law.duke.edu//publicdomainday/2021/"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Original registration: THE BAD LANDS, released by Producers Distributing Corp., 1925, 6 reels; © Hunt Stromberg Corp., 1 August 1925, LP23195.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era's entry in its Progressive Silent Film List names no score or video release. No scored release was identified or assessed. Any music on a later copy would need its own rights check.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/B/BadLands1925.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The registration credits the story to Kate Corbaley and the adaptation to Harvey Gates. The story as told in this 1925 film is free by term along with the film. No earlier published source was identified.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out, so trademark status is undetermined.",
+          "source": "RightsAtlas research note",
+          "url": null
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a 35mm positive print at La Cinémathèque française and lists no video release. No restoration with new material was identified.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/B/BadLands1925.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Printed Catalog of Copyright Entries, 1952 renewals: index page with links to the motion-picture renewal listings (check by hand for “The Bad Lands”)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Printed Catalog of Copyright Entries, 1953 renewals: index page with links to the motion-picture renewal listings (check by hand for “The Bad Lands”)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      },
+      {
+        "label": "US Copyright Office Public Records System (covers 1898-1945 and 1978 to present, so not the 1952-1953 renewal filings)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Bad Lands is a six-reel silent western released on 15 July 1925, produced by the Hunt Stromberg Corporation and distributed by Producers Distributing Corporation. Dell Henderson directed a cast that includes Harry Carey as Patrick Angus O'Toole, along with Wilfred Lucas, Lee Shumway, Gaston Glass and Trilby Clark. Kate Corbaley wrote the story, Harvey Gates adapted it, and George Benoit and Sol Polito photographed it.\n\nHunt Stromberg's company registered the film on 1 August 1925 as LP23195, and its US term has since run out, so the 1925 picture and the story it tells are free to reuse. The practical hurdle is getting a copy: Silent Era lists a 35mm positive at La Cinémathèque française and lists no video release. If a scored or restored edition reaches you, check the rights in its music and any other added material separately.",
+  "faq": [
+    [
+      "Can I reuse footage from The Bad Lands (1925)?",
+      "Yes, the original 1925 picture is in the US public domain by expiry of its term. That does not cover music or other new material added to a later copy, and it does not settle trademark questions or the law outside the United States."
+    ],
+    [
+      "Where can I get a copy?",
+      "We have not confirmed an online copy of this film. Silent Era lists a 35mm positive print held by La Cinémathèque française, so that archive is the place to ask about access. A public-domain copyright status does not by itself oblige an archive to supply a scan."
+    ]
+  ]
+}
