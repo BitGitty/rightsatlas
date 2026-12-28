@@ -3,23 +3,35 @@
   "title": "Aladdin and His Wonderful Lamp",
   "year": 1939,
   "country": "US",
-  "last_verified": "2026-12-13",
+  "last_verified": "2026-12-28",
   "byline": "Popeye Color Special cartoon directed by Dave Fleischer and produced by Max Fleischer, released April 7, 1939.",
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Wikipedia says this short and the other two Popeye Color Specials are in the public domain. That is a secondary claim, not a primary record.",
-          "source": "Wikipedia article: Aladdin and His Wonderful Lamp",
-          "url": "https://en.wikipedia.org/wiki/Aladdin_and_His_Wonderful_Lamp"
+          "type": "registration",
+          "note": "Original registration: 'Aladdin and His Wonderful Lamp', 1939, 2 reels, sound, color, director Dave Fleischer; copyright Paramount Pictures, Inc., 7 April 1939, MP9303. Renewal would have fallen due in 1966-1967, so the 1966 and 1967 catalogs were checked.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Method: the Renewal Registrations sections of both 1966 issues (January-June and July-December) were read through in the OCR text, from heading to Name Index, looking for 'Aladdin', 'Aladd' and 'Alad', including at the title's alphabetical position. No renewal for this title is listed. The page images were not checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Vol. 20, Nos. 1-2 (1966)",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Method: the Renewal Registrations sections of both 1967 issues (January-June and July-December) were read through in the OCR text, from heading to Name Index, looking for 'Aladdin', 'Aladd' and 'Alad', including at the title's alphabetical position. No renewal for this title is listed. The page images were not checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Vol. 21, Nos. 1-2 (1967)",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
         },
         {
           "type": "research_note",
-          "note": "The Catalog of Copyright Entries, Motion Pictures, 1966, 1967 and 1968 volumes were text-scanned for 'Aladdin', 'Popeye' and 'Fleischer'. No renewal for this title was found. The only Aladdin entries, in 1968, were unrelated educational films. The scan was automated and not a page-by-page reading, and the Copyright Office public catalog was not searched. This is not a complete renewal search, so the print stays undetermined.",
-          "source": "Catalog of Copyright Entries, Motion Pictures, 1967 (archive.org)",
-          "url": "https://archive.org/details/popeye-meets-aladdin"
+          "note": "Secondary corroboration: Wikipedia describes this short and the other two Popeye Color Specials as public domain.",
+          "source": "Wikipedia article: Aladdin and His Wonderful Lamp",
+          "url": "https://en.wikipedia.org/wiki/Aladdin_and_His_Wonderful_Lamp"
         }
       ]
     },
@@ -28,9 +40,15 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia credits the music to Sammy Timberg (infobox: music by Sammy Timberg; text: music supervised by Sammy Timberg). This is a sound film, so the recorded track would normally share the print's status, but the print's status is not confirmed.",
+          "note": "This is a sound film, and the recorded track as part of the 1939 film would normally share the print's status. Wikipedia credits the music to Sammy Timberg. The individual songs and compositions heard in the short have not been identified and traced, so separate rights in them are not ruled out.",
           "source": "Wikipedia article: Aladdin and His Wonderful Lamp",
           "url": "https://en.wikipedia.org/wiki/Aladdin_and_His_Wonderful_Lamp"
+        },
+        {
+          "type": "research_note",
+          "note": "The Popeye theme song 'I'm Popeye the Sailor Man' was composed by Sammy Lerner in 1933. Its renewal status was not checked, and whether it is heard in this short was not confirmed. Check for it before reusing the audio.",
+          "source": "Wikipedia article: Popeye (theme song section)",
+          "url": "https://en.wikipedia.org/wiki/Popeye"
         }
       ]
     },
@@ -38,44 +56,69 @@
       "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "The Aladdin tale entered Les mille et une nuits through Antoine Galland's French translation in the early 18th century, and the original Popeye character dates from 1929. Both predate 1931, so their US terms have expired. This does not cover later additions to the Popeye character.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
           "type": "research_note",
-          "note": "Wikipedia says this short and the other two Popeye Color Specials are adapted from One Thousand and One Nights, a centuries-old tale collection. The source is not copyrightable in the US. The Popeye character is separate and is not covered by this finding.",
-          "source": "Wikipedia article: Aladdin and His Wonderful Lamp",
-          "url": "https://en.wikipedia.org/wiki/Aladdin_and_His_Wonderful_Lamp"
+          "note": "Aladdin was not part of the original Nights manuscripts. Galland added it, based on a tale heard from the Syrian storyteller Hanna Diyab.",
+          "source": "Wikipedia article: Aladdin",
+          "url": "https://en.wikipedia.org/wiki/Aladdin"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's Center for the Study of the Public Domain states that the original version of Popeye from 1929 is public domain in the US as of 2025, and that rights in later additions extend only to the newly added material.",
+          "source": "Duke CSPD, Public Domain Day 2025",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2025/"
         }
       ]
     },
     "trademark": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Duke CSPD reports that Hearst Holdings owns trademark rights to the word 'Popeye' for products such as cartoon strips, costumed figures for theatrical shows, amusement parks, advertising services and clothing. The USPTO records themselves were not checked. Do not use the name or character in a way that suggests Hearst produced or sponsored your work.",
+          "source": "Duke CSPD, Public Domain Day 2025",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2025/"
+        }
+      ]
     },
     "restorations": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says Warner Bros. restored this cartoon, with the original Paramount opening and closing titles, for 'Popeye the Sailor: 1938-1940, Volume 2', released June 17, 2008, with a making-of documentary as a bonus. A faithful restoration of the 1939 images adds no new US copyright; newly created material such as the documentary can be protected.",
+          "source": "Wikipedia article: Aladdin and His Wonderful Lamp",
+          "url": "https://en.wikipedia.org/wiki/Aladdin_and_His_Wonderful_Lamp"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
       1966,
-      1967,
-      1968
+      1967
     ],
-    "negative_result": null,
+    "negative_result": "No renewal for this title is listed in the Renewal Registrations sections of the 1966 or 1967 Catalog of Copyright Entries, Motion Pictures and Filmstrips (both half-year issues of each year). The original registration is MP9303, 7 April 1939, Paramount Pictures, Inc.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1966 (archive.org)",
+        "label": "Catalog of Copyright Entries, Motion Pictures 1912-1939, original registration (archive.org)",
+        "url": "https://archive.org/details/Motionpict19121939librrich0010"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Vol. 20 (1966), see both Renewal Registrations sections (archive.org)",
         "url": "https://archive.org/details/catalogofc19663201213libr"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1967 (archive.org)",
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Vol. 21 (1967), see both Renewal Registrations sections (archive.org)",
         "url": "https://archive.org/details/catalogofc19673211213libr"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1968 (archive.org)",
-        "url": "https://archive.org/details/catalogofc19683221213libr"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
@@ -84,18 +127,23 @@
     {
       "url": "https://archive.org/details/popeye-meets-aladdin",
       "label": "Aladdin and His Wonderful Lamp (1939), Internet Archive",
-      "quality": "Internet Archive copy; metadata confirms Fleischer Studios, 1939-04-07; picture quality not assessed"
+      "quality": "640x480 MP4, about 21 minutes; picture quality not assessed"
+    },
+    {
+      "url": "https://archive.org/details/1939ALADDINANDHISWONDERFULLAMPPOPEYECARTOON",
+      "label": "1939 Aladdin and His Wonderful Lamp Popeye cartoon, Internet Archive",
+      "quality": "640x480 MP4, smaller file, about 21 minutes; picture quality not assessed"
     }
   ],
-  "editorial": "Aladdin and His Wonderful Lamp is the last of the three Popeye Color Specials. Dave Fleischer directed it, Max Fleischer produced it, and Paramount distributed it on April 7, 1939, as a two-reel Technicolor short from Fleischer Studios. Sammy Timberg is credited for the music and Jack Mercer voices Popeye. A creator would want it for the colour Fleischer animation and a recognisable cast in a story taken from One Thousand and One Nights.\n\nThe rights trap is that the print's status is not yet proven here. Wikipedia calls the short public domain, but our renewal check is incomplete. A text scan of the 1966, 1967 and 1968 Catalog of Copyright Entries volumes found no renewal for this title, but it was not a page-by-page read, and the Copyright Office catalog was not searched. Do not rely on the print until you have run those searches yourself. Separately, the Aladdin tale is free, but the Popeye character and any franchise marks are a distinct question that this dossier leaves undetermined.",
+  "editorial": "Aladdin and His Wonderful Lamp is the last of the three Popeye Color Specials, a two-reel Technicolor cartoon from Fleischer Studios that Paramount released on April 7, 1939. Dave Fleischer directed, Max Fleischer produced, Jack Mercer voiced Popeye and Margie Hines voiced Olive Oyl, who appears here as a screenwriter. Paramount registered it as MP9303, and the 1966 and 1967 renewal catalogs list no renewal for it, so the 1939 picture is free to reuse in the US. It offers a creator about 21 minutes of colour Fleischer animation built on the Aladdin tale.\n\nThe trap is the sailor himself. The original 1929 Popeye is out of copyright, but Hearst holds trademark rights in the word \"Popeye\", so a title, product line or advertisement that trades on the name can raise a claim even when the footage does not. The music also needs its own check: Sammy Timberg is credited, but the individual compositions in the short have not been traced here. The documentary that accompanies Warner's 2008 restored release is separate material and does not become free because the cartoon is.",
   "faq": [
     [
-      "Is this Popeye cartoon free to reuse?",
-      "Not yet confirmed here. Wikipedia describes it as public domain, but our renewal search of the 1966-1968 catalogs was a partial text scan and no Copyright Office record was checked. Run those searches before you reuse it."
+      "Can I reuse the footage from this Popeye cartoon?",
+      "The 1939 picture is public domain in the US: no renewal is listed in the 1966 or 1967 catalogs. The music compositions have not been cleared here, and the Popeye name carries trademark rights, so neither is covered by that finding."
     ],
     [
-      "Does the Aladdin story being old make the cartoon free?",
-      "It frees the underlying tale from One Thousand and One Nights. It does not settle the film's own copyright, the music track, or any rights in the Popeye character."
+      "Can I sell merchandise using Popeye from this cartoon?",
+      "Be careful. Hearst holds trademark rights in the word \"Popeye\" for goods including clothing, according to Duke's public domain center. Expired copyright does not permit branding that suggests Hearst made or endorsed your product."
     ]
   ]
 }
