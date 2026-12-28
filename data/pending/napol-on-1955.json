@@ -1,0 +1,116 @@
+{
+  "id": "napol-on-1955",
+  "title": "Napoléon",
+  "year": 1955,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country France (French-Italian production, released in France in early 1955; sources give 25 February or 25 March). Sacha Guitry, its writer-director, died on 24 July 1957, so a French term measured from that author's death was still running on 1 January 1996. A 1955 work also had not reached the end of a full US term. Under 17 U.S.C. 104A, a qualifying foreign work in the US public domain for failure to meet formalities such as renewal is restored. One condition is no US publication within 30 days of first publication abroad. This has not been verified for this film. The French and English Wikipedia articles (https://fr.wikipedia.org/wiki/Napol%C3%A9on_(film,_1955) and https://en.wikipedia.org/wiki/Napol%C3%A9on_(1955_film)), René Chateau Vidéo (https://www.renechateauvideo.com/fr/coffrets-490-napoleon_1955.php) and AlloCiné (https://www.allocine.fr/film/fichefilm_gen_cfilm=4139.html), checked on 28 December 2026, gave no US release date. That is not a search of 1955 US trade or release records. The restored status assumes there was no US publication in that window, and on that basis the term would run through 2050.",
+          "source": "17 U.S.C. 104A (copyright.gov, Title 17 chapter 1)",
+          "url": "https://www.copyright.gov/title17/92chap1.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives a term of 95 years from publication for works from 1931-1977 published solely abroad without US formalities and not in the public domain in the home country on 1 January 1996. For a 1955 film that means protection through 31 December 2050.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records show a GATT notice of intent to enforce a restored copyright, V8005P583, recorded 17 December 1997 for 'Napoleon', naming Gaumont as owner and Sacha Guitry as author. Registration PA0000945318 (24 June 1999) for 'Napoleon' lists Gaumont as claimant and credits Clement Duhour, CLM, Filmsonor, Francinex and Guitry. Later assignment records under the same title and author are dated 2020 (V9973D833) and 2021 (V9989D315); the fields retrieved do not name the parties.",
+          "source": "US Copyright Office Public Records System, keyword query 'napoleon guitry'",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=napoleon%20guitry&field_type=keyword&page_number=1&records_per_page=50"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "On 28 December 2026, searched the US Copyright Office Public Records System (records from 1978 on, which include renewals filed in 1982-1984) with no year filter. The keyword searches 'napoleon guitry' (6 results), 'filmsonor' (18) and 'francinex' (4) were reviewed in full and showed no renewal for Guitry's Napoléon. The 'filmsonor' results do include renewals for other films, such as Les Diaboliques, filed 30 December 1983. A title search for 'napoleon' returned 4,272 results and was only partly reviewed, so it is not relied on. A missing renewal does not make the film free, because a restored foreign work does not depend on one.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "French authors' rights generally last 70 years after the author's death. A 1997 law raised the term for most works from 50 to 70 years, with retroactive effect to 1 July 1995. Guitry died in 1957.",
+          "source": "Wikipedia, Copyright law of France",
+          "url": "https://en.wikipedia.org/wiki/Copyright_law_of_France"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Jean Françaix (1912-1997) composed the film's music. The recorded soundtrack is part of the 1955 sound film and is treated as sharing the print's restored status. The music may also carry rights of its own as a composition.",
+          "source": "Wikipedia, Jean Françaix",
+          "url": "https://en.wikipedia.org/wiki/Jean_Fran%C3%A7aix"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Sacha Guitry is credited with the scenario, adaptation and dialogue, and the pages consulted name no earlier source work. The script is treated as following the film's status. The historical events of Napoleon's life are not owned by anyone; Guitry's dialogue and dramatisation are what is protected.",
+          "source": "French Wikipedia, Napoléon (film, 1955)",
+          "url": "https://fr.wikipedia.org/wiki/Napol%C3%A9on_(film,_1955)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Restoration history has not been systematically researched. Separately, the Internet Archive item 'Napoleon_' lists a run time of 119 minutes and carries a public domain licence tag, which is not a rights clearance. Its metadata has no language field. It is not listed here as a viewing link.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/Napoleon_"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Napoléon”, ~1982, 1983, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Sacha Guitry wrote and directed this French-Italian account of Napoleon's life, shot in 1954 and released in 1955. Daniel Gélin and Raymond Pellegrin share the title role, and the cast includes Orson Welles as Sir Hudson Lowe and Erich von Stroheim as Beethoven. Clément Duhour produced it in Eastmancolor, with music by Jean Françaix. It offers a creator a large star-filled costume pageant covering the whole of a famous career.\n\nThe trap is that finding no US renewal proves nothing here. This is a French film, and US law restored copyright in qualifying foreign works that had lost it through missed formalities. Gaumont recorded a notice of intent to enforce for Guitry's Napoleon in 1997. An Internet Archive copy is tagged public domain, but that tag is not a rights clearance. Treat the picture, soundtrack and script as protected in the US through 2050 and seek a licence from the rights holder. One restoration condition, no US publication within 30 days of the French release, has not been verified.",
+  "faq": [
+    [
+      "Can I use clips from the copy on the Internet Archive?",
+      "Not on the strength of its public domain tag. The film appears to have a restored US copyright, and Gaumont recorded a notice of intent to enforce in 1997. Get permission, or rely on an exception such as fair use after assessing your particular use."
+    ],
+    [
+      "No renewal turns up for the film. Doesn't that make it public domain?",
+      "No. For a qualifying foreign work, the Uruguay Round Agreements Act restored US copyright even where renewal was never filed. This 1955 French film appears to qualify, although the absence of a US release within 30 days of the French one has not been verified. If it qualifies, the term runs through 31 December 2050."
+    ]
+  ]
+}
