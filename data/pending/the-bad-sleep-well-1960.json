@@ -1,0 +1,108 @@
+{
+  "id": "the-bad-sleep-well-1960",
+  "title": "The Bad Sleep Well",
+  "year": 1960,
+  "country": "JP",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000412179, dated 28 July 1988: 'The Bad sleep well; motion picture film', claimant Toho Company, Ltd. (PWH). It is the renewal for PA0000370377. The record's fields were read through the Copyright Office public records API.",
+          "source": "US Copyright Office public records, RE0000412179",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7307920"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000370377, registered 16 December 1987: 'The Bad sleep well' (Warui yatsu-hodo yoku nemuru), in Japanese, claimant Toho Company, Ltd., date of publication 1 October 1960. The record's fields were read through the Copyright Office public records API.",
+          "source": "US Copyright Office public records, PA0000370377",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11224993"
+        },
+        {
+          "type": "research_note",
+          "note": "Under 17 U.S.C. 304, a 28-year first term followed by a 67-year renewal term gives 95 years, and under 17 U.S.C. 305 terms run to the end of the calendar year. Counted from 1960 publication, protection runs through the end of 2055.",
+          "source": "17 U.S.C. 304, Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The renewal is for the motion picture film. The soundtrack as heard in the film is part of that work, so it is not free to reuse.",
+          "source": "US Copyright Office public records, RE0000412179",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7307920"
+        },
+        {
+          "type": "research_note",
+          "note": "Masaru Sato is credited with the music.",
+          "source": "Wikipedia, The Bad Sleep Well",
+          "url": "https://en.wikipedia.org/wiki/The_Bad_Sleep_Well"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay is credited to Hideo Oguni, Eijiro Hisaita, Akira Kurosawa, Ryuzo Kikushima and Shinobu Hashimoto. The film is based on Shakespeare's Hamlet (uncredited). Hamlet itself is free, but that does not make this film's characters, plot treatment or dialogue free.",
+          "source": "Wikipedia, The Bad Sleep Well",
+          "url": "https://en.wikipedia.org/wiki/The_Bad_Sleep_Well"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "The renewal covers the motion picture film, which includes the screenplay's expression as filmed.",
+          "source": "US Copyright Office public records, RE0000412179",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7307920"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review dated 30 January 2006 describes a Criterion DVD with a fully digitally restored soundtrack, optional English subtitles by Linda Hoaglund, a 33-minute documentary episode, a theatrical trailer and essays including one by Michael Almereyda. Added material such as subtitles, essays and documentary can carry its own protection, on top of the protection in the film itself.",
+          "source": "DVD Verdict review by Dan Mancini",
+          "url": "https://www.dvdverdict.com/reviews/badsleepwell.php"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1987,
+      1988,
+      1989
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search for RE0000412179, the July 1988 renewal of “The Bad Sleep Well”",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Bad Sleep Well (Warui yatsu hodo yoku nemuru) is Akira Kurosawa's 1960 film, made by Toho and Kurosawa Productions and produced by Kurosawa with Tomoyuki Tanaka. It was released in Japan in September 1960. Its screenplay, by a five-writer team that included Kurosawa, is based on Hamlet without crediting it, and Masaru Sato wrote the music. For a creator, the draw is seeing how Shakespeare's play can be reworked into a modern Japanese story about corporate corruption.\n\nThe film is not free to reuse in the United States. Toho registered it in December 1987, giving 1 October 1960 as the date of publication, and renewed it in July 1988 under RE0000412179. That keeps US protection running through the end of 2055. The trap is the Hamlet connection: you may adapt Shakespeare's play as you like, but that gives you no right to this film's footage, dialogue, soundtrack or its particular reworking of the play.",
+  "faq": [
+    [
+      "Is The Bad Sleep Well in the public domain in the US?",
+      "No. Toho renewed the US copyright in 1988 (RE0000412179), and the 95-year term from 1960 runs through 31 December 2055. Clips, stills, dialogue and soundtrack need permission unless an exception such as fair use applies."
+    ],
+    [
+      "Can I make my own version of the story since it is based on Hamlet?",
+      "You can freely adapt Hamlet itself. You cannot copy what this film adds to it, such as its characters, scenes and dialogue, without permission from the rights holder."
+    ]
+  ]
+}

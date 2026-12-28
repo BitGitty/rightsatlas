@@ -1,0 +1,104 @@
+{
+  "id": "paths-of-glory-1957",
+  "title": "Paths of Glory",
+  "year": 1957,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000254587, registered 1 July 1985, is the renewal of LP0000010329 (dated 20 December 1957) for the motion picture 'Paths of glory.' The claimant is recorded as Harris Kubrick Pictures Corporation (PWH).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7151236"
+        },
+        {
+          "type": "research_note",
+          "note": "The Copyright Office's public records data service returns the same RE0000254587 record, including its link to original registration LP0000010329.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000254587&field_type=keyword&page_number=1&records_per_page=10"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Gerald Fried's music as recorded on the soundtrack is part of the sound film whose copyright was renewed as RE0000254587. This research did not look for separate registrations of the music.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7151236"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Humphrey Cobb's novel 'Paths of Glory' (3 June 1935, A84098) was renewed by William Cobb and Alice Cobb on 26 July 1962 as R299138. Its 95-year term runs through 31 December 2030.",
+          "source": "Catalog of Copyright Entries, U.S. Copyright Renewals, July-December 1962 (Project Gutenberg transcription)",
+          "url": "https://www.gutenberg.org/ebooks/11826"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "UCLA Film & Television Archive restored the film, with funding from The Film Foundation and the Hollywood Foreign Press Association. A restoration reproduces the renewed film, so it is not a route to a free copy.",
+          "source": "UCLA Film & Television Archive",
+          "url": "https://cinema.ucla.edu/events/paths-of-glory-01-25-12"
+        },
+        {
+          "type": "research_note",
+          "note": "Eureka's 4K UHD edition (26 February 2024) uses a 4K scan of the original camera negative and adds material including a commentary, interviews and an isolated music and effects track.",
+          "source": "Eureka Entertainment",
+          "url": "https://eurekavideo.co.uk/movie/paths-of-glory-4k-ultra-hd/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1984,
+      1985,
+      1986
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Paths of Glory”, ~1984, 1985, 1986)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Paths of Glory is Stanley Kubrick's black-and-white First World War drama about French soldiers sacrificed by their own commanders, starring Kirk Douglas. Kubrick wrote the screenplay with Calder Willingham and Jim Thompson from Humphrey Cobb's 1935 novel, James B. Harris produced, Gerald Fried composed the music, and United Artists released it in the United States on 20 December 1957. Creators looking for trench-warfare or court-martial material should treat it as a licensing job: the film's copyright was renewed in 1985 (RE0000254587).\n\nThe trap is that copies online can look free. An Internet Archive upload of the whole feature carries a Public Domain Mark, but an uploader's label does not undo the Copyright Office renewal. The novel is a separate right, renewed in 1962 by William and Alice Cobb, and it reaches the end of its term before the film does. When the book becomes free on 1 January 2031, Kubrick's film will still be protected.",
+  "faq": [
+    [
+      "Is Paths of Glory (1957) in the public domain in the US?",
+      "No. The film's copyright was renewed on 1 July 1985 as RE0000254587. On a 95-year term from 1957, it is protected through the end of 2052. A Public Domain Mark on an online upload does not change that."
+    ],
+    [
+      "Can I adapt Humphrey Cobb's novel instead of using the film?",
+      "Not without permission yet. The 1935 novel was renewed in 1962 (R299138) and is protected through the end of 2030. From 1 January 2031 you can adapt the novel in the US, but not what the 1957 film added to it, such as its images, soundtrack or new screenplay material."
+    ]
+  ]
+}
