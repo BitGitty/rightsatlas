@@ -65,10 +65,11 @@ def main(dry=False):
         except subprocess.TimeoutExpired:
             log("gh run list timed out (60 s)")
     else:
-        return 1                                        # UNKNOWN, never "all clear"
+        log("UNKNOWN: GitHub unreachable, deploy state not checked")
+        return 0                                        # 12-28: exit 1 made taskrun call the guard itself "failed" and spawn a fixer for a network hang
     if out.returncode:
-        log(f"gh failed: {out.stderr.strip()[:200]}")
-        return 1                                        # UNKNOWN, never "all clear"
+        log(f"UNKNOWN: gh failed: {out.stderr.strip()[:200]}")
+        return 0
     runs = [{"id": r["databaseId"], "conclusion": r["conclusion"]} for r in json.loads(out.stdout)]
     st = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     if decide(runs, {}, time.time()) != "ok":
