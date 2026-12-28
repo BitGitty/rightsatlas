@@ -3,35 +3,81 @@
   "title": "A Night at the Opera",
   "year": 1935,
   "country": "US",
-  "last_verified": "2026-11-22",
+  "last_verified": "2026-12-28",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
+          "type": "cce_renewal_entry",
+          "note": "Renewal section of the July-December 1962 motion-picture volume: 'A NIGHT AT THE OPERA, a photoplay in ten reels by Metro-Goldwyn-Mayer Corp. © 29Oct35; L5926. Metro-Goldwyn-Mayer, Inc. (PWH); 30Oct62; R303674.' The 1935 film was renewed in its 28th year.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1962 (vol. 16)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
           "type": "research_note",
-          "note": "Not verified as public domain. I could not read the full 1962 and 1963 Catalog of Copyright Entries motion-picture volumes, so no renewal record was found or ruled out (Stanford's renewal database covers books, not films, so it would not have helped either). The Wikipedia page says Turner Entertainment owns the rights to the film.",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright has a term of 95 years after publication. For a 1935 film, protection runs through 31 December 2030, and it is due to enter the US public domain on 1 January 2031.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of this sound film and shares the status of the renewed motion picture (R303674).",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1962 (vol. 16)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Herbert Stothart is credited for the music. The film includes 'Alone' (Nacio Herb Brown and Arthur Freed), 'Cosi-Cosa' (Bronisław Kaper and Walter Jurmann) and excerpts from Il trovatore and Pagliacci. The separate copyright status of each song and composition was not checked.",
           "source": "Wikipedia, A Night at the Opera (film)",
           "url": "https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(film)"
         }
       ]
     },
-    "score": {
-      "status": "undetermined",
-      "evidence": []
-    },
     "story": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as they appear in the film are covered by the renewed motion-picture copyright (R303674).",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1962 (vol. 16)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Screenplay by George S. Kaufman and Morrie Ryskind, story by James Kevin McGuinness, additional dialogue by Al Boasberg. No separate registration or renewal for a script or story was searched.",
+          "source": "Wikipedia, A Night at the Opera (film)",
+          "url": "https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(film)"
+        }
+      ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Groucho Marx Productions, Inc. held US Registration 2567161 for GROUCHO MARX, covering live comedic performances. USPTO records show it as cancelled on 18 November 2022 because no acceptable Section 8 declaration was filed. Other Marx-related marks were not checked against USPTO records, and this cancellation does not clear the names or likenesses for use.",
+          "source": "USPTO TSDR, Serial No. 76226507",
+          "url": "https://tsdr.uspto.gov/statusview/sn76226507"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review describes the Warner Archive Blu-ray as a new 1080p master from a 4K scan of the best surviving preservation elements, with a Leonard Maltin commentary and other extras. Whether the restoration or any of the extras carries a separate new copyright was not determined. The underlying film is still protected either way.",
+          "source": "GeekVibesNation, A Night at the Opera Blu-ray review",
+          "url": "https://geekvibesnation.com/a-night-at-the-opera-blu-ray-review-the-marx-brothers-deliver-a-comedy-classic"
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -43,33 +89,25 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “A Night at the Opera” (renewals ~1962, 1963, 1964)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "Catalog of Copyright Entries 1962, Motion Pictures and Filmstrips (archive.org)",
+        "label": "Catalog of Copyright Entries 1962, Motion Pictures and Filmstrips (archive.org): renewal R303674 is in the July-December section",
         "url": "https://archive.org/details/catalogofcopyr3161213libr"
       },
       {
-        "label": "Catalog of Copyright Entries 1963, Motion Pictures and Filmstrips (archive.org)",
-        "url": "https://archive.org/details/catalogofcopyr3171213libr"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records (1978+ renewals and assignments)",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
   },
   "watch": [],
-  "editorial": "A Night at the Opera is the 1935 Marx Brothers comedy from Metro-Goldwyn-Mayer, directed by Sam Wood. The screenplay is credited to George S. Kaufman and Morrie Ryskind, from a story by James Kevin McGuinness, with additional dialogue by Al Boasberg, uncredited, and a score by Herbert Stothart. The contract scene is among the best-known Marx Brothers sequences, so creators want it for clips and essays. It was selected for the National Film Registry in 1993.\n\nThe rights trap is the film's copyright status. The queue flagged it as likely never renewed, but I could not confirm that. The full 1962 and 1963 renewal volumes did not load completely in this session. Turner Entertainment is described as the rights owner, which points to an active claim. Treat the film as protected until you find a primary record showing the 28th-year renewal was missed. Do not reuse clips on the strength of the queue's guess.",
+  "editorial": "A Night at the Opera is the 1935 Marx Brothers comedy that Metro-Goldwyn-Mayer made with Irving Thalberg as producer and Sam Wood as director. George S. Kaufman and Morrie Ryskind wrote the screenplay from a story by James Kevin McGuinness, and the music mixes songs such as \"Alone\" and \"Cosi-Cosa\" with excerpts from Il trovatore and Pagliacci. It was selected for the National Film Registry in 1993.\n\nThe trap for reusers is that this old comedy is still under copyright. Metro-Goldwyn-Mayer renewed it on 30 October 1962 (R303674), so the film, its soundtrack and its dialogue as filmed are protected through 2030 and are due to enter the US public domain on 1 January 2031. An online upload does not change that. MGM also re-edited the film in 1938, and no print of the original uncut version is known to survive.",
   "faq": [
     [
       "Is A Night at the Opera in the public domain in the US?",
-      "Not established. The film was published in 1935, so it is free only if its copyright was never renewed. I could not find or rule out a renewal record. Check the full 1962 and 1963 Catalog of Copyright Entries volumes before reuse."
+      "No. The film was registered on 29 October 1935 (L5926) and renewed on 30 October 1962 (R303674). Under the 95-year term it is due to enter the public domain on 1 January 2031."
     ],
     [
-      "Can I use a clip from an Internet Archive upload?",
-      "Not safely. A copy on the Internet Archive says nothing about whether the film's copyright was renewed. Rights depend on the renewal record, and Turner Entertainment is described as the film's owner. Get a primary renewal-absence record first."
+      "Can I use a clip, such as the contract scene, from an online copy?",
+      "Not on public-domain grounds. The picture, sound and dialogue are still protected, wherever the copy came from. Get permission from the rights holder (Turner Entertainment is reported as the owner) or assess whether your particular use qualifies as fair use."
     ]
   ]
 }
