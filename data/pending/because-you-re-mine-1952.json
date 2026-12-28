@@ -1,0 +1,107 @@
+{
+  "id": "because-you-re-mine-1952",
+  "title": "Because You're Mine",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000043727, registered 1980-01-10, class Motion Pictures: 'Because you're mine. By Loew's, Inc.' It renews LP0000001894, registered 1952-08-28. Claimant: Metro-Goldwyn-Mayer, Inc. (PWH). The record data was read from the Copyright Office public records API; the record page itself returned HTTP 503 when tried on 2026-12-28.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6941203"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright has a term of 95 years from publication. Counting from the 1952 registration, the term runs through the end of 2047, so the film becomes free in the US on 1 January 2048.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000044397, registered 1980-01-03: the song 'Because you're mine', words by Sammy Cahn, music by Nicholas Brodszky. It renews EP0000063435, registered 1952-04-23. Claimant: Metro-Goldwyn-Mayer, Inc., as successor in interest to Loew's, Inc. The record data was read from the Copyright Office public records API; the record page itself returned HTTP 503 when tried on 2026-12-28.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6941873"
+        },
+        {
+          "type": "research_note",
+          "note": "The recorded soundtrack is part of the renewed motion picture (RE0000043727). The title song also has its own renewal. Older pieces performed in the film, such as the Rigoletto duet, need to be assessed separately from the film's recording of them.",
+          "source": "Wikipedia, Because You're Mine (film)",
+          "url": "https://en.wikipedia.org/wiki/Because_You%27re_Mine"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The story is credited to Ruth Brooks Flippen and Sy Gomberg, and the screenplay to Leonard Spigelgass and Karl Tunberg. The page consulted names no earlier novel or play. The story and dialogue as expressed in the film fall under the renewed film copyright (RE0000043727).",
+          "source": "Wikipedia, Because You're Mine (film)",
+          "url": "https://en.wikipedia.org/wiki/Because_You%27re_Mine"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or for any character name."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration or modern reissue was confirmed in this research. Any newly added material on a later release would need its own check."
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Because You're Mine”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Because You're Mine is a Technicolor musical comedy from Metro-Goldwyn-Mayer, directed by Alexander Hall and produced by Joe Pasternak. Mario Lanza plays Renaldo Rossano alongside Doretta Morrow, James Whitmore and Bobby Van, and the film had its world premiere at Radio City Music Hall on September 25, 1952. A creator might want it for Lanza's singing, including \"Granada\", \"The Lord's Prayer\" and the Oscar-nominated title song. The picture is not free to reuse: its 1952 registration was renewed in January 1980, which keeps it protected in the US through 2047.\n\nThe trap to watch is the title song. Sammy Cahn and Nicholas Brodszky's \"Because You're Mine\" was registered in April 1952 and renewed on its own in January 1980, separately from the film. Cutting the picture away and keeping only the melody or lyrics does not avoid copyright, and neither does making a new recording of the song without permission. Finding an old recording of it online does not show that the song is free.",
+  "faq": [
+    [
+      "Can I use clips or the soundtrack from Because You're Mine in my own video?",
+      "Not as public domain material. The film's copyright was renewed (RE0000043727) and runs through the end of 2047 in the US. You would need permission from the current rights holder unless your use qualifies as fair use."
+    ],
+    [
+      "Can I record my own version of the title song?",
+      "The composition by Sammy Cahn and Nicholas Brodszky is still protected under its own renewal (RE0000044397), so a new recording needs a license. For an audio-only cover distributed in the US, this is usually a mechanical license. Putting the song to video needs separate synchronization permission from the publisher or rights holder."
+    ]
+  ]
+}

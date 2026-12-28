@@ -1,0 +1,135 @@
+{
+  "id": "cartouche-king-of-paris-1950",
+  "title": "Cartouche, King of Paris",
+  "year": 1950,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country France; French release 2 August 1950. We infer that the film was still protected in France on 1 January 1996, because its credited composer, Maurice Thiriet, lived until 1972. The French statute text was not retrieved to confirm this. A 95-year US term for a 1950 publication runs through 2045. The renewal sources checked are those in the notes below: the Copyright Office online records, the 1977 Motion Pictures volume of the Catalog of Copyright Entries and the January-June 1978 renewals volume. None showed a renewal. Under 17 U.S.C. 104A, restoration of an eligible work is automatic, effective 1 January 1996 for France. Eligibility conditions include an author from an eligible country, US public domain status for a reason such as missed formalities, and no US publication within 30 days of first publication abroad.",
+          "source": "US Copyright Office Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records show a Notice of Intent to Enforce a restored copyright, V8005P446, recorded 11 December 1997 for 'Cartouche roi de Paris =Cartouche, king of Paris'. The owner statement names Teledis Company, Ltd. of Paris, and the author statement reads 'Guillaure Radot' (spelled that way in the record). Title searches run on 28 December 2026 for 'cartouche king of paris' (the cited URL) and 'cartouche roi de paris' (https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=cartouche%20roi%20de%20paris&field_type=title&records_per_page=50) each returned only this notice. The online database covers records catalogued since 1 January 1978, so a renewal filed in 1977 would be outside it.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=cartouche%20king%20of%20paris&field_type=title&records_per_page=50"
+        },
+        {
+          "type": "cce_entry",
+          "note": "A search inside the Internet Archive OCR text of this volume (item 1977motionpictur3311213libr) for 'cartouche' on 28 December 2026 returned no matches. A control search for 'renewal' returned matches, including 'Renewal Registrations' headings. The pages were not read by eye, so an entry garbled by OCR could be missed.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, January-December 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "A search inside the Internet Archive OCR text of this volume (item catalogofcopyrig18libr) for 'cartouche' on 28 December 2026 returned no matches. A control search for 'renewal' returned matches. The volume covers January-June 1978 only. The pages were not read by eye, so an entry garbled by OCR could be missed.",
+          "source": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, January-June 1978",
+          "url": "https://archive.org/details/catalogofcopyrig18libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives a term of 95 years after publication for works first published abroad from 1931 through 1977 without US formalities or US republication, if they were not in the public domain in the home country on 1 January 1996, subject to special cases. For a 1950 publication that runs through 31 December 2045.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, and its music is credited to Maurice Thiriet. The recorded track as part of the film shares the film's restored status. Separate rights in the musical compositions or in any later recordings were not researched.",
+          "source": "French Wikipedia, Cartouche, roi de Paris",
+          "url": "https://fr.wikipedia.org/wiki/Cartouche,_roi_de_Paris"
+        },
+        {
+          "type": "research_note",
+          "note": "Maurice Thiriet died on 28 September 1972.",
+          "source": "French Wikipedia, Maurice Thiriet",
+          "url": "https://fr.wikipedia.org/wiki/Maurice_Thiriet"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Gaumont describes the film as based on 'Cartouche' by Pierre Lestringuez. French Wikipedia credits Lestringuez with the scenario and dialogue, while English Wikipedia credits Lestringuez and Léopold Marchand as writers. Whether a separately published source work exists was not researched. The film's own script and dialogue are treated as restored along with the film.",
+          "source": "Gaumont catalogue page",
+          "url": "https://www.gaumont.com/en/movie/cartouche"
+        },
+        {
+          "type": "research_note",
+          "note": "The historical robber Cartouche was written about long before this film, for example in 'Cartouche, the celebrated French robber' by Richard Brinsley Peake, published in London in 1844. The historical figure and that early account are not owned through this film.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/cartouchecelebra01peak"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out. The name Cartouche belongs to a historical person and also titles a 1962 film.",
+          "source": "English Wikipedia, Cartouche, King of Paris",
+          "url": "https://en.wikipedia.org/wiki/Cartouche,_King_of_Paris"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Gaumont's catalogue page lists the title in SD resolution, black and white, with mono sound, and mentions no restoration of this film.",
+          "source": "Gaumont catalogue page",
+          "url": "https://www.gaumont.com/en/movie/cartouche"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — records catalogued 1978 or later (search “Cartouche, King of Paris” and “Cartouche, roi de Paris”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Cartouche, King of Paris (Cartouche, roi de Paris) is Guillaume Radot's black-and-white French adventure about the eighteenth-century outlaw, released in France on 2 August 1950. Roger Pigaut plays Louis-Dominique Bourguignon, known as Cartouche, alongside Renée Devillers and Claire Duhamel, with a score by Maurice Thiriet. The story brings in Cartouche's uncle Anselme, steward to the duc du Maine, who comes across his nephew at the Rouen market. For anyone building a swashbuckler or a study of the Cartouche legend, it offers period intrigue built around a real criminal.\n\nThe trap is reading the lack of a US renewal as permission. This is a French film, and URAA restoration reaches foreign works that lapsed in the United States for want of formalities. A notice of intent to enforce was also recorded for it on 11 December 1997 naming Teledis Company, Ltd. of Paris. Treat the picture, soundtrack and script as protected in the US through 2045, and confirm the current rights holder before licensing; Gaumont lists the title in its catalogue. The historical Cartouche remains open to you if you work from early sources and leave this film's script alone.",
+  "faq": [
+    [
+      "Can I use clips from Cartouche, King of Paris because no US renewal turned up?",
+      "Not on that basis. The film appears to have had its US copyright restored under the URAA, and a 1997 notice of intent to enforce names it. Plan on licensing footage and sound, unless an exception such as fair use applies to your particular use."
+    ],
+    [
+      "Can I make my own story about Cartouche the highwayman?",
+      "Yes, as far as the historical person goes. Work from history and early accounts, and do not copy this film's scenes, dialogue, invented plot turns or music. Trademark status for the name was not searched."
+    ]
+  ]
+}
