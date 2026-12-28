@@ -1,0 +1,117 @@
+{
+  "id": "witness-for-the-prosecution-1957",
+  "title": "Witness for the Prosecution",
+  "year": 1957,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000249326, registered 1985-04-19, class Motion Pictures: \"Witness for the prosecution. By Theme Pictures, Inc.\" Claimant: United Artists Corporation, successor in interest to Theme Pictures, Inc. It renews LP0000010200, dated 1957-12-17. A 95-year term from 1957 runs through the end of 2052.",
+          "source": "US Copyright Office public records, RE0000249326",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The recorded soundtrack, with music credited to Matty Malneck, is part of the 1957 sound film, whose motion picture copyright was renewed under RE0000249326. Separate registrations or renewals for individual musical compositions were not checked.",
+          "source": "US Copyright Office public records, RE0000249326",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Christie's short story was first published in the US in Flynn's, 31 January 1925, as \"Traitor Hands\". US works published in 1930 or earlier are public domain by expiry of term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "Christie's stage play, \"Witness for the prosecution; a play in 3 acts\", was renewed as RE0000126691, registered 1982-01-08, claimant Rosalind Hicks. The film is based on the story and the play.",
+          "source": "US Copyright Office public records, RE0000126691",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "Publication history: the magazine story ends with the admission of guilt and lacks the second death that Christie added for the stage.",
+          "source": "Collecting Christie, on the Flynn's printing",
+          "url": "https://collectingchristie.com/post/flynns"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title or character names.",
+          "source": "RightsAtlas research",
+          "url": "https://www.agathachristie.com/en/stories/witness-for-the-prosecution"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Lorber is reported to have released a restoration on Blu-ray and DVD on 22 July 2014 under license from MGM. What it adds that could carry its own copyright was not established. The underlying film remains under its renewed copyright in any edition.",
+          "source": "Wikipedia, home media section",
+          "url": "https://en.wikipedia.org/wiki/Witness_for_the_Prosecution_(1957_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1984,
+      1985,
+      1986
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Witness for the Prosecution”, ~1984, 1985, 1986)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/WitnessForTheProsecutionTrailer",
+      "label": "Trailer only, not the feature (3 minutes, uploader-marked Public Domain)",
+      "quality": "trailer, 720x540 MP4"
+    }
+  ],
+  "editorial": "Billy Wilder's courtroom picture, released by United Artists in December 1957, puts Charles Laughton's barrister Sir Wilfrid Robarts in charge of defending Tyrone Power's Leonard Vole, with Marlene Dietrich as Vole's wife Christine. Wilder wrote the screenplay with Harry Kurnitz, from an adaptation by Larry Marcus. The film adds Elsa Lanchester's Nurse Plimsoll, gives Sir Wilfrid a heart condition and opens up the play with flashbacks, including Dietrich singing in a dive in postwar Germany. The film is not public domain in the US: United Artists, as successor to Theme Pictures, renewed it in 1985, and that protection runs through the end of 2052.\n\nThe trap for adapters is the source. Christie's 1925 magazine story, \"Traitor Hands\", is free in the US, but it stops at the admission of guilt. The second death that closes the stage version came later, and the play was separately renewed in 1982. Work from the 1925 text and leave out what the play and film added. A film license is also not automatically a stage-play license: in 2001 Christie's daughter Rosalind Hicks recorded a notice terminating a grant to United Artists in the play, effective September 2010.",
+  "faq": [
+    [
+      "Can I use clips, stills or the soundtrack from the 1957 film without permission?",
+      "Not on public domain grounds. The motion picture copyright was renewed (RE0000249326) and runs through the end of 2052, so reuse needs a license or a valid exception such as fair use."
+    ],
+    [
+      "Can I write my own adaptation of the story?",
+      "In the US you can adapt the 1925 short story \"Traitor Hands\". You cannot rely on that for material introduced by Christie's play, including its added ending, or by the film, such as Nurse Plimsoll. Check the law separately for any other country where you plan to release it."
+    ]
+  ]
+}

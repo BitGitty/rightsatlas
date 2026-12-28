@@ -1,0 +1,109 @@
+{
+  "id": "judgment-at-nuremberg-1961",
+  "title": "Judgment at Nuremberg",
+  "year": 1961,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000434572, 'Judgement at Nuremberg. By Roxlom Films, Inc.' (note the spelling 'Judgement'), type of work Motion Pictures, registered 1989-08-22. Claimant: United Artists Pictures, Inc., successor in interest to Roxlom Films, Inc. Record read through the Copyright Office public records API; the record page did not load during research.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7330146"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in the US with notice in 1931-1963 and renewed has a term of 95 years from publication, running to the end of the calendar year. For a December 1961 release that is the end of 2056.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000425009, 'Score from the motion picture Judgement at Nuremberg', Roxlom Films, Inc. as employer for hire of Ernest Gold, registered 1989-01-17. Claimant: SBK Catalogue Partnership.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7320732"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000481806, the song 'Care for Me' from the film (Ernest Gold, lyric by Al Stillman, both as works for hire), registered 1990-05-29. Claimant: EMI Catalogue Partnership.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7376969"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000481787, 'Schwalbenwinkel' from the film, piano solo arrangement, Roxlom Films, Inc. as employer for hire of Ernest Gold, registered 1990-05-29. Claimant: EMI Catalogue Partnership.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7376950"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000452147, a text work titled 'Judgement at Nuremberg. By Abby Mann', registered 1989-12-13 with Abby Mann as claimant. The record as retrieved does not say which version of Mann's text it covers.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7347620"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on Abby Mann's 1959 Playhouse 90 teleplay of the same name, with a screenplay by Mann. The screenplay as filmed sits inside the renewed motion picture. The teleplay broadcast's own renewal status was not established.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Judgment_at_Nuremberg"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1988,
+      1989,
+      1990
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Judgment at Nuremberg” and the spelling “Judgement at Nuremberg”, ~1988, 1989, 1990)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Stanley Kramer produced and directed Judgment at Nuremberg for Roxlom Films, with United Artists distributing. Abby Mann expanded it from a 1959 Playhouse 90 teleplay. Spencer Tracy plays the chief judge, Burt Lancaster a German jurist in the dock and Maximilian Schell the defense counsel, alongside Richard Widmark, Marlene Dietrich, Montgomery Clift and Judy Garland. It premiered in Berlin on December 14, 1961. A documentary maker, teacher or stage company might well want its courtroom exchanges, but the picture is still under US copyright: United Artists, as Roxlom's successor, renewed it in 1989, and the term runs through 2056.\n\nThe trap is the title spelling. The film's renewal, RE0000434572, is indexed as 'Judgement at Nuremberg' with an extra e, and so is the score renewal. A search using only the release spelling can miss the film renewal and suggest that none was filed. Ernest Gold's score and songs from the film have renewal records of their own, and Mann's writing is a further layer, so permission to use a clip may not settle the music or the script.",
+  "faq": [
+    [
+      "Is Judgment at Nuremberg in the public domain in the US?",
+      "No. The motion picture copyright was renewed in 1989 (RE0000434572, under the spelling 'Judgement at Nuremberg'). On a 95-year term from 1961, it stays protected through the end of 2056. Copies being available online does not change that."
+    ],
+    [
+      "Can I stage the story or reuse Ernest Gold's music without permission?",
+      "Do not assume so. The score and songs such as 'Care for Me' have their own renewal registrations, and Abby Mann also registered a stage-era version of 'Judgment at Nuremberg' as a dramatic work, first published in 2001. A stage production or a music use needs clearance from the relevant rights holders, separately from any film clip licence."
+    ]
+  ]
+}
