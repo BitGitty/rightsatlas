@@ -1,0 +1,99 @@
+{
+  "id": "charley-s-aunt-1925",
+  "title": "Charley's Aunt",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released and copyrighted in 1925. Cornell's copyright term chart places works published before 1931 in the US public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a release date of 2 February 1925 and a copyright of 2 February 1925 by Christie Film Company, Incorporated, LP21264. This is a secondary listing; the registration was not checked against the Catalog of Copyright Entries.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://t.silentera.com/PSFL/data/C/CharleysAunt1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so music on a modern copy is a separate addition. Silent Era lists a piano score composed and performed by David Drazin on the 2008 All Day Entertainment DVD, a score by David Knudtson on the 2011 Grapevine Video disc, and a soundtrack compiled from preexisting recordings on the 2012 Alpha Video disc. The rights in each recording need to be checked separately from the film.",
+          "source": "Silent Era, home video reviews",
+          "url": "https://silentera.com/video/charleysAuntHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era credits the scenario to F. McGrew Willis, from the play by Brandon Thomas.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://t.silentera.com/PSFL/data/C/CharleysAunt1925.html"
+        },
+        {
+          "type": "research_note",
+          "note": "A library record for a Samuel French printing says the text follows Thomas's manuscript as first performed in 1892, and refers to French's acting edition no. 470 as first published in 1934. Performance dates do not by themselves settle the US term of a printed script. No US registration or renewal status was established for the published editions.",
+          "source": "Internet Archive catalog record for a Samuel French edition of the play",
+          "url": "https://archive.org/metadata/charleysauntplay0000unse"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The home video editions reviewed by Silent Era were mastered from 16mm or 8mm reduction prints. The page describes no restoration and expresses hope that 35mm material survives from which one could be prepared.",
+          "source": "Silent Era, home video reviews",
+          "url": "https://silentera.com/video/charleysAuntHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952 (Online Books Page): open Parts 12-13, Motion Pictures and Filmstrips, and check the renewal listings in both half-year issues by hand",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953 (Online Books Page): open Parts 12-13, Motion Pictures and Filmstrips, and check the renewal listings in both half-year issues by hand",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Charley's Aunt is the Christie Film Company's 1925 silent feature of Brandon Thomas's stage farce, directed by Scott Sidney and produced by Al Christie, with Producers Distributing Corporation releasing it. Syd Chaplin plays Babbs Babberley, who in Thomas's play is an Oxford undergraduate persuaded by two friends to impersonate one friend's aunt. The cast also includes Ethel Shannon, Lucien Littlefield, Alec Francis and Phillips Smalley. For an editor or programmer, it offers a feature-length adaptation of a cross-dressing farce whose 1925 picture is out of US copyright by age.\n\nThe trap is what comes attached to the copy in your hands. Home video editions of this title carry music supplied decades after the film, including David Drazin's piano score on the 2008 All Day Entertainment release, and clearing the picture does not clear that recording. Thomas's play is a separate question: we have not established the US status of its printed editions, so work from the film itself rather than lifting dialogue or stage business from a modern script. Later films share the title, including the 1941 version with Jack Benny, and nothing said here about the 1925 picture applies to them.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1925 Charley's Aunt?",
+      "The 1925 picture is in the US public domain because its term has expired. Music added to a modern edition is not covered by that, so strip the soundtrack or license it. The status of the source play's printed editions and of any trademark use has not been determined, and this answer does not address countries outside the US."
+    ],
+    [
+      "Can I use the music from a DVD of the film?",
+      "Do not assume so. The 2008 All Day Entertainment disc has a piano score by David Drazin and the 2011 Grapevine disc has a score by David Knudtson, both on home video releases issued decades after the film. Get permission from the rights holder or record your own music."
+    ]
+  ]
+}

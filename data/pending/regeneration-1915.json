@@ -1,0 +1,115 @@
+{
+  "id": "regeneration-1915",
+  "title": "Regeneration",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The Copyright Office states that all works published in the United States before 1 January 1931 are in the public domain. Regeneration was released on 13 September 1915.",
+          "source": "U.S. Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the release as 13 September 1915 and the copyright as 20 September 1915 by William Fox, LP6444, with Fox Film Corporation as producer.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/R/Regeneration1915.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The images are silent-era and free. Silent Era lists a piano score composed and performed by Philip Carli on the Film Preservation Associates and Flicker Alley DVD editions. That modern score and its recording are not covered by the film's expired term. The rights to any audio on other copies should be checked separately.",
+          "source": "Silent Era, home video listing",
+          "url": "https://silentera.com/video/regenerationHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Owen Kildare's book My Mamie Rose, a source of the film, was published in 1903 by the Baker & Taylor Company. As a work published before 1931, it is in the US public domain.",
+          "source": "Internet Archive, 1903 edition of My Mamie Rose",
+          "url": "https://archive.org/details/mymamierosestory0000kild"
+        },
+        {
+          "type": "research_note",
+          "note": "The film also draws on the stage adaptation by Kildare and Walter Hackett, first staged in 1908. Hackett died in 1944. If the play was published around its production, its term has expired. If it remained unpublished, a term of 70 years after the last surviving author's death ran out at the end of 2014.",
+          "source": "Wikipedia, Walter Hackett",
+          "url": "https://en.wikipedia.org/wiki/Walter_Hackett"
+        },
+        {
+          "type": "research_note",
+          "note": "Names the autobiography My Mamie Rose and the play The Regeneration by Kildare and Walter C. Hackett as the film's sources.",
+          "source": "Turner Classic Movies article on Regeneration",
+          "url": "https://www.tcm.com/articles/18688/regeneration-1915"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a Flicker Alley DVD+R edition (2017), pairing the film with Young Romance, with color-toned images, a 35mm nitrate source and Philip Carli's piano score. A faithful transfer of the public-domain picture adds no new US copyright. Added material such as the score can be protected.",
+          "source": "Silent Era, home video listing",
+          "url": "https://silentera.com/video/regenerationHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1942,
+      1943
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1942, Dramatic Compositions and Motion Pictures, including list of renewals (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyrig15libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1943, Dramatic Compositions and Motion Pictures (Google Books; full view may not be available)",
+        "url": "https://books.google.com/books?id=CkBhAAAAIAAJ"
+      },
+      {
+        "label": "US Copyright Office public records, for 1978-or-later records such as assignments",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/silent-the-regeneration",
+      "label": "The Regeneration (1915, Raoul Walsh) on Internet Archive, about 72 minutes",
+      "quality": "MP4, 636x468; source transfer and soundtrack rights not stated"
+    }
+  ],
+  "editorial": "Regeneration is a five-reel crime drama that Raoul Walsh directed for the Fox Film Corporation, released on 13 September 1915. Walsh wrote the scenario with Carl Harbaugh, working from Owen Kildare's 1903 autobiography My Mamie Rose and its stage adaptation. Turner Classic Movies calls it the first feature Walsh directed. A nitrate print turned up in 1976 in a Montana building due for demolition, and the film joined the National Film Registry in 2000.\n\nFor a creator, the draw is an early crime story from director Raoul Walsh, with a picture whose US term has run out. The trap is the music. Philip Carli's piano score on the Film Preservation Associates and Flicker Alley discs is a modern work, so lifting a scene with its audio takes something the expiry of the 1915 picture never released. Use the images silent or with your own music.",
+  "faq": [
+    [
+      "Can I reuse footage from Regeneration (1915) in my own project?",
+      "Yes, the 1915 picture is in the US public domain because its term has expired. Do not carry over a modern score such as Philip Carli's, or other material added by a later edition, without permission. This answer covers US rights only."
+    ],
+    [
+      "Can I adapt the story into something new?",
+      "The 1903 book My Mamie Rose and the 1908 stage version behind the film are also out of US copyright, so you can adapt the story. Material first written for later editions or retellings is separate. Trademark status has not been determined."
+    ]
+  ]
+}
