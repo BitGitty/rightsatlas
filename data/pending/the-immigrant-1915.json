@@ -1,0 +1,106 @@
+{
+  "id": "the-immigrant-1915",
+  "title": "The Immigrant",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released 20 December 1915. US works first published before 1931 are in the public domain by expiry of copyright, so this holds whether or not the copyright was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists a copyright of 8 December 1915 to Jesse L. Lasky Feature Play Company, Incorporated (LU7165), and release on 20 December 1915. The registration was not checked against the Catalog of Copyright Entries itself.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/I/Immigrant1915.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, and the pages consulted identify no original score or cue sheet. Any music added to a later presentation would need to be cleared separately.",
+          "source": "Wikipedia, The Immigrant (1915 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Immigrant_(1915_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Marion Fairfax's scenario reached the public as part of the film released in December 1915, and that expression is out of copyright by term. The pages consulted do not say whether the scenario drew on an earlier work.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the scenario to Marion Fairfax.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/I/Immigrant1915.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out, and the pages consulted mention no active mark tied to this film.",
+          "source": "Wikipedia, The Immigrant (1915 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Immigrant_(1915_film)"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration or modern edition was identified. Wikipedia describes the film as lost, while Silent Era gives its survival status as unknown.",
+          "source": "Wikipedia, The Immigrant (1915 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Immigrant_(1915_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1942,
+      1943
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1942 (Vol. 15): check the motion-picture renewal lists for “The Immigrant”. Renewal status does not change the public-domain result.",
+        "url": "https://archive.org/details/catalogofcopyrig15libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1943 (Vol. 16): check the motion-picture renewal lists for “The Immigrant”. Renewal status does not change the public-domain result.",
+        "url": "https://archive.org/details/catalogofcopyrig161libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "This The Immigrant is the Jesse L. Lasky Feature Play Company drama released through Paramount on 20 December 1915, directed by George Melford from a scenario by Marion Fairfax. Valeska Suratt plays Masha, a young Russian immigrant who is protected on the voyage over by an engineer, David Harding (Thomas Meighan), and later works as a maid for the political boss J.J. Walton (Theodore Roberts). The story runs from a steamship to a plot against a dam in Arizona, which gives a writer a melodrama of immigration and political rivalry whose 1915 copyright has expired.\n\nThe trap is the title. Charlie Chaplin's The Immigrant is a different work, a short distributed by Mutual and released on 17 June 1917, so check that any footage, stills or music found under that name do not come from the Chaplin film. Finding the Melford film itself is the harder problem: Wikipedia calls it lost and Silent Era lists its survival as unknown. The expired copyright covers the film and its scenario as released, but it does not supply a copy, and it does not clear music or other material added by someone later.",
+  "faq": [
+    [
+      "Can I reuse The Immigrant (1915)?",
+      "The 1915 film and the story as it appears in it are in the US public domain because the term has expired. We identified no original score and did no trademark search, so those layers remain undetermined. We also found no copy to reuse."
+    ],
+    [
+      "Is this the Charlie Chaplin film?",
+      "No. Chaplin's The Immigrant is a 1917 short distributed by Mutual. The 1915 film is George Melford's drama starring Valeska Suratt, made by the Lasky company and released through Paramount."
+    ]
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "id": "hypocrites-1915",
+  "title": "Hypocrites",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was copyrighted in 1914 and released in 1915. Both dates are before 1931, and works first published in the US before 1931 are in the public domain through copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era's listing reads: '© 30 September 1914 by Bosworth, Incorporated [LU3460]. Released 20 January 1915.'",
+          "source": "Silent Era, Progressive Silent Film List: Hypocrites",
+          "url": "https://silentera.com/PSFL/data/H/Hypocrites1915.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The silent images are free, but music added to modern copies is separate. Silent Era's home video listing credits Jon C. Mirsalis with the music on Kino's 2008 DVD and Ben Model with the music on the 2018 Kino Classics Blu-ray.",
+          "source": "Silent Era, Hypocrites home video review",
+          "url": "https://silentera.com/video/hypocritesHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "One Internet Archive upload states: 'Music composed and copyrighted by Edward Rolf Boensnes.'",
+          "source": "Internet Archive item metadata, Hypocrites_201608",
+          "url": "https://archive.org/metadata/Hypocrites_201608"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Works first published in the US before 1931 are in the public domain through copyright expiration. The film was copyrighted in 1914 and released in 1915.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era's listing reads 'Scenario by Lois Weber.' It also gives the 30 September 1914 copyright [LU3460] and the 20 January 1915 release.",
+          "source": "Silent Era, Progressive Silent Film List: Hypocrites",
+          "url": "https://silentera.com/PSFL/data/H/Hypocrites1915.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's 2026 Public Domain Day page states that works from 1930 are open to all. This film is older. Cornell's guide could not be re-fetched on 28 December 2026.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2026",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2026/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino released the film on DVD in 2008 and on DVD and Blu-ray in 2018. Silent Era reports that the 2018 Blu-ray was mastered from an archival 35mm print held by the Library of Congress. The 2008 DVD and 2018 Blu-ray carry modern music, which is separate from the 1915 picture.",
+          "source": "Silent Era, Hypocrites home video review",
+          "url": "https://silentera.com/video/hypocritesHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1941,
+      1942
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1941, Dramatic Compositions and Motion Pictures, includes renewals (search “Hypocrites”, ~1941, 1942)",
+        "url": "https://archive.org/details/catalogofcopyrig141libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1942, Dramatic Compositions and Motion Pictures, includes renewals (search “Hypocrites”, ~1941, 1942)",
+        "url": "https://archive.org/details/catalogofcopyrig15libr"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/silent-hypocrites",
+      "label": "Hypocrites (Lois Weber, 1915), about 49 minutes; check the source and rights of any audio before reuse",
+      "quality": "640x480 upload"
+    },
+    {
+      "url": "https://archive.org/details/Hypocrites1915",
+      "label": "Hypocrites (1915), about 49 minutes; check the source and rights of any audio before reuse",
+      "quality": "480x360 MP4"
+    }
+  ],
+  "editorial": "Lois Weber wrote and directed Hypocrites for Bosworth, Inc., and Paramount distributed it, with a release date of 20 January 1915. Courtenay Foote plays Gabriel, the ascetic, Myrtle Stedman plays the woman, and Margaret Edwards plays Truth. Dal Clawson and George W. Hill photographed it. For a creator, it offers early feature filmmaking by a woman director, allegorical drama and a film whose nudity drew censorship trouble, including, according to Wikipedia, a ban in Ohio.\n\nThe 1915 images and Weber's scenario are free to reuse in the US: Bosworth copyrighted the film on 30 September 1914 (LU3460), and that term has run out. The trap is the soundtrack. Jon C. Mirsalis and Ben Model are credited with music on Kino editions, and an Internet Archive upload carries music that Edward Rolf Boensnes claims as their copyrighted composition. Take the picture without the modern music, or license the music.",
+  "faq": [
+    [
+      "Can I use footage from Hypocrites in my own project?",
+      "Yes, the original 1915 picture is in the US public domain. Remove any modern score unless you have permission for it, and do not assume that new material on a disc edition is free. Circumventing a disc's access controls to copy it can also violate the DMCA (17 U.S.C. 1201). This answer covers US copyright only."
+    ]
+  ]
+}
