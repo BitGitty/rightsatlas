@@ -1,0 +1,103 @@
+{
+  "id": "boom-town-1940",
+  "title": "Boom Town",
+  "year": 1940,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1967 Motion Pictures volume lists under renewal registrations (printed p. 108): BOOM TOWN, a photoplay in thirteen reels by Loew's; renewed 8 August 1967 by Metro-Goldwyn-Mayer, Inc. (PWH), R415501. The OCR garbles the original date and number as '5AughO; 19868'; title, reel count and claimant match the 5 August 1940 registration LP9868. An automated title-and-date search can miss the entry because of this garbling.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1967",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        },
+        {
+          "type": "registration",
+          "note": "BOOM TOWN, Loew's Inc., 13 reels, sound, black and white; © Loew's Inc., 5 August 1940, LP9868.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1940-1949",
+          "url": "https://archive.org/details/Motionpict19401949librrich0010"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed is protected for 95 years after publication, through the end of the calendar year. For this 1940 film, protection runs through 31 December 2035.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The catalog entry describes a sound film and credits the music score to Franz Waxman. The recorded soundtrack is part of the renewed film. No separate registrations or renewals for individual musical compositions were checked.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1940-1949",
+          "url": "https://archive.org/details/Motionpict19401949librrich0010"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on a story by James Edward Grant.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1940-1949",
+          "url": "https://archive.org/details/Motionpict19401949librrich0010"
+        },
+        {
+          "type": "research_note",
+          "note": "The August 1939 issue of Cosmopolitan (v. 107 no. 2), identified elsewhere as the month Grant's 'A Lady Comes to Burkburnett' appeared, is listed among renewed issues. No separate renewal of the story was checked, and whether the issue renewal covers it was not established.",
+          "source": "The Online Books Page, copyright information for Cosmopolitan",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/cinfo/cosmopolitan"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1967,
+      1968,
+      1969
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1967 — the volume listing renewal R415501",
+        "url": "https://archive.org/details/catalogofc19673211213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1940-1949 — original registration LP9868",
+        "url": "https://archive.org/details/Motionpict19401949librrich0010"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Boom Town is Metro-Goldwyn-Mayer's 1940 feature directed by Jack Conway and produced by Sam Zimbalist, with Clark Gable, Spencer Tracy, Claudette Colbert and Hedy Lamarr. John Lee Mahin wrote the screenplay from a story by James Edward Grant, and Franz Waxman wrote the score. That line-up is the draw for anyone cutting a documentary or video essay on MGM or its stars, but the film is not free to reuse. Loew's Inc. registered it on 5 August 1940 (LP9868), and Metro-Goldwyn-Mayer, Inc. renewed it on 8 August 1967 (R415501). The US term runs through the end of 2035.\n\nThe trap is a renewal that is easy to miss. In the scanned text of the 1967 Catalog of Copyright Entries, the original date and registration number are garbled, so a search for the title beside a 1940 date can come up empty. Finding the film posted on the Internet Archive does not change its status either. Clips, frames and soundtrack excerpts need permission from the current rights holder unless your use qualifies as fair use.",
+  "faq": [
+    [
+      "Is Boom Town (1940) in the public domain?",
+      "No. Its copyright was renewed on 8 August 1967 under number R415501, and the US term runs through 31 December 2035. It is due to enter the public domain on 1 January 2036."
+    ],
+    [
+      "Can I use a clip or the music from a copy I found online?",
+      "Not on the strength of public-domain status. The picture and recorded soundtrack belong to a renewed film, so get permission from the current rights holder or assess carefully whether your use is fair use."
+    ]
+  ]
+}
