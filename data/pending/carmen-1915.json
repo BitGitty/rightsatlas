@@ -1,0 +1,108 @@
+{
+  "id": "carmen-1915",
+  "title": "Carmen",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Cecil B. DeMille's Carmen was registered on 4 October 1915 and released that year. US works registered or first published before 1931 are in the public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: 'CARMEN. © 1915. Founded on the story by Prosper Mérimée.' Claimant Jesse L. Lasky Feature Play Co., Inc. (William C. DeMille, author), 4 October 1915, LU6539. The same volume separately lists a Fox Film Corp. Carmen produced by Raoul A. Walsh (1 November 1915, LP6838), which is a different film.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era's film listing records a 1915 music score prepared under the supervision of S.L. Rothapfel.",
+          "source": "Silent Era, Carmen (1915)",
+          "url": "https://silentera.com/PSFL/data/C/Carmen1915-1.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era describes the 2006 VAI release as using a score based on Hugo Riesenfeld's original adaptation of Bizet, conducted by Gillian Anderson and performed by the London Philharmonic Orchestra. It lists a 2017 Flicker Alley release with a score arranged and conducted by Timothy Brock, performed by the Olympia Chamber Orchestra. The age of the film and of Bizet's music does not free these modern arrangements and recordings.",
+          "source": "Silent Era, Carmen (1915) home video",
+          "url": "https://silentera.com/video/carmen1915-1HV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is founded on Prosper Mérimée's novella of 1845. Bizet's opera dates from 1875. Both are long before 1931, and works published before then, in the US or abroad, are generally in the US public domain.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Accounts differ on the opera rights. Matthew Lipson's essay says Bizet's estate still held the opera copyright, that the Mérimée novella was initially used as the basis for the screenplay, and that Lasky was forced to acquire the rights to the opera. Wikipedia's article on the film instead says the libretto was under copyright, so DeMille had the scenario based on the public domain novella.",
+          "source": "San Francisco Silent Film Festival, Carmen",
+          "url": "https://silentfilm.org/carmen/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2006 VAI edition (originally prepared in 1997) is a color-tinted and color-toned transfer from DeMille's personal 35mm nitrate print, probably a 1918 rerelease print, held by George Eastman Museum, with a newly performed score. The 2017 Flicker Alley edition was mastered from archival print elements and carries Timothy Brock's score. Added music and other new material can be protected.",
+          "source": "Silent Era, Carmen (1915) home video",
+          "url": "https://silentera.com/video/carmen1915-1HV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1942,
+      1943,
+      1944
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Online Books Page, Catalog of Copyright Entries: find the printed 1942–1944 renewal listings and search them by hand (a renewal does not affect this 1915 film's status)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/CarmenCBD",
+      "label": "Carmen (Cecil B. DeMille, 1915) on the Internet Archive",
+      "quality": "About 56 minutes, black-and-white, labelled silent. The source print is not identified. The file list includes an MP3 of unidentified origin, so do not assume any audio is free to reuse."
+    }
+  ],
+  "editorial": "Carmen is Cecil B. DeMille's 1915 feature for the Jesse L. Lasky Feature Play Company, distributed by Paramount, with opera star Geraldine Farrar in the title role and Wallace Reid as Don José. William C. de Mille wrote the scenario and Alvin Wyckoff photographed it, with additional photography by Charles Rosher. Its copyright was registered on 4 October 1915 as LU6539 and has since expired, which leaves the original images open to filmmakers who want a silent-era Carmen to cut, remix or screen.\n\nThe trap is the music. A film with an opera star and a famous operatic title invites you to lift picture and sound together, but editions such as VAI's and Flicker Alley's carry modern performances that did not expire with the 1915 film. Take the images and supply your own audio. Check which film you have, too: Fox registered its own five-reel Carmen, produced by Raoul A. Walsh, less than a month after Lasky's registration.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1915 DeMille Carmen commercially?",
+      "Yes, the original 1915 picture is in the US public domain because its term has expired. That does not cover music or other new material added to a modern edition, and this answer addresses US copyright only."
+    ],
+    [
+      "Can I use the music on a DVD or online copy?",
+      "Not without checking where it came from. The VAI and Flicker Alley editions use modern performances, and an unlabelled soundtrack on an online upload has no established rights status. Bizet's compositions are old enough to be free in the US, so you can make or license your own recording."
+    ]
+  ]
+}
