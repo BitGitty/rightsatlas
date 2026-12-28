@@ -1,0 +1,111 @@
+{
+  "id": "some-came-running-1958",
+  "title": "Some Came Running",
+  "year": 1958,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office record RE0000279860, a motion picture renewal dated 6 January 1986: 'Some came running. By Loew's, Inc. & Sol. C. Siegel Productions, Inc.' It renews LP0000012675, dated 9 December 1958. The claimants are M G M/U A Entertainment Company and Sol C. Siegel Productions, Inc. To check it, search the record number at the cited catalog.",
+          "source": "US Copyright Office public records, RE0000279860",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works published from 1931 through 1963 with notice and a renewed copyright a term of 95 years after publication, running to the end of the calendar year. For this 1958 film, protection lasts through 31 December 2053.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The recorded soundtrack is part of this sound film, whose copyright was renewed under RE0000279860. No separate search was made for renewals of the individual songs or score compositions.",
+          "source": "US Copyright Office public records, RE0000279860",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "research_note",
+          "note": "TCM credits the music to Elmer Bernstein and Jimmy Van Heusen, and says Van Heusen wrote the song 'To Love and Be Loved' with Sammy Cahn.",
+          "source": "TCM article on Some Came Running",
+          "url": "https://www.tcm.com/articles/18779/some-came-running"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office record RE0000267455, dated 5 December 1985, renews James Jones's novel 'Some came running' (original registration A309739, dated 4 November 1957). The claimants are Gloria Jones, James Anthony Phillipe Jones and Kaylie Anne Jones. On a 95-year term counted from 1957, the novel is protected through 31 December 2052.",
+          "source": "US Copyright Office public records, RE0000267455",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title or characters.",
+          "source": "RightsAtlas research",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review of the 2021 Warner Archive Blu-ray describes a 1080p master sourced from a 4K scan of the original camera negative. No finding was made on whether that transfer adds separately protectable material. The underlying film is still under copyright in any case.",
+          "source": "Geek Vibes Nation Blu-ray review",
+          "url": "https://geekvibesnation.com/some-came-running-blu-ray-review-frank-sinatra-delivers-one-of-his-best-performances-in-blistering-melodrama"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1985,
+      1986,
+      1987
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Some Came Running”, ~1985, 1986, 1987)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Some Came Running is Vincente Minnelli's film of James Jones's novel, produced by Sol C. Siegel from a screenplay by John Patrick and Arthur Sheekman, with Frank Sinatra and Shirley MacLaine. Most of it was filmed in Madison, Indiana. It drew five Oscar nominations, including for MacLaine, Arthur Kennedy and Martha Hyer, and won none. Its carnival sequence, where Minnelli and Sinatra clashed over a Ferris wheel, is a natural draw for video essayists and documentary makers.\n\nThe film is not free to reuse. Its 1958 copyright was renewed in January 1986, which carries it through 2053. Jones's novel was renewed separately by Gloria Jones, James Anthony Phillipe Jones and Kaylie Anne Jones, so a remake or stage version raises rights in the book as well as the film. The novel's term ends a year before the film's, but its expiry would not release Minnelli's images, the screenplay's additions or the soundtrack.",
+  "faq": [
+    [
+      "Can I use clips from Some Came Running in my own video?",
+      "Not as public domain material. The film's copyright was renewed (RE0000279860) and runs through 31 December 2053. You need permission from the rights holder, or a use that qualifies as fair use, which depends on the facts of your project."
+    ],
+    [
+      "If I adapt James Jones's novel instead of the movie, is that free?",
+      "No. The novel's copyright was renewed in 1985 (RE0000267455) and runs through 31 December 2052. A new adaptation needs permission from whoever controls the book's rights, and borrowing anything original to the 1958 film needs clearance for the film too."
+    ]
+  ]
+}
