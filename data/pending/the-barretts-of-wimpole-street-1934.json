@@ -1,0 +1,109 @@
+{
+  "id": "the-barretts-of-wimpole-street-1934",
+  "title": "The Barretts of Wimpole Street",
+  "year": 1934,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal section, July-December 1961: 'THE BARRETTS OF WIMPOLE STREET, a photoplay in eleven reels by Metro-Goldwyn-Mayer Corp. © 28Aug34; L4940. Metro-Goldwyn-Mayer, Inc. (PWH); 29Aug61; R281164.'",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1961",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright is protected for 95 years from publication. For a 1934 registration, the term runs through 31 December 2029, and the film enters the US public domain on 1 January 2030.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's copyright was renewed as R281164. The entry describes a photoplay and does not mention music separately; the recorded soundtrack is treated here as sharing the film's protected status.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1961",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Herbert Stothart. No separate registration or renewal for individual music cues was searched.",
+          "source": "Wikipedia, The Barretts of Wimpole Street (1934 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Barretts_of_Wimpole_Street_(1934_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Rudolf Besier's play, published in the US in 1930. Works published before 1931 are in the US public domain by expiry of term; a 1930 publication became free on 1 January 2026. This covers the play only, not new dialogue, scenes or other material added for the 1934 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The Best Plays of 1930-31 prints the notice for The Barretts of Wimpole Street: copyright 1930 by Rudolf Besier; copyright and published 1930 by Little, Brown & Co., Boston.",
+          "source": "The Best Plays of 1930-31",
+          "url": "https://archive.org/details/bestplaysof1930100mant"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark database search was carried out for the title or characters.",
+          "source": "RightsAtlas research",
+          "url": "https://www.uspto.gov/trademarks/search"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration search was carried out. The cited renewal supports only the statement that the underlying 1934 film is still protected.",
+          "source": "Catalog of Copyright Entries, 1961 renewal of the 1934 film",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1961,
+      1962,
+      1963
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1961, Parts 12-13: see the July-December renewal registrations for R281164",
+        "url": "https://archive.org/details/catalogofcopyr3151213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Metro-Goldwyn-Mayer's The Barretts of Wimpole Street casts Norma Shearer as Elizabeth Barrett, Fredric March as Robert Browning and Charles Laughton as Edward Moulton-Barrett. Sidney Franklin directed for producer Irving Thalberg, from a screenplay by Ernest Vajda, Claudine West and Donald Ogden Stewart. MGM renewed the copyright on 29 August 1961 (R281164), so the film stays protected in the US until 1 January 2030, and we treat its recorded soundtrack the same way.\n\nThe trap is the gap between the play and the picture. Rudolf Besier's play, published by Little, Brown in 1930, has been in the US public domain since 1 January 2026, so a new staging, script or screen adaptation can be built from Besier's text. That freedom does not extend to MGM's frames, the performances, the Herbert Stothart-credited music on the track, or anything the screenwriters added. Work from a copy of the play, not from a transcript of the film.",
+  "faq": [
+    [
+      "Can I use clips from the 1934 film in my own video?",
+      "Not as public-domain material. The film's copyright was renewed in 1961 and runs through the end of 2029. Before 2030 you need permission from the rights holder or a use that qualifies as fair use."
+    ],
+    [
+      "Can I adapt the story of Elizabeth Barrett and Robert Browning as Besier told it?",
+      "Yes in the US, if you work from Rudolf Besier's 1930 play, which is now public domain there. Do not borrow dialogue, scenes or design that first appeared in MGM's film, and check the play's status separately for use outside the US."
+    ]
+  ]
+}

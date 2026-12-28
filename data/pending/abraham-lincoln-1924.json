@@ -1,0 +1,103 @@
+{
+  "id": "abraham-lincoln-1924",
+  "title": "Abraham Lincoln",
+  "year": 1924,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released in the US in 1924 (New York premiere 21 January 1924, general release 2 February 1924). US works published before 1931 are in the public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists the film as The Dramatic Life of Abraham Lincoln, retitled Abraham Lincoln for general release, with a copyright of 2 May 1924, LP20136, apparently to Rockett-Lincoln Film Company (the listing marks the claimant as uncertain). It gives the US rights status as public domain.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/D/DramaticLifeOfAbrahamL1924.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a silent film. Wikipedia's infobox credits music to Joseph Carl Breil; no particular score or recording was examined for this entry. Music or a recording added to a modern copy has its own rights status, separate from the 1924 pictures, and needs to be cleared on its own.",
+          "source": "Wikipedia, Abraham Lincoln (1924 film)",
+          "url": "https://en.wikipedia.org/wiki/Abraham_Lincoln_(1924_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The story and scenario by Frances Marion, as told in the 1924 film, share the expired term of a work published in 1924. The subject is the life of Abraham Lincoln, and the sources consulted name no earlier literary work as the basis.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Frances Marion is credited with the story and screenplay.",
+          "source": "Wikipedia, Abraham Lincoln (1924 film)",
+          "url": "https://en.wikipedia.org/wiki/Abraham_Lincoln_(1924_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era reports incomplete material at the National Film and Sound Archive in Australia (about two reels of color-tinted and color-toned 35mm nitrate positive, plus a preservation duplicate negative, an access positive and a 16mm reduction access positive) and a fragmentary 35mm positive at the Library of Congress. No commercial restoration or home video edition was identified in the pages consulted.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/D/DramaticLifeOfAbrahamL1924.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1951 (Online Books Page) — open the Motion Pictures and Filmstrips volumes and check the renewal listings for “Abraham Lincoln” and “The Dramatic Life of Abraham Lincoln”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1951r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1952 (Online Books Page) — check the Motion Pictures and Filmstrips renewal listings for both titles",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "US Copyright Office public records (covers registrations and renewals from 1978 onward, so it will not show a renewal filed in 1951–1952)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Al and Ray Rockett's Abraham Lincoln, directed by Phil Rosen from a Frances Marion script, stars George A. Billings as Lincoln and Ruth Clifford as Ann Rutledge. It premiered in New York on 21 January 1924 as The Dramatic Life of Abraham Lincoln at 15 reels, went into release through Associated First National at 12 reels under the shorter title, and won Photoplay magazine's Medal of Honor for 1924.\n\nThe 1924 pictures and story are out of US copyright by age, but finding them is the hard part. The feature is considered lost as a whole, with incomplete material reported at Australia's National Film and Sound Archive and the Library of Congress. Check which film you actually have: a separate Phonofilm short about Lincoln, starring Frank McGlynn Sr., is easy to confuse with this one. Any music attached to a modern copy of the footage needs its own clearance.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1924 Abraham Lincoln in my own project?",
+      "The original 1924 pictures are in the US public domain because their term has expired. That does not cover music or other new material added to a later copy, and this entry has not determined the status outside the United States or any trademark question."
+    ],
+    [
+      "Is there a complete copy I can download?",
+      "None was found for this entry. Silent Era describes the film as presumed lost, with incomplete prints at the National Film and Sound Archive and a fragment at the Library of Congress."
+    ]
+  ]
+}
