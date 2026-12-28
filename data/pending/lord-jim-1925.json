@@ -1,0 +1,99 @@
+{
+  "id": "lord-jim-1925",
+  "title": "Lord Jim",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Lord Jim is a 1925 US film. US works from 1925 entered the public domain on 1 January 2021.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2021",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2021/"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a copyright of 14 December 1925 by Famous Players-Lasky Corporation, LP22118. This registration was not checked against the Catalog of Copyright Entries itself. The expiry result is the same for any 1925 date.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/L/LordJim1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. Music added by a later performer or publisher is separate from the 1925 images and can be protected. For example, a Cinemateca Portuguesa screening on 3 March 2025 had live music by Daniel Schvetz.",
+          "source": "Cinemateca Portuguesa programme notes",
+          "url": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/2025-03-03_LORD-JIM-Vctor-Fleming_1.pdf"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts Joseph Conrad's novel Lord Jim, published in 1900. Works from 1925 and earlier are in the US public domain.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2021",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2021/"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg distributes Conrad's novel as public domain in the USA. The summary on its page says the novel was originally serialized from 1899 to 1900.",
+          "source": "Project Gutenberg eBook 5658",
+          "url": "https://www.gutenberg.org/ebooks/5658"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A Library of Congress 35mm print with English intertitles was programmed by Cinemateca Portuguesa in March 2025. No restoration with new copyrightable material was identified, and no trademark or restoration clearance is implied.",
+          "source": "Cinemateca Portuguesa programme notes",
+          "url": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/2025-03-03_LORD-JIM-Vctor-Fleming_1.pdf"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1952: check the renewal listings by hand (January–June from p. 67, July–December from p. 149)",
+        "url": "https://archive.org/details/catalogofcopyrig361213lib"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1953: check the renewal listings by hand (January–June from p. 71, July–December from p. 125)",
+        "url": "https://archive.org/details/catalogofcopyrig371213lib"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Victor Fleming directed this Famous Players-Lasky adaptation of Joseph Conrad's novel for Paramount release in 1925, years before his work on The Wizard of Oz and Gone with the Wind. Percy Marmont plays Jim, with Shirley Mason as Jewel, Noah Beery as Captain Brown and Raymond Hatton as Cornelius. Duke Kahanamoku, who had appeared in Fleming's Adventure earlier in 1925, plays Tamb Itam. George C. Hull wrote the scenario, and Faxon Dean photographed the film.\n\nThe 1925 picture and Conrad's 1900 novel are both out of US copyright, which leaves a silent sea-and-river adventure open to re-editing, excerpting and new accompaniment. The trap is borrowing more than that. Music recorded or composed for a modern presentation has its own rights, and Richard Brooks's 1965 Lord Jim is a separate film that the 1925 expiry does not touch. Getting material is also a practical problem: a 35mm print is held by the Library of Congress, and our Internet Archive title search of movie items turned up no copy of the silent version.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1925 Lord Jim and add my own music?",
+      "Yes for the 1925 images in the United States, because their copyright term has expired. Use music you wrote or have licensed, and do not lift the accompaniment from someone else's presentation. Check any added titles or other new material on the copy you use, and note that trademark status has not been determined."
+    ],
+    [
+      "Does this let me use the 1965 Lord Jim as well?",
+      "No. The 1965 film directed by Richard Brooks is a different work. You may adapt Conrad's novel afresh, but that does not give you the 1965 film's footage, music or newly written material."
+    ]
+  ]
+}

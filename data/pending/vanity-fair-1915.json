@@ -1,0 +1,118 @@
+{
+  "id": "vanity-fair-1915",
+  "title": "Vanity Fair",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US works published before 1931 are in the public domain through expiry of copyright. The film was released on 6 October 1915, so its public-domain status does not depend on whether it was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a release date of 6 October 1915, a copyright registration of 25 September 1915 by Thomas A. Edison, Incorporated (LP6496), seven reels (6,642 feet), and a surviving print. The original catalog entry for the registration was not checked.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/V/VanityFair1915.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No specific score for this film was identified or cleared. The age of the 1915 picture does not clear music added to a modern copy, which can carry its own copyright.",
+          "source": "RightsAtlas research",
+          "url": "https://silentera.com/PSFL/data/V/VanityFair1915.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era credits the scenario to Charles Sumner Williams and Eugene Nowland, from the novel Vanity Fair by William Makepeace Thackeray.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/V/VanityFair1915.html"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Thackeray's 1847–1848 novel is out of US copyright, as works published before 1931 are in the public domain through expiry of copyright.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The Victorian Web chronology dates the serialization of Vanity Fair to 1847–1848, with publication in 1848.",
+          "source": "The Victorian Web, Thackeray chronology",
+          "url": "https://victorianweb.org/authors/wmt/chron.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title Vanity Fair. Expiry of the film's copyright does not settle whether the words can be used as branding on goods or services.",
+          "source": "RightsAtlas research",
+          "url": "https://silentera.com/PSFL/data/V/VanityFair1915.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration with new material was confirmed. The Internet Archive item is a short preview that points to another site for the whole film. Any music, new titles or other additions on a modern copy need to be checked separately.",
+          "source": "Internet Archive item VanityFair_201409",
+          "url": "https://archive.org/details/VanityFair_201409"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1942,
+      1943
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Dramatic Compositions and Motion Pictures, 1942: check the list of motion picture renewals for “Vanity Fair”",
+        "url": "https://archive.org/details/catalogofcopyrig15libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Dramatic Compositions and Motion Pictures, 1943: check the list of motion picture renewals for “Vanity Fair”",
+        "url": "https://archive.org/details/catalogofcopyrig161libr"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/VanityFair_201409",
+      "label": "Vanity Fair (1915) on the Internet Archive: short preview, not the whole film",
+      "quality": "Preview only, about 3 minutes, 640x480"
+    }
+  ],
+  "editorial": "Thomas A. Edison, Incorporated made this seven-reel Vanity Fair with Mrs. Fiske (Minnie Maddern Fiske) as Becky Sharp, a part Fiske had played on stage in Langdon Mitchell's Becky Sharp in 1899. Eugene Nowland directed, and some accounts also credit Charles Brabin. Shirley Mason, billed as Leonie Flugrath, plays Becky as a child. Kleine-Edison Feature Service released it on 6 October 1915. For a creator, it offers a record of a noted stage performer returning to a famous role in a screen version of Thackeray's novel.\n\nThe 1915 picture and the novel behind it are out of US copyright, and the film's status does not depend on whether it was renewed. The practical trap is the copy you take material from. The Internet Archive item is only a preview of about three minutes and sends viewers elsewhere for the full film. Music or other material added to a modern copy is not cleared by the age of the original, so use the silent images and supply music you have rights to. Trademark use of the title has not been checked.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1915 Vanity Fair?",
+      "The original 1915 picture is in the US public domain because its term has expired. That does not cover music or other new material added to a later copy, and the title has not been checked for trademark issues."
+    ],
+    [
+      "Is the full film available from the Internet Archive link?",
+      "No. That item is a short preview. Silent Era reports that a print exists, and Wikipedia states that the film is preserved in the Library of Congress collection."
+    ]
+  ]
+}
