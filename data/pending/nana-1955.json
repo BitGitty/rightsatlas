@@ -1,0 +1,150 @@
+{
+  "id": "nana-1955",
+  "title": "Nana",
+  "year": 1955,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "17 U.S.C. 104A restores copyright in eligible foreign works for the remainder of the term they would otherwise have had in the US. Among its conditions, the work must not be in the public domain in its source country through expiration of its term of protection, and it must have been first published in an eligible country and not published in the US during the 30 days following that publication. For source countries in the Berne Convention or WTO on 1 January 1996, that is the date of restoration.",
+          "source": "17 U.S.C. 104A (Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "For a copyright in its first term on 1 January 1978, US law provides a 28-year first term and a 67-year renewal term, 95 years in total. Under 17 U.S.C. 305 these terms run to the end of the calendar year. Applied to a 1955 publication restored under 104A, this gives a term through the end of 2050.",
+          "source": "17 U.S.C. 304 (Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        },
+        {
+          "type": "research_note",
+          "note": "French protection had not expired by 1 January 1996. Before the 1997 change, most works were protected for the author's life plus 50 years, so a 1955 film whose authors were alive at release was still within term. The term for most works was later extended to life plus 70 years.",
+          "source": "Wikipedia, Copyright law of France",
+          "url": "https://en.wikipedia.org/wiki/Copyright_law_of_France"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the French theatrical release date of Nana (visa 9216) as 26 July 1955.",
+          "source": "CNC, visas et classification",
+          "url": "https://www.cnc.fr/professionnels/visas-et-classification/9216"
+        },
+        {
+          "type": "research_note",
+          "note": "An auction listing for a still from the film says it was released in the US in 1957, about two years after the French release and well outside the 30-day window. This is a secondary source that gives no month or day. Theatrical release dates are a guide only, and no search for other early US distribution of copies was made.",
+          "source": "eMoviePoster auction archive",
+          "url": "https://www.emovieposter.com/agallery/archiveitem/7776446.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office recordation V8003P869, recorded 17 June 1997: a GATT Notice of Intent to Enforce a restored copyright for the motion picture \"Nana\", author statement Christian-Jaque, owner Les Productions J. Roitfeld of Paris, filed for all rights. The record's date of first publication field reads 19 December 1997, which is after the recordation date and does not match the 1955 release.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V8003P869&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "Keyword searches of the online public records, run on 28 December 2026: \"nana roitfeld\" and \"nana christian-jaque\" each returned only V8003P869 and no renewal registration. The Copyright Office lists its Copyright Public Records System as covering 1898-1945 and 1978 to the present (https://www.copyright.gov/public-records/), which includes the 1982-1984 renewal years. These two queries are not an exhaustive renewal search.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=nana%20roitfeld&field_type=keyword"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "US law defines a motion picture to include its accompanying sounds, so the soundtrack as part of the film follows the film's restored status. The underlying music may also carry its own rights, which need separate clearance.",
+          "source": "17 U.S.C. 101 (Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/101"
+        },
+        {
+          "type": "research_note",
+          "note": "Music credited to Georges Van Parys.",
+          "source": "Wikipedia, Nana (1955 film)",
+          "url": "https://en.wikipedia.org/wiki/Nana_(1955_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Émile Zola's novel Nana, published in 1880. A work published before 1931 is in the US public domain. This covers Zola's novel, not the 1955 screenplay or any later translation.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives 1880 as the publication date, with book publication by Charpentier in February 1880.",
+          "source": "Wikipedia, Nana (novel)",
+          "url": "https://en.wikipedia.org/wiki/Nana_(novel)"
+        },
+        {
+          "type": "research_note",
+          "note": "French text of Zola's Nana, marked public domain in the USA.",
+          "source": "Project Gutenberg eBook 5250",
+          "url": "https://www.gutenberg.org/ebooks/5250"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Restoration lead, unconfirmed: a search-result summary of the film's IMDb trivia reports a 2K restoration by Mikros Image with support from the CNC. The IMDb page itself was not read, and no restoration date or release was identified. This needs confirmation from the CNC, a rights holder or the laboratory. Any new material in a restoration may raise separate rights questions.",
+          "source": "IMDb (seen only as a search-result summary)",
+          "url": "https://www.imdb.com/title/tt0047265/"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists the 1955 Christian-Jaque film in a 2K digital format (\"numérique 2K\"). The page does not mention a restoration, so the listing alone does not show that one was done.",
+          "source": "La Filmothèque du Quartier Latin",
+          "url": "https://lafilmotheque.fr/films/nana/"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists no DVD or Blu-ray release date. Web searches on 28 December 2026 found no restored Blu-ray of the 1955 film. This does not establish that none exists.",
+          "source": "AlloCiné",
+          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=3672.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Nana”, ~1982, 1983, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Christian-Jaque's Nana is a French-Italian adaptation of Zola with Martine Carol in the title role opposite Charles Boyer, produced by Les Productions Jacques Roitfeld with Cigno Film. It was shot in Eastmancolor at the Billancourt studios in Paris, with photography by Christian Matras, music by Georges Van Parys and a screenplay credited to Jean Ferry, Albert Valentin, Henri Jeanson and the director. For a creator, the attraction is a colour costume picture of the Second Empire built on a novel that is in the US public domain and open to fresh adaptation.\n\nThe trap is assuming that Zola's age, or a missing US renewal, frees this film. In June 1997 Les Productions J. Roitfeld recorded a notice with the US Copyright Office stating its intent to enforce a copyright in Nana restored under the Uruguay Round Agreements Act. On that footing the picture and its soundtrack should be treated as protected in the United States through 2050, while the 1880 novel remains free to use in the US.",
+  "faq": [
+    [
+      "Can I use clips from the 1955 Nana in my own video without permission?",
+      "Do not treat them as free. The film appears to have had its US copyright restored under URAA, and a notice of intent to enforce it was recorded in the name of Les Productions J. Roitfeld. Get a licence, or assess carefully whether your particular use qualifies as fair use."
+    ],
+    [
+      "Can I make my own adaptation of Nana?",
+      "Yes, in the US, if you work from Zola's 1880 novel in the original French or from a translation that is itself in the public domain. Do not borrow dialogue, scenes or plot changes that are new in the 1955 screenplay, and do not use the film's music or images."
+    ]
+  ]
+}
