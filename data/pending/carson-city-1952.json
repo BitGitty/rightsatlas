@@ -1,0 +1,91 @@
+{
+  "id": "carson-city-1952",
+  "title": "Carson City",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000012214, registered 1979-01-19, 'Carson City. By Warner Brothers Pictures, Inc.', claimant Warner Brothers, Inc. (PWH). It is the renewal of LP0000001710, originally registered 1952-05-15, with 1951 in the notice.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6909697"
+        },
+        {
+          "type": "research_note",
+          "note": "Circular 15A states that when the year in the notice is earlier than the actual publication date, the term is computed from the notice year. A renewed copyright of this period lasts 95 years. Counting from the 1951 notice, protection runs through the end of 2046.",
+          "source": "US Copyright Office, Circular 15A",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The music is credited to David Buttolph. The recorded soundtrack is part of the sound film and shares the status of the renewed motion picture. Separate registrations or renewals for individual music cues were not researched.",
+          "source": "TCM article on Carson City",
+          "url": "https://www.tcm.com/articles/160849/carson-city"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The story is credited to Sloan Nibley, and no earlier published source is named in the credits consulted. As expressed in the film, it is covered by the renewed motion picture copyright.",
+          "source": "TCM article on Carson City",
+          "url": "https://www.tcm.com/articles/160849/carson-city"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Carson City”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Carson City is a Warner Bros. Western in WarnerColor, directed by Andre de Toth and released in June 1952. Randolph Scott plays Silent Jeff Kincaid, with Raymond Massey and Lucille Norman, from a story by Sloan Nibley and with music by David Buttolph. For a creator it offers color Western footage with a well-known genre star, but it has to be licensed or used under an exception such as fair use.\n\nThe trap is in the dates. The Copyright Office record shows the film registered on May 15, 1952, with 1951 in its copyright notice, and renewed on January 19, 1979 as RE0000012214. A search limited to 1980, the usual place to look for a 1952 renewal, can miss it and wrongly suggest the copyright lapsed. The earlier notice year also sets the clock: protection is counted from 1951 and runs through the end of 2046.",
+  "faq": [
+    [
+      "Is Carson City (1952) in the public domain in the US?",
+      "No. Warner Brothers renewed the film's copyright on January 19, 1979 (RE0000012214, renewing LP0000001710). Because the notice is dated 1951, the 95-year term runs through the end of 2046."
+    ],
+    [
+      "Can I reuse the soundtrack or clips if I find a copy online?",
+      "An online copy does not give you permission. The picture and its recorded soundtrack are covered by the renewed film copyright, so reuse needs a license from the rights holder or a valid exception such as fair use."
+    ]
+  ]
+}
