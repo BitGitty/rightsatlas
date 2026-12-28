@@ -2640,3 +2640,7 @@
 {"date": "2026-12-28", "id": "billy-the-kid-1941", "result": "queued", "reasons": []}
 {"date": "2026-12-28", "id": "michel-strogoff-1936", "result": "queued", "reasons": []}
 {"date": "2026-12-28", "id": "trio-1950", "result": "queued", "reasons": []}
+{"date": "2026-12-28", "id": "gone-to-earth-1950", "result": "blocked", "reasons": ["fact-check: renewal_search.renewal_years and renewal_search.diy_links[0].label: The renewal years are given as 1978 and 1979. Gone to Earth is dated 6 November 1950, so its 28th year ran from November 1977 and, with the end-of-year extension, closed on 31 December 1978. A 1979 filing would have been too late for this film. 1979 is the window for The Wild Heart, whose underlying registration is dated 31 December 1951. The list also omits 1977, which the dossier's own evidence note says must be checked. -> Set renewal_years to [1977, 1978] and change the link label to search 1977 and 1978. Keep the caveat that the online records cover filings from 1978 onward, so 1977 filings need the Catalog of Copyright Entries or the card catalog."]}
+{"date": "2026-12-28", "id": "topaze-1936", "result": "queued", "reasons": []}
+{"date": "2026-12-28", "id": "sound-of-the-mountain-1954", "result": "queued", "reasons": []}
+{"date": "2026-12-28", "id": "the-savage-innocents-1960", "result": "queued", "reasons": []}
