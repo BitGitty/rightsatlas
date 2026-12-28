@@ -1,0 +1,111 @@
+{
+  "id": "chicago-1927",
+  "title": "Chicago",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Chicago is a US film released in late December 1927. Duke's Center for the Study of the Public Domain states that works from 1927 entered the US public domain on 1 January 2023, after a 95-year term. The page states the rule for 1927 works and was not seen to name this film.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the film's release date as 27 December 1927, with Frank Urson as director, Cecil B. DeMille as producer and Pathé Exchange as distributor.",
+          "source": "Wikipedia, Chicago (1927 film)",
+          "url": "https://en.wikipedia.org/wiki/Chicago_(1927_film)"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. The Flicker Alley edition carries a modern score compiled and arranged by Rodney Sauer and performed by the Mont Alto Motion Picture Orchestra. That music and its recording are separate from the 1927 picture and should not be reused without permission.",
+          "source": "Silent Era, home video review of Chicago (1927)",
+          "url": "https://silentera.com/video/chicagoHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Maurine Dallas Watkins's play Chicago, published in New York by Alfred A. Knopf in 1927. As a 1927 publication, its US term ended with 2022.",
+          "source": "Internet Archive library record for the 1927 Knopf edition of Chicago",
+          "url": "https://archive.org/details/chicago00watk"
+        },
+        {
+          "type": "research_note",
+          "note": "Yale's exhibition refers to the 1927 published script and says the play reached Broadway in December 1926 after a New Haven preview.",
+          "source": "Yale University Library, Firsts and Founders: Early Women in Drama at Yale",
+          "url": "https://onlineexhibits.library.yale.edu/s/ysd-early-women/page/writing"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Flicker Alley and Blackhawk Films Blu-ray presents a 2006 UCLA Film and Television Archive restoration. It adds a modern score and, as an extra, the 1950 documentary The Golden Twenties. New material on the disc can be protected separately from the 1927 picture.",
+          "source": "MovieZyng product page for the Flicker Alley Blu-ray",
+          "url": "https://www.moviezyng.com/chicago-blu-ray-phyllis-haver/810044717631?microstoreid=44"
+        },
+        {
+          "type": "research_note",
+          "note": "Reports that the Blu-ray was mastered from a 35mm nitrate print previously owned by Cecil B. DeMille, with the Sauer and Mont Alto score.",
+          "source": "Silent Era, home video review of Chicago (1927)",
+          "url": "https://silentera.com/video/chicagoHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954 renewals — open the Motion Pictures (Parts 12–13) listings for both halves of the year and look for “Chicago”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955 renewals — open the Motion Pictures (Parts 12–13) listings for both halves of the year and look for “Chicago”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/chicago_1927",
+      "label": "Chicago (1927) on the Internet Archive",
+      "quality": "MP4, 631×480"
+    }
+  ],
+  "editorial": "Chicago is the 1927 silent film of Maurine Dallas Watkins's play, with Phyllis Haver as Roxie Hart and Victor Varconi as her husband Amos. Frank Urson is the credited director, Cecil B. DeMille produced, Lenore J. Coffee wrote the screenplay and Pathé Exchange distributed it. Watkins's play drew on 1924 Chicago murder cases. For a creator, this is an early screen Roxie that can be cut, quoted, rescored or adapted, and the 1927 published play is out of US copyright too.\n\nThe trap is picking up more than the 1927 work. The Flicker Alley edition pairs UCLA's restoration with a score arranged by Rodney Sauer and played by the Mont Alto Motion Picture Orchestra, so copying that disc's soundtrack is not covered by the film's expiry. The same caution applies to John Kander and Fred Ebb's 1975 stage musical: its songs and other new material are not released by the age of the play or this film. Build from the silent picture and the 1927 text, and supply music you have the rights to.",
+  "faq": [
+    [
+      "Can I use footage from the 1927 Chicago in my own video?",
+      "Yes, as to the 1927 picture: its US copyright term has expired. Do not lift a modern score, such as the Mont Alto recording on the Flicker Alley edition, without permission. Trademark questions, including use of the title in branding, have not been determined here."
+    ],
+    [
+      "Does this mean the musical Chicago is free to use?",
+      "No. The 1927 film and Watkins's 1927 published play are old enough to have expired in the US. Kander and Ebb's 1975 musical is a later work, and its songs and other new material are not covered by that expiry."
+    ]
+  ]
+}

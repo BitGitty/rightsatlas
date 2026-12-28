@@ -1,0 +1,132 @@
+{
+  "id": "purple-noon-1960",
+  "title": "Purple Noon",
+  "year": 1960,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: France (a French-Italian production). The Copyright Office registration PA0000288429 gives first publication as 1 March 1960. The film was still protected in France on 1 January 1996: even the shortest film term Berne permits, 50 years after release, would have run past that date. It had not expired in the US by running a full term, since a 1960 work's 95-year term runs through 31 December 2055. If US formalities were ever missed, URAA restored the copyright on 1 January 1996, provided the film was not published in the US within 30 days of first publication; no such early US release turned up in the pages consulted. If formalities were instead met, the film was never public domain. Either route leaves it protected.",
+          "source": "US Copyright Office, Circular 38B (Copyright Restoration Under the URAA)",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Berne Article 7(2) lets a member country end a film's term 50 years after it was made available to the public. For a 1960 release even that option runs well beyond 1996.",
+          "source": "Berne Convention, Article 7 (Cornell LII)",
+          "url": "https://www.law.cornell.edu/treaties/berne/7.html"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000288429, 'Plein soleil: Purple noon', registered 4 April 1985 to Paris Film Production, S.A.; created 1960, first published 1 March 1960. The record describes a 16mm copy in French with English subtitles.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=PA0000288429&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "A Copyright Office records keyword search for the phrase \"purple noon\" returned 11 records, none of them a renewal (RE) registration. A search for \"plein soleil\" returned 71 records; the two renewal registrations among them (RE0000578847 and RE0000641864) are for musical works, not this film. The status above does not depend on a missing renewal.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22plein%20soleil%22&field_type=keyword"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Nino Rota composed the music. The recorded soundtrack is part of the French film, first published in 1960 and still protected in its source country on 1 January 1996, so it follows the print: protected in the US through 31 December 2055. The underlying compositions may carry separate rights, so clearing the picture alone does not clear the music.",
+          "source": "US Copyright Office, Circular 38B",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Nino Rota with the music.",
+          "source": "Wikipedia, Purple Noon",
+          "url": "https://en.wikipedia.org/wiki/Purple_Noon"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000183202, renewal of Patricia Highsmith's novel 'The Talented Mister Ripley', registered 5 December 1983 in Highsmith's name; the original registration is dated 2 November 1955. A renewed 1955 work has a 95-year term, running through 31 December 2050.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000183202&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's screenplay, by René Clément and Paul Gégauff, is based on Highsmith's 1955 novel The Talented Mr. Ripley.",
+          "source": "Wikipedia, Purple Noon",
+          "url": "https://en.wikipedia.org/wiki/Purple_Noon"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register was searched for 'Purple Noon', 'Plein Soleil' or 'Ripley', so this layer is open. Copyright findings say nothing about trademark use of those names.",
+          "source": "Scope note for this dossier",
+          "url": "https://en.wikipedia.org/wiki/Purple_Noon"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "StudioCanal funded a 2012 restoration by the Immagine Ritrovata laboratory, and Criterion released the restoration on Blu-ray and DVD on 4 December 2012. The underlying film is itself still protected.",
+          "source": "Wikipedia, Purple Noon",
+          "url": "https://en.wikipedia.org/wiki/Purple_Noon"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work extends only to the material its author contributed and does not enlarge protection in the preexisting material. Any protection in new material, such as new subtitles or disc extras, is therefore separate from the film's own copyright.",
+          "source": "17 U.S.C. § 103 (Cornell LII)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/103"
+        },
+        {
+          "type": "registration",
+          "note": "PA0000802592, registered 3 July 1996 to Paris Film Production for a videocassette of 'Plein soleil = Purple Noon' in French with English subtitles, first published 28 June 1996; the record states the new matter as 'all cinematographic material'.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=PA0000802592&field_type=keyword"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1987,
+      1988
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office online public records, for renewals and recorded documents from 1978 onward (search “Purple Noon” and “Plein soleil”; renewal years ~1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Purple Noon (Plein soleil) is René Clément's 1960 French-Italian psychological thriller from Patricia Highsmith's The Talented Mr. Ripley, with Alain Delon, Marie Laforêt and Maurice Ronet, a script by Clément and Paul Gégauff, photography by Henri Decaë and music by Nino Rota. It is not free to reuse in the United States: the film should be treated as protected through the end of 2055, whether its US copyright ran continuously or was restored in 1996 under the URAA.\n\nThe trap here is the stack of rights under the picture. Highsmith renewed the novel in 1983 (RE 183-202), so the plot and its Ripley remain protected apart from the film. Copyright Office records also show a paper trail concerning the film: a 1986 assignment from Paris Film Productions to Overlord Productions; two documents recorded in 1990 naming Highsmith and Overlord, whose titles identify the film Plein soleil as based on the novel; and a 1997 recorded assignment from Investing Establishment to Paramount Pictures that names Plein soleil and alternate titles. The catalog entries for the 1990 documents do not show a transfer of rights in the novel itself. None of these entries by itself establishes who can license what today, so trace the current chain of title before asking anyone for permission.",
+  "faq": [
+    [
+      "Can I use clips or stills from Purple Noon because it was made in 1960 in France?",
+      "Not on public-domain grounds. The US treats the film as protected, with a term running through 31 December 2055. Any use needs permission or has to qualify as fair use."
+    ],
+    [
+      "If I adapt the story from Highsmith's novel instead of the film, is that clear?",
+      "No. The Talented Mr. Ripley was renewed in 1983 as RE0000183202 and remains protected in the US through 31 December 2050. Adapting it requires rights to the novel, and using anything original to the film requires rights to the film as well."
+    ]
+  ]
+}
