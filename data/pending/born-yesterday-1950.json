@@ -1,0 +1,121 @@
+{
+  "id": "born-yesterday-1950",
+  "title": "Born Yesterday",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Copyright Office renewal RE0000020391, dated 2 April 1979: 'Born yesterday. By Columbia Pictures Corporation.', claimant Columbia Pictures Industries, Inc. (PWH), a motion picture. It renews registration LP644, for which the record gives the date 30 January 1951. The film was released in December 1950, so the expiry year is uncertain: protection would run through the end of 2045 if counted from the December 1950 release, or through the end of 2046 if counted from the registered date. The date conflict can also affect how the renewal timing is assessed. Do not treat the film as free before 1 January 2047 without legal review.",
+          "source": "US Copyright Office Public Records, renewal RE0000020391",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6917874"
+        },
+        {
+          "type": "research_note",
+          "note": "The Copyright Office public records API returned the RE0000020391 record with the title, claimant, renewal date, LP644 reference and 30 January 1951 date given above.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000020391"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the film's release date as 25 December 1950, which is earlier than the 30 January 1951 date in the renewal record.",
+          "source": "Wikipedia, Born Yesterday (1950 film)",
+          "url": "https://en.wikipedia.org/wiki/Born_Yesterday_(1950_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "For works protected before 1978 and properly renewed, the maximum total term is 95 years, and copyright terms run through the end of the calendar year in which they expire.",
+          "source": "US Copyright Office Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "copyright_gov_record",
+          "note": "RE0000020391 renews the motion picture, of which the recorded soundtrack is a part. The record does not itself mention the music. No separate status for the underlying musical compositions was researched.",
+          "source": "US Copyright Office Public Records, renewal RE0000020391",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6917874"
+        },
+        {
+          "type": "research_note",
+          "note": "Composer credit: Frederick Hollander.",
+          "source": "TCM article on Born Yesterday",
+          "url": "https://www.tcm.com/articles/87409/born-yesterday-1950"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "copyright_gov_record",
+          "note": "Copyright Office recordation V3491D795, recorded 21 November 2002, lists 'Born yesterday; play' with renewal number R533976 (1972). This is a recordation citing the renewal, not the renewal entry itself.",
+          "source": "US Copyright Office Public Records, recordation V3491D795",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_5376340"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "The same recordation lists 'Born yesterday; play' with renewal number R561311 (1973).",
+          "source": "US Copyright Office Public Records, recordation V3491D795",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_5376326"
+        },
+        {
+          "type": "research_note",
+          "note": "Garson Kanin's play opened on Broadway at the Lyceum Theatre on 4 February 1946 and was adapted into the 1950 film.",
+          "source": "Wikipedia, Born Yesterday (play)",
+          "url": "https://en.wikipedia.org/wiki/Born_Yesterday_(play)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Born Yesterday”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Born Yesterday is George Cukor's film for Columbia of Garson Kanin's Broadway comedy, with Judy Holliday repeating her stage role as Billie Dawn opposite Broderick Crawford as Harry Brock and William Holden as Paul Verrall. Holliday won the Academy Award for Best Actress for it. A story about a bullying tycoon's companion who gets an education in Washington is tempting material for video essayists, remix artists and stage-minded adapters, but treat this one as still under copyright: Columbia Pictures Industries renewed the film in April 1979 as RE0000020391.\n\nThe date is the trap. The registration and renewal records give 30 January 1951, but the film was released in December 1950, so the expiry year is uncertain: 2045 if counted from the December 1950 release, 2046 if counted from the registered date. Do not treat the film as free before 1 January 2047 without legal review. The play is a second lock. Copyright Office records cite renewals for it from 1972 and 1973, so a clip licence or a lapse affecting the film alone would not by itself give you Kanin's characters and dialogue.",
+  "faq": [
+    [
+      "Is Born Yesterday (1950) in the public domain?",
+      "Do not treat it as public domain. Columbia's renewal RE0000020391 was filed in 1979. The registration and renewal records give 30 January 1951, but the film was released in December 1950, so the expiry year is uncertain: the end of 2045 if counted from the release, or the end of 2046 if counted from the registered date. Do not treat the film as free before 1 January 2047 without legal review. Copying, posting or re-editing it needs permission unless an exception such as fair use applies."
+    ],
+    [
+      "Can I stage or adapt the story if I don't use any footage?",
+      "Not freely. The story comes from Garson Kanin's play, and Copyright Office records cite renewals for the play from 1972 and 1973. Ask the holder of the play's rights about performance or adaptation; permission for the film's footage is a separate matter."
+    ]
+  ]
+}
