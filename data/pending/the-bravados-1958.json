@@ -1,0 +1,102 @@
+{
+  "id": "the-bravados-1958",
+  "title": "The Bravados",
+  "year": 1958,
+  "country": "US",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000290582, \"The Bravados\", Motion Pictures, registered 20 March 1986 to Twentieth Century Fox Film Corporation (PWH). The fields were read from the Copyright Office public records data; the record page itself returned HTTP 503 during research.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7187033"
+        },
+        {
+          "type": "research_note",
+          "note": "Term calculation: a 1958 work published with notice and renewed is protected for 95 years, through the end of 2053. It is due to enter the US public domain on 1 January 2054.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The listing credits the music to Alfred Newman, Hugo Friedhofer and Lionel Newman. This entry infers that the film's recorded soundtrack shares the status of the renewed motion picture (RE0000290582). It does not determine who owns separate rights in the compositions or in soundtrack releases.",
+          "source": "Screen Archives Entertainment listing for the Blu-ray",
+          "url": "https://www1.screenarchives.com/title_detail.cfm/ID/36007/THE-BRAVADOS-1958/"
+        },
+        {
+          "type": "research_note",
+          "note": "A separate renewal, RE0000277135 (6 January 1986), covers a song titled \"The Bravados\" by Gene Forrell, Henry Onorati, James Polack and Edward Thomas. This research did not establish whether the song is heard in the film.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7173783"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000251505, \"The Bravados. By Frank O'Rourke\", a text work, renewed 13 June 1985 by Frank O'Rourke as author.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7148153"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on Frank O'Rourke's novel \"The Bravados\".",
+          "source": "Wikipedia, The Bravados",
+          "url": "https://en.wikipedia.org/wiki/The_Bravados"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Twilight Time issued a Blu-ray limited to 3,000 units with an isolated music track, Fox Movietone newsreels and the original theatrical trailer. The listing makes no restoration or remaster statement. The underlying film remains protected whichever copy is used.",
+          "source": "Screen Archives Entertainment",
+          "url": "https://www1.screenarchives.com/title_detail.cfm/ID/36007/THE-BRAVADOS-1958/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1985,
+      1986,
+      1987
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Bravados”, ~1985, 1986, 1987)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Bravados is a 1958 CinemaScope Western in DeLuxe color, directed by Henry King for 20th Century-Fox from Philip Yordan's screenplay of Frank O'Rourke's novel. Gregory Peck plays Jim Douglass, a man pursuing the outlaws he believes killed his wife, with Joan Collins, Stephen Boyd, Henry Silva and Lee Van Cleef in the cast. Its revenge story and location work in Morelia, Mexico, make it an obvious draw for video essayists and Western historians.\n\nNeither the film nor its source is free to reuse as public-domain material. Twentieth Century Fox renewed the motion picture in March 1986, and O'Rourke had separately renewed the novel in June 1985. The trap is treating a 1950s studio Western found in an online upload as abandoned: the film's renewal is on record, and its term runs through 2053. A new adaptation also has to reckon with the rights in O'Rourke's book, not only with Fox's picture.",
+  "faq": [
+    [
+      "Can I use clips or the whole film from The Bravados without permission?",
+      "Not on public-domain grounds. The film's copyright was renewed (RE0000290582) and its term runs through 2053. Reuse needs a license from the current rights holder or an exception such as fair use, which depends on the particular use. An upload being available online does not grant permission."
+    ],
+    [
+      "Can I make a new adaptation from Frank O'Rourke's novel instead?",
+      "Not without clearing it. O'Rourke renewed the novel (RE0000251505) in 1985, so it is a separately protected work and going back to the book does not avoid copyright."
+    ]
+  ]
+}
