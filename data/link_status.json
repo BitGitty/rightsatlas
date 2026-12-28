@@ -114,6 +114,26 @@
   "popeye-meets-aladdin": {
    "ok": true,
    "film": "aladdin-and-his-wonderful-lamp-1939",
+   "kind": "watch"
+  },
+  "1939ALADDINANDHISWONDERFULLAMPPOPEYECARTOON": {
+   "ok": true,
+   "film": "aladdin-and-his-wonderful-lamp-1939",
+   "kind": "watch"
+  },
+  "Motionpict19121939librrich0010": {
+   "ok": true,
+   "film": "the-lady-refuses-1931",
+   "kind": "evidence"
+  },
+  "catalogofc19663201213libr": {
+   "ok": true,
+   "film": "manos-the-hands-of-fate-1966",
+   "kind": "evidence"
+  },
+  "catalogofc19673211213libr": {
+   "ok": true,
+   "film": "manos-the-hands-of-fate-1966",
    "kind": "evidence"
   },
   "Algiers_1938": {
@@ -129,11 +149,6 @@
   "catalogofcopyrig111libr": {
    "ok": true,
    "film": "algiers-1938",
-   "kind": "evidence"
-  },
-  "catalogofc19663201213libr": {
-   "ok": true,
-   "film": "manos-the-hands-of-fate-1966",
    "kind": "evidence"
   },
   "All.Quiet.on.the.Western.Front.1930_201605": {
@@ -165,11 +180,6 @@
    "ok": true,
    "film": "applause-1929",
    "kind": "watch"
-  },
-  "Motionpict19121939librrich0010": {
-   "ok": true,
-   "film": "the-lady-refuses-1931",
-   "kind": "evidence"
   },
   "attack-of-the-50-foot-woman-1958_202510": {
    "ok": true,
@@ -399,11 +409,6 @@
   "flash_gordon1": {
    "ok": true,
    "film": "flash-gordon-conquers-the-universe-1940",
-   "kind": "evidence"
-  },
-  "catalogofc19673211213libr": {
-   "ok": true,
-   "film": "manos-the-hands-of-fate-1966",
    "kind": "evidence"
   },
   "catalogofc19683221213libr": {
@@ -1284,5 +1289,10 @@
  },
  "repaired": [],
  "dropped": [],
- "unrepaired_evidence": []
+ "unrepaired_evidence": [
+  {
+   "film": "millie-1931",
+   "was": "Motionpict19121939librrich0010"
+  }
+ ]
 }
