@@ -1,0 +1,118 @@
+{
+  "id": "marie-octobre-1959",
+  "title": "Marie-Octobre",
+  "year": 1959,
+  "country": "FR",
+  "last_verified": "2026-12-28",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country France. BnF dates the first French theatrical release to 24 April 1959, while Pathé's film page gives 29 March 1959. US publication within 30 days of first publication was not checked: no documented search of US release records was made, and this analysis assumes there was none. It also treats 1959 as the year of first publication. Director Julien Duvivier died on 29 October 1967 (BnF authority record), so the film was still protected in France on 1 January 1996. On those assumptions, and given that it had lost or never had US protection for a reason the URAA covers, it fits the restoration requirements in Circular 38B. A restored pre-1978 work generally runs 95 years from first publication, here through the end of 2054.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "Recordation V8003P978, dated 24 July 1997: a GATT Notice of Intent to Enforce a restored copyright for 'Marie-octobre = Secret meeting', naming Julien Duvivier, Jacques Robert and Henri Jeanson as authors and Pathé as owner. This is the owner's filed notice, not a court ruling.",
+          "source": "US Copyright Office public records, recordation V8003P978",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V8003P978"
+        },
+        {
+          "type": "research_note",
+          "note": "BnF work record: film by Julien Duvivier, adapted from Jacques Robert's novel Marie-Octobre, work dated 1958, first theatrical release in France on 24 April 1959.",
+          "source": "Bibliothèque nationale de France",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb14661632h"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Music credited to Jean Yatove. As used in the film's soundtrack, it is treated here as following the film's restored status, on the same assumptions about first publication. Using Yatove's music apart from the film may need separate music rights clearance.",
+          "source": "US Copyright Office, Circular 38B",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Pathé's film page credits the music to Jean Yatove.",
+          "source": "Pathé Films",
+          "url": "https://pathefilms.com/en/movies/marie-octobre"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "The film adapts Jacques Robert's novel Marie-Octobre, which BnF catalogues in a 1948 Paris edition. Robert lived from 1921 to 1997, so the novel was still protected in France on 1 January 1996. This assumes first publication in France in 1948, no US publication within 30 days (not checked), and loss or lack of US protection for a reason the URAA covers. On those assumptions, a restored US term would run through the end of 2043.",
+          "source": "US Copyright Office, Circular 38B",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "BnF catalogue: Jacques Robert (1921-1997), Marie-Octobre, Paris, J. d'Halluin, 1948, 208 pages.",
+          "source": "Bibliothèque nationale de France",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb32575317q"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Pathé's film page lists the film as restored in 2016. What that restoration added, if anything, was not established. The underlying film is itself likely restored to US copyright, so the restored copy is not a free source.",
+          "source": "Pathé Films",
+          "url": "https://pathefilms.com/en/movies/marie-octobre"
+        },
+        {
+          "type": "research_note",
+          "note": "Announcement dated 11 August 2016 of a Pathé Blu-ray with a new 2K restoration.",
+          "source": "Blu-ray.com",
+          "url": "https://m.blu-ray.com/news/newsitem.php?id=19619"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Marie-Octobre”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Marie-Octobre is Julien Duvivier's 1959 French mystery, with Danielle Darrieux in the title role and Bernard Blier in the cast. Former Resistance fighters are brought together by the woman they knew by the code name Marie-Octobre, and the search for a traitor among them turns on the death of their leader, Castille. Duvivier and Jacques Robert adapted Robert's own novel, Henri Jeanson wrote the dialogue and Jean Yatove the music. A writer or stage producer may be drawn to its premise of old comrades forced to examine one another.\n\nThe trap is reading an empty US renewal search as freedom. This is a French film, and US copyright in qualifying foreign works was restored in 1996 whether or not anyone had renewed them. Pathé also filed a Notice of Intent to Enforce, recorded by the US Copyright Office on 24 July 1997, under the title with its English alternative, Secret Meeting. On that basis, treat the picture and soundtrack as protected through 2054, and clear Robert's novel as a separate right.",
+  "faq": [
+    [
+      "Is Marie-Octobre public domain in the United States?",
+      "No free layer has been established. The film, its soundtrack and the source novel all appear to be under restored US copyright. For the film, the 95-year term runs through the end of 2054, and Pathé filed a notice of intent to enforce that was recorded in 1997."
+    ],
+    [
+      "Can I write a new stage or screen version of the story?",
+      "Not without permission on the evidence here. Jacques Robert's 1948 novel appears protected in the US through 2043, and material original to the 1959 screenplay and dialogue is covered by the film's own copyright. Clear both the novel rights and the film rights before adapting."
+    ]
+  ]
+}
