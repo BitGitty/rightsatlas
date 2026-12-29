@@ -1,0 +1,112 @@
+{
+  "id": "backstage-1927",
+  "title": "Backstage",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Backstage is a US film from Tiffany Pictures with a listed release date of April 1, 1927. The Cornell chart puts US works first published before 1931 in the public domain through copyright expiration, so no renewal question remains. This is a finding about rights, not about whether a copy of the film survives.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Source for the 1927 release date, Tiffany Pictures as producer and distributor, director Phil Goldstone and the cast. The page gives no information on whether a print survives.",
+          "source": "Wikipedia, Backstage (1927 film)",
+          "url": "https://en.wikipedia.org/wiki/Backstage_(1927_film)"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is listed as silent with English intertitles. No particular score or scored release was identified.",
+          "source": "Wikipedia, Backstage (1927 film)",
+          "url": "https://en.wikipedia.org/wiki/Backstage_(1927_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Music added to a later copy can be protected. The circular lists musical arrangements as derivative works and says copyright in a derivative work covers the new material, not the public-domain material underneath.",
+          "source": "US Copyright Office, Circular 14, Copyright in Derivative Works and Compilations",
+          "url": "https://www.copyright.gov/circs/circ14.pdf"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The story as told in this 1927 film has expired with it. The page consulted credits Sarah Y. Mason and Jack Natteford as writers and names no earlier source. Any source published before the film would also fall before 1931.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Writer credits and synopsis. No underlying play, novel or story is named on the page.",
+          "source": "Wikipedia, Backstage (1927 film)",
+          "url": "https://en.wikipedia.org/wiki/Backstage_(1927_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out. No active mark tied to this film was identified in the pages consulted."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No modern restoration or reissue with new material was identified in the pages consulted. This is not proof that none exists."
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954 (Online Books Page): open the Motion Pictures and Filmstrips volumes and check the Renewals sections for “Backstage”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955 (Online Books Page): open the Motion Pictures and Filmstrips volumes and check the Renewals sections for “Backstage”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      },
+      {
+        "label": "US Copyright Office Public Records System (not searched for this film)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Backstage is a silent comedy that Phil Goldstone directed for the independent studio Tiffany Pictures, with a listed release date of April 1, 1927, and a script credited to Sarah Y. Mason and Jack Natteford. Four chorus girls are left out of work when their show closes during rehearsals. One moves into the manager's apartment, and her boyfriend wrongly concludes that she has become a kept woman. The cast includes William Collier Jr., Barbara Bedford, Alberta Vaughn and Eileen Percy.\n\nFor a creator, the draw is a compact 1920s show-business setup: unemployed chorus girls, a manager's apartment and a romantic misreading that can be restaged or rewritten. The picture and its story are out of copyright in the US by age. That does not mean a copy is available: we have not established whether any print of Backstage survives. If you locate an authentic copy, you can reuse the original 1927 images, but watch for anything added later, especially music. New accompaniment or newly written titles can carry their own protection, so consider supplying your own score.",
+  "faq": [
+    [
+      "Can I reuse footage from Backstage (1927) in my own project?",
+      "The original 1927 picture is in the US public domain because its term has expired. However, we have not established whether any print survives. If you locate an authentic copy, you can reuse its original 1927 footage, but leave out any music, new titles or other material added later unless you have cleared it. Trademark status has not been checked, and this answer covers US law only."
+    ],
+    [
+      "Can I remake the story of the four out-of-work chorus girls?",
+      "The story as told in the 1927 film is free to adapt in the US. The writer credits we found are Sarah Y. Mason and Jack Natteford, with no earlier play or novel named. Take your material from the 1927 story, not from a later work that happens to share the title Backstage."
+    ]
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "april-in-paris-1952",
+  "title": "April in Paris",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000050817, registered 30 January 1980: 'April in Paris. By Warner Brothers Pictures, Inc.', claimant Warner Brothers, Inc. (PWH), renewing original registration LP2117 of 3 December 1952. The record was read through the Copyright Office public records data service; this is its record page.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6948293"
+        },
+        {
+          "type": "registration",
+          "note": "Catalog of Copyright Entries, Motion Pictures, July-December 1952: 'APRIL IN PARIS. Warner Bros. Pictures, 1952. 101 min., sd., color, 35mm.' Producer William Jacobs, director David Butler, written by Jack Rose and Melville Shavelson. Copyright Warner Bros. Pictures, Inc., 3 December 1952, LP2117.",
+          "source": "Catalog of Copyright Entries, 3rd series, Parts 12-13, Motion Pictures, Vol. 6 No. 2, July-December 1952",
+          "url": "https://archive.org/details/catalogofcopyrig361213lib"
+        },
+        {
+          "type": "research_note",
+          "note": "A work copyrighted in 1952 and properly renewed has a 95-year term. For this film the term runs through the end of 2047.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The recorded soundtrack is part of the sound motion picture renewed as RE0000050817, so it is not free to reuse from the film.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6948293"
+        },
+        {
+          "type": "registration",
+          "note": "The catalog entry for LP2117 names Ray Heindorf as music director.",
+          "source": "Catalog of Copyright Entries, 3rd series, Parts 12-13, Motion Pictures, Vol. 6 No. 2, July-December 1952",
+          "url": "https://archive.org/details/catalogofcopyrig361213lib"
+        },
+        {
+          "type": "research_note",
+          "note": "The title song, music by Vernon Duke and lyrics by E. Y. Harburg, was written in 1932 for the Broadway musical Walk a Little Faster. It predates the film and its rights must be checked and cleared separately from the film's.",
+          "source": "Wikipedia, April in Paris (song)",
+          "url": "https://en.wikipedia.org/wiki/April_in_Paris_(song)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "The film was registered as LP2117, with the writing credited to Jack Rose and Melville Shavelson. The screenplay as filmed is covered by the renewed motion picture copyright.",
+          "source": "Catalog of Copyright Entries, 3rd series, Parts 12-13, Motion Pictures, Vol. 6 No. 2, July-December 1952",
+          "url": "https://archive.org/details/catalogofcopyrig361213lib"
+        },
+        {
+          "type": "research_note",
+          "note": "Turner Classic Movies' credits also mention a story titled 'Girl from Paris'. The separate copyright status of that story was not established.",
+          "source": "Turner Classic Movies article",
+          "url": "https://www.tcm.com/articles/445520/april-in-paris"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “April in Paris”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "April in Paris is a Warner Bros. Technicolor musical directed by David Butler and produced by William Jacobs, with Doris Day as chorus girl Ethel \"Dynamite\" Jackson, Ray Bolger as S. Winthrop Putnam and Claude Dauphin as Philippe Fouquet. Jack Rose and Melville Shavelson wrote the screenplay. It opened on Christmas Eve 1952, and its draw for a creator is plain: Day and Bolger performing in color, in a film that shares its name with a song by Vernon Duke and E. Y. Harburg.\n\nThe film is not in the US public domain. Warner registered it on 3 December 1952 as LP2117 and renewed it on 30 January 1980 as RE0000050817, which keeps it protected through the end of 2047. The particular trap is the title song: it was written in 1932 for the Broadway show Walk a Little Faster, so a license for the film footage should not be assumed to cover the song, and clearing the song gives no right to the performances recorded in the picture.",
+  "faq": [
+    [
+      "Is April in Paris (1952) in the public domain in the US?",
+      "No. Warner Brothers renewed the copyright in 1980 (RE0000050817, original registration LP2117), and the film remains protected through the end of 2047. Copying a clip, a song performance or the soundtrack needs permission unless an exception such as fair use applies."
+    ],
+    [
+      "Can I use the song \"April in Paris\" if I license the film clip?",
+      "Do not assume so. The Vernon Duke and E. Y. Harburg song dates from 1932, before the film, and has its own rights. Ask the music publisher about the composition and the film's rights holder about the recorded performance."
+    ]
+  ]
+}
