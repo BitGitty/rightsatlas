@@ -3,73 +3,123 @@
   "title": "Affair in Trinidad",
   "year": 1952,
   "country": "US",
-  "last_verified": "2026-12-28",
+  "last_verified": "2026-12-29",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
-          "type": "renewal_absence_search",
-          "note": "Searched Copyright Office public records for renewals due in 1980. Queries: keyword 'Affair in Trinidad' (25 hits), title 'Affair in Trinidad' (18 hits), 'LP1844' (5 hits), 'Trinidad Beckworth' (1 hit) and 'Affair in Trinidad Columbia' (3 hits). No motion-picture renewal for the film appeared; the RE records seen for it are song renewals. The same database does show film renewals for Columbia's The Marrying Kind (RE0000049561, 1980) and Beckworth's Salome (RE0000079953, 1981). This negative search does not establish public domain status.",
-          "source": "US Copyright Office public records",
-          "url": "https://publicrecords.copyright.gov/"
+          "type": "renewal_registration",
+          "note": "RE0000049308, registered 28 January 1980, renews the motion picture LP0000001844 of 23 July 1952. Claimant: Columbia Pictures Industries, Inc. The record misspells the title as 'Affair in Trindad. By Beckworth Corporation', so an exact-title search misses it.",
+          "source": "US Copyright Office public records, RE0000049308",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6946784"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: 'Affair in Trinidad. Beckworth Corp. Released by Columbia Pictures Corp., 1952', 98 min., sound, © Beckworth Corp., 23 July 1952, LP1844. This matches the original number and date in the renewal record.",
+          "source": "Catalog of Copyright Entries, Cumulative Series, Motion Pictures 1950-1959 (full text)",
+          "url": "https://archive.org/stream/Motionpict19591960librrich0008/Motionpict19591960librrich0008_djvu.txt"
         },
         {
           "type": "research_note",
-          "note": "Contrary evidence: distributor listings on Movies Anywhere and Apple TV (https://tv.apple.com/movie/umc.cmc.1y0yyw39qqipfobrffc423eo9) carry the line '© 1952 renewed 1980 Columbia Pictures Industries, Inc.' No matching motion-picture renewal record was located. A store notice is not a registration record and does not prove that a renewal was filed. This conflict is unresolved.",
-          "source": "Movies Anywhere, Affair in Trinidad",
-          "url": "https://moviesanywhere.com/movie/affair-in-trinidad"
+          "note": "A work published from 1931 through 1963 with notice, and renewed, has a term of 95 years after publication.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         },
         {
           "type": "research_note",
-          "note": "Recordation V2094P557, recorded 15 February 1985, lists 'Affair in Trinidad; motion picture / LP1844 (1952)'. It records a document between The Beckworth Corporation and Columbia Pictures Corporation, executed 30 December 1954. It is not a renewal. No Catalog of Copyright Entries renewal volume for 1980 was located or checked.",
-          "source": "US Copyright Office public records, V2094P557",
-          "url": "https://publicrecords.copyright.gov/"
+          "note": "Copyright terms under 17 U.S.C. 302 to 304 run to the end of the calendar year in which they would otherwise expire. For this 1952 film, the 95-year term runs through 31 December 2047.",
+          "source": "17 U.S.C. 305, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/305"
+        },
+        {
+          "type": "research_note",
+          "note": "The copyright line on the Apple TV listing reads '© 1952 renewed 1980 Columbia Pictures Industries, Inc.', which agrees with the renewal record.",
+          "source": "Apple TV listing, Affair in Trinidad",
+          "url": "https://tv.apple.com/movie/umc.cmc.1y0yyw39qqipfobrffc423eo9"
         }
       ]
     },
     "score": {
-      "status": "partially_protected",
+      "status": "not_pd",
       "evidence": [
         {
           "type": "renewal_registration",
-          "note": "'Trinidad Lady', from the film (original EP0000065125, 22 August 1952), was renewed in 1980: RE0000051677, RE0000056140 and RE0000065431.",
-          "source": "US Copyright Office public records",
-          "url": "https://publicrecords.copyright.gov/"
+          "note": "The recorded soundtrack is part of the sound motion picture renewed as RE0000049308, so it is protected with the picture.",
+          "source": "US Copyright Office public records, RE0000049308",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6946784"
         },
         {
           "type": "renewal_registration",
-          "note": "'I've Been Kissed Before', from the film (original EP0000064661, 18 August 1952), was renewed as RE0000051674 on 4 January 1980.",
-          "source": "US Copyright Office public records",
-          "url": "https://publicrecords.copyright.gov/"
+          "note": "RE0000051677, registered 7 January 1980, renews the song 'Trinidad Lady' from Affair in Trinidad (words and music: Bob Russell, Lester Lee and Fred Karger). Original registration EP0000065125, 22 August 1952.",
+          "source": "US Copyright Office public records, RE0000051677",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6949153"
         },
         {
-          "type": "research_note",
-          "note": "Works of this period that were published with notice and renewed run 95 years from publication, which for 1952 songs means through the end of 2047. The status of the underscore, apart from the songs, was not separately established.",
-          "source": "Cornell University Library, Copyright Term and the Public Domain",
-          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+          "type": "renewal_registration",
+          "note": "RE0000056140, registered 14 April 1980, is a further renewal registration for 'Trinidad Lady' (Bob Russell, Lester Lee and Fred Karger), original registration EP0000065125.",
+          "source": "US Copyright Office public records, RE0000056140",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6953616"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000065431, registered 3 September 1980, is a further renewal registration for 'Trinidad Lady' (Bob Russell, Lester Lee and Fred Karger), original registration EP0000065125.",
+          "source": "US Copyright Office public records, RE0000065431",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6962907"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000051674, registered 4 January 1980, renews the song 'I've Been Kissed Before' from Affair in Trinidad (Bob Russell and Lester Lee). Original registration EP0000064661, 18 August 1952.",
+          "source": "US Copyright Office public records, RE0000051674",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6949150"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
+          "type": "renewal_registration",
+          "note": "The story and dialogue as expressed in the film are covered by the motion picture renewal RE0000049308. No separate registration or renewal for a story or script was researched to a conclusion.",
+          "source": "US Copyright Office public records, RE0000049308",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6946784"
+        },
+        {
           "type": "research_note",
-          "note": "The Danish Film Institute credits the screenplay to Oscar Saul and James Gunn. Wikipedia credits the story to Virginia Van Upp and Berne Giler, but lists Giler and Gunn for the screenplay. Published credit lists differ. No earlier novel or play was identified, and no separate registration or renewal for the story or script was established.",
-          "source": "Danish Film Institute, Affair in Trinidad; story credit from https://en.wikipedia.org/wiki/Affair_in_Trinidad",
+          "note": "The Danish Film Institute credits the screenplay to Oscar Saul and James Gunn.",
+          "source": "Danish Film Institute, Affair in Trinidad",
           "url": "https://www.dfi.dk/viden-om-film/filmdatabasen/film/55208"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia gives different credits: screenplay by Berne Giler and James Gunn, from a story by Virginia Van Upp and Berne Giler.",
+          "source": "Wikipedia, Affair in Trinidad",
+          "url": "https://en.wikipedia.org/wiki/Affair_in_Trinidad"
         }
       ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or character names. This is not clearance.",
+          "source": "United States Patent and Trademark Office, trademarks",
+          "url": "https://www.uspto.gov/trademarks"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Powerhouse Films lists a Region B Blu-ray, release date 24 October 2022, with a High Definition presentation, original mono audio, a 2021 audio commentary by Lee Gambin and new and improved English subtitles for the deaf and hard of hearing. The page makes no restoration claim.",
+          "source": "Powerhouse Films, Affair in Trinidad Blu-ray",
+          "url": "https://www.powerhousefilms.co.uk/collections/3-for-20/products/affair-in-trinidad-bd"
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -78,43 +128,28 @@
       1980,
       1981
     ],
-    "negative_result": "No motion-picture renewal for the film appeared in Copyright Office public records searches by title and by LP1844. Renewals for two songs from the film did appear. Distributor listings (https://moviesanywhere.com/movie/affair-in-trinidad) assert a 1980 renewal by Columbia Pictures Industries, and this conflict is unresolved. No Catalog of Copyright Entries renewal volume was checked, so the print remains undetermined.",
+    "negative_result": "Not a negative result: the film was renewed. RE0000049308, registered 28 January 1980, renews LP1844. It is indexed under the misspelling 'Affair in Trindad', so a search for the correct spelling returns song renewals and recorded documents but not the film's renewal. A keyword search for 'Beckworth' finds it.",
     "diy_links": [
       {
-        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Affair in Trinidad”, ~1979, 1980, 1981)",
+        "label": "US Copyright Office public records (search “Beckworth” or RE0000049308)",
         "url": "https://publicrecords.copyright.gov/"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
-        "url": "https://publicrecords.copyright.gov/"
+        "label": "Catalog of Copyright Entries, Motion Pictures 1950-1959 (original registration LP1844)",
+        "url": "https://archive.org/stream/Motionpict19591960librrich0008/Motionpict19591960librrich0008_djvu.txt"
       }
     ]
   },
-  "watch": [
-    {
-      "url": "https://archive.org/details/affair-in-trinidad-full-movie-starring-rita-hayworth-glenn-ford",
-      "label": "Affair in Trinidad (1952), Internet Archive",
-      "quality": "User upload, 640x360, about 98 minutes; rights not cleared"
-    },
-    {
-      "url": "https://archive.org/details/1952-affair-in-trinidad-la-dama-de-trinidad-vincent-sherman-vo",
-      "label": "Affair in Trinidad, original-version upload, Internet Archive",
-      "quality": "User upload, 484x360, about 94 minutes; rights not cleared"
-    }
-  ],
-  "editorial": "Affair in Trinidad is a 1952 Columbia release directed by Vincent Sherman and made through Rita Hayworth's Beckworth Corporation. Hayworth plays nightclub singer Chris Emery, who investigates her husband's death, and Glenn Ford plays the dead man's brother. Alexander Scourby plays Max Fabian. For a creator, the draw is the Hayworth and Ford pairing in a black-and-white picture that, according to TCM, Columbia deliberately planned along the lines of Gilda.\n\nThe trap is the music. 'Trinidad Lady' and 'I've Been Kissed Before' were each renewed in 1980, so a clip of either number carries song rights of its own whatever the picture's status turns out to be. The picture itself is unresolved here. Our Copyright Office searches showed no film renewal, yet distributor listings state that Columbia Pictures Industries renewed in 1980. We could not reconcile the two. Do not treat the film as cleared.",
+  "watch": [],
+  "editorial": "Affair in Trinidad is a 1952 Columbia release from the Beckworth Corporation, directed by Vincent Sherman. Rita Hayworth plays Chris Emery, a nightclub singer whom the police recruit to spy on Max Fabian (Alexander Scourby) after her husband's death, while her brother-in-law Steve (Glenn Ford) investigates on his own. The draw for a creator is the reteaming of the Gilda stars, and Hayworth's musical numbers, with her singing voice dubbed by Jo Ann Greer.\n\nThe trap is a typo. The Copyright Office indexes the film's renewal as 'Affair in Trindad', so a search for the correctly spelled title turns up song renewals but not the film's renewal, which can look like a lapse. It was not one: RE0000049308, registered on 28 January 1980, renewed the picture for Columbia Pictures Industries, and its US term runs through 2047. 'Trinidad Lady' and 'I've Been Kissed Before' were also renewed separately, so the songs need their own permission.",
   "faq": [
     [
-      "Can I reuse footage from Affair in Trinidad?",
-      "Not on the strength of this research. We found no renewal for the motion picture in Copyright Office records, but distributor listings on Movies Anywhere and Apple TV state that it was renewed in 1980. That conflict is unresolved, so the status is undetermined. Get a rights clearance or complete the renewal search before using footage."
+      "Is Affair in Trinidad in the public domain?",
+      "No. The 1952 motion picture was renewed in 1980 as RE0000049308, and its US protection runs through 31 December 2047. The renewal record misspells the title as 'Affair in Trindad', so it is easy to miss."
     ],
     [
       "Can I use 'Trinidad Lady' or 'I've Been Kissed Before' from the film?",
-      "Not without permission. Both songs have renewal registrations from 1980, and their US protection runs through the end of 2047. Using Hayworth's on-screen numbers also means using the recorded performance, in which Jo Ann Greer supplied the singing voice."
+      "Not without permission, unless an exception such as fair use applies. Both songs have their own renewal registrations from 1980. Using the numbers as they appear on screen also involves the renewed film and its soundtrack, so you would need rights to both the song and the footage."
     ]
   ]
 }
