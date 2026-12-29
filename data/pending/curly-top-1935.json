@@ -1,0 +1,103 @@
+{
+  "id": "curly-top-1935",
+  "title": "Curly Top",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal Registrations: \"CURLY TOP, a photoplay in 6,775 ft. by Fox Film Corp.\", original registration L5972 (OCR reads 26Ju135, i.e. 26 July 1935), renewed by Twentieth Century-Fox Film Corp. on 6 June 1963, R317337.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed pre-1978 copyright lasts 95 years from the date it was secured (17 U.S.C. 304(b)), running to the end of the calendar year (17 U.S.C. 305). For a 1935 registration the term ends 31 December 2030, so the film enters the US public domain on 1 January 2031.",
+          "source": "17 U.S.C. 304",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded music track is part of the photoplay renewed as R317337 and is not free while the film is protected.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "\"Animal Crackers in My Soup\" has music by Ray Henderson and lyrics by Irving Caesar and Ted Koehler; its sheet music was published by Sam Fox Publishing Company. The songs' own registrations and renewals were not checked.",
+          "source": "Wikipedia, Animal Crackers in My Soup",
+          "url": "https://en.wikipedia.org/wiki/Animal_Crackers_in_My_Soup"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based, without screen credit for the source, on Jean Webster's novel Daddy-Long-Legs. The screenplay is credited to Patterson McNutt and Arthur J. Beckhard.",
+          "source": "Wikipedia, Curly Top",
+          "url": "https://en.wikipedia.org/wiki/Curly_Top"
+        },
+        {
+          "type": "research_note",
+          "note": "The novel's title page reads \"Copyright 1912 by The Century Company\". Its US term has expired. That frees the novel, not the new material in the 1935 film.",
+          "source": "Project Gutenberg eBook 157",
+          "url": "https://www.gutenberg.org/ebooks/157"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962,
+      1963,
+      1964
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Curly Top”, ~1962, 1963, 1964)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Curly Top is a Fox Film Corporation musical released in 1935, directed by Irving Cummings and produced by Winfield Sheehan. Shirley Temple plays Elizabeth Blair, with John Boles as Edward Morgan and Rochelle Hudson as Mary Blair. It is the film in which Temple sings \"Animal Crackers in My Soup\", by Ray Henderson, Irving Caesar and Ted Koehler, which makes it a tempting source for anyone after a clip of that number.\n\nThe film is still under US copyright. Twentieth Century-Fox renewed Fox's registration on 6 June 1963 (R317337), so protection runs through the end of 2030. The trap is the source story: Jean Webster's 1912 novel Daddy-Long-Legs is free to adapt, but that does not release this film's screenplay, footage or recorded performances. Build from the novel, not from the movie.",
+  "faq": [
+    [
+      "Is Curly Top (1935) in the public domain?",
+      "No. Its copyright was renewed in 1963 (R317337). The US term ends on 31 December 2030, and the film enters the public domain on 1 January 2031."
+    ],
+    [
+      "Can I make my own version of the Daddy-Long-Legs story?",
+      "You can adapt Jean Webster's 1912 novel, whose US copyright has expired. Do not take characters, scenes, dialogue or songs that are new in Curly Top."
+    ]
+  ]
+}

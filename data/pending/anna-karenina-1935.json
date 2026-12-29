@@ -1,0 +1,101 @@
+{
+  "id": "anna-karenina-1935",
+  "title": "Anna Karenina",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal Registrations section: ANNA KARENINA, a photoplay in nine reels, Metro-Goldwyn-Mayer Corp., original copyright 20 August 1935, L5748; renewed by Metro-Goldwyn-Mayer, Inc. (PWH) on 22 August 1962, R300522.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1962, vol. 16",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright is protected for 95 years after publication. For this 1935 film the term runs through the end of 2030, so it enters the US public domain on 1 January 2031.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "R300522 renews L5748, described as a photoplay in nine reels. The entry does not list any musical composition, so it is not a separate renewal for music.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1962",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "US copyright law defines motion pictures to include their accompanying sounds, if any.",
+          "source": "17 U.S.C. § 101, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/101"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Herbert Stothart. No separate registration or renewal for individual compositions heard in the film was researched.",
+          "source": "Wikipedia, Anna Karenina (1935 film)",
+          "url": "https://en.wikipedia.org/wiki/Anna_Karenina_(1935_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Tolstoy's novel was serialized from 1875 to 1877 and published in book form in 1878, so the original Russian text is free in the US. Constance Garnett's English translation (1901) is also old enough to be free. Check the status of any later translation individually.",
+          "source": "Wikipedia, Anna Karenina (novel)",
+          "url": "https://en.wikipedia.org/wiki/Anna_Karenina"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work, such as a motion picture based on a novel, covers the new material appearing for the first time in that work, not the preexisting material. The renewed film copyright therefore protects what MGM's film adds without removing Tolstoy's novel from the public domain.",
+          "source": "US Copyright Office, Circular 14, Copyright in Derivative Works and Compilations",
+          "url": "https://www.copyright.gov/circs/circ14.pdf"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962,
+      1963,
+      1964
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips), 1962, vol. 16 — see Renewal Registrations under “Anna Karenina”",
+        "url": "https://archive.org/details/catalogofcopyr3161213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Metro-Goldwyn-Mayer's 1935 Anna Karenina puts Greta Garbo opposite Fredric March's Vronsky, with Basil Rathbone as Karenin, Freddie Bartholomew as Sergei and Maureen O'Sullivan as Kitty. Clarence Brown directed for producer David O. Selznick, from a screenplay credited to Clemence Dane, Salka Viertel and S.N. Behrman, with music by Herbert Stothart. A video essayist or remix artist would come to it for Garbo's Anna, but the film itself is not yet free: MGM's copyright, dated 20 August 1935, was renewed on 22 August 1962 (R300522). Its US protection runs through the end of 2030.\n\nThe trap is that Tolstoy's novel is free while this film of it is not. You can adapt the Russian original or an old translation such as Constance Garnett's, but you cannot lift MGM's footage, soundtrack or newly written dialogue on the strength of the book's age. Garbo had already played Anna in MGM's silent Love (1927), directed by Edmund Goulding with John Gilbert as Vronsky. That earlier picture is old enough to be public domain by term, so check which of the two films your clip comes from.",
+  "faq": [
+    [
+      "Can I use clips from the 1935 Anna Karenina because Tolstoy's novel is public domain?",
+      "No. The novel's status does not carry over to MGM's film, whose copyright was renewed in 1962 and runs through the end of 2030. Unless an exception such as fair use applies, you need permission to reuse its footage or soundtrack. The film is due to enter the US public domain on 1 January 2031."
+    ],
+    [
+      "Is there a Garbo version of Anna Karenina I can reuse now?",
+      "Love (1927), MGM's silent adaptation with Garbo and John Gilbert, is old enough that the picture is public domain in the US by term. New material added to a modern copy, such as music, can be separately protected, so check the edition you take it from."
+    ]
+  ]
+}
