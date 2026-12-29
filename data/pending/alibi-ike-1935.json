@@ -1,0 +1,99 @@
+{
+  "id": "alibi-ike-1935",
+  "title": "Alibi Ike",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal registration in the 1962 Motion Pictures volume: ALIBI IKE, a photoplay in eight reels by Warner Bros. Pictures; original registration 7 June 1935, LP5591; renewed by United Artists Associated, Inc. (PWH), 8 November 1962, R304079. The OCR text garbles the original year as '3553'.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1962 (vol. 16)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice in 1935 and properly renewed has a 95-year US term. For this 1935 registration the term runs through 31 December 2030, and the film enters the US public domain on 1 January 2031.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "This is a sound film, and its recorded track is treated here as sharing the status of the photoplay renewed as R304079. Any separately owned musical compositions heard in it have not been researched.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1962 (vol. 16)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Ring Lardner's short story 'Alibi Ike' was published in 1915, so its US copyright has expired by term. This covers the story only, not material first added by the 1935 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Publication of the source story in The Saturday Evening Post on 31 July 1915, and its use as the basis for the film.",
+          "source": "Wikipedia, Alibi Ike",
+          "url": "https://en.wikipedia.org/wiki/Alibi_Ike"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's adaptation of the story is part of the photoplay whose copyright was renewed as R304079.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1962 (vol. 16)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962,
+      1963,
+      1964
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1962: see the renewal entry for Alibi Ike (R304079)",
+        "url": "https://archive.org/details/catalogofcopyr3161213libr"
+      },
+      {
+        "label": "US Copyright Office public records (records from 1978 onward, including assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Alibi Ike is a Warner Bros. baseball comedy directed by Ray Enright, with Joe E. Brown as Frank X. Farrell, a ballplayer with an excuse for everything. William Wister Haines wrote the screenplay from Ring Lardner's story, and Olivia de Havilland appears in an early screen role as Dolly. It followed Elmer, the Great and Fireman, Save My Child as the third of Brown's baseball pictures, which makes it useful to anyone cutting together a history of the sport on screen.\n\nThe trap is that the source and the movie have different dates. Lardner's story, printed in The Saturday Evening Post in 1915, is free to adapt in the US. The film is not: it was registered on 7 June 1935, and United Artists Associated renewed it on 8 November 1962 (R304079). Its US term runs through the end of 2030. Until then, build a new version from Lardner's text, and do not lift footage, dialogue or plot additions from the Warner picture.",
+  "faq": [
+    [
+      "Can I use clips from Alibi Ike in my video?",
+      "Not as public-domain material. The film's copyright was renewed in 1962 and its US term runs through 31 December 2030. Before then you need permission from the rights holder or a use that qualifies under an exception such as fair use."
+    ],
+    [
+      "Can I adapt Ring Lardner's 'Alibi Ike' myself?",
+      "Yes, in the US you can work from the 1915 story, whose copyright has expired. Keep to Lardner's text, because anything first introduced in the 1935 film is still covered by the film's copyright. Rights outside the US and any trademark questions need a separate check."
+    ]
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "path-of-hope-1950",
+  "title": "Path of Hope",
+  "year": 1950,
+  "country": "IT",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "copyright_gov_record",
+          "note": "Registration PA0001067268 (motion picture, registered 24 January 2001): 'Il cammino della speranza', application title 'The path of hope', first published 1950, claimant Cristaldi Film, SNE, author statement 'Lux Film'. The record's note reads 'Reg. under GATT/URAA restoration'.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=PA0001067268&field_type=keyword&page_number=1&records_per_page=50"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Italy. Case summaries on art. 32 of Law 633/1941 say d.P.R. 19 of 1979 set a 50-year term for films and applied to works still protected when it took effect. Fifty years counted from a 1950 first screening runs past 1 January 1996, so the film was still protected in Italy on the US restoration date. Its full US term had not expired.",
+          "source": "Brocardi, art. 32 L. 633/1941 with Italian Court of Cassation case summaries",
+          "url": "https://www.brocardi.it/legge-diritto-autore/titolo-i/capo-iii/sezione-iii/art32.html"
+        },
+        {
+          "type": "research_note",
+          "note": "17 U.S.C. 104A: for Berne source countries restoration took effect on 1 January 1996 and vested automatically. A restored work lasts for the remainder of the US term it would otherwise have had.",
+          "source": "17 U.S.C. 104A (Cornell LII)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Italy appears in the Copyright Office's list of treaty relations as a Berne member from 5 December 1887.",
+          "source": "US Copyright Office Circular 38A",
+          "url": "https://www.copyright.gov/circs/circ38a.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "For a foreign work of this period that is restored, the term is 95 years after publication. For a 1950 publication that reaches 2045.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright terms under sections 302 to 304 run to the end of the calendar year in which they would otherwise expire, so a term reaching 2045 runs through 31 December 2045.",
+          "source": "17 U.S.C. 305 (Cornell LII)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/305"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, 1977 (the archive.org title says January-December; the scanned title page says January-June). Only part of the OCR text was checked: about 39,900 of 916,000 characters, covering front matter and the index through 'Audio Visual Services'. This does not show whether the volume lists a renewal for this film.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, January-June 1978 (Vol. 1 No. 1). Only part of the OCR text was checked: about 39,900 of 909,000 characters, with entries through 'All About Austria'. This does not show whether the issue lists a renewal for this film. The July-December 1978 renewals issue was not searched.",
+          "source": "Catalog of Copyright Entries, Renewals, January-June 1978",
+          "url": "https://archive.org/details/catalogofcopyrig18libr"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "Keyword searches of Copyright Office public records for 'cammino della speranza' and 'speranza germi' each returned one record, the 2001 restoration registration PA0001067268. A search for 'path of hope' returned 349 hits, of which only the first 50 were checked; none of those 50 referred to this film. No renewal record for the film appeared in the results checked.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=cammino%20della%20speranza&field_type=keyword&page_number=1&records_per_page=50"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Music is credited to Carlo Rustichelli and Franco Li Causi. The song 'Vitti 'na crozza', first popularised by the film, has its music attributed to Li Causi, with authorship assigned to Li Causi in 1979. Treat the compositions as separately protected material as well as part of the film's soundtrack.",
+          "source": "Italian Wikipedia, Il cammino della speranza",
+          "url": "https://it.wikipedia.org/wiki/Il_cammino_della_speranza"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's story and screenplay are covered with the restored film. The story is credited to Federico Fellini, Pietro Germi and Tullio Pinelli, inspired by Nino Di Maria's novel, and the screenplay to Fellini and Pinelli. The novel's own US status was not checked against registration or renewal records.",
+          "source": "Italian Wikipedia, Il cammino della speranza",
+          "url": "https://it.wikipedia.org/wiki/Il_cammino_della_speranza"
+        },
+        {
+          "type": "research_note",
+          "note": "'Cuori negli abissi' was published in Milan by M. Gastaldi in 1949. This biography of Di Maria (1904-1997) says Di Maria collaborated on the screenplay.",
+          "source": "Italian Wikipedia, Nino Di Maria",
+          "url": "https://it.wikipedia.org/wiki/Nino_Di_Maria"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "CSC - Cineteca Nazionale restored the film from the original negative provided by Cristaldifilm, and a dupe positive and an optical soundtrack positive preserved by Cineteca Nazionale. The page does not say whether new protectable material was added. The underlying film is itself protected in the US.",
+          "source": "Il Cinema Ritrovato",
+          "url": "https://ilcinemaritrovato.it/en/film/il-cammino-della-speranza/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records, renewals and other records from 1978 onward (search “Path of Hope” and “Il cammino della speranza”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Online Books Page, Catalog of Copyright Entries for 1978, including both half-year renewals issues",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1978r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Pietro Germi's Il cammino della speranza (1950), known in English as The Path of Hope, follows a group of emigrants toward the French border. Germi shares the story credit with Federico Fellini and Tullio Pinelli, and the story was inspired by Nino Di Maria's 1949 novel Cuori negli abissi. Luigi Rovere produced, Leonida Barboni photographed it and Lux Film distributed it. It competed at Cannes and won a Silver Bear in Berlin in 1951. An editor or documentary maker working on postwar Italian migration should plan on licensing its images and sound for use in the United States.\n\nThe trap is that an empty renewal search looks like good news. No renewal for the film appeared in the Copyright Office online search results that were checked. The January-June 1978 renewals issue was only partly read, and the July-December 1978 issue was not searched. A missing renewal would not by itself free the film: the Copyright Office records a 2001 registration, claimed by Cristaldi Film, for restoration under GATT/URAA (PA0001067268). The 95-year term for a 1950 publication runs through the end of 2045. The music needs its own attention, including 'Vitti 'na crozza', which the film first popularised and whose music is attributed to Franco Li Causi.",
+  "faq": [
+    [
+      "Can I reuse clips from Path of Hope if I find no renewal?",
+      "No, not on that basis. The Copyright Office records a URAA restoration registration for the film, claimed by Cristaldi Film, so a missing renewal does not make it free in the US. Ask the rights holder for permission, or get legal advice on whether an exception such as fair use covers your use."
+    ],
+    [
+      "Is an online copy or a restored version safe to use?",
+      "An online upload does not by itself give you a licence. The CSC - Cineteca Nazionale restoration is a version of a film that is still protected in the US, so clear your use before copying from any source."
+    ]
+  ]
+}
