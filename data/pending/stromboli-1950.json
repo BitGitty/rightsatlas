@@ -1,0 +1,110 @@
+{
+  "id": "stromboli-1950",
+  "title": "Stromboli",
+  "year": 1950,
+  "country": "IT",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office record RE0000005334, registered 11 August 1978, Motion Pictures: 'Stromboli. By Bero Films.', claimant R K O General, Inc. It is the renewal for LP2880, dated 15 February 1950.",
+          "source": "U.S. Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6902817"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and renewed has a term of 95 years from publication, running to the end of the calendar year. Counting from 1950, the term runs through 31 December 2045.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Music is credited to Renzo Rossellini. The film's copyright was renewed, so its soundtrack should not be treated as free for reuse with the picture. Separate rights in the underlying composition have not been checked.",
+          "source": "Il Cinema Ritrovato, film entry",
+          "url": "https://ilcinemaritrovato.it/en/film/stromboli-terra-di-dio/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Il Cinema Ritrovato credits the story to Roberto Rossellini and the screenplay to Sergio Amidei. The story as told in the film falls within the renewed motion picture.",
+          "source": "Il Cinema Ritrovato, film entry",
+          "url": "https://ilcinemaritrovato.it/en/film/stromboli-terra-di-dio/"
+        },
+        {
+          "type": "research_note",
+          "note": "The Cinemateca Portuguesa programme sheet credits the script (argumento) to Roberto Rossellini, Art Kohn (as printed there), Sergio Amidei, Gianpaolo Callegari and Renzo Cesana, based on an original story by Father Felix Marlion (as printed there; Il Cinema Ritrovato writes the name Félix Morlion). The two sources therefore differ on who wrote the story.",
+          "source": "Cinemateca Portuguesa programme sheet",
+          "url": "https://www.cinemateca.pt/CinematecaSite/media/Documentos/2025-05-14_STROMBOLI-TERRA-DI-DIO_1.pdf"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Italian version was restored in 2012 by Fondazione Cineteca di Bologna, CSC-Cineteca Nazionale, Coproduction Office and Istituto Luce Cinecittà at L'Immagine Ritrovata.",
+          "source": "Il Cinema Ritrovato, film entry",
+          "url": "https://ilcinemaritrovato.it/en/film/stromboli-terra-di-dio/"
+        },
+        {
+          "type": "research_note",
+          "note": "In US law, copyright in a derivative work covers only the additions, changes or other new material appearing for the first time in that work, and does not extend to preexisting material. To be copyrightable, the new material must be original authorship.",
+          "source": "U.S. Copyright Office, Circular 14, Copyright in Derivative Works and Compilations",
+          "url": "https://www.copyright.gov/circs/circ14.pdf"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Stromboli”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Roberto Rossellini's Stromboli put Ingrid Bergman on a volcanic Italian island in a production of Berit (also written Bero) Films and RKO. RKO distributed its American version in the United States from 15 February 1950. An international version was shown out of competition at Venice on 26 August 1950, and there is also an Italian version with some extra shots in its ending. For an editor or essayist, the draw is that one production survives in differing cuts, so RKO's added cross-cutting, establishing shots and voice-over can be set against Rossellini's material.\n\nThe trap is to assume that an old Italian film with a troubled American release must have slipped out of copyright. It did not in the United States: RKO General renewed the Bero Films registration LP2880 in August 1978, under RE0000005334. The term runs through the end of 2045. Neither the picture nor its soundtrack should be treated as free, and the 2012 Bologna restoration of the Italian version is no way around that.",
+  "faq": [
+    [
+      "Can I use clips from Stromboli without permission because it dates from 1950?",
+      "Not on public-domain grounds. The US copyright was renewed in 1978 (RE0000005334) and runs through 31 December 2045. Without a license you would need another legal basis, such as fair use, which depends on the particular use."
+    ],
+    [
+      "Is the Italian version, Stromboli terra di Dio, free even if the RKO version is not?",
+      "Do not assume so. It comes from the same production as the American release, whose copyright was renewed. Rights in footage unique to the Italian cut have not been separately analyzed here, and the 2012 restoration may carry protection for any original material it added."
+    ]
+  ]
+}
