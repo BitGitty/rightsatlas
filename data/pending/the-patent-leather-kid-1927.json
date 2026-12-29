@@ -1,0 +1,116 @@
+{
+  "id": "the-patent-leather-kid-1927",
+  "title": "The Patent Leather Kid",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film released 1 September 1927 and registered 29 December 1927. Works published before 1931 are in the US public domain because copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists the registration as 29 December 1927, First National Pictures, Incorporated, LP24816, with a world premiere on 15 August 1927 at the Globe Theatre, New York, and release on 1 September 1927.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/P/PatentLeatherKid1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. The 2024 Alpha Video DVD carries a soundtrack compiled from needle-drops of preexisting LP orchestral recordings. That audio is separate from the 1927 picture, and the expiry of the film's copyright does not clear it.",
+          "source": "Silent Era, home video review",
+          "url": "https://www.silentera.com/video/patentLeatherKidHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Rupert Hughes's short story \"The Patent Leather Kid\" appeared in Cosmopolitan in February 1926 and in the 1927 book The Patent Leather Kid and Several Others. Both dates are before 1931, so the US term has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The contents page of the February 1926 issue lists \"The Patent Leather Kid\" by Rupert Hughes, with illustrations by F. C. Crooks.",
+          "source": "Cosmopolitan vol. 80 no. 2 (February 1926), Internet Archive",
+          "url": "https://archive.org/details/cosmopolitan-v-080-n-02-1926-02"
+        },
+        {
+          "type": "research_note",
+          "note": "Scan of Rupert Hughes's 1927 collection The Patent Leather Kid and Several Others.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/patentleatherkid0000rupe"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2024 Alpha Video DVD was made from a 16mm reduction print through an analog video transfer. The pages consulted did not identify a restoration with new protectable material, which does not establish that none exists.",
+          "source": "Silent Era, home video review",
+          "url": "https://www.silentera.com/video/patentLeatherKidHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954 — open both Parts 12-13 (Motion Pictures and Filmstrips) volumes and check their Renewals sections for “The Patent Leather Kid”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955 — open both Parts 12-13 (Motion Pictures and Filmstrips) volumes and check their Renewals sections for “The Patent Leather Kid”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/the-patent-leather-kid-first-national-1927",
+      "label": "The Patent Leather Kid (First National, 1927), Internet Archive",
+      "quality": "640x480 AVI and MP4, about 129 minutes; user upload, audio rights not cleared"
+    },
+    {
+      "url": "https://archive.org/details/the-patent-leather-kid-1927",
+      "label": "The Patent Leather Kid (1927), Internet Archive",
+      "quality": "640x360 MP4, about 129 minutes; user upload, audio rights not cleared"
+    }
+  ],
+  "editorial": "The Patent Leather Kid is a First National boxing-and-war picture directed by Alfred Santell, with Richard Barthelmess as a self-centered boxer whose heroic act in the First World War leaves him severely wounded. Molly O'Day co-stars, Arthur Edeson shared the cinematography, and Winifred Dunn wrote the scenario from Adela Rogers St. Johns's adaptation of a Rupert Hughes story. It premiered at the Globe Theatre in New York on 15 August 1927, and Barthelmess received a Best Actor nomination at the first Academy Awards, citing both this film and The Noose. For an editor or documentary maker, it offers prizefight drama and a 1920s screen treatment of the war in one feature.\n\nThe 1927 picture and the Hughes story, printed in Cosmopolitan in February 1926, are both out of US copyright by age. The trap is the sound. The film is silent, so music on a modern copy was added later. Alpha Video's 2024 DVD, for example, uses a track assembled from existing LP orchestral recordings. Strip the audio from whatever copy you use and supply music you have rights to. Also expect to hunt for image quality: the Alpha disc was made from a 16mm reduction print through an analog video transfer that Silent Era rated poorly.",
+  "faq": [
+    [
+      "Can I reuse footage from The Patent Leather Kid in my own video?",
+      "Yes, the 1927 picture is in the US public domain because its term has expired, including for commercial reuse. That does not cover music added to a later copy, and this entry has not determined trademark status or rights outside the United States."
+    ],
+    [
+      "Can I keep the music on the copy I downloaded or bought?",
+      "Do not assume so. The film is silent, and an accompaniment on a modern copy can be a separately protected recording. The 2024 Alpha Video DVD uses excerpts from existing LP orchestral recordings. Mute the track and use your own, licensed or verified public-domain music."
+    ]
+  ]
+}

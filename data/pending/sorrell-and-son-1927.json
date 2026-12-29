@@ -1,0 +1,117 @@
+{
+  "id": "sorrell-and-son-1927",
+  "title": "Sorrell and Son",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released in the US on 2 December 1927, with a copyright registration reported as 22 December 1927. US works published before 1931 are in the public domain because their copyright has expired, so this holds whether or not the registration was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Works from 1927 entered the US public domain on 1 January 2023.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists the copyright as 22 December 1927 by Feature Productions, Inc. (LP24781), with a New York premiere on 12 November 1927 and release on 2 December 1927. The registration number was not checked against the Catalog of Copyright Entries.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/S/SorrellAndSon1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "General guidance: copyright in a derivative work covers only the new material and does not extend to public-domain material. Music or recordings added to a later copy of this silent film may therefore carry their own copyright. No particular modern score for this title was identified or cleared.",
+          "source": "US Copyright Office, Circular 14, Copyright in Derivative Works and Compilations",
+          "url": "https://www.copyright.gov/circs/circ14.pdf"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Warwick Deeping's novel Sorrell and Son, first published in 1925, with a US edition from A. A. Knopf dated 1926. Both dates are before 1931, so the US copyright in the novel has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scan record for the A. A. Knopf edition of Sorrell and Son by Warwick Deeping, dated 1926.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/details/sorrellson00deep"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the novel's first publication as 1925 (Cassell).",
+          "source": "Wikipedia, Sorrell and Son (novel)",
+          "url": "https://en.wikipedia.org/wiki/Sorrell_and_Son_(novel)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Academy Film Archive is reported to have restored an almost-complete copy of the film (2004) and a trailer (2006). Whether that work added any new protectable material was not established.",
+          "source": "Wikipedia, Sorrell and Son (1927 film)",
+          "url": "https://en.wikipedia.org/wiki/Sorrell_and_Son_(1927_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Reports a print in the Academy of Motion Picture Arts and Sciences film archive that is incomplete, missing the final reel.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/S/SorrellAndSon1927.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954: Motion Pictures and Filmstrips. Check the July–December renewals for “Sorrell and Son”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html#film"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955: Motion Pictures and Filmstrips. Check both half-year renewal listings for “Sorrell and Son”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html#film"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Sorrell and Son is Herbert Brenon's silent drama of a father and son, with a scenario by Brenon from Elizabeth Meehan's adaptation of Warwick Deeping's 1925 novel. H.B. Warner plays Stephen Sorrell and Nils Asther plays his son Kit, with Anna Q. Nilsson, Alice Joyce and Louis Wolheim in the cast and James Wong Howe behind the camera. Joseph M. Schenck produced it, and United Artists released it in December 1927. For a creator, the draw is that both the 1927 film and the novel behind it are out of US copyright by age.\n\nThe practical trap is the copy you work from. The film was considered lost for many years, and the Academy's film archive holds a print that is reported to be incomplete, with the final reel missing. Expired copyright does not give you a right to obtain that material from an archive. Music or other new material added to a later presentation may need its own clearance, so trace where any copy came from before reusing it.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1927 Sorrell and Son in my own project?",
+      "The original 1927 images are in the US public domain because their term has expired. That does not clear music, new titles or other material added to a later copy, and it does not settle trademark questions or rights outside the US."
+    ],
+    [
+      "Can I make a new adaptation of the story?",
+      "Deeping's 1925 novel is out of US copyright by age, so you can adapt it in the US. Work from the novel or the 1927 film, not from a later screen version, whose new material may still be protected. Check the law separately for other countries."
+    ]
+  ]
+}
