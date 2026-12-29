@@ -327,7 +327,7 @@
    "kind": "watch"
   },
   "Camille1921": {
-   "ok": true,
+   "ok": false,
    "film": "camille-1921",
    "kind": "evidence"
   },
@@ -1304,5 +1304,10 @@
  },
  "repaired": [],
  "dropped": [],
- "unrepaired_evidence": []
+ "unrepaired_evidence": [
+  {
+   "film": "camille-1921",
+   "was": "Camille1921"
+  }
+ ]
 }
