@@ -1,0 +1,87 @@
+{
+  "id": "david-copperfield-1935",
+  "title": "David Copperfield",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal R289311, filed 17Jan62 by Metro-Goldwyn-Mayer, Inc. (PWH), for \"The Personal History, Adventures, Experience and Observation of David Copperfield, the Younger\", a photoplay in thirteen reels, original registration L5259 of 15Jan35. The entry is in the January–June 1962 renewal registrations, filed under P.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1962",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in the US from 1931 through 1963 with notice and a renewed copyright is protected for 95 years after publication, to the end of that calendar year. For a 1935 publication the term runs through 2030, so the film enters the US public domain on 1 January 2031.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's soundtrack music is treated here as sharing the status of the renewed motion picture (R289311). Separate registrations or renewals for individual music cues were not searched.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1962",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Charles Dickens's novel David Copperfield was serialised in 1849–1850 and published as a book in 1850. Works first published in the US before 1931 are in the public domain, and the novel's age also puts it out of US copyright. This does not free the new material in MGM's 1935 adaptation.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewed motion picture (R289311) protects the new material the film added to the novel.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1962",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1962, Parts 12-13 (Motion Pictures and Filmstrips): in the January–June renewal registrations, look under P for “The Personal History, Adventures, Experience and Observation of David Copperfield, the Younger” (R289311)",
+        "url": "https://archive.org/details/catalogofcopyr3161213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Metro-Goldwyn-Mayer's David Copperfield, released in January 1935, was directed by George Cukor and produced by David O. Selznick, with a screenplay by Howard Estabrook from Hugh Walpole's adaptation of Dickens. Freddie Bartholomew, W. C. Fields, Lionel Barrymore, Edna May Oliver and Basil Rathbone, as Murdstone, are in the cast, and Herbert Stothart wrote music for it. For a video essayist or a Dickens project it offers a studio-era casting of the novel, but its footage is still under copyright.\n\nThe trap is that the book and the movie have different answers. Dickens's novel is free to adapt. MGM's film was registered on 15 January 1935 (L5259) and renewed on 17 January 1962 (R289311), which keeps it protected through 2030. The renewal is listed under the full title, beginning \"The Personal History,\" so a search under D for the short title can miss it.",
+  "faq": [
+    [
+      "Can I use clips or stills from the 1935 David Copperfield in my own project?",
+      "Not as public-domain material. The film's copyright was renewed in 1962 and runs through 2030, with US public-domain entry on 1 January 2031. Before then, you need permission from the current rights holder or a use that qualifies as an exception such as fair use."
+    ],
+    [
+      "Can I make my own David Copperfield adaptation?",
+      "Yes, if you work from Dickens's novel, which is public domain in the US. Do not copy dialogue, scenes, designs or music that originate in the 1935 MGM film."
+    ]
+  ]
+}

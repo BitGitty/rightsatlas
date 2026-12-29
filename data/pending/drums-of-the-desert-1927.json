@@ -1,0 +1,110 @@
+{
+  "id": "drums-of-the-desert-1927",
+  "title": "Drums of the Desert",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released and its copyright claimed on 4 June 1927. Cornell's chart places US works from before 1931 in the public domain due to copyright expiration, so this result does not depend on whether the copyright was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "registration",
+          "note": "Listing reads: © 4 June 1927 by Paramount Famous Lasky Corporation [LP24049]. It describes a silent, black-and-white film of six reels.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/D/DrumsOfTheDesert1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a silent film. No original score, and no modern release carrying a new one, was identified in this research. Any music recorded for a later copy would need its own rights check.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/D/DrumsOfTheDesert1927.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is given as Zane Grey's Desert Bound, a McCall's serial beginning December 1925, also known as Captives of the Desert. A US serial published then predates 1931, so that text is public domain by expiry. Matter first added in any later edition was not checked.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Bibliography lists Captives of the Desert as Desert Bound, a McCall's serial beginning December 1925, with a 1952 Harper and Brothers edition.",
+          "source": "ERBzine, Zane Grey bibliography",
+          "url": "https://www.erbzine.com/zanegrey/biblio.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Filmography gives the 1927 Paramount film's source as Desert Bound / Captives of the Desert.",
+          "source": "ERBzine, Films of Zane Grey",
+          "url": "https://www.erbzine.com/zanegrey/films.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title, the characters or Zane Grey's name. Copyright expiry does not by itself clear a name used as a brand or to suggest endorsement."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration or home video edition of the 1927 film was identified. Wikipedia reports no holdings located in archives and treats the film as lost, while Silent Era lists its survival status as unknown.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Drums_of_the_Desert_(1927_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954, Motion Pictures and Filmstrips: open the renewal pages for both halves of the year and look for “Drums of the Desert”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955, Motion Pictures and Filmstrips: open the renewal pages for both halves of the year and look for “Drums of the Desert”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Drums of the Desert is a six-reel silent Western that Paramount Famous Lasky released on 4 June 1927. John Waters directed it from John Stone's scenario of Zane Grey material, C. Edgar Schoenbaum photographed it, and the cast included Warner Baxter, Marietta Millner and Ford Sterling. The film and the 1920s McCall's serial credited as its source, Desert Bound, are both out of US copyright by age, which leaves a writer or filmmaker free to adapt that early Grey material.\n\nThe catch is finding the picture. Wikipedia reports no holdings located in archives and calls it lost, and Silent Era lists its survival as unknown. An Internet Archive upload under the identifier DrumsOfTheDesert is a different film: a 1940 picture directed by George Waggner, with Mantan Moreland. Do not treat that footage as the Paramount Western or assume the 1927 film's status covers it.",
+  "faq": [
+    [
+      "Can I adapt or reuse Drums of the Desert without permission?",
+      "The 1927 film and the Desert Bound serial credited as its source are public domain in the US by expiry of term. That does not clear trademarks, music added to any later copy, or new material in later editions of the story, and it says nothing about rights outside the US."
+    ],
+    [
+      "Where can I watch or download the 1927 film?",
+      "No verified copy was found. Wikipedia treats the film as lost and Silent Era lists its survival as unknown. The same-titled 1940 film on the Internet Archive is a different work."
+    ]
+  ]
+}

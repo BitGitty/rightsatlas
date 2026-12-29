@@ -1,0 +1,95 @@
+{
+  "id": "the-country-doctor-1927",
+  "title": "The Country Doctor",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The Cornell chart, current as of 1 January 2026, lists works published before 1931 as in the US public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Duke's page states that copyrighted works from 1927 would enter the US public domain on 1 January 2023.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        },
+        {
+          "type": "research_note",
+          "note": "The listing identifies the film as a DeMille Pictures Corporation production distributed by Pathé Exchange, released 22 August 1927, with copyright dated 6 September 1927, LP24376.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/C/CountryDoctor1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No specific modern score for this title was identified. Duke cautions that only the original works published in 1927 entered the public domain in 2023, and later versions may still be protected. Music added to a modern copy may therefore be separately protected.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The listing credits Beulah Marie Dix with the scenario, from short stories by Izola Forrester and Mann Page. The titles and publication dates of those stories were not identified, so their separate status has not been established.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/C/CountryDoctor1927.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Il Cinema Ritrovato's page, marked Edition 1998, lists a 35mm copy with French intertitles, associated with La Cinémathèque Française, in its Recovered & Restored section. The page does not describe any specific restoration work or added music.",
+          "source": "Il Cinema Ritrovato, Fondazione Cineteca di Bologna",
+          "url": "https://ilcinemaritrovato.it/en/film/the-country-doctor/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1954: check the renewal listings for “The Country Doctor”",
+        "url": "https://archive.org/details/catalogofcopyrig381213lib"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1955: check the renewal listings for “The Country Doctor”",
+        "url": "https://archive.org/details/catalogofcopyrig391213lib"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Country Doctor is an eight-reel feature from DeMille Pictures, directed by Rupert Julian, distributed by Pathé Exchange and released on 22 August 1927. Rudolph Schildkraut plays Dr. Amos Rinker, with Junior Coghlan, Sam De Grasse, Virginia Bradford and Gladys Brockwell. Beulah Marie Dix wrote the scenario from short stories by Izola Forrester and Mann Page, Peverell Marley photographed it, Anton Grot handled art direction and Adrian designed the costumes. The 1927 picture is in the US public domain because its copyright term has expired.\n\nThe practical problem is the copy you work from. Silent Era's listing, last updated in 2010, reports an abridged 16mm reduction print, while Il Cinema Ritrovato's page, marked Edition 1998, lists a 35mm copy with French intertitles associated with La Cinémathèque Française. If a modern copy adds new translations or music, the public-domain status of the 1927 film does not by itself clear those additions. The Forrester and Page source stories have also not been traced to a dated publication here.",
+  "faq": [
+    [
+      "Can I reuse footage from The Country Doctor (1927)?",
+      "Yes, the 1927 picture is in the US public domain because its term has expired. That does not necessarily cover music, newly translated intertitles or other new material in a modern copy, and the status of the underlying Forrester and Page stories has not been separately established."
+    ]
+  ]
+}
