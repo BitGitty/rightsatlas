@@ -1,0 +1,115 @@
+{
+  "id": "the-dove-1927",
+  "title": "The Dove",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film, premiered 31 December 1927, released 7 January 1928 and registered 16 January 1928. Even counting from 1928, it was published before 1931, so its US copyright has expired whether or not it was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists the copyright as 16 January 1928, Joseph M. Schenck, LP24864. It also gives the premiere and release dates and reports an incomplete 35mm print at the Library of Congress. The registration was not checked against the Catalog of Copyright Entries.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/D/Dove1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so the public-domain picture carries no recorded soundtrack. A newly composed or newly recorded score added to a modern copy can be separately protected. No particular released score for this title was identified.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/D/Dove1927.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source story by Gerald Beaumont, identified as \"The Blue Ribbon\", appeared in Red Book Magazine in January 1923. A story published in 1923 is out of US copyright by term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Willard Mack's stage adaptation opened in 1925 and was used for the film released in 1928. Whether the script itself was registered or printed was not confirmed. A 1925 publication or registration would have expired by now, and so would the life-plus-70 term of a never-published script, since Mack died in 1934. A first publication of the script after 1930 and before 2003 could affect material not used in the film; no such publication was identified, and the search was not exhaustive.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Playbill lists The Dove at the Empire Theatre opening 11 February 1925, written by Willard Mack, staged and produced by David Belasco, with Gerald Beaumont credited for source material.",
+          "source": "Playbill Vault",
+          "url": "https://playbill.com/production/the-dove-empire-theatre-vault-0000013383"
+        },
+        {
+          "type": "research_note",
+          "note": "Identifies Beaumont's short story \"The Blue Ribbon\" in Red Book Magazine, January 1923, as the basis of Mack's play.",
+          "source": "Wikipedia, Girl of the Rio",
+          "url": "https://en.wikipedia.org/wiki/Girl_of_the_Rio"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives Willard Mack's dates as 18 September 1873 to 18 November 1934.",
+          "source": "Wikipedia, Willard Mack",
+          "url": "https://en.wikipedia.org/wiki/Willard_Mack"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Dove”, ~1954, 1955, 1956)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Dove is Roland West's silent romance for Norma Talmadge Productions, presented by Joseph M. Schenck and released through United Artists, with Norma Talmadge, Noah Beery and Gilbert Roland. It came to the screen from Willard Mack's Belasco-produced play, itself drawn from Gerald Beaumont's magazine fiction. William Cameron Menzies won the first Academy Award for art direction for this picture and Tempest, which makes its design a good reason to seek it out. The setting was moved to a fictional Mediterranean Costa Roja after the Mexican government threatened a boycott of United Artists.\n\nThe 1928 copyright has run out, but getting usable footage is the harder problem. The nine-reel feature is reported incomplete at the Library of Congress, and accounts differ on which reels survive there. Silent Era also lists a 35mm positive in Cohen Media Group's Raymond Rohauer collection. A newly added score, new titles or other new material on any later copy can carry its own rights. RKO's 1932 talkie remake, Girl of the Rio, is a separate work: the expiry of The Dove does not clear it.",
+  "faq": [
+    [
+      "Can I reuse footage from The Dove (1927) in my own project?",
+      "The original picture is in the US public domain because its copyright term has expired. Do not assume the same for music or other material added to a modern copy. This answer covers US law only, and you still need lawful access to a copy, which may be subject to an archive's or supplier's terms."
+    ],
+    [
+      "Does this also free the 1932 remake, Girl of the Rio?",
+      "No. Girl of the Rio is a separate RKO film with its own copyright history. You can draw on the story as it appears in The Dove, but check the remake's status separately before using its footage, dialogue, music or any new plot material."
+    ]
+  ]
+}

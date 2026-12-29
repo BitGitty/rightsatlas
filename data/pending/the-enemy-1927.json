@@ -1,0 +1,107 @@
+{
+  "id": "the-enemy-1927",
+  "title": "The Enemy",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Copyright dated 18 February 1928 in the name of Metro-Goldwyn-Mayer Distributing Corp. and renewed in 1956. A 95-year term from 1928 ran through the end of 2023, so the film has been in the US public domain since 1 January 2024.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "THE ENEMY, a photoplay in nine reels by Metro-Goldwyn-Mayer Distributing Corp. (original copyright date 18 February 1928, number 25197), renewed by Loew's Inc. on 26 January 1956, R163693.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1956",
+          "url": "https://archive.org/details/catalogofcopyrig3101213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Internet Archive item is titled as a silent film and its description credits music to Edward Rolf Boensnes. Expiry of the film's copyright does not release that music or its recording.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/new-enemy"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Channing Pollock's play The Enemy, with copyright notices dated 1925 and 1926. Cornell's chart places works published in the US before 1931 in the public domain.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright notice lines for the play: copyright 1925 by Channing Pollock; copyright and published 1926 by Brentano's, New York.",
+          "source": "The Best Plays of 1925-26",
+          "url": "https://archive.org/details/bestplaysof1925200mant"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2018 Pordenone screening of a 35mm copy sourced from the Library of Congress represented the missing final reel with a montage of photographs and texts, with live piano by John Sweeney. The page does not name the maker of the montage or state any rights claimed in it.",
+          "source": "Antti Alanen: Film Diary",
+          "url": "https://anttialanenfilmdiary.blogspot.com/2018/10/the-enemy-with-reconstruction-of.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Kevin Brownlow's program note states that the film is missing its last reel.",
+          "source": "Le Giornate del Cinema Muto 2018",
+          "url": "https://giornatedelcinemamuto.it/anno/2018/en/the-enemy/index.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1955,
+      1956
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1956: see the Renewal Registrations section for “The Enemy” (R163693)",
+        "url": "https://archive.org/details/catalogofcopyrig3101213li"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/new-enemy",
+      "label": "The Enemy, Lillian Gish (silent) (Internet Archive user upload)",
+      "quality": "About 83 minutes, 640x480 video with music credited to Edward Rolf Boensnes. The item's metadata is not enough to confirm which version this is or how complete it is."
+    }
+  ],
+  "editorial": "The Enemy is a Metro-Goldwyn-Mayer drama directed by Fred Niblo, with Lillian Gish as Pauli Arndt and Ralph Forbes as Carl Behrend, adapted from Channing Pollock's stage play. It premiered in New York in December 1927 and was released in February 1928. Loew's Inc. renewed the copyright in January 1956, and that renewed term has now run out, so the original picture and Pollock's underlying play are open to reuse in the United States.\n\nThe catch is what may have been put around the surviving footage. The last reel is missing, and a 2018 Pordenone presentation represented it with a montage of photographs and texts. An Internet Archive upload under the film's title also carries music credited to a named person. Take images and intertitles from the 1928 work, leave out modern music, and check the origin and rights of any reconstructed ending before copying it.",
+  "faq": [
+    [
+      "Can I reuse footage from The Enemy, given that MGM's side renewed it?",
+      "Yes, for the original picture in the United States. Loew's Inc. renewed it in 1956, but the full 95-year term from 1928 ended after 2023. Music and other material added to a modern copy need their own check."
+    ],
+    [
+      "Is there a complete copy?",
+      "Not as far as the sources checked show. Kevin Brownlow's 2018 program note says the last reel is missing, and the screening that year used photographs and texts for the ending."
+    ]
+  ]
+}

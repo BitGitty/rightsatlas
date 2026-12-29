@@ -1,0 +1,129 @@
+{
+  "id": "convoy-1927",
+  "title": "Convoy",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Convoy was released in 1927 (April 24 per Silent Era). The Cornell chart states that works first published in the US before 1931 are in the public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a copyright claim dated 11 April 1927 by Robert Kane Productions, LP23841, and a release date of 24 April 1927. The registration was not checked against the Catalog of Copyright Entries.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/C/Convoy1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. This research identified no original score or cue sheet and no modern scored edition. Any newly recorded accompaniment would carry its own protection, separate from the 1927 picture.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/C/Convoy1927.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is John Taintor Foote's \"The Song of the Dragon\", which the Saturday Evening Post dates to November 1921. US works published before 1931 are in the public domain by expiry of term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era credits the film's scenario to Willis Goldbeck, from Foote's The Song of the Dragon.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/C/Convoy1927.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The Saturday Evening Post's page for the story shows Foote as author and the date November 12, 1921. The text there is behind a paywall.",
+          "source": "The Saturday Evening Post",
+          "url": "https://www.saturdayeveningpost.com/reprints/the-song-of-the-dragon/"
+        },
+        {
+          "type": "research_note",
+          "note": "The Online Books Page lists the book The Song of the Dragon, published by D. Appleton and Co. in 1923, and links to scans.",
+          "source": "The Online Books Page",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/who/Foote%2c%20John%20Taintor%2c%201881%2d1950"
+        },
+        {
+          "type": "research_note",
+          "note": "The scan of the 1923 Appleton book is a story collection whose first item is \"The Song of the Dragon\".",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/the-song-of-the-dragon"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was run, and this research came across no mark tied to this film. Copyright expiry does not by itself settle trademark questions.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/C/Convoy1927.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration or home-video edition was identified. Wikipedia reports that no print has been located in any film archive, while Silent Era gives the survival status as unknown.",
+          "source": "Wikipedia, Convoy (1927 film)",
+          "url": "https://en.wikipedia.org/wiki/Convoy_(1927_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records, 1978 onward (would not show a renewal filed in the 1950s)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Convoy is a silent First World War picture from Robert Kane Productions, released by First National in 1927, with Dorothy Mackaill, Lowell Sherman, William Collier Jr. and Lawrence Gray. Joseph C. Boyle directed; Wikipedia also lists Lothar Mendes as an uncredited director.\n\nThe 1927 film's copyright has expired, and so has that of John Taintor Foote's 1921 story \"The Song of the Dragon\". The practical obstacle is finding the picture: Wikipedia reports that no print has been located in any archive, and Silent Era marks its survival as unknown. Creators drawn to the material can go to Foote's story, collected in an Appleton book of 1923. The trap is Alfred Hitchcock's Notorious (1946), which grew out of the same story. It is a separate, later work, and the expiry of Foote's text does not clear anything that Hitchcock's film added to it.",
+  "faq": [
+    [
+      "Can I download or stream Convoy (1927)?",
+      "We found no copy to link to. Wikipedia describes the film as lost, and Silent Era lists its survival status as unknown. The 1927 picture is out of copyright by term, but any new score or other new material added to a copy that surfaces could be protected separately."
+    ],
+    [
+      "Can I adapt \"The Song of the Dragon\" because Notorious used it?",
+      "You can draw on Foote's 1921 story, whose US copyright has expired. Do not take characters, dialogue, plot turns or images that originate in Notorious. Work from Foote's own text and check any later edition for newly added material."
+    ]
+  ]
+}
