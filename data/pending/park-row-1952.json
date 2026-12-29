@@ -1,0 +1,119 @@
+{
+  "id": "park-row-1952",
+  "title": "Park Row",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000066125, registered 8 September 1980, class Motion Pictures, title 'Park row. By Samuel Fuller Productions, Inc.', claimant United Artists Corporation (PWH). The record states it renews LP0000001853, registered 12 August 1952.",
+          "source": "US Copyright Office Public Records System, RE0000066125",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6963601"
+        },
+        {
+          "type": "research_note",
+          "note": "For works published in the US from 1931 through 1963 with notice and a renewed copyright, the term is 95 years after publication. For this 1952 film, protection runs through the end of 2047.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Paul Dunlap is credited with the music. The recorded soundtrack is part of the motion picture renewed as RE0000066125. No separate registration or renewal for the musical compositions was researched.",
+          "source": "US Copyright Office Public Records System, RE0000066125",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6963601"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Paul Dunlap with the music.",
+          "source": "Wikipedia, Park Row (film)",
+          "url": "https://en.wikipedia.org/wiki/Park_Row_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The story and dialogue as expressed in the film are covered by the renewed motion picture copyright. Historical events and people it depicts are not owned by that copyright.",
+          "source": "US Copyright Office Public Records System, RE0000066125",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6963601"
+        },
+        {
+          "type": "research_note",
+          "note": "Samuel Fuller is credited with the screenplay. The article names no earlier novel, play or story as a source.",
+          "source": "TCM, Park Row article by Rob Nixon",
+          "url": "https://www.tcm.com/articles/88939/park-row"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark database search was carried out for the title or any character.",
+          "source": "RightsAtlas research",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6963601"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration of the film with newly added material was confirmed from any page read. The underlying film is itself still protected.",
+          "source": "RightsAtlas research",
+          "url": "https://en.wikipedia.org/wiki/Park_Row_(film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office record for renewal RE0000066125 (Park Row, 1980)",
+        "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6963601"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/ParkRowTrailet",
+      "label": "Park Row trailer on Internet Archive (about 2 minutes, not the feature; the item's public domain mark is not confirmed by this research)",
+      "quality": "trailer"
+    }
+  ],
+  "editorial": "Park Row is Samuel Fuller's newspaper picture, set on the Manhattan street of the title in 1886, where Phineas Mitchell, played by Gene Evans, starts a paper of his own. Fuller wrote, directed and produced it, and put his own money into it after Darryl F. Zanuck wanted the story reworked as a musical. Much of that money went into a street set with buildings four stories high. The film brings in Ottmar Mergenthaler's Linotype machine, Steve Brodie and the raising of the Statue of Liberty, and its failure at the box office nearly bankrupted Fuller.\n\nThe trap is to assume that a self-financed flop from a director's own company was left to lapse. It was not. The 1952 registration to Samuel Fuller Productions, LP1853, was renewed on 8 September 1980 as RE0000066125, with United Artists Corporation as claimant. The picture and its soundtrack are protected through the end of 2047. A documentary or newspaper history can freely treat the real events and people of 1886, but lifting Fuller's footage, dialogue or Paul Dunlap's music calls for permission or a sound fair use case.",
+  "faq": [
+    [
+      "Is Park Row (1952) in the public domain?",
+      "No. Its copyright was renewed in 1980 (RE0000066125), so the film is protected for 95 years from 1952, through the end of 2047."
+    ],
+    [
+      "Who should I ask about licensing a clip?",
+      "Start with the chain of title from United Artists Corporation, which is the claimant on the 1980 renewal. That record does not show who controls the rights today, so check later assignments in the Copyright Office records before signing anything."
+    ]
+  ]
+}
