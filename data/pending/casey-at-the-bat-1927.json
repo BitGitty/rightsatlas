@@ -1,0 +1,105 @@
+{
+  "id": "casey-at-the-bat-1927",
+  "title": "Casey at the Bat",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": "Directed by Monte Brice",
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released on 8 March 1927. The Cornell chart places US works published before 1931 in the public domain through copyright expiration, so the outcome does not depend on whether a renewal was filed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a Paramount release date of 8 March 1927, direction by Monte Brice, six reels, and a surviving print.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/C/CaseyAtTheBat1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a silent film. Silent Era lists Grapevine Video editions from 2014 and 2016 with a score performed by David Knudtson. Music added to a modern edition is separate from the 1927 pictures and should not be reused without permission.",
+          "source": "Silent Era, home video listings",
+          "url": "https://silentera.com/video/caseyAtTheBatHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Ernest Thayer's poem 'Casey at the Bat', which appeared on page 4 of San Francisco's The Daily Examiner on 3 June 1888. A US publication of that date is long past any copyright term.",
+          "source": "Library of Congress, first publication of 'Casey at the Bat'",
+          "url": "https://blogs.loc.gov/catbird/2013/06/the-first-publication-of-casey-at-the-bat/"
+        },
+        {
+          "type": "term_expiry",
+          "note": "The Cornell chart places US works published before 1931 in the public domain through copyright expiration. This covers the 1888 poem and the 1927 film's own scenario and intertitles.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era lists 2016 Grapevine Video editions on DVD-R and BD-R, scanned at 2K from what may be a 16mm reduction print, with a score performed by David Knudtson. Do not reuse the added music without permission.",
+          "source": "Silent Era, home video listings",
+          "url": "https://silentera.com/video/caseyAtTheBatHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954: open the Motion Pictures and Filmstrips renewal pages for both halves of the year and look for “Casey at the Bat”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955: open the Motion Pictures and Filmstrips renewal pages for both halves of the year and look for “Casey at the Bat”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/casey-at-the-bat-paramount-1927",
+      "label": "Casey at the Bat (Paramount, 1927) on the Internet Archive",
+      "quality": "640x480, about 69 minutes; listed as silent; transfer source not identified"
+    }
+  ],
+  "editorial": "Paramount's Casey at the Bat turns Ernest Thayer's 1888 newspaper poem into a six-reel silent feature. Wallace Beery plays the slugger, billed in the cast list as Mike Xavier Aloysious 'Home Run' Casey, with Ford Sterling, ZaSu Pitts and Sterling Holloway around him. Monte Brice directed, Hector Turnbull produced, Barney McGill photographed it, and Sam Hellman and Grant Clarke wrote the intertitles. For anyone making a baseball documentary, a ballpark video or a new setting of the poem, the 1927 pictures and titles are free to reuse in the United States because their term has expired.\n\nThe trap is the music on the copy in your hands. Grapevine Video's editions carry a score performed by David Knudtson, and that accompaniment does not become free along with Beery's performance. Strip the audio or supply your own unless you know where a track came from and have the right to use it. Check which Casey you have downloaded, too: the Internet Archive also holds a film of about six minutes with the same name dated 1922 and one of about nine minutes dated 1946, neither of which is this feature.",
+  "faq": [
+    [
+      "Can I use clips from the 1927 Casey at the Bat in my own video?",
+      "Yes, in the United States you can reuse the 1927 pictures and intertitles, because their copyright term has expired. Do not assume the music on a modern copy is free: replace it or get permission. Trademark questions have not been resolved here."
+    ],
+    [
+      "Do I need permission to quote or adapt the poem the film is based on?",
+      "No US copyright permission is needed for Thayer's poem as printed in The Daily Examiner on 3 June 1888. Later recordings, musical settings, illustrations and film versions can carry their own rights."
+    ]
+  ]
+}

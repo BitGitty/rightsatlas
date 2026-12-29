@@ -1,0 +1,121 @@
+{
+  "id": "college-1927",
+  "title": "College",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2026-12-29",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released and registered in 1927. The 95-year term for a 1927 US work ran through 31 December 2022, so the original film has been in the US public domain since 1 January 2023. The Cornell chart lists US works published before 1931 as public domain through expiry.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a 10 September 1927 copyright by Joseph M. Schenck, LP24409, a release date of 9 September 1927, and distribution by United Artists.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/C/College1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, and modern editions add their own music. Silent Era lists a Mont Alto Motion Picture Orchestra score compiled and arranged by Rodney Sauer on the 2020 Cohen Blu-ray, a John Muri theatre organ score on earlier Kino editions, and both as options on the 2017 Kino release. The expiry of the film's copyright does not by itself free these recordings.",
+          "source": "Silent Era, home video reviews of College",
+          "url": "https://silentera.com/video/collegeHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Silent Era credits the screen story and scenario to Carl Harbaugh and Bryan Foy and names no earlier novel or play. The story as told in the 1927 film and its intertitles, credited to Ralph Spence, left US copyright with the film on 1 January 2023.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Writing credits: screen story and scenario by Carl Harbaugh and Bryan Foy; intertitles by Ralph Spence.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/C/College1927.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Cohen Media Group credits a restoration by Cineteca di Bologna at L'Immagine Ritrovata in association with Cohen Film Collection. A faithful restoration of the public-domain picture adds no new US copyright, but new music and other added material can be protected.",
+          "source": "Cohen Media Group product page",
+          "url": "https://cohenmedia.net/product/college-rohauer-sound-version"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists several modern editions, including Cohen (2020) with a Mont Alto score, Kino Classics (2017) produced by Lobster Films, and Eureka Blu-rays mastered from a 2K restoration.",
+          "source": "Silent Era, home video reviews of College",
+          "url": "https://silentera.com/video/collegeHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “College”, ~1954, 1955, 1956)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/College_201405",
+      "label": "College (1927) on the Internet Archive, described as silent with English intertitles",
+      "quality": "640x480 MP4, about 65 minutes; check any audio before reuse"
+    },
+    {
+      "url": "https://archive.org/details/BusterKeatonCollege1927",
+      "label": "Buster Keaton, College (1927), second Internet Archive upload",
+      "quality": "492x360 MP4, about 65 minutes; check any audio before reuse"
+    }
+  ],
+  "editorial": "College is Buster Keaton's 1927 campus comedy, produced by Joseph M. Schenck and released through United Artists. Keaton plays Ronald, a brilliant student who makes a fool of himself at one sport after another, with Anne Cornwall as Mary Haines, Harold Goodwin as Jeff Brown and Snitz Edwards as the dean. James W. Horne has the directing credit, though Silent Era reports that Keaton directed most of it. For an editor or video essayist, the athletic mishaps offer self-contained physical comedy that reads without dialogue.\n\nThe 1927 picture, its story and its intertitles are out of US copyright by age. The trap is the copy you pull them from. Modern releases carry their own music, including a Mont Alto Motion Picture Orchestra score arranged by Rodney Sauer and a theatre organ score by John Muri, and those recordings do not become free just because the images are. Take the picture, remove the soundtrack unless you have cleared it, and leave out any newly added titles or bonus material.",
+  "faq": [
+    [
+      "Can I use clips from College in my own video, including a commercial one?",
+      "Yes for the original 1927 picture and intertitles in the United States, where their copyright has expired. Music on a modern copy is a separate matter, so mute it or license it and add audio you have rights to. Trademark questions have not been settled here, and other countries apply their own terms."
+    ],
+    [
+      "Can I rip the restored Blu-ray and use that?",
+      "A faithful restoration of the public-domain images adds no new US copyright, but the disc's score and other added material can be protected. Breaking a disc's copy protection can also violate the DMCA (17 U.S.C. 1201), even when the underlying film is free. An unprotected copy of the original picture avoids that problem."
+    ]
+  ]
+}
