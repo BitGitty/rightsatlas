@@ -1,0 +1,123 @@
+{
+  "id": "beau-sabreur-1928",
+  "title": "Beau Sabreur",
+  "year": 1928,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US works published before 1931 are in the public domain due to copyright expiration. This applies to the 1928 film's images.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a seven-reel Paramount Famous Lasky production, distributed by Paramount and released in January 1928. It says the film is presumed lost and a trailer survives.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/B/BeauSabreur1928.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The National Film Preservation Foundation's 2004 DVD set More Treasures from American Film Archives includes the Beau Sabreur trailer. Silent Era's listing for the set says its silent films are accompanied by music performed on piano by Peter Child, Martin Marks, Brian Robison, Charles Shadle and Fred Steiner. Do not assume that music is free, and do not copy it with the images.",
+          "source": "Silent Era, More Treasures from American Film Archives",
+          "url": "https://www.silentera.com/video/collTreasures2HV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The Internet Archive upload of the trailer is marked as having sound. Its metadata gives no source or licence for the audio, so the audio is not cleared by the age of the images.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/BeauSabreurTrailer"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era says the film's scenario is by Tom J. Geraghty, from the novel Beau Sabreur by Percival Christopher Wren.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/B/BeauSabreur1928.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Internet Archive record for Percival Christopher Wren's Beau Sabreur, published in New York by Frederick A. Stokes and dated 1926.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/beausabreur0000wren"
+        },
+        {
+          "type": "term_expiry",
+          "note": "US works published before 1931 are in the public domain due to copyright expiration. This applies to the 1926 novel.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era says the feature is presumed lost and a trailer survives. No restoration of the trailer with protectable new material was identified in the sources consulted.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/B/BeauSabreur1928.html"
+        },
+        {
+          "type": "research_note",
+          "note": "General rule, not a finding about this trailer: Duke's Center for the Study of the Public Domain says that if a film has been restored or reconstructed, only original and creative additions are eligible for copyright.",
+          "source": "Duke Center for the Study of the Public Domain",
+          "url": "https://cspd.law.duke.edu//publicdomainday/2026/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1955: search for a renewal of “Beau Sabreur”",
+        "url": "https://archive.org/details/catalogofcopyrig391213lib"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1956: search for a renewal of “Beau Sabreur”",
+        "url": "https://archive.org/details/catalogofcopyrig3101213li"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/BeauSabreurTrailer",
+      "label": "Beau Sabreur (1928) theatrical trailer only; the feature is presumed lost",
+      "quality": "About 55 seconds, black and white, 640x480, with an audio track of unstated origin"
+    }
+  ],
+  "editorial": "Beau Sabreur is a Paramount Famous Lasky production directed by John Waters and released in January 1928 as a semi-sequel to Beau Geste (1926). Gary Cooper plays Major Henri de Beaujolais opposite Evelyn Brent, with William Powell and Noah Beery in the cast. Tom J. Geraghty wrote the scenario from P. C. Wren's novel, Julian Johnson wrote the intertitles and C. Edgar Schoenbaum photographed it. The seven-reel feature is presumed lost, but a trailer survives.\n\nFor a creator, the draw is a short piece of Cooper footage whose images are out of US copyright, along with Wren's 1926 novel as source material. The trap is the sound. The trailer copy on the Internet Archive has an audio track with no stated source or licence, and the 2004 More Treasures DVD presents its silent films with piano accompaniment. Take the pictures, leave the audio and supply your own music.",
+  "faq": [
+    [
+      "Can I use footage from Beau Sabreur in my own project?",
+      "The 1928 images are in the US public domain, but the feature is presumed lost, so the practical source is the surviving trailer. Do not assume its accompanying audio is free: mute it and use music you have the rights to. This answer covers US copyright only."
+    ],
+    [
+      "Can I adapt the story of Beau Sabreur?",
+      "P. C. Wren's 1926 novel is out of US copyright, so you can adapt it for the US. Check the law separately for other countries, and check trademarks before using the name to brand a product."
+    ]
+  ]
+}
