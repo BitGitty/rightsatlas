@@ -1,0 +1,105 @@
+{
+  "id": "the-bitter-tea-of-general-yen-1933",
+  "title": "The Bitter Tea of General Yen",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1960, January-June renewal registrations: 'The Bitter Tea of General Yen, a photoplay in nine reels by Columbia Pictures Corp.', © 15Dec32, LP3486, renewed by Columbia Pictures Corp. (PWH) on 14Jan60, R250232. The copyright dates from 1932, although the film premiered in January 1933.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed work from 1932 has a 95-year term that runs through 31 December 2027, so the film is due to enter the US public domain on 1 January 2028.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Apple TV's listing carries the notice '© 1932, Renewed 1960 Columbia Pictures Industries, Inc. All Rights Reserved.', consistent with the catalog entry.",
+          "source": "Apple TV listing",
+          "url": "https://tv.apple.com/us/movie/the-bitter-tea-of-general-yen/umc.cmc.78ucecuvkxd9vu7uniuvpos8e"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "This is a sound film, and its recorded track is treated here as sharing the status of the photoplay, renewed as R250232. No separate search was made for individual musical compositions used on the track.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Grace Zaring Stone's source novel was published by Bobbs-Merrill in 1930. US works published in 1930 entered the public domain on 1 January 2026.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg's edition gives the imprint as Indianapolis: The Bobbs-Merrill Company, 1930, and marks it public domain in the USA.",
+          "source": "Project Gutenberg ebook 78108",
+          "url": "https://gutenberg.org/ebooks/78108"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "UCLA Film & Television Archive screened the film in 35mm in January 2014 in a series titled 'Columbia in the 1930s: Recent Restorations'. The page does not say what restoration work was done or what, if anything, was added.",
+          "source": "UCLA Film & Television Archive",
+          "url": "https://cinema.ucla.edu/events/the-bitter-tea-of-general-yen-1933-01-12-14"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1960 (see January-June renewals, R250232)",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+      },
+      {
+        "label": "US Copyright Office public records (1978 and later filings and assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Frank Capra's The Bitter Tea of General Yen casts Barbara Stanwyck opposite Nils Asther as the warlord of the title, with a screenplay by Edward Paramore from Grace Zaring Stone's novel and photography by Joseph Walker. It premiered on 11 January 1933 as the first movie to play Radio City Music Hall, and the theater pulled it after eight days of a planned run of at least two weeks. For a creator, it offers Stanwyck in an early-1930s Columbia drama built around a charged relationship between an American woman and a Chinese general.\n\nThe trap is that the film is still under copyright. Columbia registered it on 15 December 1932 and renewed it on 14 January 1960 (R250232), so footage, stills taken from the picture and its soundtrack should not be treated as free. The film is due to enter the US public domain on 1 January 2028. Stone's 1930 novel is already free in the US, so a new adaptation can work from the book, provided it does not borrow material that first appeared in Columbia's film.",
+  "faq": [
+    [
+      "Can I use clips from The Bitter Tea of General Yen now?",
+      "Not on public-domain grounds. The copyright was renewed in 1960, and the US term runs through the end of 2027. Before then, you need permission from the rights holder or a use that qualifies under an exception such as fair use."
+    ],
+    [
+      "Can I adapt the story without licensing the film?",
+      "You can adapt Grace Zaring Stone's 1930 novel, which is in the US public domain. Work from the book itself: dialogue, scenes, images and other material added by the 1932-copyrighted film remain protected. This answer covers US copyright only."
+    ]
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "id": "address-unknown-1944",
+  "title": "Address Unknown",
+  "year": 1944,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion Pictures renewal registrations, 1972: ADDRESS UNKNOWN, a photoplay in 8 reels by Columbia Pictures Corp., original registration L12703 (the scanned text shows only 'Jun' for its date), renewed 17 January 1972 by Columbia Pictures Industries, Inc., renewal number reading 'R5232eh' in the OCR text.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1972 (vol. 26)",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and renewed has a term of 95 years from publication. For this 1944 film the term runs through the end of 2039.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The music on the film's recorded soundtrack is treated here as sharing the status of the renewed sound film. This entry is the film's renewal; no separate renewal of the music as a composition was researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1972",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Ernst Toch is credited with the music. Morris Stoloff and Toch received an Academy Award nomination for the score.",
+          "source": "Wikipedia, Address Unknown (1944 film)",
+          "url": "https://en.wikipedia.org/wiki/Address_Unknown_(1944_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "'Address unknown. By Kressmann Taylor.' (In Story, Sept.-Oct. 1938), original registration B387201 of 12 August 1938, renewed 9 November 1965 by Katherine Kressmann Taylor as author, R372756. The 95-year term runs through the end of 2033.",
+          "source": "U.S. Copyright Renewals, 1965 July - December (Project Gutenberg eBook #11832), under 'Taylor, Katherine Kressmann'",
+          "url": "https://www.gutenberg.org/cache/epub/11832/pg11832.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The story was initially published in Story magazine in September 1938, and Simon and Schuster published it as a book in January 1939.",
+          "source": "The American Scholar, Dusting Off a Classic",
+          "url": "https://theamericanscholar.org/dusting-off-a-classic/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1971,
+      1972,
+      1973
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1972: see the renewal registrations for the film “Address Unknown”",
+        "url": "https://archive.org/details/catalogofc19723261213libr"
+      },
+      {
+        "label": "U.S. Copyright Renewals, 1965 July-December (Project Gutenberg): search the page for “Kressmann” for the story renewal",
+        "url": "https://www.gutenberg.org/cache/epub/11832/pg11832.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Address Unknown is a 1944 Columbia Pictures film produced and directed by William Cameron Menzies, with Paul Lukas as Martin Schulz, photography by Rudolph Maté and music by Ernst Toch. Herbert Dalmas wrote the screenplay from Kressmann Taylor's story, printed in Story magazine in 1938. The film's score and art direction were both nominated for Academy Awards, which gives editors and designers good reason to want its images and sound.\n\nNeither the film nor its source is free to reuse in the US. Columbia Pictures Industries renewed the film in January 1972, which carries its copyright through 2039. Taylor separately renewed the magazine story in November 1965, and that term runs through 2033. The trap is treating the two dates as one: when the 1938 story opens up in 2034, Dalmas's screenplay additions, the performances, the photography and the soundtrack will still belong to the film's copyright.",
+  "faq": [
+    [
+      "Can I use clips or stills from Address Unknown because copies are posted free online?",
+      "Not on that basis. The film's copyright was renewed in 1972 and runs through 2039, and an online upload does not change that. Get permission from the rights holder or assess whether your particular use qualifies as fair use."
+    ],
+    [
+      "Can I make my own play, film or audio version of the story?",
+      "Not without permission while the story's renewed copyright lasts, which is through the end of 2033. From 2034 you could work from Taylor's 1938 text, but not from material that first appears in the 1944 film."
+    ]
+  ]
+}
