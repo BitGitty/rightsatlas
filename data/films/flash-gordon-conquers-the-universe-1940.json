@@ -3,23 +3,41 @@
   "title": "Flash Gordon Conquers the Universe",
   "year": 1940,
   "country": "US",
-  "last_verified": "2026-12-15",
+  "last_verified": "2026-12-30",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "partially_protected",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Universal Pictures serial. The Internet Archive item dates it 1941, and the queue row says 1940. Either way it was published after 1930, so its print is free only if its copyright was not renewed in the 28th-year window. The 1967 Catalog of Copyright Entries motion-picture volume (archive.org full text) was scanned by an automated reader that reported no 'Flash Gordon' entry. That reader covered about 97% of the text, and OCR can garble titles, so this is not a confirmed absence. The 1968 volume's full text returned a server error and was not read. The 1969 volume was not checked. No Copyright Office public-catalog search was completed. No renewal result is established, so this is not verified public domain.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1967 (Vol 21 No 1-2), Internet Archive",
+          "type": "cce_entry",
+          "note": "The F section of both the January-June and July-December renewal lists in the 1967 (Vol. 21) volume shows no Flash Gordon entry. The individual chapter titles of the 1940 serial were not searched.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1967, Internet Archive",
           "url": "https://archive.org/details/catalogofc19673211213libr"
         },
         {
-          "type": "research_note",
-          "note": "The 1968 renewal volume (Vol 22 No 1-2) exists on the Internet Archive, but its text could not be searched in this run.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1968 (Vol 22 No 1-2), Internet Archive",
+          "type": "cce_entry",
+          "note": "The F section of both the January-June and July-December renewal lists in the 1968 (Vol. 22) volume shows no Flash Gordon entry. The individual chapter titles of the 1940 serial were not searched.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1968, Internet Archive",
           "url": "https://archive.org/details/catalogofc19683221213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Limit on the free material: the January-June 1964 renewal list shows 13 chapter titles of the 1936 serial under Flash Gordon, renewed by Universal Pictures Co. (for example R337798, R337806 and R338688). The 1940 serial reuses earlier footage, so any 1936 shots in it remain protected.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, January-June 1964, renewal section, Internet Archive",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A Film Masters article states that the 1940 serial recycles props and footage from Flash Gordon (1936) and Flash Gordon's Trip to Mars (1938). It does not identify the individual shots. The renewal status of the 1938 serial was not settled here, so shots traced to it are not cleared.",
+          "source": "Film Masters, article by Don Stradley, 24 October 2023",
+          "url": "https://www.filmmasters.com/post/flash-gordon"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia states that mountain rescue scenes and music were taken from the German film The White Hell of Pitz Palu. The rights in that material were not researched.",
+          "source": "Wikipedia, Flash Gordon Conquers the Universe",
+          "url": "https://en.wikipedia.org/wiki/Flash_Gordon_Conquers_the_Universe"
         }
       ]
     },
@@ -28,9 +46,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a sound serial, so the recorded track would normally share the print's status, which is unresolved. No composer credits or music origin were confirmed.",
-          "source": "Internet Archive item metadata",
-          "url": "https://archive.org/details/flash_gordon1"
+          "note": "Film Masters reports that Liszt's Les Preludes is heard over the opening titles and throughout the chapters, interspersed with music from other films, including Franz Waxman's from The Bride of Frankenstein. Lapse of the serial's own copyright does not settle rights in music taken from earlier films or in particular recordings, and those were not researched.",
+          "source": "Film Masters, article by Don Stradley, 24 October 2023",
+          "url": "https://www.filmmasters.com/post/flash-gordon"
         }
       ]
     },
@@ -46,29 +64,46 @@
       ]
     },
     "trademark": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "US Registration 320414 for a stylized FLASH GORDON mark, covering cartoons, is shown as live. It was registered on 25 December 1934, renewed on 17 October 2025, and is owned by Hearst Holdings, Inc. Copyright lapse does not permit use of the name as a brand.",
+          "source": "USPTO Trademark Status and Document Retrieval",
+          "url": "https://tsdr.uspto.gov/statusview/rn0320414"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2016 post announced a two-disc DVD release from The Film Detective, restored from original 35mm film elements. The announcement does not establish that the restoration added new protectable material.",
+          "source": "DVD & Blu-Ray Release Report, 31 October 2016",
+          "url": "https://dvdandblu-rayreleasereport.blogspot.com/2016/10/the-film-detective-restores-flash.html"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
       1967,
-      1968,
-      1969
+      1968
     ],
-    "negative_result": null,
+    "negative_result": true,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1968 (Vol 22 Nos 1-2) on archive.org",
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1967 renewal volume",
+        "url": "https://archive.org/details/catalogofc19673211213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1968 renewal volume",
         "url": "https://archive.org/details/catalogofc19683221213libr"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1967 (Vol 21 Nos 1-2) on archive.org",
-        "url": "https://archive.org/details/catalogofc19673211213libr"
+        "label": "Catalog of Copyright Entries, January-June 1964 (renewals of the 1936 Flash Gordon chapters)",
+        "url": "https://archive.org/details/catalogofc19643181213libr"
       },
       {
         "label": "US Copyright Office public records",
@@ -78,20 +113,20 @@
   },
   "watch": [
     {
-      "url": "https://archive.org/details/flash_gordon1",
-      "label": "Flash Gordon Conquers the Universe, Part 1 (Universal Pictures)",
-      "quality": "Internet Archive item in the Short Format Films and Movies collections; 19 minutes"
+      "url": "https://archive.org/details/Flash-Gordon-Conquers-The-Universe",
+      "label": "Flash Gordon Conquers the Universe (1940), chapter-by-chapter upload",
+      "quality": "Episodes numbered up to 12; sampled stills from chapters 1, 2, 4 and 12 are black-and-white"
     }
   ],
-  "editorial": "Flash Gordon Conquers the Universe is a Universal Pictures serial. The Internet Archive holds its first chapter, a 19-minute episode in which Flash, Dale and Zarkov return to Planet Mongo to find an antidote for the Purple Death. A creator would want it as ready-made period science-fiction adventure footage.\n\nThe rights question is unresolved. The Archive dates the item 1941 and the queue says 1940. Either way the film was published after 1930, so its print is free only if its copyright was not renewed in the 28th-year window. An automated scan of the 1967 renewal catalog found no entry, but it was not a complete read. The 1968 catalog text could not be read, and the 1969 catalog and the Copyright Office public catalog were not checked, so the print cannot be called cleared. The Flash Gordon character and property carry their own rights, whose status was not researched.",
+  "editorial": "Flash Gordon Conquers the Universe is Universal's 12-chapter serial of 1940, directed by Ford Beebe and Ray Taylor, with Buster Crabbe as Flash, Carol Hughes as Dale Arden and Charles Middleton as Ming. Flash returns to the planet Mongo in search of an antidote to the Purple Death. No renewal under Flash Gordon appears in the F sections of the 1967 and 1968 renewal lists, which points to its own new material being a source of period space-opera footage for editors and remixers.\n\nThe trap is inside the picture. The serial recycles footage from Flash Gordon (1936), whose chapters Universal renewed in 1964, so a shot borrowed from that earlier serial is still protected. It also reuses material from Flash Gordon's Trip to Mars (1938), whose renewal status was not settled here, so shots traced to it are not cleared. Wikipedia also reports mountain rescue scenes from the German film The White Hell of Pitz Palu, which were not researched. Check each sequence's origin before lifting it. The soundtrack mixes Liszt's Les Preludes with music from other films, including Franz Waxman's for The Bride of Frankenstein, and that music is not cleared here. Hearst Holdings also holds a live FLASH GORDON trademark registration for cartoons.",
   "faq": [
     [
       "Is Flash Gordon Conquers the Universe public domain?",
-      "Not established. It is a Universal serial from 1940 (the Archive item says 1941), so its print is free only if its copyright was never renewed. A partial scan of the 1967 renewal catalog found no entry, but the 1968 and 1969 catalogs and the Copyright Office catalog were not checked, so treat it as unconfirmed."
+      "Only in part. No renewal under Flash Gordon appears in the F sections of the 1967 or 1968 renewal lists, which indicates that the 1940 serial's own new footage is free in the US. Footage reused from the renewed 1936 serial is not. The serial also reuses material from Flash Gordon's Trip to Mars (1938), whose renewal status was not settled here, so shots traced to it are not cleared. Rights in other borrowed footage, the music and the comic-strip source are not cleared here either."
     ],
     [
-      "Can I use the Flash Gordon characters in a new work?",
-      "Not safely. The serial adapts the Flash Gordon property, and the film's copyright status does not settle rights in the source character. The property's status was not researched, so clear those rights separately."
+      "Can I use the name Flash Gordon to sell my remix or new story?",
+      "Do not use it as your brand without permission. Hearst Holdings owns a live US trademark registration for a stylized FLASH GORDON mark covering cartoons. The copyright status of the serial does not affect that registration."
     ]
   ]
 }
