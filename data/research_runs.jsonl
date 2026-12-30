@@ -2756,3 +2756,7 @@
 {"date": "2026-12-30", "id": "secret-of-the-telegian-1960", "result": "queued", "reasons": []}
 {"date": "2026-12-30", "id": "the-man-with-the-golden-arm-1955", "result": "blocked", "reasons": ["fact-check: layers.print.evidence[1] (renewal_absence_search): The note reports a negative search and names the database (Copyright Office Public Records System, title search) but no year or date coverage, which the evidence rules require. The search result itself checks out: 76 hits and no renewal of the motion picture. -> Add the coverage to the note, for example: \"Title search of the Copyright Office Public Records System (records from 1978 onward, which include the 1983 renewal year for a 15 December 1955 registration). No renewal of the motion picture was returned.\""]}
 {"date": "2026-12-30", "id": "in-old-chicago-1937", "result": "blocked", "reasons": ["title/year does not match the queue row", "not_pd/restored claim without a renewal-registration citation"]}
+{"date": "2026-12-30", "id": "the-thirteenth-guest-1932", "result": "queued", "reasons": []}
+{"date": "2026-12-30", "id": "hot-saturday-1932", "result": "queued", "reasons": []}
+{"date": "2026-12-30", "id": "hold-em-jail-1932", "result": "queued", "reasons": []}
+{"date": "2026-12-30", "id": "the-war-of-the-worlds-1953", "result": "queued", "reasons": []}

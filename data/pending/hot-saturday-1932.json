@@ -1,0 +1,104 @@
+{
+  "id": "hot-saturday-1932",
+  "title": "Hot Saturday",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal Registrations, motion pictures, January-June 1960: HOT SATURDAY, a photoplay in eight reels by Paramount Publix Corp., original copyright 27 October 1932, renewed by Emka, Ltd. as proprietor of a work made for hire, R249569. The renewal date in the scanned text reads as 8 January 1960.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1960, Vol. 14",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright has a term of 95 years after publication. For this 1932 film the term runs through 31 December 2027, so it enters the US public domain on 1 January 2028. Uploads of the feature on Internet Archive do not change that status, and none is listed here as a watch link.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Hot Saturday is a sound film, and its recorded soundtrack is treated here as sharing the status of the renewed photoplay (R249569). Any separately owned musical compositions heard in it were not researched.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1960, Vol. 14",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is based on Harvey Fergusson's novel Hot Saturday, published in 1926. The novel's US copyright term has expired.",
+          "source": "Internet Archive library scan of Harvey Fergusson, Hot Saturday (1926)",
+          "url": "https://archive.org/details/bwb_P9-BJV-257"
+        },
+        {
+          "type": "research_note",
+          "note": "AllMovie's page for the film identifies Fergusson's novel as its source. The novel is free to adapt. Material that first appears in the 1932 film, including its dialogue and changes to the novel, remains covered by the film's renewed copyright through 2027.",
+          "source": "AllMovie",
+          "url": "https://www.allmovie.com/movie/-v95673"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Lorber released a Blu-ray on 26 October 2021 with a new 2K transfer, a commentary by Lee Gambin and a trailer. The commentary is new material separate from the 1932 film. The review does not say whether the transfer involved restoration work that added protectable material.",
+          "source": "Reel Reviews, Hot Saturday Blu-ray review",
+          "url": "https://www.reelreviews.com/home-video/reel-classics/hot-saturday-blu-ray-review"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Hot Saturday”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Hot Saturday is William A. Seiter's 1932 pre-Code drama for Paramount, with Nancy Carroll as a small-town bank clerk targeted by a vicious rumor, alongside Cary Grant and Randolph Scott. It gave Grant top billing for the first time. Paramount Publix registered it on 27 October 1932, and Emka, Ltd. renewed it in 1960 under R249569. That renewal keeps the picture and its soundtrack protected through 31 December 2027, with US public-domain entry on 1 January 2028.\n\nThe trap is the gap between the book and the movie. Harvey Fergusson's 1926 novel is already free in the US, so you can adapt it now. That freedom does not let you lift the film's dialogue, scenes invented for the screen, stills taken from its frames or audio from its track. Full-length uploads on Internet Archive are no evidence that the film is free, because the renewal is on record in the Copyright Office's printed catalog.",
+  "faq": [
+    [
+      "Can I use clips from Hot Saturday (1932) in my video now?",
+      "Not on public-domain grounds. The film's copyright was renewed (R249569) and runs through 31 December 2027. Before 2028, a clip needs permission from the rights holder or a use that qualifies under an exception such as fair use."
+    ],
+    [
+      "Can I adapt the story of Hot Saturday?",
+      "You can adapt Harvey Fergusson's 1926 novel, which is in the US public domain. Work from the book itself and leave out anything that first appeared in the 1932 film."
+    ]
+  ]
+}
