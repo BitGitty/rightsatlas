@@ -15,6 +15,7 @@ import os
 import re
 import subprocess
 import sys
+import time
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -26,6 +27,7 @@ SEEN = ROOT / "data" / "nan_seen.json"        # gitignored: Message-IDs of her m
 # 12-25 owner: "if she writes mail or telegram u better be able to respond" -> her NON-RightsAtlas mails too
 NANMAIL = Path(r"D:\shared-tools\nanmail")
 SEEN_OTHER = NANMAIL / "seen.json"
+PENDING, HANDLED = NANMAIL / "pending.json", NANMAIL / "handled.log"   # 12-30: started but not answered yet
 RAW = {}
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 SENDER = "nanwiin@gmail.com"
@@ -94,11 +96,54 @@ def other_messages(msgs, seen):
     return [(i, s, t) for i, s, t in msgs if i and i not in seen and "rightsatlas" not in s.lower()]
 
 
+def pending_step(p, handled_mtime, now):
+    """12-30: on 12-29 the headless Claude died on the spend limit, the mail was already marked seen, and her question
+    ('job mail before 8 am?') got no answer for 19 h. Answered = a new line in handled.log after the start.
+    -> done | wait | retry | retry+mail (owner told once, at the 4th try) | give_up"""
+    if handled_mtime > p["first"]:
+        return "done"
+    if now - p["last"] < 25 * 60:
+        return "wait"
+    return "give_up" if p["tries"] >= 24 else "retry+mail" if p["tries"] == 3 else "retry"
+
+
+def start_answer():
+    import deploy_guard
+    deploy_guard.start_claude("Follow D:\\shared-tools\\nanmail\\NAN_MAIL.md exactly. Nan's new mail is in "
+                              "D:\\shared-tools\\nanmail\\latest.txt")
+
+
+def tell_owner(text):
+    subprocess.run([sys.executable, r"D:\shared-tools\alertmail\alertmail.py", "--name", "Nan wrote (not RightsAtlas)"],
+                   input=text, text=True, encoding="utf-8")
+
+
+def still_pending():
+    """True = her last mail is not answered yet, so latest.txt must not be overwritten by a newer one."""
+    if not PENDING.exists():
+        return False
+    p, now = json.loads(PENDING.read_text(encoding="utf-8")), time.time()
+    step = pending_step(p, HANDLED.stat().st_mtime if HANDLED.exists() else 0, now)
+    if step in ("done", "give_up"):
+        PENDING.unlink()
+        if step == "give_up":
+            tell_owner(f"NEEDS YOU: no automatic answer to Nan was possible for 10 hours ({p['subject']}). Please open Claude and say: answer Nan.")
+        return False
+    if step.startswith("retry"):
+        p.update(last=now, tries=p["tries"] + 1); PENDING.write_text(json.dumps(p), encoding="utf-8")
+        if step == "retry+mail":
+            tell_owner(f"The automatic answer to Nan failed 3 times ({p['subject']}). It keeps trying every 25 minutes. No action needed yet.")
+        start_answer()
+    return True
+
+
 def handle_other(msgs):
     """One new non-RightsAtlas mail per run -> headless Claude answers her in the same thread (NAN_MAIL.md).
     First run only records what exists (so old mails are never answered twice)."""
     if not SEEN_OTHER.exists():
         SEEN_OTHER.write_text(json.dumps(sorted(i for i, _, _ in msgs if i)), encoding="utf-8")
+        return
+    if still_pending():
         return
     seen = set(json.loads(SEEN_OTHER.read_text(encoding="utf-8")))
     fresh = other_messages(msgs, seen)
@@ -117,9 +162,8 @@ def handle_other(msgs):
     subprocess.run([sys.executable, r"D:\shared-tools\alertmail\alertmail.py", "--name", "Nan wrote (not RightsAtlas)"],
                    input=f"Nan wrote ({s}). Claude is answering her in the same thread now.\n\n{own_text(t)}",
                    text=True, encoding="utf-8")
-    import deploy_guard
-    deploy_guard.start_claude("Follow D:\\shared-tools\\nanmail\\NAN_MAIL.md exactly. Nan's new mail is in "
-                              "D:\\shared-tools\\nanmail\\latest.txt")
+    PENDING.write_text(json.dumps({"subject": s, "first": time.time(), "last": time.time(), "tries": 1}), encoding="utf-8")
+    start_answer()
     seen.add(i)
     SEEN_OTHER.write_text(json.dumps(sorted(seen)), encoding="utf-8")
 
@@ -166,6 +210,10 @@ def check():
     assert [i for i, _, _ in new_messages(m, {"<c>"})] == ["<a>"], "new + RightsAtlas subject only"
     assert [i for i, _, _ in other_messages(m, {"<x>"})] == ["<b>"], "other = not RightsAtlas, not seen"
     assert own_text("PayPal error\n\nOn Sun, Dec 13, 2026 at 5:24 PM Bit Git <b@x> wrote:\n> Hi") == "PayPal error"
+    q = {"first": 1000, "last": 1000, "tries": 1}
+    assert pending_step(q, 1500, 1600) == "done" and pending_step(q, 500, 1600) == "wait"
+    assert pending_step(q, 500, 1000 + 26 * 60) == "retry" and pending_step({**q, "tries": 3}, 500, 9999) == "retry+mail"
+    assert pending_step({**q, "tries": 24}, 500, 99999) == "give_up"
     print("money_inbox self-check passed")
 
 
