@@ -411,14 +411,19 @@
    "film": "flash-gordon-1936",
    "kind": "watch"
   },
-  "flash_gordon1": {
+  "Flash-Gordon-Conquers-The-Universe": {
    "ok": true,
    "film": "flash-gordon-conquers-the-universe-1940",
-   "kind": "evidence"
+   "kind": "watch"
   },
   "catalogofc19683221213libr": {
    "ok": true,
    "film": "the-devil-bat-1940",
+   "kind": "evidence"
+  },
+  "flash_gordon1": {
+   "ok": true,
+   "film": "flash-gordon-conquers-the-universe-1940",
    "kind": "evidence"
   },
   "rec-20231117144644": {
