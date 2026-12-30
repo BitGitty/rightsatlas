@@ -2,50 +2,62 @@
   "id": "beat-the-devil-1953",
   "title": "Beat the Devil",
   "year": 1953,
-  "country": "US/UK/Italy",
-  "last_verified": "2026-12-15",
+  "country": "UK",
+  "last_verified": "2026-12-30",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "likely_restored",
       "evidence": [
         {
+          "type": "copyright_gov_record",
+          "note": "Copyright Office record PA0001394584, registered 20 June 2016, claimant Columbia Pictures Industries, Inc.: 'Beat the Devil /Romulus presents a Romulus-Santana production ; directed by John Huston.' It is noted 'Reg. under GATT/URAA restoration', and says the application states first publication in the United Kingdom on 26 November 1953. It also states that the motion picture was 'registered in error under LP3658 effective May 14, 1954 (based on first U.S. publication)'. These are statements on a registration record, not a court ruling.",
+          "source": "US Copyright Office public records, PA0001394584",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_29200789"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: the United Kingdom, if first publication was there as PA0001394584 states. The stated date, 26 November 1953, is more than 30 days before the 12 March 1954 New York release reported by Wikipedia. Santana Pictures was a US company, but Romulus Films was British. UK protection of the film's frames, treated as photographs, had not expired on 1 January 1996: for frames shot in 1953 and protected under the Copyright Act 1956, the term ran to the end of 2003 (1956 Act, Seventh Schedule, https://www.legislation.gov.uk/ukpga/Eliz2/4-5/74/enacted; Copyright, Designs and Patents Act 1988, Schedule 1 paras 7 and 12, https://www.legislation.gov.uk/ukpga/1988/48/schedule/1). No renewal search of the film was completed, so whether it was renewed is not established here. If it lapsed for non-renewal and the other conditions of 17 U.S.C. 104A are met, it was restored for the rest of its term, which for 1953 publication runs through the end of 2048. If it had been renewed instead, it would still be protected. The main open point is whether first publication really was in the UK. A London showing alone may not be enough: the US definition says a public performance or display does not of itself constitute publication (https://www.law.cornell.edu/uscode/text/17/101).",
+          "source": "17 U.S.C. 104A, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
           "type": "registration",
-          "note": "The Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1954 volume carries this entry: 'BEAT THE DEVIL. Santana Pictures, Los Angeles, and Romulus Films, London. Released in the U. S. by United Artists Corp. 93 min., sd., b&w, 35mm. Based on the novel of the same title by James Helvick. © Santana Pictures, inc.; 3Mar54 (in notice: 1953); LP3658.' A notice appears in the entry. Whether the film's 28-year renewal was filed was NOT confirmed. The Copyright Office public catalog was not searched.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Jan-Dec 1954 (entry LP3658)",
+          "note": "The Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1954, carries this entry: 'BEAT THE DEVIL. Santana Pictures, Los Angeles, and Romulus Films, London. Released in the U. S. by United Artists Corp. 93 min., sd., b&w, 35mm. Based on the novel of the same title by James Helvick.' The claim is by Santana Pictures, inc., dated 3Mar54, with 1953 as the year in the notice, under number LP3658.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1954 (entry LP3658)",
           "url": "https://archive.org/stream/catalogofcopyrig381213lib/catalogofcopyrig381213lib_djvu.txt"
         },
         {
           "type": "research_note",
-          "note": "Wikipedia states: 'Beat the Devil has been in the public domain for many years, its copyright having never been renewed.' That is a secondary claim, not a primary renewal search, and it is not relied on here. Wikipedia's infobox lists the countries of production as the United Kingdom, the United States and Italy.",
+          "note": "Wikipedia says the film has been in the public domain for many years because its copyright was never renewed. That statement does not address the URAA restoration noted in PA0001394584 and is not relied on here. Wikipedia lists the countries as the United Kingdom, the United States and Italy, with a London release on 24 November 1953, two days earlier than the date in the Copyright Office record.",
           "source": "Wikipedia, Beat the Devil (film)",
           "url": "https://en.wikipedia.org/wiki/Beat_the_Devil_(film)"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "likely_restored",
       "evidence": [
         {
           "type": "research_note",
-          "note": "Franco Mannino is credited as composer. A sound film's recorded track normally shares the film's own status, so the score cannot be called free until the film's renewal status is confirmed.",
+          "note": "Franco Mannino is credited as composer. The recorded soundtrack is part of the sound film, so it is treated as sharing the film's likely restored status. No separate registration or renewal for the music was researched.",
           "source": "Wikipedia, Beat the Devil (film)",
           "url": "https://en.wikipedia.org/wiki/Beat_the_Devil_(film)"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
-          "type": "unverified_lead",
-          "note": "The film is based on the 1951 novel Beat the Devil, written by Claud Cockburn under the pseudonym James Helvick. No renewal record for the novel (or for the screenplay) has been opened, so no renewal number, date or claimant is given. Search the Copyright Office public records and the CCE renewal volumes under both 'Helvick' and 'Cockburn'. The story layer stays undetermined.",
-          "source": "US Copyright Office public records (no record opened)",
-          "url": "https://publicrecords.copyright.gov/"
+          "type": "renewal_registration",
+          "note": "RE0000028779, registered 25 June 1979: 'Beat the devil. By James Helvick.', claimant James Helvick (A). It renews text registration A54982, dated 25 April 1951. A 1951 work renewed in time has a 95-year term, running through the end of 2046.",
+          "source": "US Copyright Office public records, RE0000028779",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6926261"
         },
         {
           "type": "research_note",
-          "note": "Wikipedia says the novel was published in 1951 in the UK by Boardman and in the US by J. B. Lippincott & Co. Truman Capote co-wrote the screenplay with John Huston. The screenplay's own status was not checked.",
+          "note": "James Helvick was the pseudonym of the British journalist Claud Cockburn. The novel was published in 1951 by Boardman in the UK and J. B. Lippincott in the US.",
           "source": "Wikipedia, Beat the Devil (novel)",
           "url": "https://en.wikipedia.org/wiki/Beat_the_Devil_(novel)"
         }
@@ -53,14 +65,27 @@
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out, and no active mark for the title or characters is known from this research.",
+          "source": "Wikipedia, Beat the Devil (film)",
+          "url": "https://en.wikipedia.org/wiki/Beat_the_Devil_(film)"
+        }
+      ]
     },
     "restorations": {
       "status": "partially_protected",
       "evidence": [
         {
           "type": "research_note",
-          "note": "A 4K restoration by Sony Pictures with The Film Foundation, overseen by Grover Crisp, premiered in August 2016 at The Reel Thing Technical Symposium. Wikipedia says: 'Unlike the original version, this restoration is copyrighted by Sony subsidiary Columbia Pictures.' A faithful scan adds no new US copyright, but added or restored material in that edition can be protected, so use a different print, not the Sony edition.",
+          "note": "Il Cinema Ritrovato in Bologna screened the film on 2 July 2016, restored in 4K by Sony Pictures Entertainment in collaboration with The Film Foundation.",
+          "source": "Il Cinema Ritrovato, Beat the Devil (2016 edition)",
+          "url": "https://ilcinemaritrovato.it/en/film/beat-the-devil/"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia reports an August 2016 presentation of an uncut version at The Reel Thing Technical Symposium. It says the 4K restoration was overseen by Grover Crisp, restored four minutes, and is copyrighted by Columbia Pictures. Restored or added material may carry its own protection, apart from the claim to the original film.",
           "source": "Wikipedia, Beat the Devil (film)",
           "url": "https://en.wikipedia.org/wiki/Beat_the_Devil_(film)"
         }
@@ -76,31 +101,25 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "US Copyright Office public records (1978+) — search “Beat the Devil” (renewals ~1980-1982). The registration is dated 1954 but the notice says 1953, so check 1981 and 1982. The film's own renewal search has NOT been done.",
+        "label": "US Copyright Office public records: search “Beat the Devil” and check PA0001394584 (URAA restoration registration) and RE0000028779 (renewal of the novel).",
         "url": "https://publicrecords.copyright.gov/"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "label": "Catalog of Copyright Entries on archive.org, for browsing by hand",
         "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
       }
     ]
   },
-  "watch": [
-    {
-      "url": "https://archive.org/details/beat-the-devil-1953_202406",
-      "label": "Beat the Devil (1953), Internet Archive (rights status not verified)",
-      "quality": "unknown"
-    }
-  ],
-  "editorial": "Beat the Devil is John Huston's 1953 caper comedy, written by Huston and Truman Capote. Humphrey Bogart, Jennifer Jones, Gina Lollobrigida, Robert Morley and Peter Lorre star. Santana Pictures and Romulus Films (London) made it, and United Artists released it in the US. Wikipedia lists the countries of production as the UK, the US and Italy. The Catalog of Copyright Entries for 1954 records the registration as LP3658 to Santana Pictures, dated 3 March 1954, with a 1953 date in the notice. Wikipedia says the copyright was never renewed, but that is a secondary claim. This dossier did not complete a search of the film's renewal records, so the print's status is open.\n\nURAA restoration was not analyzed and the question is open. The mixed origin may matter, but a US-registered work with a US claimant and a notice could count as US-origin, which would rule out restoration.\n\nThere are two rights traps. First, the film is based on Claud Cockburn's 1951 novel, published as by James Helvick. No renewal record for the novel has been opened, so the story layer is undetermined. Second, the 2016 Sony and Film Foundation 4K restoration is, per Wikipedia, copyrighted by Columbia Pictures. Use an older print, not the Sony edition.",
+  "watch": [],
+  "editorial": "Beat the Devil is John Huston's film, written by Huston with Truman Capote and shot by Oswald Morris, with Humphrey Bogart, Jennifer Jones, Gina Lollobrigida, Robert Morley and Peter Lorre. The 1954 copyright catalog names Santana Pictures, Humphrey Bogart's company, and Romulus Films of London. Wikipedia says the film's copyright was never renewed and that it has been in the public domain for many years. That is not the end of the story: in 2016 the film was registered to Columbia Pictures as a work restored under the URAA, with first publication stated as the United Kingdom on 26 November 1953.\n\nFor a creator, the practical answer is to license it rather than lift clips from a free-looking upload. The restoration claim covers the film itself, so choosing an old print over the 2016 4K version does not avoid it. The source novel is a separate problem: Claud Cockburn, writing as James Helvick, renewed its copyright in 1979, so a new adaptation of the story needs permission even apart from the film.",
   "faq": [
     [
-      "Is Beat the Devil (1953) in the public domain?",
-      "Not confirmed. The film was registered in March 1954 (LP3658) with a notice. Wikipedia says its copyright was never renewed, but that is secondary, and this dossier did not complete a search of the film's renewal records. As a UK/US/Italian co-production, it may also raise URAA questions that were not analyzed. A US-origin finding would rule out restoration. The status of the underlying novel's copyright was not determined, and it matters if you reuse the story. Run the US Copyright Office public-records search before relying on any of this."
+      "Is Beat the Devil (1953) in the public domain in the US?",
+      "Treat it as protected. It was registered to Columbia Pictures in 2016 (PA0001394584) as a URAA-restored work first published in the UK. If that is right, protection runs through the end of 2048. The point to test is whether first publication really was in the UK, since the 1954 US registration was based on US publication. Get legal advice before relying on a public-domain argument."
     ],
     [
-      "Can I use the Sony 2016 restoration?",
-      "Not without permission. Wikipedia says that edition is copyrighted by Columbia Pictures. Use a different print instead. Do not rip a protected disc, which can raise a DMCA anti-circumvention problem."
+      "Can I adapt the story or reuse footage from an old copy?",
+      "Not without permission on the information found. James Helvick's novel was renewed (RE0000028779) and is protected through the end of 2046. The film is likely restored, and Wikipedia says the 2016 4K restoration is copyrighted by Columbia Pictures. A public-domain label on an online upload does not change any of this."
     ]
   ]
 }
