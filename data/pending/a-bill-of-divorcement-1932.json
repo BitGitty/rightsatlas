@@ -1,0 +1,123 @@
+{
+  "id": "a-bill-of-divorcement-1932",
+  "title": "A Bill of Divorcement",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1960 renewals: 'A BILL OF DIVORCEMENT, a photoplay in eight reels by RKO Radio Pictures', registered in 1932 as LP3330, renewed by Selznick Co., Inc. (proprietor of a work made for hire) on 12 September 1960, R262637.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice in 1932 and renewed is protected for 95 years, through the end of the calendar year. The picture's US term runs through 31 December 2027, and it enters the US public domain on 1 January 2028.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the sound picture registered as LP3330 and renewed as R262637, so the track as heard in the film is protected with it through 2027. This entry covers the photoplay; separate registrations for individual music cues were not researched.",
+          "source": "Catalog of Copyright Entries, 1960 renewals",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Music for the film is credited to Max Steiner.",
+          "source": "Wikipedia, film article",
+          "url": "https://en.wikipedia.org/wiki/A_Bill_of_Divorcement_(1932_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source play, Clemence Dane's A Bill of Divorcement, was published by Macmillan in February 1921 with a 1921 copyright notice. Its US term has expired, so the play itself is free to adapt in the US.",
+          "source": "Macmillan 1921 edition, scanned at the Internet Archive",
+          "url": "https://archive.org/details/billofdivorce00dane"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg offers the play's text and marks it public domain in the USA.",
+          "source": "Project Gutenberg eBook 62703",
+          "url": "https://www.gutenberg.org/ebooks/62703"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "What the 1932 screen adaptation adds to the play, including its new dialogue and scenes, is covered by the renewed film copyright through 2027.",
+          "source": "Catalog of Copyright Entries, 1960 renewals",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title or characters, and this research identified no active mark.",
+          "source": "RightsAtlas research",
+          "url": "https://en.wikipedia.org/wiki/A_Bill_of_Divorcement_(1932_film)"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Lorber released the film on DVD and Blu-ray in July 2018. Whether that edition adds separately protectable material was not established. The underlying 1932 picture is itself still protected.",
+          "source": "Wikipedia, film article",
+          "url": "https://en.wikipedia.org/wiki/A_Bill_of_Divorcement_(1932_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “A Bill of Divorcement”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "A Bill of Divorcement is the 1932 RKO picture that gave Katharine Hepburn their first film role, as Sydney Fairfield, opposite John Barrymore as Hilary Fairfield and Billie Burke as Meg. George Cukor directed, David O. Selznick produced, and Howard Estabrook and Harry Wagstaff Gribble are credited with adapting Clemence Dane's play. For anyone cutting a piece on Hepburn, Cukor or Barrymore, this is the footage where Hepburn's screen career starts.\n\nThe footage is not yet free in the US. Selznick Co., Inc. renewed the copyright on 12 September 1960 (R262637), which keeps the film protected through 31 December 2027; it enters the US public domain on 1 January 2028. The trap is confusing it with its source. Dane's play, published by Macmillan in 1921, is already free in the US, so you can stage or adapt it now, but you cannot borrow the film's images, soundtrack or newly written material on the strength of that.",
+  "faq": [
+    [
+      "Can I use clips from the 1932 film now?",
+      "Not as public-domain material in the US. The copyright was renewed in 1960 and runs through the end of 2027, so before 1 January 2028 you need permission from the current rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I make my own version of A Bill of Divorcement?",
+      "In the US, yes, if you work from Clemence Dane's 1921 play and take nothing that first appeared in a later film version. Outside the US check local law: Dane died in 1965, so in countries that protect works for 70 years after the author's death the play stays protected through 2035."
+    ]
+  ]
+}
