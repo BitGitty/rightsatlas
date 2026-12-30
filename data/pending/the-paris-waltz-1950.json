@@ -1,0 +1,169 @@
+{
+  "id": "the-paris-waltz-1950",
+  "title": "The Paris Waltz",
+  "year": 1950,
+  "country": "FR",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "The film is reported as a French-Italian co-production by English Wikipedia, and AlloCiné gives its nationality as 'Italie, France'. French Wikipedia gives the country of production as France, but also names both Lux Films Paris and Lux Film Rome. France is treated here as the URAA source country because the source country of a published work is the eligible country of first publication, and the dated release found is in France on 5 May 1950. No Italian release date was established. Marcel Achard, writer-director, was French. The film was still protected in France on 1 January 1996, since even a term of 50 years after Achard's death in 1974 would not have ended. Restoration also requires that the work was not published in the US within 30 days of first publication abroad. None of the pages consulted reports such a US release, but the US release history was not established. A restored US copyright would last 95 years from 1950, through 31 December 2045. If Italy were the source country instead, the result would depend on Italian protection on 1 January 1996, which was not confirmed from the statute text.",
+          "source": "US Copyright Office, Circular 38b",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures), Vol. 31, No. 1, January-June 1977. The archive.org title says January-December, but the scanned title page shows Number 1, January-June. Only the opening of the OCR text was read: the title page, contents and the start of the index. The Renewal Registrations section was not reached, so this volume gives no result either way. The July-December 1977 issue was not searched; one archive.org catalog search did not turn it up.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, January-June 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Catalog of Copyright Entries, Fourth Series, Part 8, Renewals, Vol. 1, No. 1, January-June 1978. Only the opening of the OCR text was read, covering titles beginning with numerals and part of the letter A. The places where 'Paris Waltz' or 'Valse de Paris' would appear were not reached, so this volume gives no result either way. The July-December 1978 issue was not searched in print; one archive.org catalog search did not turn it up.",
+          "source": "Catalog of Copyright Entries, Renewals, January-June 1978",
+          "url": "https://archive.org/details/catalogofcopyrig18libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The US Copyright Office public records hold a Notice of Intent to Enforce a restored copyright, V8004P565, recorded 3 September 1997, for 'La valse de Paris = The Paris waltz', with the additional title 'Il walzer di parigi'. It names Marcel Achard as author and UGC DA International as owner, and is filed for all rights in the motion picture. The notice records the owner's claim to restoration; it is not a ruling that the claim is valid, and current ownership was not checked.",
+          "source": "US Copyright Office public records, V8004P565",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=V8004P565&field_type=keyword&records_per_page=10"
+        },
+        {
+          "type": "research_note",
+          "note": "French release date of 5 May 1950, Achard as writer-director, and Lux companies in Paris and Rome.",
+          "source": "French Wikipedia, La Valse de Paris",
+          "url": "https://fr.wikipedia.org/wiki/La_Valse_de_Paris"
+        },
+        {
+          "type": "research_note",
+          "note": "Describes the film as a French-Italian production, with a release date of 5 May 1950.",
+          "source": "English Wikipedia, The Paris Waltz",
+          "url": "https://en.wikipedia.org/wiki/The_Paris_Waltz"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the nationality as 'Italie, France' and a cinema release date of 5 May 1950.",
+          "source": "AlloCiné",
+          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=3201.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Marcel Achard was French, born 1899, died 1974.",
+          "source": "French Wikipedia, Marcel Achard",
+          "url": "https://fr.wikipedia.org/wiki/Marcel_Achard"
+        },
+        {
+          "type": "research_note",
+          "note": "Background on French copyright duration measured from the author's death: 50 years under the 1866 law, and 70 years under the European harmonisation of 1993.",
+          "source": "French Wikipedia, Droit d'auteur en France",
+          "url": "https://fr.wikipedia.org/wiki/Droit_d%27auteur_en_France"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Jacques Offenbach died in 1880. His original nineteenth-century compositions, as published then, are out of US copyright by term. This does not cover Louis Beydts's 1950 new music and adaptations, any new lyrics, or the recorded soundtrack.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The film uses extracts from Offenbach works including La Vie parisienne, La Belle Hélène and La Périchole, some with new words. It credits new music, adaptation and musical direction to Louis Beydts.",
+          "source": "French Wikipedia, La Valse de Paris",
+          "url": "https://fr.wikipedia.org/wiki/La_Valse_de_Paris"
+        },
+        {
+          "type": "research_note",
+          "note": "Offenbach was born on 20 June 1819 and died on 5 October 1880.",
+          "source": "French Wikipedia, Jacques Offenbach",
+          "url": "https://fr.wikipedia.org/wiki/Jacques_Offenbach"
+        },
+        {
+          "type": "research_note",
+          "note": "Louis Beydts, a French composer, was born in 1895 and died on 15 August 1953. His listed works include La Valse de Paris (1950).",
+          "source": "French Wikipedia, Louis Beydts",
+          "url": "https://fr.wikipedia.org/wiki/Louis_Beydts"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Treating France as the source country, the 1950 additions were still protected there on 1 January 1996, since Beydts died in 1953. As part of the film's soundtrack they are likely covered by its restored US copyright.",
+          "source": "US Copyright Office, Circular 38b",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Achard's screenplay, as embodied in the film, follows the film's likely restored copyright (France treated as source country). The historical lives of Offenbach and Hortense Schneider are facts that anyone may retell; Achard's invented scenes and dialogue are not.",
+          "source": "US Copyright Office, Circular 38b",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Described as very freely adapted from the lives of Hortense Schneider and Jacques Offenbach.",
+          "source": "French Wikipedia, La Valse de Paris",
+          "url": "https://fr.wikipedia.org/wiki/La_Valse_de_Paris"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "AlloCiné lists a video-on-demand date of 18 January 2021 and no DVD or Blu-ray date. The page does not mention a restoration.",
+          "source": "AlloCiné",
+          "url": "https://www.allocine.fr/film/fichefilm_gen_cfilm=3201.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978
+    ],
+    "negative_result": "No renewal for the film was identified, but the search is incomplete and does not establish that none exists. The January-June 1977 motion pictures issue and the January-June 1978 renewals issue were consulted only in their opening portions; neither the 1977 renewal section nor the relevant titles in 1978 were reached. The July-December 1977 and July-December 1978 printed issues were not searched. In the Copyright Office online records, only the first page of results for 'paris waltz' and 'valse de paris' was read, and no renewal for the film appeared there. A search for 'achard valse' returned only the 1997 restoration notice V8004P565. A 1950 copyright had to be renewed by the end of its 28th year (see Circular 15A, https://www.copyright.gov/circs/circ15a.pdf), so 1979 is outside the filing period. A missing renewal would not by itself make this film free in the US, because URAA restoration covers eligible foreign works that lapsed for that reason.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “The Paris Waltz” and “La Valse de Paris”; renewals from 1978 and the restoration notice V8004P565)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org): check the 1977 and 1978 renewal listings by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Paris Waltz (La Valse de Paris) is Marcel Achard's very free version of the story of Jacques Offenbach and Hortense Schneider. Pierre Fresnay plays the composer, Yvonne Printemps plays Schneider and Jacques Charon plays Berthelier. The black-and-white production draws its numbers from works such as La Vie parisienne, La Belle Hélène and La Périchole, with Louis Beydts handling adaptation and musical direction. A creator might want it for its staging of Offenbach's music.\n\nThe trap is reading a missing US renewal as freedom. Our renewal search was incomplete, and even a confirmed lapse would probably not help. The film appeared in France on 5 May 1950, was still protected there when US restoration took effect in 1996, and was the subject of a 1997 notice from UGC DA International saying it intended to enforce a restored copyright. Sources differ on whether it was purely French or a French-Italian production. Treating France as the source country, and unless it was also published in the United States within 30 days of its first release abroad, its US copyright was likely restored and would last through 2045. Offenbach's own nineteenth-century music remains free to perform and record afresh. The soundtrack of this film, with its 1950 arrangements and performances, is a different thing.",
+  "faq": [
+    [
+      "Can I reuse footage from The Paris Waltz if I find no renewal?",
+      "Do not assume so. The film is likely covered by URAA restoration, which revives eligible foreign copyrights lost through non-renewal, and a notice of intent to enforce was recorded for it in 1997. Get permission from the current rights holder before relying on a missing renewal. UGC DA International was the owner named in 1997, and current ownership was not checked."
+    ],
+    [
+      "Can I use the Offenbach music?",
+      "You can use Offenbach's original compositions as published in the nineteenth century, for example in your own new recording. Do not lift the audio from the film, and do not copy Louis Beydts's arrangements or new music, or the new lyrics written for some numbers."
+    ]
+  ]
+}
