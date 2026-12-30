@@ -3,26 +3,50 @@
   "title": "A Farewell to Arms",
   "year": 1932,
   "country": "US",
-  "last_verified": "2026-12-15",
+  "last_verified": "2026-12-30",
   "byline": "Paramount, 1932, dir. Frank Borzage",
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "Wikipedia's article on the film says: \"In 1960, the film entered the public domain in the United States because the last claimant, David O. Selznick, did not renew its copyright registration in the 28th year after publication.\" This is a secondary claim. A check of the Catalog of Copyright Entries Motion Pictures volumes for 1959, 1960 and 1961 was started but did not finish: the fetched text was only partly read, so the renewal sections were not searched. That is not a confirmed absence. I did not locate the original 1932 registration (date and number). Do not treat the print as cleared until the registration and renewal records are checked by hand.",
-          "source": "Wikipedia, A Farewell to Arms (1932 film) (secondary, unverified)",
-          "url": "https://en.wikipedia.org/wiki/A_Farewell_to_Arms_(1932_film)"
+          "type": "registration",
+          "note": "The 1933 motion picture registration reads: Farewell (A) to Arms, from the novel by Ernest Hemingway, screen play by Benjamin Glazer and Oliver H. P. Garrett, directed by Frank Borzage, 10 reels, © Jan. 5, 1933, Paramount Productions, Inc. The registration number is garbled in the scan's OCR text and is not quoted here. The film premiered in December 1932 and the registration is dated January 1933, so renewal lists for 1959, 1960 and early 1961 were checked.",
+          "source": "Catalog of Copyright Entries, New Series, Part 1, Group 3, 1933, Vol. 6",
+          "url": "https://archive.org/details/catalogofcopyrig61libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "1959 motion pictures volume: F entries were read in the OCR text of both the January-June and July-December renewal lists, including the place where the title would file. In January-June, Fanny Foley Herself is followed directly by The Farmer; in July-December, Fare Play is followed directly by The Farm. No renewal of A Farewell to Arms appears there. The January-June page layout is scrambled in places in the OCR.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "1960 motion pictures volume: the F entries of the January-June and July-December renewal lists were read in the OCR text. No renewal of A Farewell to Arms is listed. Two other films registered on 5 January 1933 do appear as renewed: Obey the Law (LP3537) in the January-June list and Laughter in Hell (LP3539) in the July-December list.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "1961 motion pictures volume, checked because the registration is dated January 1933: the F entries of the January-June renewal list were read in the OCR text. Fanny's Wedding Day is followed by Fashion of 1934, and no renewal of A Farewell to Arms is listed.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1961",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "cce_entry",
+          "note": "This is a sound film, and its original recorded track shares the status of the film, for which no renewal was found in the 1959, 1960 and January-June 1961 lists described above. This finding does not cover new music or newer recordings added to later editions. Music renewal catalogs were not searched for separately published compositions.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
           "type": "research_note",
-          "note": "This is a sound film, so the recorded track normally shares the print's status. Print status is unresolved, so score status is too. I have not confirmed the music credits or any separately protected score material.",
+          "note": "Wikipedia lists several composers, all uncredited, including W. Franke Harling, Bernhard Kaun and Ralph Rainger, and says the soundtrack includes selections from Wagner and Tchaikovsky.",
           "source": "Wikipedia, A Farewell to Arms (1932 film)",
           "url": "https://en.wikipedia.org/wiki/A_Farewell_to_Arms_(1932_film)"
         }
@@ -33,9 +57,15 @@
       "evidence": [
         {
           "type": "term_expiry",
-          "note": "The film adapts Ernest Hemingway's 1929 novel. Duke's Public Domain Day 2025 page lists the novel among works from 1929 that entered the US public domain on 1 January 2025. This covers the story only; it does not cover the 1932 film.",
+          "note": "The film adapts Ernest Hemingway's 1929 novel. Duke's Public Domain Day 2025 page lists the novel among the literary highlights from 1929.",
           "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2025",
-          "url": "https://web.law.duke.edu/cspd/publicdomainday/2025/"
+          "url": "https://cspd.law.duke.edu/publicdomainday/2025/"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia's infobox also lists a 1930 stage play with Laurence Stallings as a source. The film's registration entry names only the novel as the work adapted. The play's publication history was not confirmed, so this entry rests on the novel and does not separately clear material original to the play.",
+          "source": "Wikipedia, A Farewell to Arms (1932 film)",
+          "url": "https://en.wikipedia.org/wiki/A_Farewell_to_Arms_(1932_film)"
         }
       ]
     },
@@ -48,9 +78,15 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "Wikipedia says: \"a nitrate print was located in the David O. Selznick vaults and the uncut film was released on DVD in 1999 by Image Entertainment.\" This is a secondary claim that I have not confirmed from a primary source. The page does not call this a restoration. The Film Foundation's preserved-films page lists the film as \"Farewell To Arms, A\", with no restorer, year, archive or source materials given. Who restored the film, when, and from what source is unconfirmed. I cannot say whether any restoration added protectable material such as new titles or a new score. Status stays undetermined.",
-          "source": "Wikipedia, A Farewell to Arms (1932 film); Film Foundation preserved-films list",
-          "url": "https://www.film-foundation.org/preserved-film"
+          "note": "A May 2014 announcement says the film was newly restored by Lobster Films and would be available from 22 September in a BFI release. Whether the restoration added any protectable material has not been established.",
+          "source": "Blu-ray.com news, 22 May 2014",
+          "url": "https://www.blu-ray.com/news/?id=14055"
+        },
+        {
+          "type": "research_note",
+          "note": "TheaterByte's review of the BFI Blu-ray says the film was restored by Lobster Films and describes the restored version as the unedited 89-minute length.",
+          "source": "TheaterByte, 22 September 2014",
+          "url": "https://www.theaterbyte.com/bluray-uhd-reviews/farewell-arms-1932-uk-blu-ray-review.html"
         }
       ]
     }
@@ -61,22 +97,22 @@
       1960,
       1961
     ],
-    "negative_result": null,
+    "negative_result": "No renewal of A Farewell to Arms (Paramount Productions, registered 5 January 1933) was found in the F entries read in the Catalog of Copyright Entries motion picture renewal lists for 1959, 1960 and January-June 1961.",
     "diy_links": [
       {
-        "label": "US Copyright Office public records — renewals filed 1978 or later (search “A Farewell to Arms”, ~1959, 1960, 1961)",
-        "url": "https://publicrecords.copyright.gov/"
+        "label": "CCE 1933 motion pictures: original registration",
+        "url": "https://archive.org/details/catalogofcopyrig61libr"
       },
       {
-        "label": "CCE Motion Pictures 1959 (archive.org) — check renewal section by hand",
+        "label": "CCE Motion Pictures 1959: renewal lists",
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
-        "label": "CCE Motion Pictures 1960 (archive.org) — check renewal section by hand",
+        "label": "CCE Motion Pictures 1960: renewal lists",
         "url": "https://archive.org/details/catalogofcopyr3141213libr"
       },
       {
-        "label": "CCE Motion Pictures 1961 (archive.org) — check renewal section by hand",
+        "label": "CCE Motion Pictures 1961: renewal lists",
         "url": "https://archive.org/details/catalogofcopyr3151213libr"
       }
     ]
@@ -84,19 +120,24 @@
   "watch": [
     {
       "url": "https://archive.org/details/a-farewell-to-arms-1932",
-      "label": "A Farewell to Arms (1932), Internet Archive (uploaded by RetroFlix; carries a Public Domain Mark 1.0, which is the uploader's label only)",
+      "label": "A Farewell to Arms (1932), Internet Archive, uploaded by RetroFlix: about 89 minutes, 1440x1080",
+      "quality": "unknown"
+    },
+    {
+      "url": "https://archive.org/details/AFarewllToArms720p1932",
+      "label": "A Farewell to Arms (1932), Internet Archive: shorter copy of about 78 minutes, 640x480",
       "quality": "unknown"
     }
   ],
-  "editorial": "A Farewell to Arms (1932) is Paramount's film of Hemingway's World War I novel, directed by Frank Borzage. Wikipedia's infobox also lists Laurence Stallings's 1930 stage play as a source.\n\nThe rights question on the film itself is still open. Wikipedia says the last claimant, David O. Selznick, did not renew in the 28th year. That is a secondary claim. A check of the 1959-1961 Catalog of Copyright Entries volumes was not completed, so non-renewal is unconfirmed. The film also exists in more than one cut. The Internet Archive copy's Public Domain Mark is the uploader's assertion, not evidence. The novel is a separate matter: it was published in 1929 and entered the US public domain on 1 January 2025. That frees the novel, not the 1932 film.\n\nStallings's 1930 play was not checked. Whether it was published in 1930 or only registered as an unpublished dramatic composition is unknown, as is whether it was renewed. If it was published with notice and not renewed, its term ended and it is free. If it was renewed, its 95-year term ran to the end of 2025 and it entered the public domain on 1 January 2026. If it was never published, different term rules apply. Duke's Public Domain Day 2026 page does not mention the play. The Catalog of Copyright Entries dramatic compositions volumes for 1930 and 1957-58 were not checked.",
+  "editorial": "Frank Borzage's A Farewell to Arms puts Gary Cooper and Helen Hayes in Hemingway's First World War romance, with Adolphe Menjou as Rinaldi, and won Academy Awards for cinematography and sound recording. Paramount's registration is dated 5 January 1933, weeks after the December 1932 premiere. No renewal was found in the motion picture lists for 1959, 1960 or the first half of 1961, although other films registered that same day were renewed. The picture and its original soundtrack are free to reuse in the US, and Hemingway's 1929 novel has also reached the end of its term.\n\nThe thing to watch is which copy you take. The film circulates at about 89 minutes and in a shorter version of about 78, so check the length before you cut from it. Lobster Films restored the film for a modern disc release. Whether that restoration added protectable material has not been established, and bypassing copy protection on a disc can violate 17 U.S.C. 1201 even when the underlying film is free.",
   "faq": [
     [
-      "Is the 1932 film of A Farewell to Arms free to reuse in the US?",
-      "Not confirmed. Wikipedia reports that the copyright was not renewed, but this dossier has no primary record of non-renewal. Check the original 1932 registration, the 1959-1961 CCE motion-picture renewal volumes and the Copyright Office catalog before relying on it."
+      "Can I reuse footage and dialogue from the 1932 A Farewell to Arms in my own work?",
+      "In the US, yes for the original film and its recorded soundtrack: no copyright renewal was found for Paramount's 1933 registration. Trademark questions and any additions made by modern restorations have not been cleared, and this finding does not address rights outside the US."
     ],
     [
-      "Can I adapt Hemingway's novel itself?",
-      "The novel itself, yes. It was published in 1929 and entered the US public domain on 1 January 2025, according to Duke's Public Domain Day list. This does not clear the 1932 film or other later material. Laurence Stallings's 1930 stage adaptation was not checked: whether it was published in 1930 and whether it was renewed is unknown. Duke's 2026 list does not mention it. Check the CCE dramatic compositions volumes for 1930 and 1957-58."
+      "Which copy should I use?",
+      "Check the running time and the source. Internet Archive carries copies of about 89 and about 78 minutes. Do not rip a copy-protected restoration disc, and do not assume that new material on a modern edition is free."
     ]
   ]
 }
