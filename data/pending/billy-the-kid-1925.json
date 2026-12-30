@@ -1,0 +1,122 @@
+{
+  "id": "billy-the-kid-1925",
+  "title": "Billy the Kid",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "A 1925 US film. US works published before 1931 are out of copyright by expiry of term. This status concerns rights only: the film is reported lost.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Describes a 1925 silent Billy the Kid from Independent Pictures, written and directed by J. P. McGowan, with Franklyn Farnum cast as Billy Bonney, and reports that it is now lost.",
+          "source": "Jeff Arnold's West (blog), 17 October 2022",
+          "url": "https://jeffarnoldswest.com/2022/10/billy-the-kid-mgm-1930-2/"
+        },
+        {
+          "type": "research_note",
+          "note": "Franklyn Farnum's filmography lists Billy the Kid (1925), with the role given as Bill Bonney.",
+          "source": "Wikipedia, Franklyn Farnum",
+          "url": "https://en.wikipedia.org/wiki/Franklyn_Farnum"
+        },
+        {
+          "type": "research_note",
+          "note": "The list of 1925 American films gives Billy the Kid as an independent Western directed by J. P. McGowan, featuring Franklyn Farnum and Dorothy Wood.",
+          "source": "Wikipedia, List of American films of 1925",
+          "url": "https://en.wikipedia.org/wiki/List_of_American_films_of_1925"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is described as silent and is reported lost. We know of no score, recording or modern edition for it.",
+          "source": "Jeff Arnold's West (blog), 17 October 2022",
+          "url": "https://jeffarnoldswest.com/2022/10/billy-the-kid-mgm-1930-2/"
+        },
+        {
+          "type": "research_note",
+          "note": "General guidance, not a finding about this title: music added to an old silent film can carry its own rights, separate from the film.",
+          "source": "RightsAtlas research, 2026-12-30"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Story material published in the 1925 film is out of US copyright by term. Because the film is reported lost, we cannot describe its plot from the film itself. Later retellings of Billy the Kid are separate works.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out. Check any planned product name or merchandise use separately.",
+          "source": "RightsAtlas research, 2026-12-30"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is reported lost. No restoration or home-video edition is known to us.",
+          "source": "Jeff Arnold's West (blog), 27 August 2021",
+          "url": "https://jeffarnoldswest.com/2021/08/billy-the-kid-in-fact-and-fiction-10/"
+        },
+        {
+          "type": "research_note",
+          "note": "A title search of Internet Archive movie items for \"billy the kid\" showed no item dated 1925.",
+          "source": "Internet Archive search, 2026-12-30",
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22billy+the+kid%22%29+AND+mediatype%3Amovies&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=500&output=json"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952: motion picture volume (open the “Renewals” sections for both half-years and look for “Billy the Kid”)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953: motion picture volume (open the “Renewals” sections for both half-years and look for “Billy the Kid”)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "This Billy the Kid is a silent Western from 1925, written and directed by J. P. McGowan for Independent Pictures, with Franklyn Farnum as the outlaw and Dorothy Wood also listed in the cast. It is a different picture from the features of the same name released in 1930 and 1941.\n\nThe film is reported lost, and we know of no surviving print, so there is no footage to watch or reuse. Its US copyright has expired, and that would apply to a print of the 1925 release if one were recovered. Treat any clip or copy offered as this film with caution: unless its provenance is proven, it is likely to come from another Billy the Kid production, which needs its own rights check.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1925 Billy the Kid?",
+      "There is currently no known footage to reuse. The film is reported lost and no copy is known to be available. Its expired US copyright would apply to any print of the 1925 release that is recovered, though material added later could be protected."
+    ],
+    [
+      "Where can I get a copy?",
+      "The film is reported lost and no copy is known to be available. A title search of Internet Archive movie items on 30 December 2026 showed nothing dated 1925."
+    ]
+  ]
+}

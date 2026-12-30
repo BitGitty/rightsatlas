@@ -1,0 +1,97 @@
+{
+  "id": "ann-vickers-1933",
+  "title": "Ann Vickers",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion picture renewal listing: ANN VICKERS, a photoplay in nine reels by RKO Radio Pictures, (c) 28 Sep 1933, LP4198; renewed 4 Jan 1961 by RKO Radio Pictures, a division of RKO General, Inc. (PWH), R268808.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1961",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright has a term of 95 years from publication. For this 1933 film the term runs through 2028, so it is due to enter the US public domain on 1 January 2029.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the sound film, whose registration LP4198 was renewed as R268808. This finding covers the track as used in the film, not any separately registered musical composition.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1961",
+          "url": "https://archive.org/details/catalogofcopyr3151213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Turner Classic Movies credits the music to Roy Webb.",
+          "source": "Turner Classic Movies article on Ann Vickers",
+          "url": "https://www.tcm.com/articles/182348/ann-vickers"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Sinclair Lewis's novel Ann Vickers: (c) 25 Jan 1933, A60024; renewed 28 Jan 1960 by Michael Lewis (C), R251368. The same listing shows renewals for the magazine serialization.",
+          "source": "U.S. Copyright Renewals, 1960 January - June (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/cache/epub/11821/pg11821.txt"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1960,
+      1961,
+      1962
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Ann Vickers”, ~1960, 1961, 1962)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Ann Vickers is RKO's 1933 adaptation of Sinclair Lewis's novel, directed by John Cromwell from a screenplay by Jane Murfin, with Irene Dunne in the title role opposite Walter Huston. The Production Code fight is a large part of its interest: Joseph Breen objected to much of the script, the adultery plot was reworked and references to Ann's abortion in Havana were removed. When RKO considered a re-release in 1937, it was told no Code certificate would be issued. Anyone working on pre-Code Hollywood or on how Lewis was adapted has a concrete case study here.\n\nThe film is still under US copyright. It was registered on 28 September 1933 (LP4198) and renewed on 4 January 1961 (R268808). The novel has its own renewal, filed by Michael Lewis on 28 January 1960 (R251368), so permission for footage should not be assumed to cover new uses of Lewis's story. Both the 1933 film and the 1933 book are due to enter the US public domain on 1 January 2029. Until then, the age of the picture and its pre-Code label give no right to copy it.",
+  "faq": [
+    [
+      "Can I use clips from Ann Vickers in my own project now?",
+      "Not as public domain material. The film's copyright was renewed (R268808), so copying it before 1 January 2029 needs permission from the current rights holder unless an exception such as fair use applies. The 1961 renewal was filed by RKO Radio Pictures, a division of RKO General; check who holds the rights today."
+    ],
+    [
+      "Can I adapt Sinclair Lewis's novel instead of using the film?",
+      "Not freely yet. The novel's copyright was renewed in 1960 (R251368), and the 1933 book is due to enter the US public domain on 1 January 2029. An adaptation before then needs permission from whoever controls the Lewis rights."
+    ]
+  ]
+}

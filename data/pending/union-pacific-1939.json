@@ -1,0 +1,87 @@
+{
+  "id": "union-pacific-1939",
+  "title": "Union Pacific",
+  "year": 1939,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Jan.-June 1966 renewals: 'UNION PACIFIC, a photoplay in fourteen reels by Paramount Pictures. © 5May39; LP8827. Emka, division of Universal City Studios, Inc. (PWH); 20Jun66; R388052.' The renewal is dated in the 28th year of the first term. The 95-year term runs through the end of 2034.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, vol. 20, no. 1, Jan.-June 1966",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewal entry (LP8827, R388052) describes a photoplay and does not separately mention music. Music recorded as part of the film is treated here as sharing the film's status. No separate search was made for renewals of individual musical compositions.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, vol. 20, no. 1, Jan.-June 1966",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Ernest Haycox's novel Trouble Shooter (1936), described as originally serialized in Collier's. No renewal for the novel or serial was confirmed or ruled out; the book renewal volumes were not checked.",
+          "source": "Wikipedia: Ernest Haycox",
+          "url": "https://en.wikipedia.org/wiki/Ernest_Haycox"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "UCLA Film & Television Archive screened a version it restored from Cecil B. DeMille's personal 35mm nitrate print, with funding from The Cecil B. DeMille Foundation and the cooperation of Universal Pictures. The cited page does not say whether the restoration added any separately protectable material. The underlying film remains in copyright, so the restored version is not free to reuse.",
+          "source": "UCLA Film & Television Archive, screening of February 20, 2015",
+          "url": "https://cinema.ucla.edu/events/union-pacific-2015-02-20"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, vol. 20, Jan.-June 1966, Renewal Registrations (printed volume, scanned on archive.org)",
+        "url": "https://archive.org/details/catalogofc19663201213libr"
+      },
+      {
+        "label": "US Copyright Office Public Records System",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Union Pacific is Cecil B. DeMille's 1939 Paramount epic about the building of the transcontinental railroad, with Barbara Stanwyck, Joel McCrea, Akim Tamiroff, Robert Preston and Brian Donlevy. It draws on Ernest Haycox's novel Trouble Shooter, had its premiere in Omaha, and earned an Oscar nomination for special effects. For anyone cutting a project about railroads or the frontier, it is a large studio treatment of the subject.\n\nIts age can mislead: this is not a public-domain film. The copyright dated May 5, 1939 (LP8827) was renewed on June 20, 1966 (R388052) by Emka, a division of Universal City Studios. That keeps the picture protected in the US through the end of 2034. UCLA's restoration from DeMille's own nitrate print does not change that, and the status of Haycox's novel is a separate question that remains open here.",
+  "faq": [
+    [
+      "Can I use clips from Union Pacific (1939) without permission because it is so old?",
+      "Not on the strength of age. The film's copyright was renewed in 1966 (R388052), so it remains protected in the US through 2034. Reuse needs a license or a use that qualifies under an exception such as fair use."
+    ],
+    [
+      "When does Union Pacific enter the US public domain?",
+      "The film's 95-year term from its 1939 copyright runs through the end of 2034, so it is due to enter the US public domain on January 1, 2035. That date covers the film; it does not settle the status of Haycox's novel or of any later restoration additions."
+    ]
+  ]
+}

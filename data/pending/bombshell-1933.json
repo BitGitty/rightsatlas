@@ -1,0 +1,111 @@
+{
+  "id": "bombshell-1933",
+  "title": "Bombshell",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1960 Motion Pictures renewal listing, July-December, reads: BOMBSHELL, a photoplay in ten reels by Metro-Goldwyn-Mayer Corp., © 11 Oct 1933, L4170; renewed by Metro-Goldwyn-Mayer, Inc. (PWH), 12 Oct 1960, R264160.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1960, Vol. 14",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: BOMBSHELL, 1933, 10 reels, sound, black and white, from the play by Caroline Francke and Mack Crane; © Metro-Goldwyn-Mayer Corp., 11 Oct 1933, LP4170.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 to 1963 with notice and renewed has a term of 95 years from publication, running to the end of the calendar year. For a 1933 publication, the film enters the US public domain on 1 January 2029.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film registration L4170 was renewed as R264160. The film's recorded track is treated here as sharing the renewed film's status. Any separately owned musical compositions heard in it have not been traced.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1960 renewals",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "registration",
+          "note": "The original registration entry describes Bombshell as a sound film: \"10 reels, sd., b&w\", registration LP4170.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as expressed in the film are covered by the renewed film registration (L4170, R264160).",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1960 renewals",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The registration record says the film is from the play by Caroline Francke and Mack Crane. The play's own copyright status has not been determined, so the film's expiry should not be assumed to free the play.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1960,
+      1961,
+      1962
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "1960 Catalog of Copyright Entries, Motion Pictures volume: see the July-December renewal section for “Bombshell” (R264160)",
+        "url": "https://archive.org/details/catalogofcopyr3141213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1912-1939: original registration of “Bombshell” (LP4170), not the renewal",
+        "url": "https://archive.org/details/Motionpict19121939librrich0010"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/BombshellTrailerspanishVersion",
+      "label": "Trailer only (Spanish version), not the feature. The uploader's public domain mark has not been verified.",
+      "quality": "720x536 MP4, about 2 minutes"
+    }
+  ],
+  "editorial": "Bombshell is a Metro-Goldwyn-Mayer comedy directed by Victor Fleming, with Jean Harlow and Lee Tracy, and a screenplay by John Lee Mahin and Jules Furthman from a play by Caroline Francke and Mack Crane. Harlow plays Lola Burns, an overworked Hollywood film star. For anyone making work about Harlow or Hollywood's portrayal of itself, that role is a good reason to look at the film.\n\nThe feature is still under US copyright. Metro-Goldwyn-Mayer registered it on 11 October 1933 as L4170 and renewed it on 12 October 1960 as R264160, so its 95-year term runs through the end of 2028. The thing to watch is the Spanish-version trailer on the Internet Archive: it carries a public domain mark chosen for that upload, which does not release the feature and is not proof that the trailer itself is free. The source play also needs its own check, even after the film's term ends.",
+  "faq": [
+    [
+      "Can I reuse clips from Bombshell (1933) now?",
+      "Not as public domain material. The copyright was renewed in 1960 (R264160), and the film is due to enter the US public domain on 1 January 2029. Before then, reuse needs permission from the current rights holder or an exception such as fair use."
+    ],
+    [
+      "Will everything connected with the film be free in 2029?",
+      "Do not assume so. The expiry applies to the 1933 film. The play by Caroline Francke and Mack Crane, any separately owned music, trademarks and material added to later editions each need their own check."
+    ]
+  ]
+}
