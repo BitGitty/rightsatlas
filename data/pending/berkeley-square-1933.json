@@ -1,0 +1,122 @@
+{
+  "id": "berkeley-square-1933",
+  "title": "Berkeley Square",
+  "year": 1933,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1960, renewal registrations: 'Berkeley Square', a photoplay in ten reels by Fox Film Corp., original copyright date 26 August 1933, renewed 20 October 1960 by Twentieth Century-Fox Film Corp. (PWH), renewal R264443. With a 95-year term from 1933, protection runs through 31 December 2028.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1960 (Internet Archive scan)",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office public records list the motion picture 'Berkeley Square', registration L 4175, claimant Fox Film Corp, first published 26 August 1933.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=Berkeley%20Square%20Fox%20Film&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "Recordations dated 1982, 2002 and 2010 carry R264443 in their titles.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=R264443&field_type=keyword"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewal R264443 covers the photoplay, including any soundtrack that forms part of it. Separate rights in individual musical compositions were not researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "John L. Balderston's play 'Berkeley Square' was published by Macmillan in November 1929 with a 1929 copyright notice. US works published before 1931 are in the public domain by expiry of term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scan of the Macmillan edition. The copyright page reads 'Copyright, 1929, By John L. Balderston' and 'Published November, 1929'. The title page says the plot was suggested by Henry James's posthumous fragment 'The Sense of the Past'.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/berkeleysquarepl0000bald"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Henry James's posthumous novel 'The Sense of the Past', which suggested the plot of the play, was published by Charles Scribner's Sons in 1917 and is in the US public domain by expiry of term.",
+          "source": "Scribner's 1917 edition (Internet Archive)",
+          "url": "https://archive.org/details/senseofpast0000henr_j3d8"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The new expression in the 1933 screen adaptation remains covered by the film's renewed copyright.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The H. P. Lovecraft Film Festival listed a newly restored 35mm print courtesy of the Academy Film Archive. What new material, if any, that restoration adds was not established. The underlying film is still under copyright in any version.",
+          "source": "H. P. Lovecraft Film Festival",
+          "url": "https://hplfilmfestival.com/films/berkeley-square"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1960,
+      1961,
+      1962
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Berkeley Square”, ~1960, 1961, 1962)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Berkeley Square is Fox Film Corporation's 1933 time-travel romance, directed by Frank Lloyd, with Leslie Howard as Peter Standish, a role Howard had played on Broadway in 1929 and which brought a Best Actor Academy Award nomination on screen. Heather Angel co-stars, and Sonya Levien and John L. Balderston wrote the screenplay. The picture was thought lost until it was rediscovered in the 1970s, and a restored 35mm print was later shown at the 2011 H. P. Lovecraft Film Festival, courtesy of the Academy Film Archive.\n\nThe trap is that the story is older and freer than the movie. Henry James's The Sense of the Past (1917) and Balderston's play, published by Macmillan in 1929, are in the US public domain. Fox's film is not: Twentieth Century-Fox renewed it on 20 October 1960 (R264443), so it stays protected in the US through 2028. A new adaptation can work from the 1929 play text, but should not borrow footage, soundtrack, or dialogue and scenes that first appear in the 1933 screen version.",
+  "faq": [
+    [
+      "Can I upload or reuse clips from the 1933 film?",
+      "Not as public domain material. The film's copyright was renewed in 1960 (R264443) and its US term runs through 31 December 2028, with public domain status from 1 January 2029. Until then, reuse needs permission from the rights holder or a defensible exception such as fair use. An online upload of the film is not evidence that it is free."
+    ],
+    [
+      "Can I stage or adapt Berkeley Square without licensing the movie?",
+      "In the United States, the play as published by Macmillan in 1929 and Henry James's 1917 novel are free to use by expiry of term. Work from those texts and leave out anything new in the 1933 screenplay. Rights outside the US follow other rules and were not checked here."
+    ]
+  ]
+}
