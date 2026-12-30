@@ -1,0 +1,102 @@
+{
+  "id": "the-limited-mail-1925",
+  "title": "The Limited Mail",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Warner Bros. production released in September 1925. US works published before 1931 are in the public domain through expiry of their copyright term, so no renewal question remains for the 1925 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists the film as a Warner Brothers Pictures production and distribution, released in September 1925 with the exact day marked uncertain.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/L/LimitedMail1925.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Internet Archive (archive.org) title search for title:(\"limited mail\"), run 2026-12-30, returned four text items (books and banjo music) and no film item.",
+          "source": "Internet Archive advanced search",
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22limited+mail%22%29&fl[]=identifier&fl[]=title&fl[]=mediatype&fl[]=year&rows=100&output=json"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Silent Era listing consulted mentions no music or score. Music added to a modern copy may be separately protected.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/L/LimitedMail1925.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The story as told in this film was published with the film in 1925, and that term has expired. The film adapts a play by Elmer E. Vance. This finding covers the material as it appears in the 1925 film, not any separate script or later edition of the play.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the scenario to Charles A. Logue and Darryl F. Zanuck, from a play by Elmer E. Vance.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/L/LimitedMail1925.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952: see Parts 12-13, Motion Pictures and Filmstrips, renewal pages",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953: see Parts 12-13, Motion Pictures and Filmstrips, renewal pages",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      },
+      {
+        "label": "US Copyright Office online records collections, including the Virtual Card Catalog (1870-1977)",
+        "url": "https://www.copyright.gov/public-records/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Limited Mail is a seven-reel silent film that Warner Bros. released in September 1925. George W. Hill directed Monte Blue and Vera Reynolds, with Willard Louis and Tom Gallery in the cast. Charles A. Logue and Darryl F. Zanuck wrote the scenario from a play by Elmer E. Vance, and Allen Q. Thompson and Charles Van Enger are credited with the photography. The 1925 picture and the story it tells are out of US copyright by age.\n\nThe practical catch is getting a copy and knowing what came with it. Silent Era reports a 35mm print at the Library of Congress, and Wikipedia also records a 16mm print at the Wisconsin Center for Film and Theater Research. A title search of the Internet Archive on December 30, 2026 found no copy of the film. If you obtain a version with music, treat that music as a separate right: the age of the 1925 images does not clear a later score. Newly written titles or other added material need the same check.",
+  "faq": [
+    [
+      "Can I reuse footage from The Limited Mail in my own video?",
+      "The 1925 picture is in the US public domain because its term has expired. Any music, new titles or other material added to the copy you use may be protected separately, so take the original images and supply your own sound or license it. This answer covers US law only."
+    ],
+    [
+      "Where can I get a copy?",
+      "No online copy is linked here, since a title search of the Internet Archive on December 30, 2026 found none. Silent Era reports a 35mm print at the Library of Congress, and Wikipedia records a 16mm print at the Wisconsin Center for Film and Theater Research. Contact the archive about access and its conditions for making copies."
+    ]
+  ]
+}

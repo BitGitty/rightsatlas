@@ -1,0 +1,115 @@
+{
+  "id": "back-to-life-1925",
+  "title": "Back to Life",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film from 1925 (Silent Era gives a copyright date of 12 February 1925 and a release date of 22 February 1925). The Cornell chart lists US works published before 1931 as in the public domain due to copyright expiration. This holds whether or not the registration was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Duke's Center for the Study of the Public Domain states that copyrighted works from 1925 would enter the US public domain on 1 January 2021.",
+          "source": "Duke CSPD, Public Domain Day 2021",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2021/"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era records '© 12 February 1925 by Postman Pictures Corporation [LP21129]', a six-reel Postman Pictures production distributed by Associated Exhibitors. The original catalog entry was not read directly.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/B/BackToLife1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, and music added to any later copy may carry its own rights. Duke notes that later arrangements, orchestrations or recordings of music may still be copyrighted even where the composition is in the public domain.",
+          "source": "Duke CSPD, Public Domain Day 2021",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2021/"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Andrew Soutar's novel Back From the Dead, published in London in 1920. The Cornell chart lists works published abroad before 1931 as in the public domain in the US, and notes a special case to that rule.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the novel's publication as London, 1920, and says it was made into the 1925 film Back to Life.",
+          "source": "Wikipedia, Andrew Soutar",
+          "url": "https://en.wikipedia.org/wiki/Andrew_Soutar"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Harry Chandlee's scenario as drawn from Soutar's novel Back From the Dead.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/B/BackToLife1925.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says no prints of Back to Life have been located in any film archive and calls it a lost film. Silent Era lists its survival status as unknown.",
+          "source": "Wikipedia, Back to Life (1925 film)",
+          "url": "https://en.wikipedia.org/wiki/Back_to_Life_(1925_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office online public records: these cover registrations and renewals from 1978 onward, so they cannot show a 1952-1953 renewal of this 1925 film",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1952: open the Motion Pictures renewal listings for January-June and July-December (Online Books Page)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953: open the Motion Pictures renewal listings for January-June and July-December (Online Books Page)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Back to Life is a six-reel silent drama directed by Whitman Bennett, with a scenario by Harry Chandlee from Andrew Soutar's novel Back From the Dead. Patsy Ruth Miller and David Powell play Margaret and John Lothbury. John, an American volunteer aviator in the Lafayette Escadrille, is reported dead, is given a new face by surgery, and returns to America to find Margaret married to the richest man in town. Silent Era records a February 1925 copyright by Postman Pictures Corporation and distribution by Associated Exhibitors.\n\nFor a writer or filmmaker, the draw is a returned-soldier plot in which a husband withholds his identity, takes another name and becomes guardian of his own son. The film's copyright term has run out, and so has that of the 1920 novel behind it. The practical trap is access: Wikipedia reports the film as lost and Silent Era lists its survival as unknown. If footage or a scored edition appears, check any new music, titles or added material separately, because those can carry their own rights.",
+  "faq": [
+    [
+      "Can I remake or adapt Back to Life?",
+      "Yes, as far as copyright in the 1925 film and Andrew Soutar's 1920 novel Back From the Dead is concerned: both have expired in the US. Later works based on the same story would have their own rights in whatever they added, and other countries apply their own terms."
+    ],
+    [
+      "Where can I get a copy of the film to reuse?",
+      "We cannot point you to one. Wikipedia says no prints have been located in any film archive, while Silent Era marks survival as unknown. If a copy turns up, the original 1925 images are free to use in the US, but newly added music or other new material may not be."
+    ]
+  ]
+}
