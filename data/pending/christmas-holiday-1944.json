@@ -1,0 +1,110 @@
+{
+  "id": "christmas-holiday-1944",
+  "title": "Christmas Holiday",
+  "year": 1944,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1971, July–December renewal registrations: CHRISTMAS HOLIDAY, a photoplay in 10 reels by Universal Pictures Co., original registration L12745, renewed by Universal Pictures, division of Universal City Studios, Inc. (PWH), renewal R509641.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol. 25, Parts 12-13 (1971)",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Works published from 1931 through 1963 with notice and a renewed copyright have a term of 95 years from publication. For this 1944 film that runs through the end of 2039.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Hans J. Salter composed the music and received an Academy Award nomination for it. The soundtrack includes Frank Loesser's \"Spring Will Be a Little Late This Year\", written for the film, and Irving Berlin's \"Always\", along with older music. The recorded soundtrack is part of the renewed film. The individual compositions have their own copyright histories, which were not traced here.",
+          "source": "Wikipedia, Christmas Holiday",
+          "url": "https://en.wikipedia.org/wiki/Christmas_Holiday"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film carrying the soundtrack was renewed in 1971 as R509641.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips (1971)",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Book renewals, July–December 1966, under W. Somerset Maugham: \"Christmas holiday\", shorter version serialized in Redbook, August–November 1939, original registrations AI-24944 (6 February 1939) and A136196 (3 August 1939), renewed by Elizabeth Mary Lady Glendevon on 5 August 1966, R391150. A second entry renews the Redbook installments as R395413-395416.",
+          "source": "Catalog of Copyright Entries, 1966 July–December book renewals (Project Gutenberg transcription)",
+          "url": "https://www.gutenberg.org/ebooks/11834.txt.utf-8"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on Maugham's 1939 novel. A renewed 1939 publication has a 95-year US term, running through the end of 2034.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review describes a 2011 Simply Media PAL DVD with a stills gallery as its only supplement. It was not established whether any restored edition with new protectable material exists.",
+          "source": "DVDBeaver review",
+          "url": "http://www.dvdbeaver.com/film4/dvd_reviews_59/christmas_holiday.htm"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1971,
+      1972,
+      1973
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Christmas Holiday”, ~1971, 1972, 1973)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Christmas Holiday is Universal's 1944 crime drama directed by Robert Siodmak, with Deanna Durbin and Gene Kelly. Herman J. Mankiewicz wrote the screenplay from W. Somerset Maugham's 1939 novel, and Hans J. Salter's music earned an Academy Award nomination. For a creator, the draw is Durbin and Kelly, two performers associated with musicals, in a film noir.\n\nThe film is not free to reuse in the US. Universal renewed it in 1971 (R509641), which carries the picture through the end of 2039. Maugham's story was renewed separately in 1966 by Elizabeth Mary Lady Glendevon, so permission for the film footage should not be assumed to cover a new adaptation of the novel. A copy being available to stream or download online does not change either renewal.",
+  "faq": [
+    [
+      "Can I use clips from Christmas Holiday in my own project?",
+      "Not as public-domain material. The film's copyright was renewed in 1971 and its US term runs through the end of 2039. Reuse needs permission from the rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I adapt Maugham's novel instead of the film?",
+      "Not without permission in the US on the basis of public-domain status. The 1939 story was renewed in 1966, and its 95-year term runs through the end of 2034."
+    ]
+  ]
+}
