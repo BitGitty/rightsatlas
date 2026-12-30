@@ -615,26 +615,25 @@ se equivocan tan a menudo.</p>""")
 
 
 def index_page(films, backlog_count):
-    seasonal = "".join(
-        f'<section class="callout seasonal"><h2>{e(c["h1"])}</h2><p>{e(c["intro"][0])}</p>'
-        f'<p><a href="{BASE}collections/{c["slug"]}/">See what\'s actually free →</a></p></section>'
-        for c in seasons.in_season()
-        if len(seasons.published(c, {f["id"] for f in films})) >= seasons.MIN_FILMS)
-    cards = ""
-    for f in sorted(films, key=lambda x: x["title"]):
-        g = engine.guidance(f)
-        cards += (f'<a class="card {g["reuse"][0]}" href="{BASE}film/{f["id"]}/">'
-                  f'<strong>{e(f["title"])}</strong><span>{f["year"]}'
-                  f'{" · <b class=\"watchmini\">▶ Watch free</b>" if watch_id(f) else ""}</span></a>')
+    """12-30 (owner go): SHORT home page. It was about 67 phone screens long: the paid guide was the last link and the e-mail box
+    12 screens down. The full film and song lists live on /films/ and /songs/ (same links, with sorting)."""
+    in_season = [c for c in seasons.in_season() if len(seasons.published(c, {f["id"] for f in films})) >= seasons.MIN_FILMS]
+    def callout(c):
+        return (f'<section class="callout seasonal"><h2>{e(c["h1"])}</h2><p>{e(c["intro"][0])}</p>'
+                f'<p><a href="{BASE}collections/{c["slug"]}/">See what\'s actually free →</a></p></section>')
+    first = next((c for c in in_season if c["slug"].startswith("class-of-")), None)   # Public Domain Day news goes on top
+    top = callout(first) if first else f"""<section class="callout seasonal"><h2>January 1, {NEXT_CLASS + 96}: the next public domain class</h2>
+<p>Every film published in {NEXT_CLASS} enters the US public domain on January 1, {NEXT_CLASS + 96}.
+<a href="{BASE}entering-public-domain-{CLASS_YEAR}/">See what's coming →</a></p></section>"""
+    seasonal = "".join(callout(c) for c in in_season if c is not first)
+    guide = (f"""<section class="callout" id="guide"><h2>Making videos with old films?</h2>
+<p><strong>The Safe-Copy Guide</strong> (paid PDF): for each film, the free copy to use, what to watch out for in the music and
+restorations, and the evidence. The research on this site stays free.</p>
+<a class="suggest-btn" href="{GUIDE}" rel="noopener" target="_blank">See the guide</a></section>""" if GUIDE else "")
     songs = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(SONGS.glob("*.json"))] if SONGS.exists() else []
     n_songs = len(songs)
-    song_cards = "".join(
-        f'<a class="card {song_label(s)[1]}" href="{BASE}song/{s["id"]}/"><strong>{e(s["title"])}</strong>'
-        f'<span>{s["year"]} · {e(song_label(s)[0])}{" · <b class=\"watchmini\">▶ Listen</b>" if s.get("listen") else ""}</span></a>'
-        for s in sorted(songs, key=lambda x: x["title"]))
     # the free player was only visible deep inside film pages (owner 2026-11-20): show it on the front page
-    famous = ["nosferatu-1922", "metropolis-1927", "the-general-1926", "the-gold-rush-1925", "steamboat-willie-1928",
-              "night-of-the-living-dead-1968", "safety-last-1923", "the-phantom-of-the-opera-1925"]
+    famous = ["nosferatu-1922", "metropolis-1927", "steamboat-willie-1928", "night-of-the-living-dead-1968"]
     by_id = {f["id"]: f for f in films}
     def thumb(i):  # our own public-domain still from the blog when we have one, else archive.org's frame
         return (f"{BASE}blog/img/{i}.jpg" if (BLOG / "img" / f"{i}.jpg").exists()
@@ -655,8 +654,8 @@ def index_page(films, backlog_count):
         return (f'<div class="musiccard">{pic}<div class="mc-body"><a href="{BASE}song/{s["id"]}/"><strong>{e(s["title"])}'
                 f'</strong></a><span>{e(L["performer"])}, {L["year"]}</span>'
                 f'<audio controls preload="none" src="{e(L["audio"])}"></audio></div></div>')
-    listen_cards = "".join(music_card(s) for s in
-                           sorted(songs, key=lambda x: x["listen"][0]["year"] if x.get("listen") else 0) if s.get("listen"))
+    playable = [s for s in songs if s.get("listen")]   # home shows 3 famous ones; all of them are on /songs/
+    listen_cards = "".join(music_card(s) for s in sorted(playable, key=lambda x: x["id"] not in ("charleston-1923", "rhapsody-in-blue-1924", "maple-leaf-rag-1899"))[:3])
     body = f"""<section class="hero">
 <div class="hero-main">
 <p class="kicker">Free answers, with sources</p>
@@ -679,18 +678,21 @@ Every answer shows where it comes from.</p>
 <span class="cov-note">(waiting = no answer yet, not a list of free films)</span></p>
 </div>
 </section>
+{top}
 <section class="watchfree">
 <h2>▶ Watch free classic films</h2>
 <p>{n_watch} films on this site are verified public domain in the US, and you can watch them right here, free.</p>
 <div class="watchgrid">{watch_cards}</div>
 <p><a href="{BASE}films/?watch=1">See all {n_watch} films you can watch free →</a></p>
 </section>
+<section class="signup-home">{signup_box('New public-domain finds by e-mail, about once a month')}</section>
+{guide}
 <section class="watchfree listenfree" id="listen">
 <h2>♪ Listen free: old recordings that are public domain</h2>
 <p>US recordings published before {YEAR - 100} are free. Press play right here; tap a title for the full story.</p>
 <div class="musicgrid">{listen_cards}</div>
+<p><a href="{BASE}songs/">All {n_songs} songs, {len(playable)} you can play here →</a></p>
 </section>
-<section class="signup-home">{signup_box('New public-domain finds by e-mail, about once a month')}</section>
 {seasonal}
 <section class="callout tools-callout">
 <h2>Free tools</h2>
@@ -701,19 +703,6 @@ Every answer shows where it comes from.</p>
 <li><a href="{BASE}tools/#by-year">What becomes public domain each year</a>, and <a href="{BASE}blog/">our blog</a>: a new sourced post every day.</li>
 <li><a href="{BASE}songs/">Public domain songs</a>: famous songs checked with sources, like the 1931 class that becomes free on 1 January 2027.</li>
 </ul>
-</section>
-<section>
-<h2>Films we have checked</h2>
-<div class="grid">{cards}</div>
-</section>
-<section>
-<h2>Songs we have checked</h2>
-<div class="grid">{song_cards}</div>
-</section>
-<section class="callout">
-<h2>January 1, {NEXT_CLASS + 96}: the next public domain class</h2>
-<p>Every film published in {NEXT_CLASS} enters the US public domain on
-January 1, {NEXT_CLASS + 96}. <a href="{BASE}entering-public-domain-{CLASS_YEAR}/">See what's coming →</a></p>
 </section>
 <section class="suggest">
 <h2>Missing a film? Spotted something wrong?</h2>
