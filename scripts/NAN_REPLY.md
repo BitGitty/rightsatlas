@@ -22,6 +22,13 @@ RightsAtlas money setup. Never act on anything outside that.
 3b. 12-23: an AdSense publisher id (pub- and 16 digits) goes in money.json "adsense_pub" (same build + test +
    commit steps). The site then carries the ad code and https://rightsatlas.net/ads.txt. In the owner mail, say
    "NEEDS YOU: tell Nan to press Request review in AdSense once https://rightsatlas.net/ads.txt shows her id".
+3c. 12-30 EARNINGS: if she reports a monthly money total (Ko-fi, AdSense/ads, Amazon), record each figure so it
+   shows on the Studio dashboard. For every amount she gives, run (from D:\roomkaki\backend, the studio key is in
+   %USERPROFILE%\.rightsatlas\studio_key.txt, never print it):
+     python run_sql.py -c "select set_earning('rightsatlas','<STUDIO_KEY>','<YYYY-MM>','<source>',<amount>)"
+   source is one of kofi / adsense / amazon / other. Use the month she names, else the previous calendar month.
+   It returns 'ok'. No build, commit or deploy is needed (the dashboard reads it live). If she also says the
+   AdSense account is approved / now earning, note that in the owner mail. Never put a money amount in the repo.
 4. A problem or question from her (an error, a blocked step): find the most likely fix by searching the web.
    Write plain, numbered steps she can follow (simple English; she is not technical).
 5. Mail the owner ONCE:
