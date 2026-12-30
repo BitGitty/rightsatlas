@@ -1,0 +1,110 @@
+{
+  "id": "the-trouble-with-harry-1955",
+  "title": "The Trouble with Harry",
+  "year": 1955,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000138897, registered 13 October 1982: The Trouble with Harry, motion picture, by Alfred J. Hitchcock Productions, Inc. It renews LP0000005507, registered 6 October 1955 (year in notice: 1954). Claimants: Samuel Taylor and Patricia Hitchcock O'Connell, as co-trustees.",
+          "source": "US Copyright Office Public Records, RE0000138897",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7036373"
+        },
+        {
+          "type": "research_note",
+          "note": "Compendium section 2115.2(B): where the year in the copyright notice is earlier than the year of first publication, the term is determined by the year in the notice. The record for this film shows a 1954 notice date.",
+          "source": "Compendium of US Copyright Office Practices, chapter 2100",
+          "url": "https://www.copyright.gov/comp3/chap2100/ch2100-renewal-registration.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and renewed has a 95-year term, ending at the close of the calendar year. Counted from the 1954 notice year, protection runs through 2049 and the film enters the US public domain on 1 January 2050.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Bernard Herrmann composed the music. The recorded track is part of the sound film, whose copyright was renewed (RE0000138897). A separate registration or renewal for the music on its own was not confirmed.",
+          "source": "Wikipedia, The Trouble with Harry (composer credit)",
+          "url": "https://en.wikipedia.org/wiki/The_Trouble_with_Harry"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "John Michael Hayes's screenplay is based on Jack Trevor Story's novel The Trouble with Harry (1949). The story as told in the film is covered by the renewed film copyright.",
+          "source": "Wikipedia, The Trouble with Harry",
+          "url": "https://en.wikipedia.org/wiki/The_Trouble_with_Harry"
+        },
+        {
+          "type": "research_note",
+          "note": "The novel was published by T.V. Boardman in 1949, with a Macmillan edition in New York. It is a separate work from the film. Its own US renewal or restoration status was not confirmed, so do not treat the book as free.",
+          "source": "Wikipedia, Jack Trevor Story",
+          "url": "https://en.wikipedia.org/wiki/Jack_Trevor_Story"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Universal released a 4K Ultra HD edition on 10 May 2022 with 2160p HDR video and no new audio track or extras. The page does not describe the restoration work or any added material. The underlying film remains protected whichever copy is used.",
+          "source": "Blu-ray.com, The Trouble with Harry 4K Blu-ray",
+          "url": "https://www.blu-ray.com/movies/The-Trouble-with-Harry-4K-Blu-ray/310869"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Trouble with Harry”, ~1982, 1983, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Trouble with Harry is Alfred Hitchcock's comedy about an inconvenient corpse, written for the screen by John Michael Hayes from Jack Trevor Story's 1949 novel. Edmund Gwenn, John Forsythe and Shirley MacLaine star, Bernard Herrmann wrote the music, and much of the shooting took place around Craftsbury, Vermont. Paramount distributed it in 1955. The rights later went back to Hitchcock, and Universal acquired distribution rights in 1983.\n\nThe film is still under US copyright: a renewal was registered on 13 October 1982. The detail to watch is the date. The original registration is dated 6 October 1955, but the record shows 1954 in the copyright notice, and the Copyright Office counts the term from the earlier notice year. That puts the film's entry into the US public domain on 1 January 2050, not 2051 as a count from the release year would suggest. That date does not by itself clear Story's novel, which needs its own check.",
+  "faq": [
+    [
+      "Is The Trouble with Harry in the public domain in the US?",
+      "No. Its copyright was renewed in 1982 (RE0000138897). Because the record shows a 1954 notice date, the film's term runs through 2049, and it enters the US public domain on 1 January 2050. Until then, reuse needs permission unless an exception such as fair use applies."
+    ],
+    [
+      "Can I adapt the story by going back to Jack Trevor Story's novel instead of the film?",
+      "Not without checking the book's rights first. The 1949 novel is a separate work from the film, and we have not confirmed that it is free in the US. Anything the screenplay added is covered by the film's copyright."
+    ]
+  ]
+}

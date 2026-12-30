@@ -1,0 +1,123 @@
+{
+  "id": "the-diary-of-anne-frank-1959",
+  "title": "The Diary of Anne Frank",
+  "year": 1959,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000345225, registered 6 August 1987, renews LP0000013653 (18 March 1959) for the motion picture \"The Diary of Anne Frank\". The claimant is Twentieth Century Fox Film Corporation (PWH).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7241669"
+        },
+        {
+          "type": "research_note",
+          "note": "A US work from 1959, published with notice and renewed, has a term of 95 years. For the film this runs through the end of 2054.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000340160, registered 20 January 1987, renews EU0000569321 (1 April 1959), Alfred Newman's background musical score for the film. The claimant is Twentieth Century Music Corporation (PWH).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7236604"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000324653, also registered 20 January 1987, is a second renewal of EU0000569321 for the same score, with W B Music Corporation (PWH) as claimant.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7221097"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000054771, registered 6 March 1980, renews the 1952 registrations for \"Anne Frank, the diary of a young girl\", translated from the Dutch by B. M. Mooyaart-Doubleday. The claimant is Otto Frank.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6952247"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000300470, registered 18 April 1986, renews DP0000003488 (1958), the acting edition of the play by Frances Goodrich Hackett and Albert Hackett. The renewal covers additions and revisions to the text.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7196919"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000201626, registered 16 April 1984, renews DU0000042195 (1956), an unpublished version of the Hacketts' play adapted from the diary.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7099104"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the film title or for Anne Frank's name, so no conclusion is drawn about active marks.",
+          "source": "RightsAtlas research",
+          "url": "https://www.uspto.gov/trademarks"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Academy's event page describes a screening of a new 4K restoration of George Stevens' production, courtesy of 20th Century Fox. It does not say what new material, if any, the restoration adds. The underlying film is still protected.",
+          "source": "Academy of Motion Picture Arts and Sciences",
+          "url": "https://www.oscars.org/events/diary-anne-frank-1959"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Diary of Anne Frank”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "George Stevens produced and directed The Diary of Anne Frank for 20th Century-Fox, with a score by Alfred Newman. It draws on Frances Goodrich and Albert Hackett's stage adaptation of the diary. Fox registered the film on 18 March 1959 and renewed it in 1987 under RE0000345225, so the picture is not in the US public domain. Its 95-year term runs through the end of 2054.\n\nThe trap for a reuser is treating Anne Frank's story as free because it is history. Events and facts can be retold, but the words and dramatic choices are separately owned. Otto Frank renewed the 1952 English translation of the diary, the Hacketts' play has its own renewals, and Newman's background score was renewed apart from the film. A license for footage should not be assumed to cover the diary text, the play or the music.",
+  "faq": [
+    [
+      "Can I use clips from the 1959 film without permission because it is about a historical diary?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1987 and lasts through 2054. Unless your use qualifies as fair use, you need permission from the current rights holder. The historical subject does not free Fox's footage."
+    ],
+    [
+      "If I avoid the film, can I quote the English diary or stage the play?",
+      "Not freely on the strength of age. The 1952 English translation was renewed in 1980, and its 95-year term runs through 2047. The Goodrich and Hackett play was also renewed. You can write your own account from historical facts, but copying protected wording or dramatization needs permission or a fair-use basis."
+    ]
+  ]
+}
