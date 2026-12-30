@@ -1,0 +1,101 @@
+{
+  "id": "angel-1937",
+  "title": "Angel",
+  "year": 1937,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures), 1965, July-December renewals, p. 115: 'ANGEL, a photoplay in nine reels by Paramount Pictures', original LP7909 dated 29 October (the OCR reads the year as 57; read as 1937), renewed 30 August 1965 by Emka, division of MCA, Inc. (PWH). The OCR gives the renewal number as R567389; the digits should be checked against the page image.",
+          "source": "Catalog of Copyright Entries, 1965 motion picture volume (archive.org)",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "For US works published from 1931 through 1963 with notice and a renewal, the term is 95 years from publication, running to the end of the calendar year. For a 1937 film that means protection through 31 December 2032.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The Apple TV listing carries the line '© 1937 Paramount Pictures, Inc. Renewed 1965 Universal Studios', which agrees with the 1965 renewal year in the Catalog.",
+          "source": "Apple TV film listing",
+          "url": "https://tv.apple.com/us/movie/angel/umc.cmc.3jkeyzcizz2krl3numftdyer7"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's recorded soundtrack is treated as sharing the status of the renewed motion picture. Rossini's music from The Barber of Seville, used in the film, is an old composition in its own right, but that does not free the film's recording of it.",
+          "source": "Catalog of Copyright Entries, 1965 motion picture volume (archive.org)",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Frederick Hollander, with additional music by Rossini.",
+          "source": "Wikipedia, Angel (1937 film)",
+          "url": "https://en.wikipedia.org/wiki/Angel_(1937_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as expressed in this film are covered by the renewed motion picture.",
+          "source": "Catalog of Copyright Entries, 1965 motion picture volume (archive.org)",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on Melchior Lengyel's play Angyal, with an English play adaptation by Guy Bolton and Russell Medcraft and a screenplay by Samson Raphaelson. The separate US copyright status of the play and the English adaptation was not established.",
+          "source": "Wikipedia, Angel (1937 film)",
+          "url": "https://en.wikipedia.org/wiki/Angel_(1937_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1964,
+      1965,
+      1966
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1965 motion pictures volume — see the July–December renewals, p. 115, for “Angel”",
+        "url": "https://archive.org/details/catalogofc19653191213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Angel is Ernst Lubitsch's 1937 Paramount picture with Marlene Dietrich, Herbert Marshall and Melvyn Douglas, written for the screen by Samson Raphaelson from Melchior Lengyel's play Angyal. Dietrich plays Maria Barker, Marshall her husband Sir Frederick, and Douglas the other man, Anthony Halton. For anyone cutting a piece on Lubitsch, Dietrich or Raphaelson, it is an obvious film to want clips from.\n\nThe print is not free. Paramount's registration LP7909 was renewed on 30 August 1965 by Emka, a division of MCA, which puts US protection through the end of 2032. The trap is that a copy carrying a Public Domain Mark can be found on the Internet Archive; an uploader's label does not undo a renewal recorded in the Catalog of Copyright Entries. A search that stops at the January–June renewal listings will also miss it, because the entry sits in the July–December 1965 section.",
+  "faq": [
+    [
+      "Is Angel (1937) in the public domain in the United States?",
+      "No. The film's copyright was renewed in 1965, and its 95-year term runs through 31 December 2032, so it is due to enter the US public domain on 1 January 2033."
+    ],
+    [
+      "Can I reuse a clip or the music from a copy marked public domain online?",
+      "Not on the strength of that label. The picture and recorded soundtrack are covered by the renewed film copyright, so you need permission from the rights holder or a legal exception such as fair use. Apple TV's listing for the film names Universal in its renewal line."
+    ]
+  ]
+}
