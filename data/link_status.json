@@ -627,7 +627,7 @@
    "kind": "evidence"
   },
   "meet-john-doe-1941_202309": {
-   "ok": true,
+   "ok": false,
    "film": "meet-john-doe-1941",
    "kind": "watch"
   },
@@ -697,7 +697,7 @@
    "kind": "watch"
   },
   "of-human-bondage-1934": {
-   "ok": true,
+   "ok": false,
    "film": "of-human-bondage-1934",
    "kind": "evidence"
   },
@@ -807,7 +807,7 @@
    "kind": "watch"
   },
   "steamboat-willie-1928": {
-   "ok": true,
+   "ok": false,
    "film": "steamboat-willie-1928",
    "kind": "evidence"
   },
@@ -972,7 +972,7 @@
    "kind": "evidence"
   },
   "TheExtraGirl1923_20": {
-   "ok": true,
+   "ok": false,
    "film": "the-extra-girl-1923",
    "kind": "watch"
   },
@@ -992,7 +992,7 @@
    "kind": "watch"
   },
   "the-front-page-1931": {
-   "ok": true,
+   "ok": false,
    "film": "the-front-page-1931",
    "kind": "watch"
   },
@@ -1302,7 +1302,50 @@
    "kind": "evidence"
   }
  },
- "repaired": [],
+ "repaired": [
+  {
+   "film": "meet-john-doe-1941",
+   "was": "meet-john-doe-1941_202309",
+   "now": "MeetJohnDoe1941GARYCOOPER",
+   "kind": "watch"
+  },
+  {
+   "film": "of-human-bondage-1934",
+   "was": "of-human-bondage-1934",
+   "now": "of-human-bondage_202605",
+   "kind": "watch"
+  },
+  {
+   "film": "of-human-bondage-1934",
+   "was": "of-human-bondage-1934",
+   "now": "of-human-bondage_202605",
+   "kind": "evidence"
+  },
+  {
+   "film": "of-human-bondage-1934",
+   "was": "of-human-bondage-1934",
+   "now": "of-human-bondage_202605",
+   "kind": "evidence"
+  },
+  {
+   "film": "steamboat-willie-1928",
+   "was": "steamboat-willie-1928",
+   "now": "img-2279_202302",
+   "kind": "evidence"
+  },
+  {
+   "film": "the-extra-girl-1923",
+   "was": "TheExtraGirl1923_20",
+   "now": "the-extra-girl",
+   "kind": "watch"
+  },
+  {
+   "film": "the-front-page-1931",
+   "was": "the-front-page-1931",
+   "now": "front-page-1931-pat-obrien",
+   "kind": "watch"
+  }
+ ],
  "dropped": [],
  "unrepaired_evidence": []
 }
