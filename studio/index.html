@@ -68,6 +68,7 @@ a{color:var(--acc)}
         '<div class="card"><h2>Plays (films and songs)</h2>'+table(x.plays,[{h:"Type",k:"kind"},{h:"Times",k:"n",n:1},{h:"Page",k:"path",link:1}])+'</div>'+
         '<div class="card"><h2>Device</h2>'+table(x.devices,[{h:"Device",k:"device"},{h:"Views",k:"n",n:1}])+'</div>'+
         '<div class="card"><h2>Region (browser time zone)</h2>'+table(x.regions,[{h:"Time zone",k:"tz"},{h:"Views",k:"n",n:1}])+'</div>'+
+        '<div class="card"><h2>Which bots visit</h2>'+table(x.bot_families,[{h:"Bot",k:"label"},{h:"Visits",k:"n",n:1}])+'<p class="note">Only crawlers that run JavaScript are counted (search engines, AI crawlers). They never count as ad views. Started 30 Dec, so this fills over the coming days.</p></div>'+
         '</div><div id="posts"></div><div id="gsc"></div><p class="note" style="margin-top:14px">Live data, last '+x.days+' day(s). No cookies, no names, no IP addresses are stored.</p>';
       loadGsc(d); loadPosts(d); loadSubs();
     }).catch(function(){ out.innerHTML='<p class="err">Could not load the numbers. Try again.</p>'; });

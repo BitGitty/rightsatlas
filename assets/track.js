@@ -12,6 +12,24 @@
     var ua = navigator.userAgent || "";
     var kind = navigator.webdriver ? "automation"
       : (/bot|crawl|spider|slurp|headless|preview|lighthouse|facebookexternalhit|embedly|python|curl/i.test(ua) ? "bot" : "human");
+    // which crawler is it (only bots that run JS reach us): owner 2026-12-30 "what kind of bots are visiting"
+    function botFamily(u) { u = (u || "").toLowerCase();
+      return /googlebot|google-inspectiontool|apis-google|mediapartners|google-extended/.test(u) ? "Google"
+        : /bingbot|bingpreview|microsoftpreview|msnbot/.test(u) ? "Bing"
+        : /gptbot|oai-searchbot|chatgpt-user/.test(u) ? "OpenAI"
+        : /claudebot|claude-web|anthropic/.test(u) ? "Anthropic"
+        : /perplexity/.test(u) ? "Perplexity"
+        : /bytespider/.test(u) ? "ByteDance"
+        : /amazonbot/.test(u) ? "Amazon"
+        : /applebot/.test(u) ? "Apple"
+        : /duckduckbot|duckassist/.test(u) ? "DuckDuckGo"
+        : /yandex/.test(u) ? "Yandex"
+        : /facebookexternalhit|meta-external|facebookcatalog/.test(u) ? "Meta"
+        : /ahrefs|semrush|mj12|dotbot|dataforseo|petalbot|blexbot/.test(u) ? "SEO crawler"
+        : /headless/.test(u) ? "Headless browser"
+        : /python|curl|wget|go-http|java\/|node-fetch|axios|okhttp/.test(u) ? "Script"
+        : /bot|crawl|spider|slurp|preview|lighthouse|embedly/.test(u) ? "Other bot" : "Other"; }
+    if (kind !== "human") rpc("track_event", { p_site: "rightsatlas", p_kind: "botvisit", p_label: botFamily(ua), p_path: location.pathname }).catch(function () {});
     var q = new URLSearchParams(location.search);
     var utm = q.get("utm_source") || q.get("ref") || null;
     var w = Math.min(screen.width || 0, window.innerWidth || 9999);
