@@ -1,0 +1,105 @@
+{
+  "id": "naughty-marietta-1935",
+  "title": "Naughty Marietta",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Naughty Marietta, photoplay in eleven reels by Metro-Goldwyn-Mayer Corp., originally registered 6 March 1935 (L5468), renewed by Metro-Goldwyn-Mayer, Inc. (PWH) on 8 March 1962 (R292426).",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1962 (vol. 16, parts 12-13, no. 1, January-June)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work that was in its renewal term when the Sonny Bono Copyright Term Extension Act took effect has a term of 95 years from the date copyright was originally secured, and terms run to the end of the calendar year. Counted from 1935, the term runs through 31 December 2030, so the film enters the US public domain on 1 January 2031.",
+          "source": "17 U.S.C. 304(b) and 305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The vocal score of the comic opera Naughty Marietta, by Victor Herbert and Rida Johnson Young, was published by M. Witmark with a 1910 date. Works published in the US before 1931 are in the public domain.",
+          "source": "M. Witmark vocal score (c1910), University of Illinois copy; Cornell copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scan of the 1910 vocal score, for checking music and lyrics against what is heard in the film.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/naughtymariettac00herbe"
+        },
+        {
+          "type": "research_note",
+          "note": "Gus Kahn wrote additional lyrics for several of Herbert's songs for the 1935 film. The expiry of the 1910 score does not release these additions.",
+          "source": "Wikipedia, Naughty Marietta (film)",
+          "url": "https://en.wikipedia.org/wiki/Naughty_Marietta_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "The statutory definition of a motion picture includes its accompanying sounds, so the film's soundtrack is not released by the expiry of the 1910 score.",
+          "source": "17 U.S.C. 101",
+          "url": "https://www.copyright.gov/title17/92chap1.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The vocal score of the source operetta by Victor Herbert and Rida Johnson Young was published in 1910 and is past its US term. This does not establish whether the operetta's spoken book was separately published.",
+          "source": "Naughty Marietta: A Comic Opera (M. Witmark, c1910); Cornell copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's screenplay is credited to Albert Hackett, Frances Goodrich and John Lee Mahin, from the Victor Herbert operetta with book by Rida Johnson Young. What the screenplay adds to the operetta is part of the renewed 1935 film.",
+          "source": "TCM article on Naughty Marietta",
+          "url": "https://www.tcm.com/articles/81540/naughty-marietta"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1962, January-June renewals (search “NAUGHTY MARIETTA” or “R292426”)",
+        "url": "https://archive.org/details/catalogofcopyr3161213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Naughty Marietta is Metro-Goldwyn-Mayer's 1935 screen version of the Victor Herbert operetta, pairing Jeanette MacDonald with Nelson Eddy, with a screenplay by Albert Hackett, Frances Goodrich and John Lee Mahin. It was nominated for the Academy Award for Best Picture and won for Best Sound Recording. Its songs include \"Ah! Sweet Mystery of Life\", \"Italian Street Song\" and \"Tramp! Tramp! Tramp!\", which makes it a tempting source for anyone after vintage operetta on screen.\n\nThe film itself is not free yet. It was registered on 6 March 1935 and MGM renewed it on 8 March 1962, which keeps it protected in the US through the end of 2030. The trap is that the famous songs are older than the movie: the 1910 vocal score by Herbert and Rida Johnson Young is in the public domain, but that does not release the film's recorded performances or the additional lyrics Gus Kahn wrote for it. To use the songs now, work from the 1910 score and make your own performance.",
+  "faq": [
+    [
+      "Can I use \"Ah! Sweet Mystery of Life\" or \"Italian Street Song\" from Naughty Marietta?",
+      "You can use Victor Herbert's music and Rida Johnson Young's words as published in 1910, in your own arrangement and recording. You cannot lift the audio from the 1935 film, and you should check any lyric against the 1910 score so that you do not pick up Gus Kahn's film additions."
+    ],
+    [
+      "When does the 1935 film enter the US public domain?",
+      "On 1 January 2031. It was registered in 1935 and renewed in 1962, giving it a 95-year term that runs through 31 December 2030."
+    ]
+  ]
+}

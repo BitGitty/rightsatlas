@@ -1,0 +1,103 @@
+{
+  "id": "roberta-1935",
+  "title": "Roberta",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1962, renewal registrations: 'ROBERTA, a photoplay in twelve reels by RKO Radio Pictures. © 26Feb35; L5363. Metro-Goldwyn-Mayer, Inc. (PWH); 26Feb62; R291717.' The title, producer and year match this film.",
+          "source": "Catalog of Copyright Entries, 1962 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "17 U.S.C. 304(b) gives copyrights in their renewal term on 27 October 1998 a term of 95 years from when copyright was secured, and section 305 runs terms to the end of the calendar year. For a 1935 copyright, protection lasts through 31 December 2030, with public domain status from 1 January 2031.",
+          "source": "U.S. Copyright Office, Title 17 chapter 3",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the sound film renewed as R291717. The songs also exist as separate musical works; their own registrations and renewals were not checked here.",
+          "source": "Catalog of Copyright Entries, 1962 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The music is by Jerome Kern. Numbers include 'Smoke Gets in Your Eyes' and 'Yesterdays' from the 1933 stage show, 'I Won't Dance' from an earlier Kern show, and 'Lovely to Look At', written for the film.",
+          "source": "Wikipedia, Roberta (1935 film)",
+          "url": "https://en.wikipedia.org/wiki/Roberta_(1935_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The screen adaptation is covered by the renewed film. Renewals for the underlying novel and stage musical were not checked.",
+          "source": "Catalog of Copyright Entries, 1962 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on the 1933 stage musical by Jerome Kern and Otto Harbach and on Alice Duer Miller's novel 'Gowns by Roberta'.",
+          "source": "Turner Classic Movies, Roberta",
+          "url": "https://www.tcm.com/articles/33797/roberta"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962,
+      1963,
+      1964
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Roberta”, ~1962, 1963, 1964)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Roberta is RKO's 1935 musical set around a Paris dress house, directed by William A. Seiter and produced by Pandro S. Berman, with Irene Dunne, Fred Astaire, Ginger Rogers and Randolph Scott. It draws on Jerome Kern and Otto Harbach's 1933 stage show and Alice Duer Miller's novel 'Gowns by Roberta'. Its appeal to a reuser is clear: Astaire and Rogers dancing, Kern songs including 'I Won't Dance' and 'Smoke Gets in Your Eyes', and a young Lucille Ball among the mannequins.\n\nThe film is not in the US public domain. MGM, which acquired remake rights in the 1940s and made 'Lovely to Look At' in 1952, renewed RKO's picture on 26 February 1962 (R291717). The trap is that the renewal is in MGM's name, so a search that looks only for an RKO claim can miss it. MGM also held the film out of general circulation for years, but scarcity did not end its copyright. The 1935 term runs through the end of 2030, and the songs, stage musical and novel need their own clearance checks.",
+  "faq": [
+    [
+      "Can I use clips or stills of Astaire and Rogers from Roberta?",
+      "Do not treat the footage or frame grabs as public domain. The film's copyright was renewed as R291717 and runs through 31 December 2030, so reuse before then needs permission or a defensible exception such as fair use. Publicity stills issued separately have their own status, which was not checked here."
+    ],
+    [
+      "When the film's copyright expires, will the songs be free too?",
+      "Not necessarily as a matter of this record. The renewal cited here is for the motion picture. Songs such as 'Smoke Gets in Your Eyes' come from the 1933 stage show and are separate works, so check each song, the musical and the novel on their own terms. A later restoration may also contain new protected material."
+    ]
+  ]
+}

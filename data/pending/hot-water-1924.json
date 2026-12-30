@@ -1,0 +1,121 @@
+{
+  "id": "hot-water-1924",
+  "title": "Hot Water",
+  "year": 1924,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Copyrighted 24 September 1924 and released that autumn. Works published in the US before 1931 are in the public domain by expiry of term, whether or not the copyright was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists copyright of 24 September 1924 by The Harold Lloyd Corporation, LP20596 and LP20638; New York premiere 26 October 1924; release 2 November 1924; Pathé Exchange distribution.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/H/HotWater1924.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so the public-domain status of the picture does not clear music added to a modern copy. The 2005 New Line DVD carries a Robert Israel score performed by the Moravian Philharmonic Orchestra with members of the Robert Israel Orchestra, plus an anonymous theatre pipe organ performance. Treat any soundtrack as a separate recording that needs its own clearance.",
+          "source": "Silent Era, home video listing",
+          "url": "https://silentera.com/video/hotWaterHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is credited as made from a screen story by Sam Taylor, John Grey, Tim Whelan and Thomas J. Gray, with no earlier book or play credited in the listing cited below. The story as told in this 1924 film is out of term with the film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Source of the screen story credit.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/H/HotWater1924.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2005 New Line DVD was mastered from an archival 35mm print, produced for home video by Jeffrey Vance for The Harold Lloyd Trust, and adds newly credited music. A faithful transfer of the 1924 picture gains no new US copyright, but added music and other new material can be protected.",
+          "source": "Silent Era, home video listing",
+          "url": "https://silentera.com/video/hotWaterHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "UCLA Film & Television Archive preserved the film from Harold Lloyd's personal 35mm nitrate print, with the cooperation of the Harold Lloyd Trust and support from the David and Lucile Packard Foundation.",
+          "source": "Il Cinema Ritrovato",
+          "url": "https://ilcinemaritrovato.it/en/film/hot-water/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Hot Water”, ~1951, 1952, 1953)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/silent-hot-water",
+      "label": "Hot Water (1924) on the Internet Archive; check the rights to any soundtrack before reuse",
+      "quality": "SD (628x480 MP4), about 60 min"
+    },
+    {
+      "url": "https://archive.org/details/harold-lloyd-hot-water-1924",
+      "label": "Another Internet Archive upload of Hot Water; check the rights to any soundtrack before reuse",
+      "quality": "720p MP4 file, about 59 min"
+    }
+  ],
+  "editorial": "Hot Water is a five-reel Harold Lloyd comedy from 1924, directed by Fred Newmeyer and Sam Taylor, produced by Lloyd's own company and distributed by Pathé, with Jobyna Ralston and Josephine Crowell in the cast. According to TCM, exhibitors had complained that Lloyd's previous feature, Girl Shy, ran too long, so this one was built as a series of sequences that could easily be shortened. That construction is useful to anyone looking for self-contained comic passages to excerpt. TCM reports a box office of $1,730,324, Lloyd's biggest earner up to that time.\n\nThe Harold Lloyd Corporation copyrighted the picture on 24 September 1924, and that term has run out, so the 1924 images and screen story are free to reuse in the US. The music is the catch. A modern copy can carry a recently made score, such as the Robert Israel recording on New Line's 2005 DVD, and lifting a scene with its soundtrack takes that recording along. Cut from the picture alone and supply your own music, or license the track. Trademark questions have not been settled here.",
+  "faq": [
+    [
+      "Can I use clips from Hot Water in my own video?",
+      "Yes for the 1924 picture itself in the US, where its copyright term has expired. Remove the soundtrack unless you have cleared it, and do not assume that material added to a modern edition is free. Trademark status is undetermined, and this entry does not clear use of Harold Lloyd's name or likeness in advertising or merchandise."
+    ],
+    [
+      "Can I copy the film from the New Line DVD?",
+      "The 1924 images are out of copyright, but the Robert Israel score and other new material on the disc may be protected. If a disc is copy-protected, circumventing that protection can violate the DMCA (17 U.S.C. 1201), even to reach public-domain footage."
+    ]
+  ]
+}
