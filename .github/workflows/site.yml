@@ -23,6 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - name: Link health check
+        if: github.event_name != 'push'   # 12-30: 13 min on every push, and the next push cancelled the deploy (11 of 14 lost); nightly is enough
         run: python scripts/linkcheck.py
       - name: Daily drip — release 1 pending dossier
         run: python scripts/drip_publish.py
