@@ -1,0 +1,95 @@
+{
+  "id": "fear-1946",
+  "title": "Fear",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures 1973, renewal registrations, p. 45: 'FEAR, a photoplay in 8 reels by Monogram Pictures Corp. © 5Jan46; L21. United Artists Television, Inc. (PWH)', renewal number R545559, renewal received January 1973.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1973 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works published from 1931 through 1963 with notice, and renewed, a term of 95 years after publication, running to the end of the calendar year. Counted from the 5 January 1946 copyright date in the renewal entry, protection runs through 31 December 2041, with public domain entry on 1 January 2042.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewal (R545559) is for the photoplay and the quoted entry does not list music separately. We treat the recorded soundtrack as sharing the film's status. The separate registration history of individual music compositions was not researched.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1973 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Edward J. Kay.",
+          "source": "Wikipedia, Fear (1946 film)",
+          "url": "https://en.wikipedia.org/wiki/Fear_(1946_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Dostoevsky's Crime and Punishment, the source, dates from 1866. Cornell's chart lists works published before 1931 as in the public domain due to copyright expiration, so the original novel is public domain in the US. This does not extend to translations that are still in copyright or to the film's own screenplay.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The film loosely follows the main plot of Crime and Punishment, which Wikipedia describes as without attribution. The screenplay is credited to Alfred Zeisler and Dennis Cooper.",
+          "source": "Wikipedia, Fear (1946 film)",
+          "url": "https://en.wikipedia.org/wiki/Fear_(1946_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974,
+      1975
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1973 (archive.org): see the January–June renewal registrations, p. 45, for “Fear” (R545559)",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Fear is a 1946 Monogram picture directed by Alfred Zeisler that loosely follows the main plot of Crime and Punishment. Peter Cookson plays Larry Crain, a medical student whose money troubles lead to murder, Warren William plays police Captain Burke, and Anne Gwynne plays Eileen. Zeisler wrote the screenplay with Dennis Cooper. For a creator studying how a long novel can be compressed into a short crime picture, it is a compact example.\n\nThe trap is assuming that a Monogram release with a public-domain source must be free. It is not. The photoplay's copyright date is 5 January 1946, and United Artists Television renewed it in January 1973 under R545559. The film remains protected through 2041. You can adapt Dostoevsky's original novel yourself, but you cannot borrow this film's footage, dialogue or new plot inventions on the strength of the novel's age.",
+  "faq": [
+    [
+      "Can I use clips from Fear (1946) in my own video?",
+      "Not as public-domain material. The film's copyright was renewed (R545559) and runs through 2041, so reuse needs permission from the current rights holder or a legal exception such as fair use. The 1973 renewal names United Artists Television; check for later transfers before asking for a license."
+    ],
+    [
+      "The film is based on Crime and Punishment, so can I make my own version?",
+      "Yes, if you work from the public-domain novel: the Russian original, or a translation that is itself out of copyright or that you have permission to use. Do not copy characters' new names, dialogue, scenes or plot changes that are specific to the 1946 film."
+    ]
+  ]
+}
