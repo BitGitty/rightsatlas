@@ -3,27 +3,45 @@
   "title": "The Little Shop of Horrors",
   "year": 1960,
   "country": "US",
-  "last_verified": "2026-12-15",
+  "last_verified": "2026-12-30",
   "byline": "Bit Git — RightsAtlas research (AI-assisted, human-reviewed)",
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "copyright_gov_record",
+          "note": "Registration PA0000301210, dated 1985-10-18: 'The Little shop of horrors / produced and directed by Roger Corman.' Claimant Santa Clara Productions, Inc.; creation year 1960; first publication 1960-01-05; imprint 'Santa Clara Prod., c1960'. This registration was made during the first 28-year term, so keeping the film protected required a renewal.",
+          "source": "U.S. Copyright Office Public Records: PA0000301210",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_11156672"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "Searched the Copyright Office public records by title for 'little shop of horrors' among registration records (92 results; the registration classes listed were PA, TX, VA and SR, with no RE renewal class). A keyword search for 'santa clara productions' returned renewals for other films but none for this one. No renewal for this film was found. No Catalog of Copyright Entries renewal volume for 1987-1988 was checked.",
+          "source": "U.S. Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
           "type": "research_note",
-          "note": "Wikipedia reports that Corman chose not to copyright the film, believing it had limited commercial prospects, and that the film entered the public domain. It gives a release date of September 14, 1960. This is a secondary source. No Catalog of Copyright Entries volume, Copyright Office record or notice-failure document was fetched, so the print is not marked verified.",
+          "note": "Shoptalk, Ltd. v. Concorde-New Horizons Corp., 168 F.3d 586 (2d Cir. 1999), states: 'The copyright in the Film was not renewed; it expired in 1988, and the Film entered the public domain.'",
+          "source": "Caselaw Access Project: 168 F.3d 586",
+          "url": "https://static.case.law/f3d/168/cases/0586-01.json"
+        },
+        {
+          "type": "research_note",
+          "note": "A U.S. work published with notice from 1931 through 1963 and not renewed is in the public domain. One published without notice in that period is also in the public domain.",
+          "source": "Cornell University Library: Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia says Corman did not copyright the film because he doubted it would earn much after its first run. The 1985 registration shows that a claim was later filed, so non-renewal is the better documented basis. Wikipedia gives the release date as September 14, 1960, while the registration lists first publication as January 5, 1960.",
           "source": "Wikipedia: The Little Shop of Horrors (1960 film)",
           "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors_(1960_film)"
         },
         {
           "type": "research_note",
-          "note": "The Wikipedia infobox lists the distributors as The Filmgroup and American International Pictures.",
-          "source": "Wikipedia: The Little Shop of Horrors (1960 film)",
-          "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors_(1960_film)"
-        },
-        {
-          "type": "research_note",
-          "note": "The Internet Archive item for this film (running time 1:12:33, black and white) carries a Public Domain Mark 1.0 license tag in its metadata. The uploader set that tag, so it is not evidence of the film's legal status.",
+          "note": "The Internet Archive item for this film (running time 1:12:33) carries a Public Domain Mark 1.0 tag. That is an uploader-supplied label and is not itself evidence of legal status.",
           "source": "Internet Archive metadata: TheLittleShopOfHorrors1960",
           "url": "https://archive.org/details/TheLittleShopOfHorrors1960"
         }
@@ -34,18 +52,24 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The Wikipedia infobox lists Fred Katz for the music, with Ronald Stein under 'Uncredited'. This is a sound film, so the recorded track would normally share the film's own copyright status. No registration for the music was checked, so its status is not confirmed.",
+          "note": "Fred Katz is credited with the music, with Ronald Stein listed as uncredited. Wikipedia says Katz's score was originally written for A Bucket of Blood (1959). The soundtrack is part of the 1960 film, which was not renewed, but the music's earlier history and any separate music registration or renewal have not been fully checked.",
           "source": "Wikipedia: The Little Shop of Horrors (1960 film)",
           "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors_(1960_film)"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "partially_protected",
       "evidence": [
         {
           "type": "research_note",
-          "note": "The screenplay is credited to Charles B. Griffith, written under the working title The Passionate People Eater. Wikipedia says the concept may have been inspired by John Collier's 1932 story 'Green Thoughts', but treats this as possible influence rather than a credited source. The screenplay's status follows the film's. The 1982 stage musical and 1986 film are separate derivative works, and their songs and book are not covered by anything said here about the 1960 film.",
+          "note": "Shoptalk v. Concorde-New Horizons held that 'so much of the screenplay as is disclosed in the motion picture is published when the motion picture is published.' The film's copyright was not renewed and expired in 1988. The screenplay had been registered in 1982 as an unpublished work. The court vacated the lower court's copyright ruling and sent the case back for a comparison of the screenplay and the film, so screenplay material that does not appear on screen should not be treated as free.",
+          "source": "Caselaw Access Project: 168 F.3d 586",
+          "url": "https://static.case.law/f3d/168/cases/0586-01.json"
+        },
+        {
+          "type": "research_note",
+          "note": "The screenplay is credited to Charles B. Griffith; the working title was The Passionate People Eater. The 1982 stage musical and its songs are separate works and are not freed by the lapse of the 1960 film's copyright.",
           "source": "Wikipedia: The Little Shop of Horrors (1960 film)",
           "url": "https://en.wikipedia.org/wiki/The_Little_Shop_of_Horrors_(1960_film)"
         }
@@ -56,7 +80,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The title is also used by a licensed stage-musical franchise. Avoid using it as branding for products or shows. No trademark registration was checked.",
+          "note": "The title is also associated with the later stage musical and film. No search of the USPTO trademark database was completed, so no conclusion is drawn about marks in the title or characters. Take care before using the title as branding for products or shows.",
           "source": null,
           "url": null
         }
@@ -67,21 +91,21 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "A faithful restoration of a public-domain film adds no new US copyright: copying or restoring public-domain images without original creative additions is not protected (Bridgeman Art Library v. Corel Corp., S.D.N.Y. 1999, following Feist v. Rural, 1991). What a restoration ADDS can be protected: a newly composed or newly recorded score, colorization, newly written or translated titles and subtitles, and other original additions. Separately, ripping a copy-protected Blu-ray or DVD can break the DMCA's anti-circumvention rule (17 U.S.C. 1201) even when the film itself is public domain.",
+          "note": "Legend Films, Inc. holds registration PA0001596967 (2008) for a 2006 version. The material claimed is 'Colorization of entire motion picture', and the black-and-white 1960 film is excluded from the claim.",
+          "source": "U.S. Copyright Office public records data: PA0000301210 and PA0001596967",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=PA0000301210&field_type=keyword&records_per_page=10&page_number=1"
+        },
+        {
+          "type": "research_note",
+          "note": "A faithful restoration or copy of a public-domain film adds no new US copyright (Bridgeman Art Library v. Corel Corp., following Feist v. Rural). Original additions such as colorization, a new score or new titles can be protected.",
           "source": "Bridgeman Art Library v. Corel Corp. (summary)",
           "url": "https://en.wikipedia.org/wiki/Bridgeman_Art_Library_v._Corel_Corp."
         },
         {
           "type": "research_note",
-          "note": "17 U.S.C. 1201 - circumvention of copyright protection systems.",
+          "note": "Circumventing copy protection on a disc can violate 17 U.S.C. 1201 even when the film on it is in the public domain.",
           "source": "Cornell LII - 17 U.S. Code 1201",
           "url": "https://www.law.cornell.edu/uscode/text/17/1201"
-        },
-        {
-          "type": "research_note",
-          "note": "Colorized versions and modern restorations are separately protected.",
-          "source": null,
-          "url": null
         }
       ]
     }
@@ -93,15 +117,15 @@
       "quality": "unknown"
     }
   ],
-  "editorial": "Roger Corman produced and directed The Little Shop of Horrors, released September 14, 1960, from a screenplay by Charles B. Griffith. Wikipedia says Corman built it quickly on sets left standing from his earlier film A Bucket of Blood. The Filmgroup and American International Pictures are listed as distributors. Fred Katz is credited with the music; the infobox lists Ronald Stein as uncredited.\n\nWikipedia reports that Corman chose not to copyright the film, believing it had limited commercial prospects, and that it entered the public domain. That is a secondary account. No primary record is attached here, so the print stays Undetermined. The Internet Archive copy (1:12:33) is tagged Public Domain Mark, but the uploader set that tag, so it is not proof. The rights trap is the franchise built on top of the film. The 1982 stage musical and the 1986 film are separate derivative works, so their songs and book are not covered by the 1960 film's status. The title is also used by a licensed musical franchise, so avoid it as branding.",
+  "editorial": "Roger Corman produced and directed The Little Shop of Horrors from a screenplay by Charles B. Griffith, shooting the interiors in two days on sets left standing from A Bucket of Blood. Jonathan Haze, Jackie Joseph and Mel Welles appear in this black-and-white comedy about a man and his plant, which The Filmgroup presented. For a creator, the draw is a compact 1960 feature whose picture can be excerpted, re-edited or screened without a film licence in the United States. Santa Clara Productions registered it in 1985, but the copyright was not renewed, and the Second Circuit later stated that it expired in 1988.\n\nThe trap is everything that grew around the film. The 1982 stage musical has its own songs and text, and none of them came free with the 1960 picture. The Shoptalk case also drew a line through Griffith's screenplay: what the film discloses was published with it, while material that never reached the screen is a different matter. Legend Films has a registered claim in its colorization, so work from a black-and-white copy. Fred Katz's music, first written for A Bucket of Blood, has not been cleared separately here.",
   "faq": [
     [
-      "Can I use the songs from Little Shop of Horrors?",
-      "Not on the strength of the 1960 film. The songs come from the 1982 musical and 1986 film, which are separate derivative works. They are not covered by anything said here about the 1960 original."
+      "Can I reuse the 1960 film itself?",
+      "The black-and-white picture is in the public domain in the United States because its copyright was not renewed. Do not assume the same for a colorized copy or newly added material. The music has not been separately cleared here, and status outside the US was not checked."
     ],
     [
-      "Can I reuse the 1960 film?",
-      "It is widely reported to be public domain because it was never copyrighted, but this dossier has no primary record, so the print stays Undetermined. If you rely on it, keep your own evidence. Do not assume that a particular restored copy, added score or colorized version is free."
+      "Can I use the songs or stage a Little Shop of Horrors musical?",
+      "Not on the strength of the 1960 film. The musical and its songs are separate works that need their own permission. An adaptation of your own should draw only on what appears in the 1960 film, and you should take care with the title as branding."
     ]
   ]
 }
