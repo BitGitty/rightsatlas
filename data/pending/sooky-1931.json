@@ -1,0 +1,116 @@
+{
+  "id": "sooky-1931",
+  "title": "Sooky",
+  "year": 1931,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal listed in the 1959 Motion Pictures volume: 'SOOKY, a photoplay in nine reels by Paramount Publix Corp.', original registration L2734 (January 1932), renewed by Emka, Ltd. on 27 January 1959, R230222.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: 'Sooky; adapted from the book Dear Sooky by Percy Crosby', 9 reels, © 2 January 1932, L2734, Paramount Publix Corp. (OCR errors in the scanned text corrected here).",
+          "source": "Catalog of Copyright Entries, Part 1, Group 3: Dramatic Compositions and Motion Pictures, 1932",
+          "url": "https://archive.org/details/catalogofcopyrig51libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed work published with notice from 1931 through 1963 is protected for 95 years after publication. Counting from the registered date of 2 January 1932, protection runs through 31 December 2027. A release date of 26 December 1931 is also reported, which would end the term a year earlier; this dossier relies on the registration date.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The recorded soundtrack is part of the sound film and is treated as sharing the status of the renewed picture. The 1932 registration entry gives no music credit, and the separate status of any individual composition heard in the film has not been determined.",
+          "source": "Catalog of Copyright Entries, 1932",
+          "url": "https://archive.org/details/catalogofcopyrig51libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source book, Percy Crosby's Dear Sooky, is dated 1929. Works published in 1929 have been in the US public domain since 1 January 2025.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scanned copy of Dear Sooky by Percy Crosby, Grosset & Dunlap, dated 1929.",
+          "source": "Internet Archive item record",
+          "url": "https://archive.org/details/dearsooky0000perc"
+        },
+        {
+          "type": "research_note",
+          "note": "The registration identifies the film as adapted from Dear Sooky, with a screenplay by Sam Mintz, Joseph L. Mankiewicz and Norman McLeod. Material the film added to the book remains covered by the renewed film copyright.",
+          "source": "Catalog of Copyright Entries, 1932",
+          "url": "https://archive.org/details/catalogofcopyrig51libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Skippy name has a long trademark history involving Percy Crosby, the peanut butter brand of the same name and Crosby's heirs. No current registration covering Sooky or the film's characters was checked.",
+          "source": "Wikipedia, Skippy (comic strip)",
+          "url": "https://en.wikipedia.org/wiki/Skippy_(comic_strip)"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1958,
+      1959,
+      1960
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Sooky”, ~1958, 1959, 1960)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Sooky is Paramount's 1931 sequel to Skippy, directed by Norman Taurog, with Jackie Cooper as Skippy Skinner and Robert Coogan as Sooky Wayne. Sam Mintz, Joseph L. Mankiewicz and Norman McLeod wrote the screenplay from Percy Crosby's book Dear Sooky. For a creator, the useful opening is that 1929 book: its US term has expired, so its text can be adapted without relying on anything the film added.\n\nThe film itself is still protected. Paramount Publix registered the nine-reel picture as L2734 with a copyright date of 2 January 1932, and Emka, Ltd. renewed it on 27 January 1959 (R230222). The trap is the year: the film is catalogued as 1931, with a reported release of 26 December, but the registration carries a 1932 date. Counting from the registration, the picture and its recorded track stay protected through the end of 2027, so do not assume they become free on 1 January 2027 along with works from 1931.",
+  "faq": [
+    [
+      "Can I use clips from Sooky now?",
+      "Not on public-domain grounds. The copyright was renewed in 1959, and counting from the registered date of 2 January 1932 it runs through 31 December 2027. Before then, use requires permission from the current rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I make my own adaptation of the Sooky story?",
+      "You can work from Percy Crosby's 1929 book Dear Sooky, which is out of US copyright. Do not borrow dialogue, scenes or other material that first appeared in the film, and check trademark use of the Skippy name before putting it in a title or on merchandise."
+    ]
+  ]
+}
