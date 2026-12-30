@@ -1,0 +1,103 @@
+{
+  "id": "maytime-1937",
+  "title": "Maytime",
+  "year": 1937,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal listed in the 1964 motion picture volume: 'MAYTIME, a photoplay in fourteen reels by Metro-Goldwyn-Mayer Corp.', original registration 18 March 1937 (L7009; the scanned text reads 'L7O009'), renewed 19 March 1964 by Metro-Goldwyn-Mayer, Inc. as proprietor of a work made for hire.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1964",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A US work published 1931-1963 with notice and renewed is protected for 95 years from publication. For this 1937 film the term runs through 31 December 2032, with public domain status from 1 January 2033.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Sigmund Romberg's Maytime vocal score, including 'Will You Remember?', was published by G. Schirmer with a 1917 copyright notice. That published composition is public domain in the US by term. This does not free the film's recording or arrangement of it.",
+          "source": "Maytime: a play with music in four acts (G. Schirmer, 1917), library scan",
+          "url": "https://archive.org/details/maytimeplaywithm00romb"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's recorded soundtrack belongs to the renewed 1937 picture. TCM credits music director Herbert Stothart with creating the opera sequence 'Czarita' for the film from Tchaikovsky's Fifth Symphony. Tchaikovsky's symphony is old material; the film's adaptation and performance of it are not cleared by that.",
+          "source": "Turner Classic Movies article on Maytime (1937)",
+          "url": "https://www.tcm.com/articles/88767/maytime"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The stage source, Maytime by Rida Johnson Young with music by Romberg, carries a 1917 copyright notice in its published score and is public domain in the US by term.",
+          "source": "Maytime: a play with music in four acts (G. Schirmer, 1917), library scan",
+          "url": "https://archive.org/details/maytimeplaywithm00romb"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is an MGM rewrite of the stage work, with a screenplay credited to Noel Langley. Material new to the 1937 film is covered by the film's renewed copyright, while the 1917 play itself remains free to adapt.",
+          "source": "Wikipedia, Maytime (1937 film)",
+          "url": "https://en.wikipedia.org/wiki/Maytime_(1937_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1964,
+      1965,
+      1966
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Maytime”, ~1964, 1965, 1966)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "MGM's Maytime (1937) pairs Jeanette MacDonald with Nelson Eddy and John Barrymore under director Robert Z. Leonard, telling its romance as an extended flashback. It was first shot in Technicolor under Edmund Goulding. Irving Thalberg's death in September 1936 halted that production, most of the footage was scrapped, and the picture was remade in black and white, with Barrymore taking over a role from Paul Lukas. Herbert Stothart built an opera for it, Czarita, out of Tchaikovsky's Fifth Symphony.\n\nThe trap is the gap between the operetta and the movie. Romberg and Rida Johnson Young's Maytime, including \"Will You Remember?\", was published in 1917 and is free to use in the US. MGM's film is not: Metro-Goldwyn-Mayer renewed it on 19 March 1964, so its picture, soundtrack and new screen material stay protected through 2032. A creator who wants the song today should work from the 1917 score and make a new recording, not lift MacDonald and Eddy from the film.",
+  "faq": [
+    [
+      "Can I use clips from the 1937 Maytime in my video?",
+      "Not as public domain material. The film's copyright was renewed in 1964 and runs through 31 December 2032, so reuse before then needs permission from the rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I perform or record \"Will You Remember?\"",
+      "The song as published in the 1917 Maytime score is public domain in the US, so you can perform it and make your own recording from that edition. The MacDonald and Eddy recording and the film's arrangement are not covered by that."
+    ]
+  ]
+}
