@@ -1,0 +1,110 @@
+{
+  "id": "the-sea-hawk-1924",
+  "title": "The Sea Hawk",
+  "year": 1924,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released in the US in June 1924. The Cornell chart places US publications from before 1931 in the public domain because their copyright has expired, so the 1924 film's term has run out whether or not it was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era reports a copyright registration by Frank Lloyd Productions, Incorporated, dated 16 June 1924 (LP20310), a 2 June 1924 New York premiere and a 14 June 1924 release. It also reports that a print survives at the UCLA Film and Television Archive.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/S/SeaHawk1924.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2009 Warner Archive Collection DVD carries an original score performed on theatre pipe organ. Music added to a modern copy is separate from the 1924 images, and the expiry of the film's term does not clear that recording.",
+          "source": "Silent Era, home video review of The Sea Hawk (1924)",
+          "url": "https://www.silentera.com/video/seaHawkHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The Cornell chart places US publications from before 1931 in the public domain because their copyright has expired. That covers Rafael Sabatini's 1915 novel, on which the film is based.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg distributes Sabatini's The Sea-Hawk and marks it as public domain in the USA. The page's automated summary says the novel was published in 1915.",
+          "source": "Project Gutenberg ebook 3294",
+          "url": "https://www.gutenberg.org/ebooks/3294"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2009 Warner Archive Collection DVD edition with a pipe organ score is documented. The pages consulted do not identify it as a restoration or say what, if anything, was added to the picture or titles.",
+          "source": "Silent Era, home video review of The Sea Hawk (1924)",
+          "url": "https://www.silentera.com/video/seaHawkHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1951,
+      1952
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1951 (Online Books Page): open the Renewals links under Motion Pictures and Filmstrips for both half-years",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1951r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1952 (Online Books Page): open the Renewals links under Motion Pictures and Filmstrips for both half-years",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/my-movie_202006",
+      "label": "The Sea Hawk (1924), presented by Silent Hall of Fame; rights to its soundtrack are not established",
+      "quality": "640x480 MPEG4, about 2 hr 3 min"
+    },
+    {
+      "url": "https://archive.org/details/the-sea-hawk-1924-with-sync-symphonic-music",
+      "label": "The Sea Hawk (1924), modified upload with added music and other new material that is not cleared by the film's expiry",
+      "quality": "640x480 MPEG4, about 2 hr 18 min"
+    }
+  ],
+  "editorial": "The Sea Hawk is Frank Lloyd's 1924 silent adaptation of Rafael Sabatini's 1915 novel, made by Frank Lloyd Productions and distributed by Associated First National Pictures. Milton Sills plays Sir Oliver Tressilian, with Enid Bennett, Lloyd Hughes and Wallace Beery in the cast, from a scenario by J. G. Hawks with intertitles by Walter Anthony. It premiered in New York on 2 June 1924. For an editor or game maker it is a source of period sea-adventure imagery whose picture and underlying novel are both out of US copyright.\n\nThe trap is the sound you find attached to it. The film was made silent, so music on a present-day copy was added separately: the Warner Archive DVD of 2009, for example, has a theatre pipe organ score. Take the picture and supply your own music or music you have licensed. Also check which film you have in hand, because the 1940 Errol Flynn picture called The Sea Hawk is a different work and nothing in this record clears it.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1924 The Sea Hawk in my own video?",
+      "Yes, as to the 1924 picture in the United States, where its copyright term has expired. Remove the soundtrack unless you have cleared it, and leave out any newly added titles, montages or other material found on a modern copy. This answer does not cover other countries."
+    ],
+    [
+      "Can I adapt the story too?",
+      "Sabatini's 1915 novel is out of US copyright, so you can work from the book as well as the film. That does not extend to the 1940 Errol Flynn film of the same name, and trademark questions about the title have not been determined here."
+    ]
+  ]
+}
