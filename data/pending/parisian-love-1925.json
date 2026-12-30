@@ -1,0 +1,124 @@
+{
+  "id": "parisian-love-1925",
+  "title": "Parisian Love",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US production released in 1925. The Cornell chart places works published in the US before 1931 in the public domain through expiry of copyright, so the result does not depend on whether a renewal was filed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists the film as a B.P. Schulberg Productions picture, released in August 1925 (exact day marked uncertain), with its current rights holder given as public domain in the USA.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/P/ParisianLove1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Kino International DVD (2002) carries a piano score composed and performed by Philip Carli. RightsAtlas assessment: that music and its recording are separate from the 1925 picture and are not freed by the film's term expiry.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/parisianLoveHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "UCLA's listing for the 5 January 2013 screening names Robert Israel as providing musical accompaniment.",
+          "source": "UCLA Film & Television Archive",
+          "url": "https://cinema.ucla.edu/events/parisian-love-1925-capital-punishment-1925-01-05-13"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The story as told in the 1925 film (screen story by F. Oakley Crawford, scenario by Lois Hutchinson) was published with the film, and that 1925 expression has passed out of US copyright by term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits: scenario by Lois Hutchinson from a screen story by F. Oakley Crawford. The credits consulted name no earlier novel or play.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/P/ParisianLove1925.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title or characters. Copyright expiry does not settle trademark or publicity-rights questions, including commercial use of Clara Bow's name or likeness. The linked page identifies the film and is not a trademark source.",
+          "source": "RightsAtlas research",
+          "url": "https://silentera.com/PSFL/data/P/ParisianLove1925.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "UCLA lists preservation of the film as funded by David Stenn.",
+          "source": "UCLA Film & Television Archive",
+          "url": "https://cinema.ucla.edu/events/parisian-love-1925-capital-punishment-1925-01-05-13"
+        },
+        {
+          "type": "research_note",
+          "note": "The Kino edition comes from a 35mm print preserved by UCLA, prepared from the sole surviving 35mm nitrate print, and carries Philip Carli's piano score. RightsAtlas assessment: the added music is the identified protectable element.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/parisianLoveHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952: open “Motion pictures and filmstrips” and check the renewal registrations in both half-year issues for “Parisian Love”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953: open “Motion pictures and filmstrips” and check the renewal registrations in both half-year issues for “Parisian Love”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/silent-parisian-love",
+      "label": "Parisian Love (1925) on Internet Archive, about 62 minutes",
+      "quality": "SD 720x480; source edition and soundtrack rights not stated"
+    }
+  ],
+  "editorial": "Parisian Love is a 1925 B.P. Schulberg production directed by Louis J. Gasnier, with Clara Bow as Marie, Donald Keith as Armand and Lou Tellegen as Pierre Marcel. Lois Hutchinson wrote the scenario from a screen story by F. Oakley Crawford. For editors and historians working on Bow, it offers a 1925 performance in a picture and story that are out of US copyright by age. UCLA holds preservation material, and David Stenn funded the preservation.\n\nThe trap is the sound on the copy you pick up. Kino's DVD, released in 2002 at 62 minutes, pairs the silent picture with a piano score composed and performed by Philip Carli, and that music did not expire with the film. An online file of similar length may carry someone's accompaniment without saying whose. Remove any such audio and supply music you have the rights to, and do not treat a disc's bonus material or packaging as part of the 1925 work.",
+  "faq": [
+    [
+      "Can I reuse footage from Parisian Love in my own video?",
+      "The 1925 picture is in the US public domain by expiry of its term, so you can copy and edit those images in the United States. Remove any modern score unless you have permission for it. Trademark and publicity questions were not cleared here, and other countries apply their own terms."
+    ],
+    [
+      "Can I use the music from the Kino DVD or an online copy?",
+      "Not on the strength of the film's age. Philip Carli's piano score on the Kino edition is a modern addition, and the Internet Archive item states no license. Use your own accompaniment or music you have licensed."
+    ]
+  ]
+}
