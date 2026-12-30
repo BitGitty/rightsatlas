@@ -1,0 +1,92 @@
+{
+  "id": "the-lucky-corral-1936",
+  "title": "The Lucky Corral",
+  "year": 1936,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "cce_entry",
+          "note": "Limited search of the January-June 1963 issue. The Renewal Registrations section of the scanned text (catalogofcopyr3171213libr_djvu.txt) was read from its heading to the Name Index, apart from a gap of about 110 characters between the D and E entries. No renewal titled The Lucky Corral was seen. The L entries include Lucky Corner, a different title (R317581). July-December 1963 was not checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol. 17, Parts 12-13, No. 1, Motion Pictures and Filmstrips, January-June 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Limited search of the January-June 1964 issue. The Renewal Registrations section of the scanned text (catalogofc19643181213libr_djvu.txt) was read through to the Name Index. No renewal titled The Lucky Corral was seen. July-December 1964 was not checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol. 18, Parts 12-13, No. 1, Motion Pictures and Filmstrips, January-June 1964",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The text of the 1936 volume was not searched, so this research has not established whether an original registration exists under this title. It also did not confirm that a film with this title was released. A missing renewal therefore cannot be tied to an identified work and is not treated as proof of public domain status.",
+          "source": "Catalog of Copyright Entries, New Series, Part 1, Group 3: Dramatic Compositions, Motion Pictures, 1936",
+          "url": "https://archive.org/details/catalogofcopyrig91libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No copy of the film, cue sheet or composer credit was identified, so the music and recorded track cannot be assessed. An Internet Archive search of item titles for the phrase \"lucky corral\" returned no items.",
+          "source": "Internet Archive title search",
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22lucky+corral%22%29&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=50&output=json"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No writer credit or source work was identified. The 1936 section of the John Wayne filmography consulted does not list this title.",
+          "source": "Wikipedia, John Wayne filmography",
+          "url": "https://en.wikipedia.org/wiki/John_Wayne_filmography"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1963,
+      1964
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, January-June 1963 (see Renewal Registrations)",
+        "url": "https://archive.org/details/catalogofcopyr3171213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, January-June 1964 (see Renewal Registrations)",
+        "url": "https://archive.org/details/catalogofc19643181213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Lucky Corral is listed here as a 1936 title associated with John Wayne, but that identification is unconfirmed. The 1936 films in the Wayne filmography consulted are The Oregon Trail, The Lawless Nineties, King of the Pecos, The Lonely Trail, Winds of the Wasteland, Sea Spoilers and Conflict. An Internet Archive search of item titles returned nothing for this name. Similar titles exist, including The Lucky Texan, listed in the same filmography under 1934, and Lucky Corner, a two-reel work registered in 1936 and renewed in 1963. Nothing found shows that either is this title.\n\nThe trap is reading an empty renewal search as a green light. No renewal under this title was seen in the renewal sections of the January-June 1963 and January-June 1964 motion picture issues. The July-December issues were not checked, and no 1936 registration or release has been tied to the title. A copy circulating under this name could also be a retitled version of another film whose renewal was filed under its original title. Identify the footage from its own title cards, copyright notice and cast, then search the records under that title before reusing any of it.",
+  "faq": [
+    [
+      "Can I reuse The Lucky Corral as public domain?",
+      "Not on the strength of this record. No renewal under this title was seen in the portions of the 1963 and 1964 volumes searched, which cover January-June of each year. The film and any original registration have not been identified, so every layer remains undetermined."
+    ],
+    [
+      "I have a copy with this title. What should I check?",
+      "Note the copyright notice, year, claimant, studio and cast shown on screen. If they point to a film first released under another name, search the 1936-era registrations and the renewals about 28 years later under that original title, including both halves of each year, and assess any added music or new titles separately."
+    ]
+  ]
+}

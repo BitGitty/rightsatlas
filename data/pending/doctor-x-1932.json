@@ -1,0 +1,98 @@
+{
+  "id": "doctor-x-1932",
+  "title": "Doctor X",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1959 Catalog of Copyright Entries, Motion Pictures, renewal section (July-December), lists: DOCTOR X, a photoplay in eight reels by First National Pictures; renewal claimant United Artists Associated, Inc. (PWH); renewed 14 July 1959, R239927. The original registration number is garbled in the scan's text.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works published with notice from 1931 through 1963 and renewed a term of 95 years from publication, ending at the close of the calendar year. For this renewed 1932 film, that puts US public domain entry on 1 January 2028.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Doctor X is a sound film, and its recorded track is treated as sharing the status of the renewed photoplay. No separate registration or renewal for individual music cues was searched, so later availability of any underlying composition is not established.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the three-act play Doctor X by Howard Warren Comstock and Allen C. Miller, written in 1928 as Terror and staged on Broadway in February 1931. No publication, registration or renewal record for the play was checked.",
+          "source": "Wikipedia, Doctor X (play)",
+          "url": "https://en.wikipedia.org/wiki/Doctor_X_(play)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "UCLA Film & Television Archive and The Film Foundation completed a new restoration, in association with Warner Bros. Entertainment and released on disc through the Warner Archive Collection, working from 4K scans of a nitrate Technicolor print. The underlying film is still under copyright. Whether the restoration adds separately protectable material was not established.",
+          "source": "The Film Foundation, interview with Scott MacQueen",
+          "url": "https://www.film-foundation.org/ucla-doctor-x"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Doctor X”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Doctor X is Michael Curtiz's 1932 mystery-horror picture for First National and Warner Bros., with Lionel Atwill as Dr. Xavier, Fay Wray as his daughter Joanne and Lee Tracy as a newspaper reporter. It was shot in two-color Technicolor and also in black and white, using two cameras. A creator might want it for Atwill, Wray and an early Technicolor horror look that UCLA Film & Television Archive and The Film Foundation have since restored.\n\nThe trap is assuming that a film this old is already free. The photoplay was renewed on 14 July 1959 by United Artists Associated (R239927), so the print and its soundtrack remain protected in the US until they enter the public domain on 1 January 2028. That date does not by itself clear the Comstock and Miller play behind the script, whose copyright history has not been checked here.",
+  "faq": [
+    [
+      "Can I use clips from Doctor X now?",
+      "Not as public domain material. The film's copyright was renewed in 1959, and its US term runs through the end of 2027. Before 1 January 2028, reuse needs permission from the rights holder or a legal exception such as fair use."
+    ],
+    [
+      "Will the Technicolor restoration be free to copy in 2028?",
+      "The original 1932 footage is due to enter the US public domain then, and a faithful restoration does not by itself create a new copyright. Anything newly added to a modern release, such as bonus material, can still be protected, and breaking a disc's copy protection can violate 17 U.S.C. 1201."
+    ]
+  ]
+}
