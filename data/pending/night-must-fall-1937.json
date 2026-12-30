@@ -1,0 +1,104 @@
+{
+  "id": "night-must-fall-1937",
+  "title": "Night Must Fall",
+  "year": 1937,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal listed: NIGHT MUST FALL, a photoplay in twelve reels by Metro-Goldwyn-Mayer Corp., © 28Mar37, L7118; renewed by Metro-Goldwyn-Mayer, Inc. (PWH), 31Mar64, R334477.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1964 (January-June renewals)",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright is protected for 95 years after publication. Counting from the 1937 copyright date, the term runs through 2032 and the film enters the US public domain on 1 January 2033.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "US law defines a motion picture to include its accompanying sounds, so the film's recorded soundtrack shares the status of the film renewed as R334477. The renewal entry does not show whether any music was also registered separately.",
+          "source": "17 U.S.C. § 101, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/101"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Edward Ward.",
+          "source": "Wikipedia, Night Must Fall (1937 film)",
+          "url": "https://en.wikipedia.org/wiki/Night_Must_Fall_(1937_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film adapts Emlyn Williams's play. Renewal listed: NIGHT MUST FALL, a play in three acts by Emlyn Williams (in Famous Plays of 1935), © 14Oct35; renewed by Emlyn Williams as author, R320582. The 95-year term from 1935 runs through 2030.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 3-4, Dramas and Works Prepared for Oral Delivery, 1963 (July-December renewals)",
+          "url": "https://archive.org/details/catalogofcopyrig31734libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg labels its edition of the play 'Public domain in the USA'. That label does not match the 1963 renewal of the text published in Famous Plays of 1935.",
+          "source": "Project Gutenberg ebook 7765",
+          "url": "https://www.gutenberg.org/ebooks/7765"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Archive Collection released the film on DVD on 14 December 2010. No information was confirmed about new material added for that release.",
+          "source": "Wikipedia, Night Must Fall (1937 film)",
+          "url": "https://en.wikipedia.org/wiki/Night_Must_Fall_(1937_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1964
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips), 1964: see the January-June renewal list for R334477",
+        "url": "https://archive.org/details/catalogofc19643181213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 3-4 (Dramas), 1963: see the July-December renewal list for the play, R320582",
+        "url": "https://archive.org/details/catalogofcopyrig31734libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Night Must Fall is Metro-Goldwyn-Mayer's 1937 film of Emlyn Williams's stage thriller, directed by Richard Thorpe, produced by Hunt Stromberg and adapted by John Van Druten. Robert Montgomery plays Danny opposite Rosalind Russell as Olivia and Dame May Whitty as Mrs. Bramson. Montgomery and Whitty both received Academy Award nominations. The film is still under US copyright: MGM renewed it on 31 March 1964 (R334477), and its term runs through 2032.\n\nThe trap for a reuser is the play. Project Gutenberg offers the script and labels it public domain in the USA, but the 1963 Catalog of Copyright Entries records Williams's own renewal (R320582) of the text printed in Famous Plays of 1935. That copyright runs through 2030. A new staging, adaptation or remake based on the script needs to account for it, and using footage or sound from the MGM film also requires dealing with the separate film copyright.",
+  "faq": [
+    [
+      "Can I use clips from the 1937 Night Must Fall without permission?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1964 (R334477) and lasts through 2032, with US public-domain entry on 1 January 2033. Any use before then needs a license or must qualify under an exception such as fair use."
+    ],
+    [
+      "Project Gutenberg has the play. Can I adapt it freely?",
+      "Do not rely on that label. A renewal (R320582) is recorded for Emlyn Williams's play as published in Famous Plays of 1935, which keeps that text protected in the US through 2030. Clear the rights before staging or adapting it."
+    ]
+  ]
+}

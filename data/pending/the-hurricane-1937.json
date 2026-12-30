@@ -1,0 +1,117 @@
+{
+  "id": "the-hurricane-1937",
+  "title": "The Hurricane",
+  "year": 1937,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion pictures renewals, January-June 1965: 'THE HURRICANE, a photoplay in twelve reels by Samuel Goldwyn, Inc. © 4Jan38; L7699. Samuel Goldwyn, trustee (PWH & PCW); 18Jan65; R353960-355961' (numbers as they read in the scanned text).",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1965, January-June",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed work published with notice in this period is protected for 95 years, running to the end of the calendar year. Counted from the 4 January 1938 date in the record, protection runs through 2033. The film is reported to have opened on 9 November 1937; if a 1937 publication or notice date governs, protection would instead run through 2032. The notice on a print was not inspected.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewed registration is for the twelve-reel sound film, so the recorded track on it, with Alfred Newman's score, is treated as sharing the film's protected status.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1965, January-June",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The song 'The Moon of Manakoora' (music by Alfred Newman, lyrics by Frank Loesser) is a separate musical composition. Its own renewal record was not verified. The Frank Loesser site lists Frank Music Corp. as current publisher, so clear it separately.",
+          "source": "Frank Loesser official site, song library",
+          "url": "https://frankloesser.com/library/moon-of-manakoora-the/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The source novel by Charles Nordhoff and James Norman Hall (© 10 February 1936, A90706) was renewed on 25 March 1963 (R312814, R312815). The Saturday Evening Post serial (28 December 1935 to 1 February 1936) was also renewed, on 19 February 1963. On a 95-year term, the 1935 installment is protected through 2030, and the 1936 installments and the book through 2031.",
+          "source": "U.S. Copyright Renewals, 1963 January-June (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/ebooks/11827"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title or characters.",
+          "source": "RightsAtlas research",
+          "url": "https://www.uspto.gov/trademarks"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Lorber Studio Classics issued a Blu-ray in November 2015 with extras including an audio commentary by Joseph McBride. The commentary is separate material from the 1937 film. No restoration with new copyrightable picture or sound content was confirmed.",
+          "source": "DVDBeaver Blu-ray review",
+          "url": "http://www.dvdbeaver.com/film5/blu-ray_reviews_69/the_hurricane_blu-ray.htm"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1964,
+      1965,
+      1966
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Hurricane”, ~1964, 1965, 1966)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/hurricane",
+      "label": "Trailer only for The Hurricane (1937), not the feature",
+      "quality": "640x480, black and white with sound, 2 min 41 sec"
+    }
+  ],
+  "editorial": "The Hurricane is Samuel Goldwyn's South Seas disaster picture, directed by John Ford from the Charles Nordhoff and James Norman Hall novel, with Dorothy Lamour and Jon Hall, who was James Norman Hall's nephew. The storm that editors and video essayists tend to want was filmed by second-unit director Stuart Heisler and effects specialist James Basevi, using airplane-engine wind machines and large water tanks. The film won the Academy Award for sound recording, and Alfred Newman's score was nominated.\n\nDo not treat this 1937 title as an orphaned old movie. Its registration, L7699, was renewed in January 1965 in the name of Samuel Goldwyn as trustee, so the picture and its recorded track are still protected in the US. The novel was renewed separately by the authors' heirs in 1963, so licensing footage and clearing the story are two different questions. The song “The Moon of Manakoora” needs its own check as well.",
+  "faq": [
+    [
+      "Can I use the hurricane sequence in my own video?",
+      "Not as public-domain footage. The sequence is part of a film whose copyright was renewed in 1965, so reuse needs permission from the current rights holder or a use that qualifies as fair use. A copy being available online does not change that."
+    ],
+    [
+      "Can I make a new adaptation from the novel instead of the film?",
+      "Not freely yet. The 1936 book and its Saturday Evening Post serial were both renewed in 1963. On a 95-year term, the first 1935 installment becomes free on 1 January 2031, and the later installments and the book on 1 January 2032. Until then, a new adaptation of the protected text needs a licence from the rights holders."
+    ]
+  ]
+}
