@@ -2724,3 +2724,7 @@
 {"date": "2026-12-30", "id": "maytime-1937", "result": "queued", "reasons": []}
 {"date": "2026-12-30", "id": "stage-door-1937", "result": "blocked", "reasons": ["stage-door-1937: bad status 'protected' on print"]}
 {"date": "2026-12-30", "id": "imitation-of-life-1959", "result": "queued", "reasons": []}
+{"date": "2026-12-30", "id": "the-man-with-the-golden-arm-1955", "result": "blocked", "reasons": ["print verified_pd but its evidence cites a renewal that exists — whether that renewal is invalid is a human call, not a verified fact"]}
+{"date": "2026-12-30", "id": "the-life-of-emile-zola-1937", "result": "queued", "reasons": []}
+{"date": "2026-12-30", "id": "darby-o-gill-and-the-little-people-1959", "result": "queued", "reasons": []}
+{"date": "2026-12-30", "id": "in-old-chicago-1937", "result": "blocked", "reasons": ["title/year does not match the queue row"]}
