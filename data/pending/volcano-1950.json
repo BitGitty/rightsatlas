@@ -1,0 +1,141 @@
+{
+  "id": "volcano-1950",
+  "title": "Volcano",
+  "year": 1950,
+  "country": "IT",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "Original US registration: 'VOLCANO. Artisti associati and Panaria Film, Rome. Released in the U. S. by United Artists Corp. 106 min., sd., b&w, 35mm. English dialog dubbed in. © Eagle-Lion Classics, Inc.; 17Jun53 (in notice: 1951); LP2927.'",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1950-1959",
+          "url": "https://archive.org/details/Motionpict19591960librrich0008"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Full-text search of the January-June 1977 motion picture volume for 'volcano', 'vulcano' and 'LP2927' found no renewal for this film. The entry 'The Lost volcano. By Monogram Pictures Corporation. © 25Jun50; Lp354' is a different film. The other 'volcano' matches are also other titles.",
+          "source": "Catalog of Copyright Entries, 1977, Motion Pictures, January-June",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Full-text search of the renewals volume for 'volcano', 'vulcano' and 'LP2927' returned no match, so no renewal of this film was found in it.",
+          "source": "Catalog of Copyright Entries, 1978, Part 8, Renewals, January-June",
+          "url": "https://archive.org/details/catalogofcopyrig18libr"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "Searched Copyright Office public records by title, restricted to renewal (RE) registrations, for 'Volcano' (30 results) and 'Vulcano' (1 result, a song). None was identified as a renewal of this film. Keyword searches for 'LP2927', 'Volcano Dieterle', 'Panaria' and 'Artisti associati' surfaced no renewal of it.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Italy. The film premiered in Rome in February 1950 (sources differ on the day) and reached the US in June 1953, well outside the 30-day window. The US registration names its producers as Artisti associati and Panaria Film, Rome. Italy's Art. 32, in the 2016 consolidated text, protects a film until the end of the 70th year after the death of the last of its director, screenplay authors (including the dialogue author) and composer of music written for it. A 1950 film was under 46 years old on 1 January 1996, so it is treated here as still protected in Italy on that date (the pre-1996 wording of Italian law was not read). No renewal was found, so the US term would have lapsed for failure of a formality, which URAA restores. A restored work keeps the rest of its 95-year term: counted from 1950, through 31 December 2045.",
+          "source": "US Copyright Office Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Italian term rule: Law 633/1941, Art. 32, in a consolidated text dated 2016.",
+          "source": "InterLex, Legge 22 aprile 1941 n. 633",
+          "url": "https://www.interlex.it/testi/l41_633.htm"
+        },
+        {
+          "type": "research_note",
+          "note": "Italian release date given as 2 February 1950.",
+          "source": "Italian Wikipedia, Vulcano (film 1950)",
+          "url": "https://it.wikipedia.org/wiki/Vulcano_(film_1950)"
+        },
+        {
+          "type": "research_note",
+          "note": "This sheet gives the Rome premiere as 25 February 1950, which differs from the 2 February date above. It gives the US premiere as 5 June 1953 and the producers as Panaria Film / Artisti Associati.",
+          "source": "CineGraph / Deutsches Historisches Museum programme sheet, 1994",
+          "url": "https://www.dhm.de/assets/Zeughauskino/Download/Filmbl%C3%A4tter_Wiederentdeckt/1994/Wiederentdeckt_28_09-94_Vulcano.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "A search on LP2927 also returns document V2636P188, recorded 21 March 1991: an assignment record naming MGM-Pathe Communications Company and Turner Broadcasting System, Inc. as parties, which includes the title 'Volcano /LP2927'. It is a lead for tracing rights, not a renewal and not proof of who owns the film today.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Sound film with music by Enzo Masetti, conducted by Francesco Molinari Pradelli. The soundtrack as part of the film is treated as sharing the film's restored status. Separate ownership of the musical compositions was not researched.",
+          "source": "CineGraph / Deutsches Historisches Museum programme sheet, 1994",
+          "url": "https://www.dhm.de/assets/Zeughauskino/Download/Filmbl%C3%A4tter_Wiederentdeckt/1994/Wiederentdeckt_28_09-94_Vulcano.pdf"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Story by Renzo Avanzo, screenplay credited to Piero Tellini and Victor Stoloff, adaptation by Mario Chiari, American dialogue by Erskine Caldwell. No earlier novel or play is named as a source, so the story is treated as following the film.",
+          "source": "CineGraph / Deutsches Historisches Museum programme sheet, 1994",
+          "url": "https://www.dhm.de/assets/Zeughauskino/Download/Filmbl%C3%A4tter_Wiederentdeckt/1994/Wiederentdeckt_28_09-94_Vulcano.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "BAMPFA describes the film as based on an idea by Renzo Avanzo.",
+          "source": "BAMPFA film record",
+          "url": "https://bampfa.org/node/137012"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": "No renewal found for Volcano / Vulcano (LP2927) in the January-June 1977 motion picture volume, in the 1978 volume searched (Part 8, Renewals, January-June 1978), or in the Copyright Office online renewal records searched. The July-December 1977 and July-December 1978 printed volumes were not searched. The 'Lost volcano ... LP354' entry belongs to Monogram's The Lost Volcano. A missing renewal does not free this Italian film, because URAA restoration applies.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Volcano” and “Vulcano”, 1978 to 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the renewal-year volumes by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Volcano (Vulcano) is William Dieterle's Italian melodrama with Anna Magnani, Rossano Brazzi and Geraldine Brooks, shot in the Aeolian Islands in the summer of 1949 while Roberto Rossellini was making Stromboli with Ingrid Bergman. Magnani plays Maddalena, an outcast trying to keep her younger sister away from a predatory diver. For an editor or essayist, the draw is that rivalry, along with the island labor, the volcanic landscapes and the underwater work by the Panaria Film circle. Dieterle fell out with his Italian collaborators over the editing and left before it was settled.\n\nThe trap is a renewal search that seems to answer the question. A 1977 catalog entry for 'The Lost volcano ... LP354' belongs to a Monogram film, not this one. This film was registered to Eagle-Lion Classics in June 1953 as LP2927, and no renewal turned up in the records searched. That does not make it free: as an Italian work it appears to have had its US copyright restored in 1996, with protection running through 2045. Treat the picture, soundtrack and story as protected and clear them before reuse.",
+  "faq": [
+    [
+      "I can't find a copyright renewal for Volcano. Can I use it?",
+      "Not on that basis. The film was first released in Italy, so the URAA restores a US copyright lost for failure to renew, provided it was still protected in Italy on 1 January 1996, as it appears to have been. Counted from its 1950 release, the US term runs through 31 December 2045."
+    ],
+    [
+      "Who do I ask for a license?",
+      "We have not confirmed the current owner. Starting points are the Italian producers named on the film (Panaria Film and Artisti Associati), the 1953 US claimant Eagle-Lion Classics, and a 1991 Copyright Office assignment record (V2636P188) naming MGM-Pathe and Turner Broadcasting, which includes the title 'Volcano'. None of these by itself shows who holds the rights now."
+    ]
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "dominique-1950",
+  "title": "Dominique",
+  "year": 1950,
+  "country": "FR",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: France. Dominique is a French film by Yvan Noé, released in France on 21 April 1950. Noé died on 7 July 1963, so the film was still within its French term on 1 January 1996, and the US term for a 1950 work had not run out. On that basis URAA (17 U.S.C. 104A) would have restored any US copyright lost for failure to meet formalities, for the remainder of a 95-year term running through 2045. This depends on the film not having been published in the US within 30 days of its first publication abroad. No such US release was identified, but its absence has not been proved.",
+          "source": "17 U.S.C. 104A (Cornell Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's copyright term chart gives 95 years after publication for works of this period published solely abroad, without compliance with US formalities or republication in the US, and not in the public domain in their home country on 1 January 1996, subject to special cases.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Film identification: directed by Yvan Noé from their own play; production company Paris-Nice Productions; released in France on 21 April 1950; 88 minutes.",
+          "source": "French Wikipedia, Dominique (film, 1950)",
+          "url": "https://fr.wikipedia.org/wiki/Dominique_(film,_1950)"
+        },
+        {
+          "type": "research_note",
+          "note": "Yvan Noé: born 18 May 1895 in Nancy, died 7 July 1963 in Nice.",
+          "source": "French Wikipedia, Yvan Noé",
+          "url": "https://fr.wikipedia.org/wiki/Yvan_No%C3%A9"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Music is credited to Wal Berg. The music as recorded on the film's soundtrack is treated as sharing the film's likely restored status. Rights in the composition separate from the film were not researched and should be cleared separately.",
+          "source": "BnF catalogue record for a video release of the film",
+          "url": "https://catalogue.bnf.fr/rechercher.do?motRecherche=Yvan+No%C3%A9+Dominique&critereRecherche=0&depart=0&facetteModifiee=ok"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay is adapted from Yvan Noé's own play. The play's first performance and publication dates were not established, so its separate US status is not determined.",
+          "source": "French Wikipedia, Dominique (film, 1950)",
+          "url": "https://fr.wikipedia.org/wiki/Dominique_(film,_1950)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Dominique”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Dominique is an 88-minute French comedy that Yvan Noé adapted from their own play and directed, released in France on 21 April 1950 through Cinéfi. Michel Barbey plays the title role, with Claire Muriel, Roger Monteaux and Pierrette Caillol in the cast, photography by Fred Langenfeld and music by Wal Berg. For a creator, it offers a comedy brought to the screen by the author of the original play.\n\nThe trap here is restoration under the Uruguay Round Agreements Act. A missing US registration or renewal probably does not free this French film. It was still protected at home on 1 January 1996, so its US copyright is restored despite missed formalities, provided it was not published in the US within 30 days of its first publication abroad. No such US release was identified, but that has not been proved. Treat the picture and its soundtrack as likely protected in the United States through 2045, and clear them before reuse.",
+  "faq": [
+    [
+      "Can I reuse footage from Dominique (1950) in the US?",
+      "Clear it first. The film's US copyright is likely restored under URAA, provided it was not published in the US within 30 days of its first publication abroad. On that basis its term runs through 2045, and it would enter the US public domain on 1 January 2046. The soundtrack is treated the same way."
+    ],
+    [
+      "I found no US renewal for this film. Doesn't that make it free?",
+      "Probably not. A French film still protected in France on 1 January 1996 has its US copyright restored under URAA despite missed formalities, provided it was not published in the US within 30 days of its first publication abroad and its US term had not run out. No such US release of this film was identified, but that has not been proved. The underlying play by Yvan Noé is a separate question that remains undetermined."
+    ]
+  ]
+}
