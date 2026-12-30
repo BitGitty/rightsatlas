@@ -1,0 +1,103 @@
+{
+  "id": "as-you-desire-me-1932",
+  "title": "As You Desire Me",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion picture renewal R238696, dated 25 June 1959: As You Desire Me, a photoplay in seven reels by Metro-Goldwyn-Mayer Distributing Corp., original copyright 24 June 1932, renewed by Loew's, Inc. as proprietor of a work made for hire.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1959, Vol. 13",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice in 1932 and renewed gets 95 years from publication. The term runs through the end of 2027, so the film is due to enter the US public domain on 1 January 2028.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the 1932 sound film, whose seven-reel photoplay registration was renewed as R238696. Treat the track as protected along with the picture. Any separate rights in individual musical compositions were not researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Luigi Pirandello's Italian play Come tu mi vuoi was published by Mondadori in Milan in 1930. Foreign works published before 1931 are in the US public domain, so the Italian original is free in the United States.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Publication details: Come tu mi vuoi (Milan: Mondadori, 1930), first staged in Milan on 18 February 1930. Samuel Putnam's English translation was published by Dutton in New York in 1931. The renewal status of that translation was not determined.",
+          "source": "Encyclopedia.com, Pirandello, Luigi",
+          "url": "https://encyclopedia.com/arts/culture-magazines/pirandello-luigi-28-june-1867-10-december-1936"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "Material that MGM's adaptation added to the play is part of the renewed 1932 film (R238696) and remains protected.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records, for records from 1978 onward (search “As You Desire Me”; for the 1959 renewal, use the Catalog of Copyright Entries)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "As You Desire Me is George Fitzmaurice's 1932 MGM film of Luigi Pirandello's play Come tu mi vuoi, adapted by Gene Markey and photographed by William Daniels. Greta Garbo appears as a platinum blonde in the film's opening, a departure from her usual screen image, and leads a cast with Melvyn Douglas, Erich von Stroheim, Owen Moore and Hedda Hopper. It was the first of three films pairing Garbo with Douglas, and MGM put it into production quickly because Garbo's contract was about to end.\n\nThe trap is that the source play and the film are on different clocks. Pirandello's Italian text, published in 1930, is free to use in the United States. MGM's film is not: Loew's renewed it on 25 June 1959 (R238696), which keeps it protected through the end of 2027. A new adaptation should work from the Italian original, take nothing that first appears in the MGM version, and check the rights in any English translation before quoting it.",
+  "faq": [
+    [
+      "Can I use clips, stills from the frames, or audio from As You Desire Me?",
+      "Not as public-domain material yet. The film's copyright was renewed in 1959 and runs through the end of 2027, with US public-domain entry due on 1 January 2028. Until then, reuse needs permission from the current rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I adapt Pirandello's play without clearing the MGM film?",
+      "In the United States, yes, if you work from the 1930 Italian text and make your own translation. Do not borrow scenes, dialogue or other changes introduced by the 1932 film. Samuel Putnam's 1931 English translation and later translations need their own rights check, and other countries apply their own terms."
+    ]
+  ]
+}

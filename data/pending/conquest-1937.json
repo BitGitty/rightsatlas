@@ -1,0 +1,104 @@
+{
+  "id": "conquest-1937",
+  "title": "Conquest",
+  "year": 1937,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The Renewal Registrations section (July–December 1964) lists CONQUEST, a photoplay by Metro-Goldwyn-Mayer Corp., © 26 October 1937, L7547, renewed by Metro-Goldwyn-Mayer, Inc. (PWH) on 29 October 1964, R347844. The studio and October 1937 date match this film.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1964",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 to 1963 with notice and a timely renewal has a 95-year term that runs to the end of the calendar year. For this 1937 film, protection lasts through 2032, with expiry on 1 January 2033.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Herbert Stothart is the film's credited composer. The recorded soundtrack is part of the renewed 1937 motion picture and shares its status. No separate registrations for individual music cues were researched.",
+          "source": "Catalog of Copyright Entries, 1964 motion picture renewals, R347844",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is credited as based on Wacław Gąsiorowski's novel Pani Walewska (1904) and a 1933 play by Helen Jerome. A 1904 publication is old enough for the original novel to be public domain in the US by term. The play's renewal status was not researched, and later translations of the novel need their own check.",
+          "source": "Wikipedia, Conquest (1937 film)",
+          "url": "https://en.wikipedia.org/wiki/Conquest_(1937_film)"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The screen adaptation, including its dialogue and invented material, is covered by the renewed film copyright.",
+          "source": "Catalog of Copyright Entries, 1964 motion picture renewals, R347844",
+          "url": "https://archive.org/details/catalogofc19643181213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2022 review of the Warner Archive burn-on-demand DVD reports age-related picture artefacts, rough audio and a theatrical trailer as the only extra. It describes no restoration. The underlying film is still protected whichever copy is used.",
+          "source": "Review of the Warner Archive DVD",
+          "url": "https://leiapk.blogspot.com/2022/05/conquest-mgm-1937-warner-archive.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1964,
+      1965,
+      1966
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Conquest”, ~1964, 1965, 1966)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Conquest, also known as Marie Walewska, is Clarence Brown's 1937 MGM drama with Greta Garbo as the Polish countess and Charles Boyer as Napoleon. Herbert Stothart wrote the music and Karl Freund photographed it. Boyer was nominated for Best Actor, and the art direction by Cedric Gibbons and William Horning was also nominated.\n\nThe film is not free to reuse. Metro-Goldwyn-Mayer renewed it on 29 October 1964 (R347844), so its US copyright runs through 2032. The trap for a new Walewska project lies in the sources: Wacław Gąsiorowski's 1904 novel is old enough to use in its original form, but that does not release MGM's screenplay, Garbo and Boyer's scenes or the soundtrack. Helen Jerome's 1933 play, also credited as a source, needs its own rights check.",
+  "faq": [
+    [
+      "Can I use clips or stills from Conquest in my own video?",
+      "The film is not in the US public domain: its copyright was renewed in 1964 and lasts through 2032. Get permission from the current rights holder, or assess with legal advice whether your particular use qualifies as fair use. Rights in publicity stills were not researched here."
+    ],
+    [
+      "Can I make my own story about Marie Walewska and Napoleon?",
+      "Yes, you can work from historical facts and from Gąsiorowski's original 1904 novel. Do not copy scenes, dialogue or invented details from MGM's film. Check the status of any translation you use, and of Helen Jerome's play, before borrowing from them."
+    ]
+  ]
+}

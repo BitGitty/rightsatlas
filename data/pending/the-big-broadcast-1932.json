@@ -1,0 +1,115 @@
+{
+  "id": "the-big-broadcast-1932",
+  "title": "The Big Broadcast",
+  "year": 1932,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewal section of the July-December 1959 motion picture catalog lists THE BIG BROADCAST, a photoplay in ten reels by Paramount Publix Corp., originally dated 15 October 1932 and renewed 20 October 1959 by Emka, Ltd. as proprietor of a work made for hire. The registration and renewal numbers are garbled in the scanned text, so they are not repeated here.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "research_note",
+          "note": "A work of this period published with notice and renewed has a term of 95 years, running to the end of the final calendar year. For a 1932 film, that means protection through 31 December 2027 and US public domain on 1 January 2028.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The soundtrack as recorded in the film falls under the renewed 1932 film copyright. Individual songs are separate works with their own terms.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's 2027 list includes the compositions 'Where the Blue of the Night (Meets the Gold of the Day)' and 'Minnie the Moocher' among 1931 works entering the US public domain on 1 January 2027. This covers the compositions, not the 1932 film performances of them.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2027",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story as adapted and presented in the film is covered by the renewed film copyright.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on the play 'Wild Waves' by William Ford Manley. The play's own registration and renewal status has not been established.",
+          "source": "Wikipedia, The Big Broadcast",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Broadcast"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or for the names of the performers who appear as themselves. Copyright expiry would not settle trademark or publicity rights."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2016 BAMPFA screening listing credits the UCLA Film & Television Archive as source and says preservation was funded by the Packard Humanities Institute and Universal Pictures. It does not say whether any new material was added.",
+          "source": "BAMPFA",
+          "url": "https://bampfa.org/event/big-broadcast"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1959,
+      1960,
+      1961
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Big Broadcast”, ~1959, 1960, 1961)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Big Broadcast is Paramount's 1932 radio musical, directed by Frank Tuttle from William Ford Manley's play Wild Waves. Stuart Erwin and Leila Hyams play characters in the story, while Bing Crosby, George Burns, Gracie Allen, Kate Smith, Cab Calloway, the Mills Brothers and the Boswell Sisters appear as themselves. For anyone making work about early broadcasting, it puts a remarkable group of radio-era performers in one feature, and it was followed by Big Broadcast films dated 1936, 1937 and 1938.\n\nThe trap is the difference between the songs and the film. The compositions 'Where the Blue of the Night' and 'Minnie the Moocher' become US public domain on 1 January 2027, but that does not release Crosby's or Calloway's performances in this picture. Emka, Ltd. renewed the film on 20 October 1959, which keeps it protected through the end of 2027. Clips, stills taken from the frames and audio lifted from the soundtrack should wait until 1 January 2028 or be cleared with the rights holder.",
+  "faq": [
+    [
+      "Can I use clips from The Big Broadcast now?",
+      "Not as public-domain material. The film's copyright was renewed in 1959 and runs through 31 December 2027, so it enters the US public domain on 1 January 2028. Before then, you need permission or a use that qualifies under an exception such as fair use."
+    ],
+    [
+      "Can I record my own version of 'Where the Blue of the Night' or 'Minnie the Moocher'?",
+      "From 1 January 2027, both compositions are in the US public domain according to Duke's Public Domain Day list, so your own performance of the original song can be made without licensing the composition. That does not cover the performances in the film or later arrangements."
+    ]
+  ]
+}
