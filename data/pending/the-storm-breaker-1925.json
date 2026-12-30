@@ -1,0 +1,116 @@
+{
+  "id": "the-storm-breaker-1925",
+  "title": "The Storm Breaker",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film from Universal, registered and released in 1925. The Cornell chart places US works published before 1931 in the public domain through expiry of the copyright term, with no further conditions. This does not depend on whether the copyright was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a copyright registration of 23 September 1925 by Universal Pictures Corporation, LP21850. The entry was not checked against the Catalog of Copyright Entries.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/S/StormBreaker1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. No scored release of this title was identified, and the cited Silent Era page lists no home video or score. Any music or recording added to a modern copy would be a separate work that could be protected.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/S/StormBreaker1925.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film's source is Charles Guernon's novel Titans (New York: Duffield & Company). The imprint date is catalogued as 1922, but the scanned copy's record notes \"Date of imprint corrected in ms. to 1923\" and gives LCCN 23004360. Under either year the US term has expired: both fall before 1931, and even a renewed 1923 copyright, at 95 years, ran out at the end of 2018. The record gives the possible copyright status as NOT_IN_COPYRIGHT for the US.",
+          "source": "Internet Archive record for Titans (New York Public Library copy); term rule per Cornell chart",
+          "url": "https://archive.org/details/titans00guergoog"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era credits the scenario to E. T. Lowe Jr., from the novel Titans by Charles Guernon.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/S/StormBreaker1925.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Plot outline of the film: John Strong, a fisherman, marries, loses his wife's love to his brother Neil, and is the only man who can rescue Neil after a storm wrecks Neil's boat. John then leaves the village.",
+          "source": "Wikipedia, The Storm Breaker",
+          "url": "https://en.wikipedia.org/wiki/The_Storm_Breaker"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was made for this title or its characters.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/S/StormBreaker1925.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era reports that a print exists in the Eye Film Instituut Nederland archive. No restoration or home video edition was identified, so it is not known whether any modern copy carries new material.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/S/StormBreaker1925.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, July–December 1952: renewals, pp. 149–151 (look for “The Storm Breaker”)",
+        "url": "https://archive.org/stream/catalogofcopyrig361213lib#page/149/mode/1up"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, January–June 1953: renewals, pp. 71–74",
+        "url": "https://archive.org/stream/catalogofcopyrig371213lib#page/71/mode/1up"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, July–December 1953: renewals, pp. 125–129",
+        "url": "https://archive.org/stream/catalogofcopyrig371213lib#page/125/mode/1up"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Storm Breaker is a Universal-Jewel silent drama directed by Edward Sloman, with House Peters as John Strong and Ruth Clifford as Lysette DeJon. E. T. Lowe Jr. adapted it from Charles Guernon's novel Titans, and Jackson Rose photographed it. In the film's story, John, a fisherman, marries, loses his wife's love to his brother Neil, and then has to rescue Neil after a storm wrecks Neil's boat. For a writer or filmmaker, both the 1925 picture and the novel behind it are out of US copyright by age, so either one can be reworked.\n\nThe practical catch is getting a copy. A print is reported to survive at the Eye Film Instituut Nederland, but no online or home video copy turned up in this research. Public-domain status does not oblige an archive to supply its material, and access terms are worth asking about before planning a project around the footage. If a scored or newly titled edition appears, its added music and new text can be protected even though the 1925 images are not.",
+  "faq": [
+    [
+      "Can I reuse footage from The Storm Breaker?",
+      "The 1925 picture is in the US public domain because its term has expired. Music or other new material added to a modern copy is separate and may be protected. You still need to obtain a copy, and a print is reported to be held by the Eye Film Instituut Nederland. This answer covers US rights only."
+    ],
+    [
+      "Can I adapt the story into a new work?",
+      "Yes, as far as US copyright in the film and its source novel goes. Charles Guernon's novel Titans has a 1922 imprint, with a manuscript correction to 1923 noted on the scanned copy's record. Under either year its US term has expired, as has the 1925 film's. Trademark status has not been searched."
+    ]
+  ]
+}

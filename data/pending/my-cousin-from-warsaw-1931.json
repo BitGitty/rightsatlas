@@ -1,0 +1,134 @@
+{
+  "id": "my-cousin-from-warsaw-1931",
+  "title": "My Cousin from Warsaw",
+  "year": 1931,
+  "country": "DE",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Germany; German Wikipedia gives a premiere in Duisburg on 6 August 1931. Director Carl Boese died in 1958, and German film copyright runs at least 70 years from the main director's death, so the film had not expired in Germany on 1 January 1996. A US copyright lost through formalities, including non-renewal, is restored under 17 U.S.C. 104A if the other statutory conditions are met. One condition is that the work was not published in the United States within 30 days after first publication abroad. We did not check US catalogs or trade publications for such a release, so this assessment assumes there was none. The restored US term is the remainder of the term the work would otherwise have had, which for 1931 runs through 31 December 2026. US public domain entry by expiry is 1 January 2027.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Director Carl Boese: born 1887, died 1958 in Berlin.",
+          "source": "German Wikipedia, Carl Boese",
+          "url": "https://de.wikipedia.org/wiki/Carl_Boese"
+        },
+        {
+          "type": "research_note",
+          "note": "For film works, German copyright ends 70 years after the death of the last survivor among the main director, the screenplay author, the dialogue author and the composer of music written for the film.",
+          "source": "UrhG § 65(2)",
+          "url": "https://dejure.org/gesetze/UrhG/65.html"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Searched the OCR text of Internet Archive item catalogofcopyrig3121213li with its search-inside function (fulltext/inside.php) for: Warsaw, Warschau, Cousin from Warsaw, Meine Cousine, Cousine, Varsovie, Warsovie. None returned a match. A control search for Paramount returned matches, and the item contains motion picture renewal sections and July-December 1958 material. OCR errors or line-break hyphenation could hide an entry. Non-renewal does not by itself free this German film because of URAA restoration.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Searched the OCR text of Internet Archive item catalogofcopyrig3131213li with its search-inside function (fulltext/inside.php) for: Warsaw, Warschau, Cousin from Warsaw, Meine Cousine, Cousine, Varsovie, Warsovie. None returned a match. A control search for Paramount returned matches, and the item contains motion picture renewal sections and July-December 1959 material. OCR errors or line-break hyphenation could hide an entry. Non-renewal does not by itself free this German film because of URAA restoration.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "research_note",
+          "note": "Works from 1931 enter the US public domain on 1 January 2027.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2027",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2027/"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Music for this German film is credited to Artur Guttmann. The soundtrack as part of the 1931 film is treated as sharing the film's restored US term, through 31 December 2026, on the same assumptions as the picture, including no US publication within 30 days, which was not checked. Music added to any later edition, and separately issued sound recordings, are not covered by this assessment.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Artur Guttmann for music and Arthur Rebner for song lyrics.",
+          "source": "German Wikipedia, Meine Cousine aus Warschau",
+          "url": "https://de.wikipedia.org/wiki/Meine_Cousine_aus_Warschau"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Louis Verneuil's three-act comedy Ma cousine de Varsovie, first staged in Paris in December 1923 and printed in Paris in 1924. A work published in 1924 is past its US term. This covers the original French play, not the German film's screenplay, dialogue or song lyrics, or later versions of the play.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "BnF catalogue record: Ma cousine de Varsovie, comédie en 3 actes, Louis Verneuil, Paris, Librairie théâtrale, 1924, 192 pages.",
+          "source": "Bibliothèque nationale de France catalogue",
+          "url": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&query=bib.title%20all%20%22cousine%20de%20varsovie%22&recordSchema=dublincore&startRecord=11&maximumRecords=20"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the play's first performance as 22 December 1923 at the Théâtre Michel, Paris.",
+          "source": "Les Archives du spectacle",
+          "url": "https://lesarchivesduspectacle.net/s/82288-Ma-cousine-de-Varsovie"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1958,
+      1959
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1958",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1959",
+        "url": "https://archive.org/details/catalogofcopyrig3131213li"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/meine-cousine-aus-warschau-1931",
+      "label": "Meine Cousine aus Warschau (1931), user upload on the Internet Archive, about 80 minutes, no subtitle files",
+      "quality": "SD MP4, 633x480"
+    }
+  ],
+  "editorial": "My Cousin from Warsaw (Meine Cousine aus Warschau) is a German comedy of 1931, directed by Carl Boese and produced by Arnold Pressburger. Franz Schulz and Karl Noti wrote the screenplay from Louis Verneuil's stage comedy, with Liane Haid as Sonja, the cousin of the title, alongside Tala Birell, Fritz Schulz and Szöke Szakall. Curt Courant photographed it and Artur Guttmann wrote the music. A separate French-language version, Ma cousine de Varsovie, was directed by Carmine Gallone and is a different film from this one.\n\nThe trap for a reuser is the empty renewal record. Our searches of the 1958 and 1959 catalog volumes found no renewal for the title, but this is a German film, and US law restored many foreign copyrights that had lapsed for want of formalities. On our analysis the picture and soundtrack remain protected in the US through 31 December 2026 and become free by term on 1 January 2027. That analysis assumes the film was not published in the US within 30 days of its German release, which we did not check. Verneuil's original play, printed in 1924, is already free in the US. That does not release the film's own dialogue or songs before the film's term ends, and newly added subtitles, music or restoration work can carry their own rights.",
+  "faq": [
+    [
+      "Can I reuse footage from My Cousin from Warsaw in the United States?",
+      "Not on the strength of public domain status before 1 January 2027: our analysis is that the film's US copyright was restored and runs through 31 December 2026, assuming no US publication within 30 days of the German release, which we did not check. From 1 January 2027 the original 1931 film is free in the US by expiry of term. Check any modern copy for added material, and check other countries separately, since German protection follows different rules."
+    ],
+    [
+      "Can I adapt the story now?",
+      "You can work from Louis Verneuil's original French play, printed in 1924, which is past its US term. Do not take dialogue, lyrics or new plot material from the German film while it is still protected, or from later versions of the play without checking their rights."
+    ]
+  ]
+}

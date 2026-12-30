@@ -1,0 +1,116 @@
+{
+  "id": "lady-robinhood-1925",
+  "title": "Lady Robinhood",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US production released in 1925. Works published in the US before 1931 are out of copyright by expiry of term, so no renewal question arises. This covers the 1925 film itself; it does not mean a complete copy survives.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Works from 1925 entered the US public domain on 1 January 2021.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2021",
+          "url": "https://cspd.law.duke.edu//publicdomainday/2021/"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era gives the copyright registration as 26 July 1925, R-C Pictures Corporation, LP21698. This is a secondary listing; the catalog entry itself was not checked.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/L/LadyRobinHood1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia lists the film as silent with English intertitles, and mentions no score or modern scored edition. As general guidance, not taken from this source: music added to a later presentation may be separately protected.",
+          "source": "Wikipedia, Lady Robinhood",
+          "url": "https://en.wikipedia.org/wiki/Lady_Robinhood"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was released in 1925, before the 1931 cutoff, so the story as told in the film is out of term along with the film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Writing credits: screen story by Clifford Howard and Burke Jenkins, scenario by Frederick Myton.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/L/LadyRobinHood1925.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title. Expiry of the film's copyright does not by itself settle trademark questions.",
+          "source": "RightsAtlas research",
+          "url": "https://silentera.com/PSFL/data/L/LadyRobinHood1925.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era lists survival as unknown and notes a theatrical trailer in the Library of Congress film archive. The listing mentions no restoration or modern reissue.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/L/LadyRobinHood1925.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952: open the Motion Pictures and Filmstrips renewal sections (January–June and July–December)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953: open the Motion Pictures and Filmstrips renewal sections (January–June and July–December)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      },
+      {
+        "label": "US Copyright Office Public Records System (registrations and renewals from 1978 onward; not for renewals filed in 1952–1953)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Lady Robinhood is a 1925 silent feature in six reels, directed by Ralph Ince. It was an R-C Pictures Corporation production distributed by Film Booking Offices of America. Evelyn Brent stars as Señorita Catalina, also known as La Ortiga, with Robert Ellis as Hugh Winthrop and Boris Karloff as Cabraza. Frederick Myton wrote the scenario from a screen story by Clifford Howard and Burke Jenkins. For anyone building a project around this heroine, or tracing Karloff's work in the silent years, the 1925 film and its story are out of US copyright.\n\nThe catch is finding something to reuse. Wikipedia classes the feature as lost, while Silent Era lists its survival as unknown; both report that a trailer is held by the Library of Congress. Public-domain status does not by itself supply a copy. If you obtain the trailer through a later presentation, check any added music, titles or other new material separately.",
+  "faq": [
+    [
+      "Can I reuse Lady Robinhood (1925)?",
+      "The 1925 film and its story are in the US public domain because their term has expired. Music or other material added later is not covered by that, and trademark questions have not been researched. Rules outside the US can differ."
+    ],
+    [
+      "Where can I watch it?",
+      "We have no copy of the feature to link to. Silent Era lists its survival as unknown and Wikipedia calls it lost; both say a trailer is held by the Library of Congress."
+    ]
+  ]
+}
