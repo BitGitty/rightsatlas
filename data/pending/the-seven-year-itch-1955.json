@@ -1,0 +1,115 @@
+{
+  "id": "the-seven-year-itch-1955",
+  "title": "The Seven Year Itch",
+  "year": 1955,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000159516, dated 1983-01-21, motion picture \"The Seven year itch\", renews LP0000005664 of 1955-06-03. Claimant: Charles K. Feldman Group Productions (PWH).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7056992"
+        },
+        {
+          "type": "research_note",
+          "note": "The text of record RE0000159516 was read from the Copyright Office public records data service.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000159516&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed has a 95-year term. For this 1955 film that runs through the end of 2050.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, and its recorded soundtrack, with music credited to Alfred Newman, is treated as sharing the status of the renewed motion picture.",
+          "source": "Wikipedia, The Seven Year Itch (composer credit)",
+          "url": "https://en.wikipedia.org/wiki/The_Seven_Year_Itch"
+        },
+        {
+          "type": "research_note",
+          "note": "A song titled \"The Seven Year Itch\" (words Sammy Cahn, music Jule Styne), registered unpublished in 1954, was separately renewed as RE0000120911. This dossier does not establish whether that song is heard in the film.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7018386"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "George Axelrod's play, registered unpublished on 1952-08-06 (DU0000031616), was renewed by the author as RE0000065050 in 1980.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6962526"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "The published acting edition of the play (DP0000002694, 1956-09-07), with additions and changes in text, was renewed by Axelrod as RE0000204725 in 1984.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7102203"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Seven Year Itch”, ~1982, 1983, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/TheSevenYearItchThailer",
+      "label": "Trailer only (2:23). The uploader marked it public domain; its rights status has not been verified here.",
+      "quality": "720x406 MP4 trailer"
+    }
+  ],
+  "editorial": "Billy Wilder's The Seven Year Itch, written by Wilder and George Axelrod from Axelrod's Broadway play, puts Tom Ewell's Richard Sherman alone in Manhattan with the upstairs neighbor played by Marilyn Monroe. Ewell carried the role over from the stage production, which opened at the Fulton Theatre on November 20, 1952. The film reached New York on June 3, 1955, and its subway-grate image, staged partly outside the Trans-Lux 52nd Street Theater on Lexington Avenue and partly on a sound stage, is what many designers and video makers come looking for.\n\nThe trap is assuming that a famous image from a 1950s film has slipped into the public domain. Charles K. Feldman Group Productions renewed the motion picture on January 21, 1983 (RE0000159516), so the film is protected through 2050. Axelrod separately renewed the play, so going back to the stage version does not open a free route to the story. The two also differ: in the play Sherman and the Girl sleep together, while the film reduces the affair to suggestion.",
+  "faq": [
+    [
+      "Can I use clips or stills from The Seven Year Itch, such as the subway-grate scene, as public domain material?",
+      "No. The motion picture was renewed in 1983 as RE0000159516, and its term runs through the end of 2050. Reuse needs permission from the current rights holder or a legal exception such as fair use. Using Monroe's likeness can also raise publicity-rights questions that are separate from copyright and are not assessed here."
+    ],
+    [
+      "Can I adapt George Axelrod's play instead of the film?",
+      "Not without permission. Axelrod renewed both the 1952 unpublished registration (RE0000065050) and the later published acting edition (RE0000204725), so the play is still protected in the US."
+    ]
+  ]
+}

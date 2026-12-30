@@ -1,0 +1,121 @@
+{
+  "id": "blackboard-jungle-1955",
+  "title": "Blackboard Jungle",
+  "year": 1955,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000151765, registered 5 January 1983: \"Blackboard jungle. By Loew's, Inc.\", a motion picture, claimant MGM/UA Entertainment Company. It renews LP0000004496, dated 4 March 1955.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7049241"
+        },
+        {
+          "type": "research_note",
+          "note": "A US work published from 1931 through 1963 with notice and renewed is protected for 95 years, running to the end of the calendar year. Counted from the 1955 registration, the film enters the US public domain on 1 January 2051.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The song used in the film has its own renewal: RE0000077714, registered 26 January 1981, \"(We're gonna) rock around the clock\", words and music by James E. Myers (Jimmy DeKnight) and Max C. Freedman, claimant James E. Myers.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6975190"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000110043, registered 9 December 1981, is a further renewal entry for the same song, claimant Myers Music, Inc.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7007518"
+        },
+        {
+          "type": "research_note",
+          "note": "Bill Haley and His Comets recorded the song for Decca on 12 April 1954, and the single was issued in May 1954.",
+          "source": "Wikipedia, Rock Around the Clock",
+          "url": "https://en.wikipedia.org/wiki/Rock_Around_the_Clock"
+        },
+        {
+          "type": "research_note",
+          "note": "US sound recordings first published from 1947 through 1956 are protected for 110 years from publication. For a May 1954 single, that runs through the end of 2064. The film's soundtrack as a whole also sits inside the renewed motion picture.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000115182, registered 6 January 1982: \"The Blackboard jungle. By Evan Hunter\", claimant Evan Hunter as author. It renews A00000152276, dated 2 August 1954, the novel the film adapts.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7012657"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000154939, registered 27 December 1982, is a second renewal entry for the same 1954 registration, claimant Evan Hunter.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7052415"
+        },
+        {
+          "type": "research_note",
+          "note": "With a 95-year term counted from 1954, the novel enters the US public domain on 1 January 2050. The film remains protected after that date.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1982,
+      1983,
+      1984
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Blackboard Jungle”, ~1982, 1983, 1984)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Blackboard Jungle is Richard Brooks's MGM drama, adapted by Brooks from Evan Hunter's novel and produced by Pandro S. Berman, with Glenn Ford as the teacher Richard Dadier and Sidney Poitier and Vic Morrow among the students. It put Bill Haley and His Comets' \"Rock Around the Clock\" under its opening credits, and the film's success helped send the previously stalled single to number one. It also stirred diplomatic trouble: US ambassador to Italy Clare Boothe Luce got it withdrawn from the Venice Film Festival. For a documentary or video essay about early rock and roll on screen, the title sequence is the obvious thing to want.\n\nThat sequence stacks separate rights. Loew's film was renewed in January 1983, Hunter renewed the novel in 1982, and the song was renewed in 1981. The Decca recording has its own term as a pre-1972 sound recording, running through 2064, well past the film's expiry at the end of 2050. Waiting for the picture to fall into the public domain will not by itself free the sound of Haley's band over the credits.",
+  "faq": [
+    [
+      "Is Blackboard Jungle in the public domain?",
+      "No. The film was renewed in 1983 (RE0000151765), and on a 95-year term it stays protected in the US through the end of 2050. Evan Hunter's novel was also renewed and stays protected through the end of 2049."
+    ],
+    [
+      "When the film expires, can I use the opening with \"Rock Around the Clock\" freely?",
+      "Not on the strength of the film's expiry alone. The song has its own renewed copyright, and Bill Haley's 1954 Decca recording is protected through the end of 2064. Check both separately, or remove the music."
+    ]
+  ]
+}
