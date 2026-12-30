@@ -1796,7 +1796,7 @@ def build():
     (OUT / "sitemap.txt").write_text("".join(f"{HOST}{u}\n" for u in urls), encoding="utf-8")
     # 11-25 owner: search + AI answer/training bots stay allowed (we want AIs to cite us); Bytespider takes
     # bulk and sends no readers back
-    (OUT / "robots.txt").write_text(f"User-agent: Bytespider\nDisallow: /\n\nUser-agent: *\nAllow: /\nDisallow: /studio/\n"
+    (OUT / "robots.txt").write_text(f"User-agent: Bytespider\nDisallow: /\n\nUser-agent: *\nAllow: /\nDisallow: /studio/\nDisallow: /suggest/?\n"
                                     f"Sitemap: {HOST}{BASE}sitemap.xml\n", encoding="utf-8")
     if ADSENSE:   # AdSense checks /ads.txt at the domain root; f08c47fec0942fa0 is Google's fixed certification id
         (OUT / "ads.txt").write_text(f"google.com, {ADSENSE}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
