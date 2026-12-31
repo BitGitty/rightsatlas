@@ -1,0 +1,110 @@
+{
+  "id": "the-baron-of-arizona-1950",
+  "title": "The Baron of Arizona",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1977 (vol. 31) carries a renewal for Baron of Arizona: original registration 12 February 1950 to Deputy Corp., renewed 5 December 1977 by Weiss Global Enterprises, R678508. The OCR text interleaves columns.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: THE BARON OF ARIZONA. Deputy Corp. Released by Lippert Productions, Inc., 1950. 97 min., sound, black and white, 35mm. © Deputy Corp.; 12Feb50; LP2925.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1950",
+          "url": "https://archive.org/details/catalogofcopyri341213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A Copyright Office recordation from 2006 (V3537D797) lists 'Baron of Arizona. R678508', matching the renewal number. Recordations from 2004 list the title under LP2925 (1950).",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=baron%20of%20arizona&field_type=keyword&records_per_page=50"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and properly renewed is protected for 95 years from publication. For a 1950 publication the term runs through 31 December 2045.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Paul Dunlap is credited with the music. This is a sound film, and the recorded track as released is part of the renewed motion picture. Separate rights in the musical compositions were not researched.",
+          "source": "Turner Classic Movies article on the film",
+          "url": "https://www.tcm.com/articles/240870/the-baron-of-arizona"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film dramatizes the historical land-fraud case of James Reavis with many fictionalized details. The historical facts are not copyrightable, while the film's invented scenes and dialogue are covered by its renewal. The credited source is a 1949 American Weekly article by Homer Croy, whose own renewal status was not checked.",
+          "source": "Wikipedia, The Baron of Arizona",
+          "url": "https://en.wikipedia.org/wiki/The_Baron_of_Arizona"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is cited as part of Criterion's Eclipse Series 5, The First Films of Samuel Fuller. Whether that edition adds any separately protectable material was not established.",
+          "source": "Wikipedia, The Baron of Arizona",
+          "url": "https://en.wikipedia.org/wiki/The_Baron_of_Arizona"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Baron of Arizona”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Baron of Arizona is Samuel Fuller's 1950 account of James Reavis, who forged Spanish land-grant evidence in an attempt to claim Arizona. Vincent Price plays Reavis, James Wong Howe photographed it, and Paul Dunlap wrote the music. Deputy Corporation registered the 97-minute picture on 12 February 1950 as LP2925, with release through Lippert. A filmmaker or essayist might want it for Price's con man, Howe's black-and-white images, or an early Fuller treatment of American fraud.\n\nThe film was renewed on 5 December 1977 (R678508), so its US protection runs through the end of 2045. The trap is that an Internet Archive upload of the film carries a Creative Commons Public Domain Mark. That label is the uploader's own declaration and does not undo the renewal. Reavis's real story is open to anyone who works from historical sources, but Fuller's invented scenes and dialogue, the footage and the soundtrack need permission or a use the law otherwise allows, such as fair use.",
+  "faq": [
+    [
+      "Can I use clips from The Baron of Arizona because I found it online marked public domain?",
+      "Not on the strength of that mark. The film's copyright was renewed in 1977 (R678508) and runs through 31 December 2045 in the US. Get permission from the current rights holder, or assess whether your particular use qualifies as fair use."
+    ],
+    [
+      "Can I make my own film or book about James Reavis?",
+      "Yes, if you work from the historical record and write your own material. Facts about the fraud are not owned by anyone. Do not copy the invented scenes, dialogue or characterizations from Fuller's film, and do not assume Homer Croy's 1949 article is free, since its renewal status was not checked here."
+    ]
+  ]
+}

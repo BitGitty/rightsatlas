@@ -1,0 +1,114 @@
+{
+  "id": "caravan-1946",
+  "title": "Caravan",
+  "year": 1946,
+  "country": "UK",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: United Kingdom. UK release was 3 June 1946 and the US release came in 1949, well outside the 30-day window. The film was still protected in the UK on 1 January 1996: UK film copyright runs 70 years past the death of the last of the director, screenplay author, dialogue author and specially commissioned composer, and director Arthur Crabtree was alive when the film was made in 1946. A 1946 work had not reached the end of its full US term by 1996. Any US lapse for failure to meet formalities would therefore be restored under 17 U.S.C. 104A. The restored or renewed term runs 95 years from 1946, through 31 December 2041.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "UK film duration rule used in the URAA analysis (Copyright, Designs and Patents Act 1988, s.13B).",
+          "source": "legislation.gov.uk",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/13B"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the UK release as 3 June 1946 and says the film was not released in the US until 1949. Also the source for the production credits.",
+          "source": "Wikipedia, Caravan (1946 film)",
+          "url": "https://en.wikipedia.org/wiki/Caravan_(1946_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "The renewal hit flagged for this title in the 1973 motion picture volume is CARAVAN TRAIL by P.R.C. Pictures (renewed by National Telefilm Associates, R563078). It is a different film and says nothing about Gainsborough's Caravan.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1973",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The recorded soundtrack is part of the 1946 sound film and is expected to share its restored status. Bretton Byrd is listed as the uncredited composer. Separate rights in individual compositions or songs were not researched.",
+          "source": "Wikipedia, Caravan (1946 film)",
+          "url": "https://en.wikipedia.org/wiki/Caravan_(1946_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts Lady Eleanor Smith's novel Caravan, first published in 1942 by Hutchinson. The novel is a separate work from the film. Its US publication, registration and renewal history was not checked.",
+          "source": "Wikipedia, Caravan (novel)",
+          "url": "https://en.wikipedia.org/wiki/Caravan_(novel)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974,
+      1975
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Caravan”, ~1973, 1974, 1975)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/Caravan_201903",
+      "label": "Internet Archive upload, about 117 minutes. User upload carrying a Public Domain Mark that this dossier does not support; not evidence of permission to reuse.",
+      "quality": "SD"
+    },
+    {
+      "url": "https://archive.org/details/1946-stewart-granger-espadas-e-coracoes-caravan",
+      "label": "Internet Archive upload, about 117 minutes, with a Brazilian Portuguese subtitle file. User upload; not evidence of permission to reuse.",
+      "quality": "720p"
+    }
+  ],
+  "editorial": "Caravan is a Gainsborough costume melodrama directed by Arthur Crabtree and produced by Harold Huth, with a screenplay by Roland Pertwee from Lady Eleanor Smith's novel. Stewart Granger, Jean Kent, Anne Crawford and Dennis Price lead the cast, and Robert Helpmann appears as Wycroft. It opened in Britain on 3 June 1946 and did not reach American release until 1949. For an editor or video essayist it offers nearly two hours of Granger-era Gainsborough romance, villainy and period costume.\n\nThe trap is that this is a British film. A search for a US renewal, even one that comes up empty, does not clear it: the Uruguay Round Agreements Act restored US copyright in eligible foreign works that had lapsed for missed formalities, and Caravan appears to meet the tests. Treat the picture and soundtrack as protected in the US through the end of 2041. An Internet Archive upload marked as public domain does not change that, and Smith's novel needs its own clearance check.",
+  "faq": [
+    [
+      "Can I reuse clips from Caravan (1946) in a US project without permission?",
+      "Do not assume so. The film is likely under restored US copyright through 31 December 2041, so reuse needs a licence or a use that qualifies as fair use."
+    ],
+    [
+      "I found no copyright renewal for Caravan. Doesn't that make it public domain?",
+      "Not for this film. It was first released in the UK in 1946 and reached the US in 1949, and it was still protected in Britain on 1 January 1996. Those facts point to URAA restoration even if no renewal was ever filed. The renewed title Caravan Trail in the 1973 catalog is an unrelated P.R.C. picture."
+    ]
+  ]
+}
