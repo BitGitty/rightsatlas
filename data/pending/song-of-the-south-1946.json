@@ -1,0 +1,115 @@
+{
+  "id": "song-of-the-south-1946",
+  "title": "Song of the South",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal R557922, dated 4 September 1973: 'Song of the South. By Walt Disney Productions. 8494 ft. © 12Aug46', renewed by Walt Disney Productions as proprietor of a work made for hire.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1973 (vol. 27, parts 12-13), Renewal Registrations",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "term_math",
+          "note": "Copyright dated 12 August 1946 and renewed in 1973. A renewed work of this period gets 95 years, so the term runs through 31 December 2041 and the film enters the US public domain on 1 January 2042.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the sound film whose copyright was renewed as R557922. Separate registrations for the individual songs, including 'Zip-a-Dee-Doo-Dah', were not checked.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1973, Renewal Registrations",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Names 'Zip-A-Dee-Doo-Dah', with music by Allie Wrubel and lyrics by Ray Gilbert, and says it won the Academy Award for Best Song.",
+          "source": "New Georgia Encyclopedia, Song of the South",
+          "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/song-of-the-south/"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Joel Chandler Harris's source books, including Uncle Remus: His Songs and His Sayings (1880) and Nights with Uncle Remus (1883), are public domain in the US by term. This does not free what the 1946 film added to them.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the publication dates of Harris's Uncle Remus books: the first in November 1880 and Nights with Uncle Remus in 1883.",
+          "source": "New Georgia Encyclopedia, Joel Chandler Harris",
+          "url": "https://www.georgiaencyclopedia.org/articles/arts-culture/joel-chandler-harris-1845-1908/"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's own adaptation is covered by the renewed motion picture copyright, R557922.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1973, Renewal Registrations",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or character names.",
+          "source": "RightsAtlas research note",
+          "url": null
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration edition was identified or checked. The underlying 1946 film is still under copyright whichever copy is used.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1973, Renewal Registrations",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974,
+      1975
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1973 (vol. 27, parts 12-13): check this pre-1978 renewal in the July-December Renewal Registrations (R557922)",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Song of the South is Walt Disney's 1946 film based on Joel Chandler Harris's Uncle Remus tales, combining live action with animation. It opened at the Fox Theatre in Atlanta on November 12, 1946, with James Baskett as Uncle Remus, Hattie McDaniel as Aunt Tempy and Bobby Driscoll in the cast. Baskett received a special Oscar, and \"Zip-A-Dee-Doo-Dah\" by Allie Wrubel and Ray Gilbert won Best Song. A creator might want it for a study of Disney's hybrid animation or of the film's picture of the South, which drew objections on its release.\n\nThe film's scarcity does not make it free. A New Georgia Encyclopedia article (published 2004, last edited 2013) reported that it was not commercially available in the United States. Walt Disney Productions had renewed its copyright on September 4, 1973 (R557922), and that protection runs through 2041. The trap is Brer Rabbit: Harris's books of 1880 and 1883 are free to adapt, while the film's footage, soundtrack and its own additions to those tales are not. Work from Harris's text and draw your own characters rather than copying Disney's designs.",
+  "faq": [
+    [
+      "Can I use clips from Song of the South if I find a copy online or on an imported disc?",
+      "Not as public-domain material. The film's copyright was renewed in 1973 and lasts through December 31, 2041, whatever the source of your copy. Reuse needs permission or an exception such as fair use, which depends on the particular use."
+    ],
+    [
+      "Can I make my own Uncle Remus or Brer Rabbit adaptation?",
+      "Yes, if you work from Joel Chandler Harris's early books, such as Uncle Remus: His Songs and His Sayings (1880) and Nights with Uncle Remus (1883), which are public domain in the US. Do not take Disney's character designs, dialogue, plot additions or songs from the film, and check trademarks before using a name in your title or branding."
+    ]
+  ]
+}
