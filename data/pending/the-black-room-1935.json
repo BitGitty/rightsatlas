@@ -1,0 +1,104 @@
+{
+  "id": "the-black-room-1935",
+  "title": "The Black Room",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1962, Renewal Registrations: \"THE BLACK ROOM, a photoplay in seven reels by Columbia Pictures Corp.\", original 27Jul35, LP5689; renewed by Columbia Pictures Corp. (PWH), 11Dec62, R306565. The OCR text garbles the original date as \"27J3u135\", which can defeat an automated date match.",
+          "source": "Catalog of Copyright Entries, 1962, Motion Pictures (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: THE BLACK ROOM, 1935, 7 reels, sound; Columbia Pictures Corp., 27Jul35, LP5689.",
+          "source": "Catalog of Copyright Entries, cumulative Motion Pictures 1912-1939 (archive.org)",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed 1935 copyright runs 95 years, through the end of 2030. The film is due to enter the US public domain on 1 January 2031.",
+          "source": "Cornell University Library, copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film is registered as a sound picture, and its recorded track is treated here as sharing the status of the renewed photoplay (LP5689, renewed as R306565). No separate registration or renewal for the music was searched.",
+          "source": "Catalog of Copyright Entries, 1962, Motion Pictures (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1912-1939 catalog credits the story to Arthur Strawn and the screenplay to Henry Myers and Arthur Strawn. The story as told in the film is covered by the renewed film copyright. No separate publication of Strawn's story was searched for.",
+          "source": "Catalog of Copyright Entries, cumulative Motion Pictures 1912-1939 (archive.org)",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Eureka's UK Blu-ray set Karloff at Columbia (dated 14 February 2022) presents the film in 1080p and adds a new audio commentary by Kevin Lyons and Jonathan Rigby. The product page does not describe a restoration or source scan for this title.",
+          "source": "Eureka Entertainment product page",
+          "url": "https://eurekavideo.co.uk/movie/karloff-at-columbia-standard-edition/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962,
+      1963,
+      1964
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1962 Motion Pictures volume (contains renewal R306565)",
+        "url": "https://archive.org/details/catalogofcopyr3161213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1912-1939 (original registration LP5689)",
+        "url": "https://archive.org/details/Motionpict19121939librrich0010"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Black Room is a 1935 Columbia horror picture directed by Roy William Neill, with Boris Karloff in a dual role as twin brothers in nineteenth-century Europe and Marian Marsh as Thea Hassel. Arthur Strawn wrote the story and shared the screenplay with Henry Myers. For a creator, the draw is Karloff playing both a murderous brother and the gentler twin he impersonates.\n\nThe trap is assuming that a mid-1930s Karloff chiller found on the Internet Archive is free to reuse. Columbia registered this one on 27 July 1935 as LP5689 and renewed it on 11 December 1962 as R306565, so the film remains protected in the US through 2030. Some Archive uploads carry Creative Commons labels, but an uploader's label does not give you Columbia's rights. The scanned renewal entry also garbles the 1935 date, so a quick text search can wrongly suggest that no renewal exists.",
+  "faq": [
+    [
+      "Is The Black Room (1935) in the public domain in the US?",
+      "No. Its copyright was renewed in 1962 (R306565). The 95-year term runs through the end of 2030, with US public domain due on 1 January 2031."
+    ],
+    [
+      "Can I use clips or stills from a copy posted online with a Creative Commons license?",
+      "Do not rely on that label. The renewal is in Columbia Pictures' name, so reuse needs permission from the current rights holder or a legal exception such as fair use."
+    ]
+  ]
+}

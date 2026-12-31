@@ -1,0 +1,109 @@
+{
+  "id": "diamond-jim-1935",
+  "title": "Diamond Jim",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal registrations list: \"DIAMOND JIM, a photoplay in ten reels by Universal Pictures Corp. © 16Aug35; LP5720. Universal Pictures Co., Inc. (PWH)\"; renewal R319640. The renewal date is garbled in the scan's text, so only the volume year, 1963, is relied on.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1963 (vol. 17)",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Works published from 1931 through 1963 with notice and a renewed copyright get a 95-year term, running to the end of the calendar year. For a 1935 registration that is through 31 December 2030.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "This is a sound film, and its recorded track is treated here as sharing the status of the renewed photoplay. The entry is for the film; separate registrations or renewals for individual music cues or songs were not searched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1963, renewal R319640",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the music to Franz Waxman, with Ferde Grofé uncredited.",
+          "source": "Wikipedia, Diamond Jim (film credits only)",
+          "url": "https://en.wikipedia.org/wiki/Diamond_Jim"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The screenplay as expressed on screen is part of the photoplay whose copyright was renewed. This entry says nothing about the renewal status of the source biography.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1963, renewal R319640",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on Parker Morell's biography of James Buchanan Brady. Screenplay by Preston Sturges; adaptation by Harry Clork and Doris Malloy.",
+          "source": "Wikipedia, Diamond Jim (film credits only)",
+          "url": "https://en.wikipedia.org/wiki/Diamond_Jim"
+        },
+        {
+          "type": "research_note",
+          "note": "Parker Morell, Diamond Jim: The Life and Times of James Buchanan Brady, published 1934. Whether the book's copyright was renewed was not determined.",
+          "source": "Open Library",
+          "url": "https://openlibrary.org/works/OL20106585W"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962,
+      1963,
+      1964
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Diamond Jim”, ~1962, 1963, 1964)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Diamond Jim is Universal's 1935 screen life of James Buchanan Brady, directed by A. Edward Sutherland from a Preston Sturges screenplay, with Harry Clork and Doris Malloy credited for the adaptation of Parker Morell's biography. Edward Arnold plays Brady, Binnie Barnes plays Lillian Russell, Jean Arthur takes a dual role as Jane Matthews and Emma, and Cesar Romero plays Jerry Richardson. For anyone working on Sturges or on screen portraits of Brady and Russell, it is a tempting source of clips.\n\nThose clips are not free yet. Universal registered the photoplay on 16 August 1935 as LP5720 and renewed it in 1963 as R319640, so the picture is protected through the end of 2030 and is due to enter the US public domain on 1 January 2031. The trap is assuming that a mid-1930s film with no obvious current release has lapsed: this one was renewed. The historical facts of Brady's life remain open to anyone, but Sturges's scenes and dialogue as filmed do not.",
+  "faq": [
+    [
+      "Can I use clips or stills from Diamond Jim in my own project now?",
+      "Not on public-domain grounds. The film's copyright was renewed (R319640) and runs through 31 December 2030. Before then you need permission from the current rights holder or a use that qualifies under an exception such as fair use."
+    ],
+    [
+      "Can I make my own film or book about Diamond Jim Brady?",
+      "Yes, you can work from the historical facts of Brady's life, which copyright does not protect. Do not copy the dialogue, scenes or invented material from this film. Parker Morell's 1934 biography needs its own clearance check, because its renewal status was not determined here."
+    ]
+  ]
+}
