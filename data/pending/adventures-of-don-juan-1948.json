@@ -1,0 +1,110 @@
+{
+  "id": "adventures-of-don-juan-1948",
+  "title": "Adventures of Don Juan",
+  "year": 1948,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1976: 'ADVENTURES OF DON JUAN. By Warner Brothers Pictures, Inc.', original copyright date 29 January 1949, renewed 22 March 1976 by United Artists Television, Inc. (proprietor of a work made for hire), renewal R628906.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, 1976",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed is protected for 95 years from publication. Counting from the 1949 date in the renewal record, protection runs through 31 December 2044.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the sound film whose copyright was renewed as R628906, so the track as heard in the film is not free.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1976",
+          "url": "https://archive.org/details/1976motionpictur3301213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Max Steiner is credited with the music. Separate registrations or renewals for the musical compositions were not checked.",
+          "source": "Wikipedia, Adventures of Don Juan",
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Don_Juan"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Don Juan figure goes back to Tirso de Molina's play El burlador de Sevilla y convidado de piedra, published in Spain around 1630. The legend itself is free to adapt.",
+          "source": "Wikipedia, Don Juan",
+          "url": "https://en.wikipedia.org/wiki/Don_Juan"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's screenplay is by George Oppenheimer and Harry Kurnitz, from a story by Herbert Dalmas. The plot, dialogue and characterisations original to this film are not freed by the age of the legend.",
+          "source": "Wikipedia, Adventures of Don Juan",
+          "url": "https://en.wikipedia.org/wiki/Adventures_of_Don_Juan"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Archive released a Blu-ray on 19 July 2022 with a 1080p master sourced from a 4K scan of the original nitrate Technicolor negatives. Its extras include a commentary by director Vincent Sherman and historian Rudy Behlmer. A faithful scan adds no new copyright of its own, but the film underneath is still protected and added material can carry separate rights.",
+          "source": "Geek Vibes Nation, Blu-ray review",
+          "url": "https://geekvibesnation.com/adventures-of-don-juan-blu-ray-review"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1975,
+      1976,
+      1977
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Adventures of Don Juan”, ~1975, 1976, 1977)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Adventures of Don Juan is Warner Bros.' Technicolor swashbuckler with Errol Flynn in the title role, Viveca Lindfors as the Queen of Spain and Robert Douglas as the Duke de Lorca. Vincent Sherman directed, Jerry Wald produced and Max Steiner wrote the music. It opened in New York on 24 December 1948, and Leah Rhodes, Travilla and Marjorie Best won the Academy Award for its color costume design.\n\nThe film is not in the public domain. United Artists Television renewed the copyright on 22 March 1976 (R628906), and the term counted from the recorded 1949 date runs through the end of 2044. The trap is the title character: Don Juan has been on the stage since around 1630, so you can write your own Don Juan, but that freedom does not extend to this film's footage, soundtrack or script.",
+  "faq": [
+    [
+      "Can I use clips or stills from Adventures of Don Juan because it is from 1948?",
+      "Not on public domain grounds. The copyright was renewed in 1976 and runs through 31 December 2044. Unless your use qualifies as fair use, get permission from the current rights holder."
+    ],
+    [
+      "Can I make my own Don Juan story?",
+      "Yes, if you work from the old legend, such as Tirso de Molina's play of about 1630, and do not take the plot, dialogue, characterisations, music or images original to this film."
+    ]
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "miss-julie-1951",
+  "title": "Miss Julie",
+  "year": 1951,
+  "country": "SE",
+  "last_verified": "2026-12-31",
+  "byline": "Directed by Alf Sjöberg",
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Copyright Office search results list renewal RE0000056271 for 'Miss Julie', a motion picture, dated 5 November 1979, with claimant Sandrew Film & Teater A.B. That date falls in the renewal window for a work copyrighted in 1951. The result shows no original registration number or work year, so matching it to the 1951 film rests on the title, claimant, work type and date.",
+          "source": "US Copyright Office public records, search for 'Sandrew'",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=Sandrew&field_type=keyword&records_per_page=100&sort_order=asc&highlight=false&model="
+        },
+        {
+          "type": "research_note",
+          "note": "The same search lists a second renewal, RE0000074159, dated 15 December 1980, for 'Miss Julie. English subtitles: Trans-Global Pictures, Inc.' It also lists two 1979 registrations for the film: PA0000057625 (first published 30 July 1951, claimant Sandrew Film & Teater) and PA0000057626 (first published 18 April 1952, claimant Trans-Global Pictures). That the 1980 renewal covers the 1952 subtitled version is an inference.",
+          "source": "US Copyright Office public records, search for 'Sandrew'",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=Sandrew&field_type=keyword&records_per_page=100&sort_order=asc&highlight=false&model="
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "17 U.S.C. 104A restores qualifying foreign works that were in the US public domain for reasons such as missing notice or non-renewal, provided they had not expired in the source country. It matters here only if the 1951 film lost US protection despite the renewal record, for example through defective notice. Copy notices were not examined. The 1952 date in PA0000057626 is well over 30 days after the 30 July 1951 publication date.",
+          "source": "17 U.S.C. 104A (Cornell Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Swedish Copyright Act (1960:729), section 43: copyright in a film lasts to the end of the 70th year after the year of death of the last to die of the principal director, screenplay author, dialogue author and composer of specially created music. Director and screenwriter Alf Sjöberg died in 1980, so the film appears to have been protected in Sweden on 1 January 1996. The text read is the current consolidation, not the version in force in 1996.",
+          "source": "Lagen.nu, Swedish Copyright Act (1960:729)",
+          "url": "https://lagen.nu/1960:729"
+        },
+        {
+          "type": "research_note",
+          "note": "Alf Sjöberg, born 1903, died on 17 April 1980.",
+          "source": "Wikipedia, Alf Sjöberg",
+          "url": "https://en.wikipedia.org/wiki/Alf_Sj%C3%B6berg"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives 95 years from publication both for foreign works that complied with US formalities, including renewal, and for qualifying works published only abroad without compliance that were still protected at home on 1 January 1996. For a 1951 publication that runs through the end of 2046.",
+          "source": "Cornell University Library, copyright term and public domain chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records show a GATT/URAA notice of intent to enforce, V8009P455, recorded 18 December 1997 for 'Froken Julie = Miss Julie', with owner Sandrew AB of Stockholm. The record names August Strindberg as author and does not say it covers the film. Because Sandrew was the film's production company, it most likely refers to the film; that is an inference.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=Froken%20Julie&field_type=keyword&records_per_page=100&sort_order=asc&highlight=false&model="
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's music is credited to Dag Wirén. The soundtrack as part of the film is treated as sharing the film's US protection. Rights in the music as a separate composition were not researched.",
+          "source": "Festival de Cannes film page",
+          "url": "https://www.festival-cannes.com/en/f/froken-julie/"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "August Strindberg's play Miss Julie was written in 1888 and published shortly before its March 1889 premiere, so its US term has expired. This covers Strindberg's original text. Later translations, and what Sjöberg's screenplay adds to the play, are not freed by it.",
+          "source": "Cornell University Library, copyright term and public domain chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Dates for the play: written 1888, premiered 14 March 1889, published a few weeks before the first production.",
+          "source": "Wikipedia, Miss Julie",
+          "url": "https://en.wikipedia.org/wiki/Miss_Julie"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records list a 1997 registration (PA0000861556) for a new translation of the play by Truda Stockenstrom, an example of a later English text with its own claim.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=Froken%20Julie&field_type=keyword&records_per_page=100&sort_order=asc&highlight=false&model="
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restored edition and its added material could be confirmed from a page that was read. Check the provenance of any particular copy, including its subtitles and extras. The underlying film is itself treated as still under US copyright.",
+          "source": "RightsAtlas research"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1978,
+      1979,
+      1980
+    ],
+    "negative_result": "Not a negative result: a keyword search for 'Sandrew' in US Copyright Office public records found renewal RE0000056271 (5 November 1979) for 'Miss Julie' and renewal RE0000074159 (15 December 1980) for the English-subtitled title.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “Sandrew” to find the 1979 and 1980 Miss Julie renewals",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — general search for older printed volumes; the renewals above were found in Copyright Office records, not here",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Miss Julie (Fröken Julie) is Alf Sjöberg's 1951 film of August Strindberg's 1888 play, made by AB Sandrew-Produktion with Anita Björk as Julie and Ulf Palme as the servant Jean. Sjöberg wrote and directed it, opening the action out to other parts of the estate, and Dag Wirén wrote the music. It shared the Grand Prix at Cannes in 1951 with Miracle in Milan, and Trans Global Pictures released it in the United States.\n\nThe trap is assuming that a 1951 Swedish import was never renewed in the US. Copyright Office records show a 1979 renewal in Sandrew's name under the title Miss Julie, and a 1980 renewal naming the English subtitles. Treat the film as protected in the US through 2046. Strindberg's original play is free to adapt, but that does not release Sjöberg's images, screenplay additions or soundtrack, or anyone's later translation of the play.",
+  "faq": [
+    [
+      "Is the 1951 Miss Julie in the US public domain for lack of renewal?",
+      "No. Copyright Office records show renewals for Miss Julie in 1979 and 1980. Plan on getting permission through 2046 unless your use qualifies as fair use."
+    ],
+    [
+      "Can I make my own Miss Julie from Strindberg's play?",
+      "Yes, from Strindberg's original Swedish text, which is public domain in the US by age. Use your own translation or one you have checked, and do not copy material that Sjöberg's film adds to the play."
+    ]
+  ]
+}
