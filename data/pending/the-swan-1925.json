@@ -1,0 +1,118 @@
+{
+  "id": "the-swan-1925",
+  "title": "The Swan",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Silent Era gives a release date of 16 February 1925 and a copyright date of 17 February 1925. The Cornell chart states that works first published or registered in the US before 1931 are in the public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists the copyright as 17 February 1925, Famous Players-Lasky Corporation, LP21173, with release on 16 February 1925.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/S/Swan1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so music on a modern copy is a later addition that may carry its own rights. The description of the Internet Archive upload Nerves0001 states that its music was composed and copyrighted by Edward Rolf Boensnes.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/Nerves0001"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era reports that the 2004 Unknown Video DVD-R has a music score performed on electric organ by Bob Vaughn.",
+          "source": "Silent Era, home video listing",
+          "url": "https://www.silentera.com/video/swanHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is from Ferenc Molnár's play The Swan. An English text by Benjamin Glazer was published by Boni and Liveright in 1922 in 'Fashions for Men: And The Swan', with a 1922 copyright line for the English texts. That publication is before 1931, so its US term has expired.",
+          "source": "Fashions for Men: And The Swan; Two Plays (Boni and Liveright, 1922)",
+          "url": "https://archive.org/details/fashionsformena00glazgoog"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era credits the scenario to Buchowetzki, from Melville C. Baker's play adaptation of Molnár's play. Baker's stage text was not examined, so check it before reusing wording from that script rather than from the film or the 1922 Glazer text.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/S/Swan1925.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or characters.",
+          "source": "RightsAtlas research",
+          "url": "https://www.silentera.com/PSFL/data/S/Swan1925.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era reports a 35mm positive in the Cohen Media Group holdings (Raymond Rohauer collection) and a 16mm reduction positive in a private collection. No restoration release was identified in the pages consulted.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/S/Swan1925.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952, Motion Pictures (Parts 12-13): check the Renewals listings for both halves of the year (pp. 67-70 and 149-151), via the Online Books Page",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953, Motion Pictures (Parts 12-13): check the Renewals listings for both halves of the year (pp. 71-74 and 125-129), via the Online Books Page",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/Nerves0001",
+      "label": "The Swan (1925), about 85 minutes, with added music that the upload's description states is copyrighted",
+      "quality": "640x480 upload"
+    }
+  ],
+  "editorial": "The Swan is a 1925 Famous Players-Lasky comedy romance released by Paramount, directed by Dimitri Buchowetzki from Ferenc Molnár's play by way of Melville C. Baker's stage adaptation. Frances Howard plays Princess Alexandra, Adolphe Menjou plays Prince Albert and Ricardo Cortez plays Doctor Walter, the tutor. Alvin Wyckoff photographed it and Julian Johnson wrote the intertitles. For creators, it offers 1920s court costume comedy and an early screen treatment of a play that was filmed again in 1956 with Grace Kelly.\n\nThe 1925 picture and its intertitles are out of US copyright by age, and so is Molnár's play as published in English in 1922. The trap is the soundtrack. An Internet Archive copy of this silent film carries music that its description states is copyrighted, and a 2004 DVD-R edition has an organ performance by Bob Vaughn. Take the images and supply your own music. The expiry of the 1925 film also does not release the 1956 film, so do not borrow its footage, dialogue or music on the strength of this record.",
+  "faq": [
+    [
+      "Can I reuse footage from The Swan (1925) in my own project?",
+      "Yes, the 1925 images and intertitles are in the US public domain because the term has expired. Remove any music added to the copy you use unless you have permission for it. This answer covers US law only."
+    ],
+    [
+      "Does this let me use the Grace Kelly version of The Swan?",
+      "No. The 1956 film is a separate work, and the expiry of the 1925 film does not free it. You can go back to the 1925 film or to the 1922 English text of Molnár's play instead."
+    ]
+  ]
+}
