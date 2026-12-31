@@ -1,0 +1,110 @@
+{
+  "id": "stella-maris-1925",
+  "title": "Stella Maris",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film released 13 December 1925 and registered 28 December 1925. Its maximum 95-year term ran to the end of 2020, so it has been in the US public domain since 1 January 2021, whether or not it was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists the registration as 28 December 1925 by Universal Pictures Corporation, LP22220, with release on 13 December 1925.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://m.silentera.com/PSFL/data/S/StellaMaris1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2023 San Francisco Silent Film Festival screening of this silent film had live music by Stephen Horne. The expiry of the film's copyright does not by itself clear music composed, performed or recorded for a later presentation.",
+          "source": "San Francisco Silent Film Festival event page",
+          "url": "https://silentfilm.org/event/stella-maris/"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts William John Locke's novel Stella Maris, published in 1913. Works published in the US before 1931 are in the US public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Library catalog listings for Locke's Stella Maris show editions dated 1913, including John Lane's.",
+          "source": "The Online Books Page, University of Pennsylvania",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/book/lookupname?key=Locke%2C%20William%20John%2C%201863-1930"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The San Francisco Silent Film Festival screened a 4K restoration by Universal Pictures in July 2023. The pages checked do not say whether it adds new titles, tinting or other new material.",
+          "source": "San Francisco Silent Film Festival event page",
+          "url": "https://silentfilm.org/event/stella-maris/"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work covers only the new material appearing for the first time in it, and does not extend to preexisting public domain material.",
+          "source": "US Copyright Office, Circular 14",
+          "url": "https://www.copyright.gov/circs/circ14.pdf"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953,
+      1954
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952: open the Renewals sections under Motion pictures and filmstrips and look for “Stella Maris”. The Copyright Office's Public Records System covers 1898–1945 and 1978 on, so it does not cover 1952–1954 filings",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953: Motion pictures and filmstrips, Renewals (both half-years)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1954: Motion pictures and filmstrips, Renewals (both half-years)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Charles Brabin's Stella Maris is a Universal-Jewel silent in which Mary Philbin plays two women: the sheltered Stella Maris and the servant Unity Blake. Elliott Dexter, Gladys Brockwell and Jason Robards Sr. appear with her. Brabin and Mary Alice Scully wrote the scenario from William John Locke's 1913 novel, which had already been filmed in 1918 with Mary Pickford. For anyone working with dual performances or silent melodrama, the 1925 picture and its source novel are both out of US copyright.\n\nThe trap is the copy you take it from. The film's term has expired, but that does not by itself clear music recorded or performed for a modern presentation, such as Stephen Horne's accompaniment at the 2023 San Francisco Silent Film Festival. UCLA Film & Television Archive holds a 16mm reduction positive, and Universal has made a 4K restoration that the festival's essay describes as missing nine minutes. Also check the date on any footage labelled Stella Maris, because the Pickford film shares the title and the story.",
+  "faq": [
+    [
+      "Can I reuse the 1925 Stella Maris in my own project?",
+      "The original 1925 picture is in the US public domain because its term has expired, and so is Locke's novel. Music added to a modern copy is a separate matter, and any new material in a restoration should be checked before use. This answer covers US law only."
+    ],
+    [
+      "Where can I get a copy? Is it the same film as the Mary Pickford one?",
+      "They are different films. Pickford starred in the 1918 version, and Mary Philbin stars in this 1925 remake. A title search of Internet Archive videos found no copy of the 1925 film; the results included the 1918 version and unrelated works. A 16mm reduction positive is held by UCLA Film & Television Archive, and Universal has a 4K restoration."
+    ]
+  ]
+}

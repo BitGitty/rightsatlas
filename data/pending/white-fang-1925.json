@@ -1,0 +1,115 @@
+{
+  "id": "white-fang-1925",
+  "title": "White Fang",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Silent Era dates the film's copyright entry to 1925. The Cornell chart lists works published before 1931 as in the US public domain due to copyright expiration, whether or not they were renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Duke's Center for the Study of the Public Domain states that copyrighted works from 1925 would enter the US public domain on 1 January 2021.",
+          "source": "Duke CSPD, Public Domain Day 2021",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2021/"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era gives the copyright entry as 24 May 1925, R-C Pictures Corporation, LP21555, and describes the film as an R-C Pictures production distributed by Film Booking Offices of America. It also reports the film as presumed lost.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/W/WhiteFang1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era reports the film as presumed lost, and its entry lists no video edition with a score. Any newly composed or newly recorded accompaniment could carry its own protection, separate from the 1925 film.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/W/WhiteFang1925.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Jack London's novel White Fang. The scan cited for the novel's date is a Review of Reviews Company edition marked c1906.",
+          "source": "Internet Archive scan of White Fang (New York, The Review of Reviews Company, c1906)",
+          "url": "https://archive.org/details/whitefanglondon00jackrich"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Copyright Office Circular 15A states that all works published in the United States before 1 January 1931 are in the public domain.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era credits Jane Murfin with the scenario, from Murfin's own adaptation of London's novel.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/W/WhiteFang1925.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era reports the film as presumed lost, and its entry lists no restoration or home video edition.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/W/WhiteFang1925.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1952: check the renewal registrations by hand for “White Fang” (January–June pp. 67–70; July–December pp. 149–151)",
+        "url": "https://archive.org/details/catalogofcopyrig361213lib"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1953: check the January–June renewal registrations by hand for “White Fang” (pp. 71–74)",
+        "url": "https://archive.org/details/catalogofcopyrig371213lib"
+      },
+      {
+        "label": "US Copyright Office Circular 15A: renewal was made during the 28th year of the first term, which for a 24 May 1925 copyright falls in 1952–1953",
+        "url": "https://www.copyright.gov/circs/circ15a.pdf"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "White Fang is a six-reel silent adaptation of Jack London's novel, directed by Laurence Trimble from Jane Murfin's scenario. R-C Pictures Corporation produced it, Film Booking Offices of America distributed it, and the dog star Strongheart played White Fang, with Theodore von Eltz and Ruth Dwyer also in the cast. The copyright entry is dated 24 May 1925, and the US term on the film has run out.\n\nThe practical catch is access: Silent Era lists the film as presumed lost. A creator can draw freely on London's novel and on the 1925 film's own expired material, but should not assume that footage labeled White Fang comes from this production. Later adaptations that share the title may have their own copyrights, and the public-domain status of London's novel does not free them.",
+  "faq": [
+    [
+      "Can I reuse the 1925 White Fang film or remake its story?",
+      "The 1925 film and London's novel are both out of US copyright by term, so you can adapt either without permission for US use. This does not cover later adaptations, any newly added music, or possible trademark uses, and it says nothing about the law outside the US."
+    ],
+    [
+      "Where can I watch or download it?",
+      "We have no copy to point you to. Silent Era reports the film as presumed lost, so check carefully that anything offered under this title is really the 1925 Strongheart picture and not a different White Fang."
+    ]
+  ]
+}
