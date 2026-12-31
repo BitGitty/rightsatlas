@@ -1,0 +1,112 @@
+{
+  "id": "western-union-1941",
+  "title": "Western Union",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, July-December 1968, Renewal Registrations: \"Zane Grey's Western Union\", a photoplay in ten reels by Twentieth Century-Fox Film Corp., © 21Feb41; renewed 17Dec68 by Twentieth Century-Fox Film Corp. (PWH), R451270.",
+          "source": "Catalog of Copyright Entries, Third Series, Vol. 22, Parts 12-13, Number 2, July-December 1968 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        },
+        {
+          "type": "term_math",
+          "note": "Copyrighted in 1941 and renewed in 1968. A work of this period published with notice and renewed has a term of 95 years from publication, which for this film runs through the end of 2036.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The soundtrack is treated here as part of the sound film renewed as R451270. The entry describes the photoplay and does not list the music separately. No separate registration or renewal for the music was researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, July-December 1968",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The music is credited to David Buttolph.",
+          "source": "Wikipedia, Western Union (film)",
+          "url": "https://en.wikipedia.org/wiki/Western_Union_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Zane Grey's novel Western Union, © 20Oct39, A133941, was renewed 17Apr67 by Romer Zane Grey, Loren Grey and Elizabeth Grey Grosson (C), R408488. The 95-year term runs through the end of 2034.",
+          "source": "U.S. Copyright Renewals, 1967 January - June (Project Gutenberg transcription of the Copyright Office catalog)",
+          "url": "https://www.gutenberg.org/cache/epub/11835/pg11835.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The screenplay is credited to Robert Carson. The film is based on Grey's 1939 novel, although there are significant differences between the two plots.",
+          "source": "Wikipedia, Western Union (film)",
+          "url": "https://en.wikipedia.org/wiki/Western_Union_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out. Anyone using the title in branding or merchandise should check trademark rights separately from copyright.",
+          "source": "RightsAtlas research",
+          "url": "https://en.wikipedia.org/wiki/Western_Union_(film)"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "KL Studio Classics gave its Blu-ray a street date of 8 November 2016. The reviewer describes the picture as nicely restored Technicolor but names no restorer. No new copyrightable additions were identified. The underlying film remains protected in any case.",
+          "source": "Trailers From Hell, review by Glenn Erickson",
+          "url": "https://trailersfromhell.com/western-union/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures and Filmstrips), 1968. In the Number 2 (July-December) section, see Renewal Registrations for R451270",
+        "url": "https://archive.org/details/catalogofc19683221213libr"
+      },
+      {
+        "label": "US Copyright Office guide to its public records. The online Public Records System covers 1898-1945 and 1978 onward, so it does not cover this 1968 renewal filing",
+        "url": "https://www.copyright.gov/public-records/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Western Union is a Western that Fritz Lang directed for 20th Century Fox, released in February 1941. Robert Young, Randolph Scott and Dean Jagger star, with Virginia Gilmore and John Carradine in the cast, and David Buttolph wrote the music. It was filmed in Technicolor on location in Arizona and Utah, which makes its landscape footage tempting for anyone cutting together a project about the American West.\n\nThat footage is not free to take. Fox renewed the film on 17 December 1968 (R451270), in a catalog entry listed under the title \"Zane Grey's Western Union\". Grey's 1939 novel has its own renewal, filed in 1967 by Romer Zane Grey, Loren Grey and Elizabeth Grey Grosson. The two terms end at different times: the novel's runs through 2034 and the film's through 2036. When the book becomes free, Lang's film and Robert Carson's screen version of the story will not come with it.",
+  "faq": [
+    [
+      "Is Western Union (1941) in the public domain in the US?",
+      "No. The film's copyright was renewed in 1968 (R451270), and its 95-year term runs through the end of 2036. Copying, uploading or reusing its picture or soundtrack needs permission from the rights holder unless an exception such as fair use applies."
+    ],
+    [
+      "Can I adapt Zane Grey's novel instead of using the film?",
+      "Not freely yet. The novel was renewed in 1967 (R408488) and is protected through the end of 2034. After that you could work from the book, but not from material that is original to the 1941 film, whose plot has significant differences from the novel's."
+    ]
+  ]
+}
