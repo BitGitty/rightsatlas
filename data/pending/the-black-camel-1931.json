@@ -1,0 +1,110 @@
+{
+  "id": "the-black-camel-1931",
+  "title": "The Black Camel",
+  "year": 1931,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1958, January-June renewal list: THE BLACK CAMEL, a photoplay in eight reels by Fox Film Corp.; original registration 27 May 1931, L2301; renewed by Twentieth Century-Fox Film Corp. (PWH) on 4 June 1958, R215878.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice in 1931 and renewed has a term of 95 years, running to the end of the calendar year. For this film that is the end of 31 December 2026, so it is still protected on the verification date and its US term expires on 1 January 2027.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's Public Domain Day 2027 page states that works from 1931 enter the US public domain on 1 January 2027.",
+          "source": "Duke Center for the Study of the Public Domain",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The recorded soundtrack of this sound film is treated as sharing the status of the 1931 film, whose registration was renewed (L2301, R215878), so it is protected through 31 December 2026. Individual musical compositions heard in the film were not researched and may have separate rights.",
+          "source": "Catalog of Copyright Entries, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film shares its title with Earl Derr Biggers's Charlie Chan novel The Black Camel, published in 1929. A work published in 1929 is past its maximum US term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Library author index listing The Black Camel by Earl Derr Biggers with the date 1929.",
+          "source": "The Online Books Page, University of Pennsylvania",
+          "url": "https://onlinebooks.library.upenn.edu/webbin/who/Biggers%2c%20Earl%20Derr%2c%201884%2d1933"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Fox's Charlie Chan Collection Vol. 3 DVD set includes The Black Camel with a commentary track by John Cork and Ken Hanke, and the set carries restoration comparisons and other extras. Newly added material such as the commentary is protected separately from the 1931 film.",
+          "source": "TCM article by Jeremy Arnold, 9 September 2007",
+          "url": "https://www.tcm.com/articles/182154/the-black-camel-warner-oland-and-bela-lugosi-in-the-black-camel-in-volume-3-of-charlie-chan-series"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1958,
+      1959,
+      1960
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Black Camel”, ~1958, 1959, 1960)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Black Camel is a Fox Film Corporation mystery directed by Hamilton MacFadden, with Warner Oland in his second outing as Honolulu detective Charlie Chan. Bela Lugosi plays a shady psychic, Robert Young makes his screen debut, and the picture was shot almost entirely on location in Hawaii, with Joseph August photographing the exteriors. For a video essayist or documentary maker, that is Oland, Lugosi and early-sound-era Hawaii in one feature.\n\nTiming is the trap. Fox registered the film on 27 May 1931 (L2301), and Twentieth Century-Fox renewed it on 4 June 1958 (R215878), so this is not a title that slipped out of copyright through neglect. Its 95-year term runs through 31 December 2026 and expires on 1 January 2027. The expiry reaches the 1931 film, not later additions such as the commentary on Fox's DVD, so take footage from a source without new material and check any trademark use of the Charlie Chan name separately.",
+  "faq": [
+    [
+      "Can I reuse footage from The Black Camel now?",
+      "Not without permission on 31 December 2026, the date of this check: the renewed copyright lasts through the end of that day. The US term of the 1931 film expires on 1 January 2027. This answer covers the United States only, and music heard in the film was not researched separately."
+    ],
+    [
+      "Can I adapt Earl Derr Biggers's novel instead?",
+      "Yes, as far as US copyright in the 1929 novel goes: its term has expired. Work from the book itself, not from material that first appears in the film or in later Charlie Chan productions, and clear any trademark questions about using the character's name in branding."
+    ]
+  ]
+}
