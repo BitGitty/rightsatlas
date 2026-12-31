@@ -1,0 +1,100 @@
+{
+  "id": "man-hunt-1941",
+  "title": "Man Hunt",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1969 (January-June), renewal registrations: 'MAN HUNT, a photoplay in eleven reels by Twentieth Century-Fox Film Corp. © 20Jun41; L10573. Twentieth Century-Fox Film Corp. (PWH); 4Apr69'. The title, studio and 1941 date match this film. With the renewal filed, the 95-year term from 1941 runs through the end of 2036.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded music is part of the sound motion picture, whose registration L10573 was renewed on 4 April 1969, so the soundtrack as heard in the film is treated as sharing the film's status. No separate search for music registrations or renewals was made.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "TCM's credits give the music to Alfred Newman.",
+          "source": "Turner Classic Movies, article by James Steffen",
+          "url": "https://www.tcm.com/articles/333863/man-hunt-1941"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Book renewal for the source novel: 'Rogue male. © 25Aug39; A130913. Geoffrey Household (A); 12Jan67; R401185.' The Atlantic Monthly serialization of July-September 1939 was renewed the same day as R401186-401188. A 95-year term from 1939 runs through the end of 2034.",
+          "source": "U.S. Copyright Renewals, 1967 January-June (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/ebooks/11835"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on Geoffrey Household's novel 'Rogue Male', which TCM reports was serialized in the Atlantic Monthly in 1939 and published in hardcover the same year by Little, Brown.",
+          "source": "Turner Classic Movies",
+          "url": "https://www.tcm.com/articles/333863/man-hunt-1941"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Disc releases listed in this review include a 2009 Fox DVD, a 2014 Twilight Time Blu-ray and a 2017 Signal One Blu-ray/DVD. Their extras include a Patrick McGilligan commentary and, on the Signal One set, newer featurettes. Such additions can carry their own protection, separate from the film, which is itself still under copyright.",
+          "source": "Mondo Digital review",
+          "url": "https://mondo-digital.com/manhunt.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969,
+      1970
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures), 1969 — search the renewal registrations for “Man Hunt” (L10573)",
+        "url": "https://archive.org/details/catalogofc19693231213libr"
+      },
+      {
+        "label": "US Copyright Office Public Records System — for records from 1978 onward, such as later assignments (its coverage does not include 1969)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Man Hunt is Fritz Lang's 1941 thriller for Twentieth Century-Fox, adapted by Dudley Nichols from Geoffrey Household's novel Rogue Male. Walter Pidgeon plays a big-game hunter who stalks Hitler, with Joan Bennett, George Sanders, John Carradine and Roddy McDowall in the cast, Arthur Miller behind the camera and music by Alfred Newman. For anyone cutting a video essay on Hollywood's anti-Nazi pictures or on Lang's American work, it is an obvious source of images.\n\nThose images are not free to reuse as public-domain material. Fox renewed the film on 4 April 1969, which carries its US copyright through 2036. An Internet Archive upload under the identifier man-hunt-1941 nevertheless carries a Public Domain Mark, and that label does not undo the renewal. The novel is protected separately: Household renewed both the book and its Atlantic Monthly serialization in January 1967, so a new adaptation cannot treat Rogue Male as open material either.",
+  "faq": [
+    [
+      "Can I reuse clips from Man Hunt because a copy online is marked public domain?",
+      "No, not on the strength of that mark. The Catalog of Copyright Entries shows that Twentieth Century-Fox renewed the film on 4 April 1969, and its US term runs through the end of 2036. Any reuse before then needs permission or an exception such as fair use."
+    ],
+    [
+      "If I skip the film and adapt the novel Rogue Male, do I still need permission?",
+      "Yes, for a US use that copies the novel's protected expression. Geoffrey Household renewed the book (R401185) and the Atlantic Monthly serialization (R401186-401188) on 12 January 1967, and the 95-year term from 1939 runs through the end of 2034."
+    ]
+  ]
+}
