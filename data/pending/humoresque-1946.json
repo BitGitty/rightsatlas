@@ -1,0 +1,108 @@
+{
+  "id": "humoresque-1946",
+  "title": "Humoresque",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, January-June 1974, renewal registrations: 'Humoresque. By Warner Brothers Pictures, Inc. 10 reels. © 25Jan47; L793.' Renewed by United Artists Television, Inc. (PWH), 27Feb74, R571690. The catalog gives the original date as 1947, although the film is dated 1946.",
+          "source": "Catalog of Copyright Entries, Third Series, vol. 28, parts 12-13, January-June 1974",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed has a term of 95 years from publication, running to the end of the calendar year. Counted from the catalog's 1947 date, the term runs through 2042, with US public-domain entry on 1 January 2043. Wikipedia gives a release date of 25 December 1946; if publication were counted from that date, entry would be 1 January 2042.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's recorded soundtrack is treated here as part of the motion picture renewed as R571690. This does not decide the status of each pre-existing composition used in it.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, January-June 1974",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Franz Waxman with orchestrating and conducting the score and Isaac Stern as the violinist on the soundtrack. The music listed includes classical works, among them Dvořák's Humoresque, and popular songs such as 'Embraceable You'. Each composition needs its own check.",
+          "source": "Wikipedia, Humoresque (1946 film)",
+          "url": "https://en.wikipedia.org/wiki/Humoresque_(1946_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Fannie Hurst's story 'Humoresque' was published in 1919, so its US copyright term has expired. This covers Hurst's 1919 text, not the 1946 screenplay adapted from it.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Library scan of 'Humoresque; a laugh on life with a tear behind it' by Fannie Hurst, Harper & Brothers, [1919]. The contents list includes the story 'Humoresque'.",
+          "source": "Internet Archive, University of California Libraries copy",
+          "url": "https://archive.org/details/humoresquelaugho00hursiala"
+        },
+        {
+          "type": "research_note",
+          "note": "Identifies the film's source as Hurst's 1919 Cosmopolitan story and credits the screenplay to Clifford Odets and Zachary Gold.",
+          "source": "Wikipedia, Humoresque (1946 film)",
+          "url": "https://en.wikipedia.org/wiki/Humoresque_(1946_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A Warner Archive Blu-ray release dated 26 November 2024 is reported. What new material, if any, that edition adds was not confirmed. The underlying film remains under its renewed copyright in any edition.",
+          "source": "Wikipedia, Humoresque (1946 film)",
+          "url": "https://en.wikipedia.org/wiki/Humoresque_(1946_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974,
+      1975
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1974 (Third Series, vol. 28, parts 12-13): check the January-June renewal section for “Humoresque”, R571690",
+        "url": "https://archive.org/details/catalogofcopyrig3281213li"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Humoresque is a Warner Bros. melodrama directed by Jean Negulesco and produced by Jerry Wald, with Joan Crawford and John Garfield starring alongside Oscar Levant and J. Carrol Naish. Clifford Odets and Zachary Gold wrote the screenplay from Fannie Hurst's story. Its draw for a creator is the pairing of star drama with concert music: Franz Waxman orchestrated and conducted the score, and Isaac Stern played the violin heard for Garfield's character.\n\nThe trap is the date. The film is dated 1946, but the renewal entry gives its original date as 25 January 1947, so a renewal search limited to 1946 claims misses it. United Artists Television renewed it on 27 February 1974 as R571690. Counted from the 1947 date, the picture and its soundtrack remain protected in the US until 1 January 2043. Hurst's 1919 story is free to adapt afresh, but that freedom does not extend to the lines, images or performances created for this film.",
+  "faq": [
+    [
+      "Can I use clips or the soundtrack from Humoresque (1946)?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1974 (R571690), and its soundtrack is treated here as part of the picture. Use beyond what an exception such as fair use allows needs permission from the rights holder."
+    ],
+    [
+      "Can I make my own adaptation of Fannie Hurst's story?",
+      "Yes, as far as US copyright in the 1919 text goes. Work from Hurst's published story and avoid material that first appeared in the 1946 screenplay. Any music you add needs its own clearance check, covering both the composition and the recording."
+    ]
+  ]
+}
