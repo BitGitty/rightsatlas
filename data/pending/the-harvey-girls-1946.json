@@ -1,0 +1,105 @@
+{
+  "id": "the-harvey-girls-1946",
+  "title": "The Harvey Girls",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewed. The 1973 Motion Pictures volume (scan page 66) reads: 'THE HARVEY GIRLS, a photoplay in 13 reels by Loew's. © 28Dec45; L87. Metro-Goldwyn-Mayer, Inc. (PWH)', renewal number R543144, dated January 1973. The original copyright date is in 1945, although the film was released in January 1946.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures 1973, vol. 27",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "registration",
+          "note": "The 1946 Catalog of Copyright Entries volume for motion pictures lists 'THE HARVEY GIRLS. 13 reels.' The 1973 renewal entry gives the original copyright date as 28 December 1945.",
+          "source": "Catalog of Copyright Entries, 1946, vol. 19",
+          "url": "https://archive.org/details/catalogofcopyrig191libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed has a 95-year term running to the end of the calendar year. Counting from the 1945 copyright date, the film is protected through 31 December 2040 and is due to enter the US public domain on 1 January 2041.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The recorded soundtrack is part of the renewed motion picture (R543144). The songs are by Harry Warren and Johnny Mercer, with musical direction by Lennie Hayton. Separate renewals for the individual songs as musical compositions were not checked.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1973",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits for the songs and musical direction.",
+          "source": "The Judy Room, The Harvey Girls filmography page",
+          "url": "https://www.thejudyroom.com/filmography/the-harvey-girls/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Samuel Hopkins Adams's source novel was renewed: 'The Harvey girls. © 26Oct42; A168777. Hester H. Adams & Kathrine A. Adell (C); 13Nov69; R473090.' Its 95-year term runs through 31 December 2037. The film made from it remains protected after that date.",
+          "source": "U.S. Copyright Renewals, 1969 July - December (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://gutenberg.org/ebooks/11840.txt.utf-8"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Archive announced a 2020 Blu-ray with a 1080p restoration from a 4K scan of the original nitrate Technicolor negatives. Its extras include an audio commentary by George Sidney, deleted musical sequences, scoring stage audio and a stereo remix of 'On the Atchison, Topeka and the Santa Fe'. A faithful restoration adds no new copyright of its own, but added material can be protected, and the underlying film is still under copyright. Copying a copy-protected disc can also violate 17 U.S.C. 1201.",
+          "source": "Judy Garland News & Events, Blu-ray announcement",
+          "url": "https://judygarlandnews.com/2020/11/05/the-harvey-girls-is-coming-to-blu-ray/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1972,
+      1973
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1973: search inside for “Harvey Girls” to see renewal R543144",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals and assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Harvey Girls is MGM's Technicolor musical about the waitresses of the Fred Harvey restaurants in the West, produced by Arthur Freed, directed by George Sidney and released on 18 January 1946. Judy Garland leads a cast that includes John Hodiak and Angela Lansbury, and Harry Warren and Johnny Mercer's \"On the Atchison, Topeka and the Santa Fe\" won the Academy Award for Best Original Song. That number and the film's Technicolor images are obvious draws for documentary makers and remixers, but neither is free to use: Metro-Goldwyn-Mayer renewed the film in January 1973 as R543144.\n\nThe trap is the date. The film is a 1946 release, but its copyright date is 28 December 1945, so a renewal search that matches the title against 1946 can come up empty and wrongly suggest the film lapsed. Counted from 1945, protection runs through the end of 2040. Samuel Hopkins Adams's 1942 novel was renewed separately and runs through the end of 2037, so the book is due to become free while the movie, with its songs on the soundtrack, is still protected.",
+  "faq": [
+    [
+      "Is The Harvey Girls in the public domain in the US?",
+      "No. The film's 28 December 1945 copyright was renewed by Metro-Goldwyn-Mayer (R543144, January 1973). It is due to enter the US public domain on 1 January 2041. Clips, stills taken from the film and the soundtrack should be treated as needing permission or a fair use basis."
+    ],
+    [
+      "Can I adapt Samuel Hopkins Adams's novel instead of the film?",
+      "Not without permission yet. The 1942 novel was renewed in November 1969 (R473090) and is due to enter the US public domain on 1 January 2038. Even then, material that first appeared in the MGM film, including its musical treatment, would not come free with the book."
+    ]
+  ]
+}

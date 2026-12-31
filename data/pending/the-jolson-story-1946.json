@@ -1,0 +1,104 @@
+{
+  "id": "the-jolson-story-1946",
+  "title": "The Jolson Story",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1973, July-December renewal registrations, R560941: The Jolson Story, 14 reels, Columbia Pictures Corporation. Original registration L732, 12 Sep 1946; renewed by Columbia Pictures Industries, Inc. (PWH) on 11 Oct 1973.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1973 (archive.org)",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: copyright secured in 1946 and renewed runs 95 years from the date it was secured (17 U.S.C. 304), to the end of the calendar year (17 U.S.C. 305). It runs through 31 December 2041, so the film enters the US public domain on 1 January 2042.",
+          "source": "US Copyright Office, Title 17, Chapter 3",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the motion picture renewed as R560941 and follows the film's term. Some songs performed in it are older compositions with their own, separate status.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1973",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "\"April Showers\" (music by Louis Silvers, lyrics by B. G. De Sylva) is a 1921 song, so the composition is out of US copyright by term. This does not free the film's recording of it.",
+          "source": "Wikipedia, April Showers (song)",
+          "url": "https://en.wikipedia.org/wiki/April_Showers_(song)"
+        },
+        {
+          "type": "research_note",
+          "note": "\"Anniversary Song\" was published in 1946 by Al Jolson and Saul Chaplin, adapting Iosif Ivanovici's 1880 waltz \"Waves of the Danube\". The old melody and the 1946 lyrics and arrangement are separate matters. No separate renewal search was made for the song.",
+          "source": "Wikipedia, Waves of the Danube",
+          "url": "https://en.wikipedia.org/wiki/Waves_of_the_Danube"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The screen story and dialogue as expressed in the film are covered by the renewed motion picture copyright, R560941.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1973",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Screenplay credited to Stephen Longstreet, with adaptation credited to Harry Chandlee and Andrew Solt. The page consulted names no earlier published source work.",
+          "source": "Wikipedia, The Jolson Story",
+          "url": "https://en.wikipedia.org/wiki/The_Jolson_Story"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1973 (archive.org) — check the July-December renewal registrations for R560941",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      },
+      {
+        "label": "US Copyright Office public records — for post-1977 records such as assignments only; not for verifying this 1973 renewal",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Jolson Story is Columbia's 1946 musical biography of Al Jolson, directed by Alfred E. Green and produced by Sidney Skolsky. Larry Parks plays Jolson, but the singing voice is Jolson's own, recorded for the film. It won Academy Awards for scoring (Morris Stoloff) and sound recording (John Livadary). Columbia renewed the copyright on 11 October 1973 (R560941, from registration L732 of 12 September 1946), so the picture and its soundtrack remain protected in the US through the end of 2041.\n\nThe trap for a reuser is the songbook. A number such as \"April Showers\", published in 1921, is old enough that the composition is free in the US, but the performance heard in this film is not: you would need to make your own recording. \"Anniversary Song\" needs more care. Its melody comes from Ivanovici's 1880 \"Waves of the Danube\", while the song under that title, with lyrics by Jolson and Saul Chaplin, dates from 1946. Using the old waltz is a different act from using their song.",
+  "faq": [
+    [
+      "Is The Jolson Story in the public domain?",
+      "No. Its copyright was renewed in 1973 (R560941), and the US term runs through 31 December 2041. Clips, stills taken from the film and its soundtrack need permission unless an exception such as fair use applies."
+    ],
+    [
+      "Can I use the songs from the film?",
+      "Not the film's recordings. Some underlying compositions, such as \"April Showers\" (1921), are out of US copyright and can be performed and recorded afresh. Check each song separately, especially \"Anniversary Song\", which was published in 1946."
+    ]
+  ]
+}
