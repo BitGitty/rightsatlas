@@ -1,0 +1,130 @@
+{
+  "id": "east-of-suez-1925",
+  "title": "East of Suez",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film released in January 1925. Works published in the US before 1931 are out of copyright through expiry of their term, so no renewal question affects the film today.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a copyright registration dated 13 January 1925 to Famous Players-Lasky Corporation, LP21010. This number was not checked against the Catalog of Copyright Entries.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/E/EastOfSuez1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent film. Neither the Silent Era listing nor the Wikipedia article on the film names a composer or cue sheet. Music added to any copy would need its own clearance.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/E/EastOfSuez1925.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "W. Somerset Maugham's East of Suez: A Play in Seven Scenes was published in New York by George H. Doran with a 1922 copyright date.",
+          "source": "Scan of the George H. Doran edition, University of California Libraries, on Internet Archive",
+          "url": "https://archive.org/details/eastofsuezplayin00maug"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Works published in the US before 1931, including this 1922 edition, are in the US public domain through expiry of their term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the film is based on Maugham's 1922 play. Silent Era's listing calls the source a novel.",
+          "source": "Wikipedia, East of Suez (film)",
+          "url": "https://en.wikipedia.org/wiki/East_of_Suez_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Maugham died in December 1965.",
+          "source": "Wikipedia, W. Somerset Maugham",
+          "url": "https://en.wikipedia.org/wiki/W._Somerset_Maugham"
+        },
+        {
+          "type": "research_note",
+          "note": "In the United Kingdom, copyright in a literary or dramatic work generally expires 70 years from the end of the calendar year in which the author dies.",
+          "source": "Copyright, Designs and Patents Act 1988, section 12",
+          "url": "https://www.legislation.gov.uk/ukpga/1988/48/section/12"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out.",
+          "source": "Research scope note",
+          "url": null
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Neither Wikipedia nor Silent Era mentions a restoration or modern release. Wikipedia reports that no prints are located in any film archive; Silent Era gives the survival status as unknown.",
+          "source": "Wikipedia, East of Suez (film)",
+          "url": "https://en.wikipedia.org/wiki/East_of_Suez_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Internet Archive advanced search for the title \"East of Suez\", run on 2026-12-31, returned 45 items. None was identifiable from its listing as a copy of the 1925 film. The search matched titles only.",
+          "source": "Internet Archive advanced search",
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%22East+of+Suez%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&fl%5B%5D=mediatype&rows=200&output=json"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1952 (check the Renewals sections for “East of Suez”)",
+        "url": "https://archive.org/details/catalogofcopyrig361213lib"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1953 (check the January–June Renewals section for “East of Suez”)",
+        "url": "https://archive.org/details/catalogofcopyrig371213lib"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "East of Suez is a seven-reel silent drama that Raoul Walsh directed for Famous Players-Lasky, released through Paramount in January 1925. Pola Negri plays Daisy Forbes, opposite Edmund Lowe and Rockliffe Fellowes, with Noah Beery and Sojin also in the cast. Sada Cowan wrote the scenario from W. Somerset Maugham's work of the same name, and Victor Milner photographed it.\n\nThe practical problem for a reuser is finding footage. Wikipedia reports the film as lost, while Silent Era's listing calls its survival unknown. The US term on the 1925 picture has expired, and Maugham's 1922 play can be read in a scanned George H. Doran edition, so the play is the usable route to this story. Take care outside the United States: Maugham died in 1965, and in the United Kingdom the play remains protected through 2035.",
+  "faq": [
+    [
+      "Can I download East of Suez (1925) and use clips from it?",
+      "The film's US copyright term has expired, but we have no watch link to offer. A title search of Internet Archive on 2026-12-31 showed no identifiable copy of it. Wikipedia describes it as lost and Silent Era lists its survival as unknown. If footage turns up, check any added music, titles or restoration work separately."
+    ],
+    [
+      "Can I adapt the story into a new film or stage production?",
+      "In the United States, Maugham's 1922 play is in the public domain, so you can adapt it from the published text. In the United Kingdom it stays protected through 2035, and other countries' rules need to be checked individually. Trademark questions have not been researched."
+    ]
+  ]
+}
