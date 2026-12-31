@@ -1,0 +1,118 @@
+{
+  "id": "the-plastic-age-1925",
+  "title": "The Plastic Age",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film released in 1925. The longest US term for a work of that year, 95 years, ran through the end of 2020, so the original film has been in the US public domain since 1 January 2021, whether or not it was renewed. The Cornell chart lists US works published before 1931 as public domain through expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era dates the release to 4 October or 15 December 1925, with both marked uncertain, credits production to B.P. Schulberg Productions, and lists the film as public domain in the USA.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/P/PlasticAge1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so the public-domain status of the images does not extend to music added to later copies. Silent Era reports that the 2001 Film Preservation Associates DVD carries a score compiled and performed by Eric Beheim on synthesizer, and that the 2023 Alpha Video DVD-R is likely accompanied by a soundtrack compiled from preexisting recordings. Treat any audio track as separate material that needs its own clearance.",
+          "source": "Silent Era, home video review",
+          "url": "https://silentera.com/video/plasticAgeHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts Percy Marks's novel The Plastic Age, published in 1924. A 95-year term for a 1924 publication ran through the end of 2019, and the Cornell chart lists US works published before 1931 as public domain through expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Library of Congress scan of a Grosset & Dunlap printing of Percy Marks's novel, dated 1924.",
+          "source": "Internet Archive, Library of Congress copy",
+          "url": "https://archive.org/details/plasticage00mark"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The pages consulted mention no trademark for the title or characters. No trademark register search was carried out, so this is not a clearance.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/P/PlasticAge1925.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Film Preservation Associates issued a DVD edition in 2001, paired with The Show Off (1926), with a score by Eric Beheim. The underlying 1925 images remain free. New material such as that score can be protected.",
+          "source": "Silent Era, home video review",
+          "url": "https://silentera.com/video/plasticAgeHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era reports that the UCLA Film and Television Archive holds a 16mm reduction positive and a 35mm preservation positive.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/P/PlasticAge1925.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952: open the Motion Pictures and Filmstrips renewal listings for January-June and July-December and look for “The Plastic Age”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953: open the Motion Pictures and Filmstrips renewal listings for January-June and July-December and look for “The Plastic Age”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/silent-the-plastic-age",
+      "label": "The Plastic Age (1925), Internet Archive upload, about 73 minutes",
+      "quality": "640x480 MP4 and AVI; source print not stated"
+    }
+  ],
+  "editorial": "The Plastic Age is a 1925 silent picture from B.P. Schulberg Productions, directed by Wesley Ruggles from a scenario by Eve Unsell and Frederica Sagor. It adapts Percy Marks's 1924 novel: Donald Keith plays Hugh Carver, Clara Bow plays Cynthia Day, and Gilbert Roland appears as Carl Peters. For a video essayist, a documentary maker or anyone cutting a Clara Bow sequence, both the original images and the source novel are out of US copyright by expiry of term.\n\nThe trap is the disc or file you copy from. The 2001 Film Preservation Associates DVD has a synthesizer score by Eric Beheim, and Alpha Video's 2023 DVD-R likely uses music compiled from existing recordings. Neither soundtrack becomes free just because the 1925 pictures are. Take the images, then supply music you have written or licensed. Picture quality also needs checking: Silent Era's review says the 2001 disc appears to have been transferred from a 16mm reduction print that is soft, even blurry.",
+  "faq": [
+    [
+      "Can I reuse footage of Clara Bow from The Plastic Age in my own video?",
+      "The original 1925 images are in the US public domain because their term has expired. Leave off any soundtrack from a modern copy unless you have cleared it, and do not assume that new material added to a later edition is free. This answer covers US copyright only."
+    ],
+    [
+      "Can I adapt the story or remake the film?",
+      "Percy Marks's 1924 novel and the 1925 film are both out of US copyright by term, so you can adapt either. Trademark status has not been searched, and later editions or adaptations may contain their own protected additions."
+    ]
+  ]
+}

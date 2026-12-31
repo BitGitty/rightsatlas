@@ -1,0 +1,112 @@
+{
+  "id": "intermezzo-1939",
+  "title": "Intermezzo",
+  "year": 1939,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1967, July-December renewals: INTERMEZZO, photoplay in eight reels by Selznick International Pictures; original © 10Nov39; renewed 7Nov67 by American Broadcasting Companies, Inc. (PWH, proprietor of a work made for hire); renewal R421795.",
+          "source": "Catalog of Copyright Entries, 1967, Vol. 21, No. 1-2, Parts 12-13",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A US work published from 1931 through 1963 with notice and renewed has a term of 95 years. For this 1939 film that runs through the end of 2034, so it is due to enter the US public domain on 1 January 2035.",
+          "source": "Cornell University Library, copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's copyright was renewed as R421795, and this dossier treats the recorded soundtrack as part of the film. The entry does not mention sound and does not decide the separate status of Heinz Provost's underlying composition.",
+          "source": "Catalog of Copyright Entries, 1967, Parts 12-13",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Provost's Intermezzo was issued as sheet music by Edward Schuberth of New York; the scanned copy is dated 1941, and its catalog record says no copyright page was found. No registration or renewal for the composition was checked, so its own US status is open.",
+          "source": "Internet Archive, Intermezzo: a love story (sheet music)",
+          "url": "https://archive.org/details/intermezzolovest1941prov"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "George O'Neil's screenplay as filmed is covered by the renewed 1939 photoplay.",
+          "source": "Catalog of Copyright Entries, 1967, Parts 12-13",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The film remakes an earlier Swedish version and credits George O'Neil's screenplay as from a screenplay by Gustaf Molander and Gösta Stevens. The US status of that Swedish source was not determined here.",
+          "source": "Turner Classic Movies article on Intermezzo: A Love Story",
+          "url": "https://www.tcm.com/articles/537/intermezzo-a-love-story-1939"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Lorber has issued a Blu-ray with an audio commentary by Kat Ellinger. The review consulted says the transfer would have benefited from a new 2K scan and suspects it traces back to an older DVD. The underlying film is still under copyright whichever copy is used.",
+          "source": "Review of the Kino Lorber Blu-ray, January 2018",
+          "url": "https://nixpixdvdmoviereviewsandmore.blogspot.com/2018/01/intermezzo-love-story-selznick.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967,
+      1968
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1967, Motion Pictures and Filmstrips (Vol. 21, No. 1-2, Parts 12-13): look for INTERMEZZO, R421795, in the July-December renewals",
+        "url": "https://archive.org/details/catalogofc19673211213libr"
+      },
+      {
+        "label": "US Copyright Office Public Records System, for records from 1978 onward (the 1967 renewal is not among them)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/intermezzo-a-love-story-1939-original-trailer-hd-1080p",
+      "label": "Trailer only, not the feature: Intermezzo: A Love Story",
+      "quality": "MP4, 1280x720, about 2 minutes 24 seconds"
+    }
+  ],
+  "editorial": "Intermezzo: A Love Story is David O. Selznick's remake of a Swedish film, directed by Gregory Ratoff from a screenplay by George O'Neil. Leslie Howard plays a married concert violinist, and Ingrid Bergman, in her Hollywood debut, plays Anita Hoffman. Bergman's entrance into American movies and the title piece by Heinz Provost are the obvious draws for a documentary editor or video essayist. Lou Forbes received an Academy Award nomination for the film's score.\n\nThe trap is assuming that a 1939 romance with old sheet music and a Swedish predecessor must have slipped out of copyright. It did not. The catalog gives the photoplay's copyright date as 10 November 1939, and American Broadcasting Companies renewed it on 7 November 1967 as R421795. The film remains protected in the US through 2034. Recording Provost's melody yourself is a separate question from copying the film, and this research did not settle the composition's own status.",
+  "faq": [
+    [
+      "Can I use clips or stills from the 1939 Intermezzo in my own video?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1967 (R421795) and runs through the end of 2034. Without permission from the current rights holder, which this research did not identify, you would need to rely on an exception such as fair use, judged on your particular use."
+    ],
+    [
+      "Can I record the Intermezzo theme myself instead of using the film's soundtrack?",
+      "A new recording avoids copying the film's recorded track, but it still uses Heinz Provost's composition. We did not check that composition's registration or renewal, so confirm its status or obtain a license before releasing your version."
+    ]
+  ]
+}
