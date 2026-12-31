@@ -1,0 +1,103 @@
+{
+  "id": "copper-canyon-1950",
+  "title": "Copper Canyon",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal listing, July-December 1977: 'Copper canyon. © 6Oct50 (in notice: 1949); LP391. Paramount Pictures Corporation (PWH); 30Dec77; R682738.' The neighbouring number R682741 belongs to Madeleine, a different film.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977, vol. 31",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The Cornell chart gives works published 1931-1963 with notice and a renewed copyright a term of 95 years after publication, running to the end of the calendar year. The chart does not address a notice date earlier than publication, as occurs here (1949 in the notice, 1950 registration).",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the sound motion picture renewed as R682738. This entry does not settle the separate rights in any song or musical composition.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Daniele Amfitheatrof. The article also refers to a song titled 'Copper Canyon', whose own registration and renewal were not checked.",
+          "source": "Wikipedia, Copper Canyon (film)",
+          "url": "https://en.wikipedia.org/wiki/Copper_Canyon_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and screenplay as expressed in the film are covered by the film's renewal, R682738.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Screenplay by Jonathan Latimer from a story by Richard English. No separately published novel or play is named as a source, and no separate registration for the story was checked.",
+          "source": "Wikipedia, Copper Canyon (film)",
+          "url": "https://en.wikipedia.org/wiki/Copper_Canyon_(film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Copper Canyon”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Copper Canyon is a 1950 Technicolor Western from Paramount, directed by John Farrow and produced by Mel Epstein. Ray Milland plays Johnny Carter and Hedy Lamarr plays Lisa Roselle, with Macdonald Carey as Deputy Lane Travis. Jonathan Latimer wrote the screenplay from a story by Richard English, Charles Lang photographed it, and Daniele Amfitheatrof is credited with the music. For a creator, the draw is Technicolor footage of Milland and Lamarr in a frontier setting.\n\nThat footage is not free to reuse on the strength of its age. Paramount renewed the copyright on 30 December 1977 as R682738, against original registration LP391 of 6 October 1950. The trap is the date in the film's notice, which the renewal entry records as 1949. A 1949 date on the title card does not mean the copyright lapsed, and a search limited to 1978 renewal filings would miss an entry filed in December 1977. Clear the picture and soundtrack as protected, and check the song called Copper Canyon separately.",
+  "faq": [
+    [
+      "Is Copper Canyon (1950) in the public domain?",
+      "No. The Catalog of Copyright Entries shows Paramount Pictures Corporation renewed it on 30 December 1977 (R682738). A renewed film of this period has a 95-year term, so do not expect it to be free before the mid-2040s."
+    ],
+    [
+      "The copyright notice says 1949. Can I rely on that to treat it as expired?",
+      "No. The renewal entry itself records the 1949 notice date alongside the 6 October 1950 registration, and the renewal was filed. The earlier date may affect which year the 95-year term is counted from, but it does not make the film free now."
+    ]
+  ]
+}

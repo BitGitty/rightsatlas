@@ -1,0 +1,97 @@
+{
+  "id": "dallas-1950",
+  "title": "Dallas",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000004541, dated 19 June 1978, title 'Dallas. By Warner Brothers Pictures, Inc.', type motion picture, claimant Warner Brothers, Inc. (PWH). It is a renewal of LP0000000590, registered 30 December 1950. The record fields were read from the Copyright Office public records data service.",
+          "source": "U.S. Copyright Office public records, RE0000004541",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6902024"
+        },
+        {
+          "type": "registration",
+          "note": "Original motion picture registration: Dallas, Warner Bros. Pictures, 1950, 94 min., sound, color; copyright Warner Bros. Pictures, Inc., 30 December 1950. The number is LP590, matching the number cited in the renewal record.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1951 volume",
+          "url": "https://archive.org/details/catalogofcopyri351213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and renewed has a term of 95 years from publication. For this 1950 film, protection runs through the end of 2045.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Dallas is a sound film with music by Max Steiner. The recorded soundtrack is treated here as part of the renewed motion picture (RE0000004541). Separate registrations for individual musical compositions were not researched.",
+          "source": "U.S. Copyright Office public records, RE0000004541",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6902024"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The story and dialogue as told on screen, from John Twist's screenplay, are covered by the renewed motion picture (RE0000004541). No separate earlier literary source was identified or researched.",
+          "source": "U.S. Copyright Office public records, RE0000004541",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6902024"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Dallas”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Dallas is a Warner Bros. Technicolor western directed by Stuart Heisler from a script by John Twist, produced by Anthony Veiller and released in December 1950. Gary Cooper plays Blayde \"Reb\" Hollister, a former Confederate hunting the carpetbaggers who destroyed his Georgia home. With help from Wild Bill Hickok, Hollister fakes his death and takes on the identity of a federal marshal. Ruth Roman, Steve Cochran, Raymond Massey and Barbara Payton co-star, Ernest Haller photographed it and Max Steiner wrote the music.\n\nFor anyone hoping to reuse its gunfights or Steiner's cues, the answer is no for now. Warner registered the picture on 30 December 1950 as LP590, and Warner Brothers, Inc. renewed it on 19 June 1978 under RE0000004541. That renewal carries protection through the end of 2045. The trap is assuming that a western of this age slipped into the public domain through a missed renewal. This one was renewed, so clips, stills taken from the film and its soundtrack need permission unless an exception such as fair use applies.",
+  "faq": [
+    [
+      "Is the 1950 film Dallas in the public domain?",
+      "No. It was registered on 30 December 1950 (LP590) and renewed on 19 June 1978 (RE0000004541). Its 95-year term runs through the end of 2045, so it is due to enter the US public domain on 1 January 2046."
+    ],
+    [
+      "Can I use Max Steiner's music or a clip from Dallas in my video?",
+      "Not on the basis of public domain. The soundtrack and picture belong to a renewed film, so you need permission from the rights holder or a valid exception such as fair use. A licence for a piece of music on its own may also involve separate rights that were not researched here."
+    ]
+  ]
+}
