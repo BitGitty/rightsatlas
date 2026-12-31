@@ -1,0 +1,109 @@
+{
+  "id": "exodus-1960",
+  "title": "Exodus",
+  "year": 1960,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000385270, motion picture, \"Exodus. By Carlyle-Alpina, S.A.\", registered 9 June 1988. The claimant is United Artists Pictures, Inc., as successor in interest to Carlyle-Alpina, S.A. With a 1960 copyright date and a timely renewal, the 95-year term runs through the end of 2055.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7281243"
+        },
+        {
+          "type": "research_note",
+          "note": "The Cornell chart gives works published in the US from 1931 through 1963 with notice, and renewed, a term of 95 years after the publication date.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Renewal RE0000370298, music, \"Exodus. Main theme from Exodus\" by Ernest Gold, claimant Ernest Gold, registered 4 January 1988. It renews original registration EP0000146158 dated 7 November 1960.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7266621"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "The motion picture itself was renewed separately, as RE0000385270, on 9 June 1988.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7281243"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Leon Uris's novel Exodus, the film's source, was renewed as RE0000277644, claimant Leon Uris, registered 6 January 1986. As a 1958 publication with a renewed copyright, its 95-year term runs through the end of 2053.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7174292"
+        },
+        {
+          "type": "research_note",
+          "note": "The novel was published by Doubleday in 1958. Otto Preminger directed a 1960 film based on it.",
+          "source": "Wikipedia, Exodus (Uris novel)",
+          "url": "https://en.wikipedia.org/wiki/Exodus_(Uris_novel)"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's screenplay is credited to Dalton Trumbo and is based on Leon Uris's 1958 novel.",
+          "source": "Wikipedia, Exodus (1960 film)",
+          "url": "https://en.wikipedia.org/wiki/Exodus_(1960_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1987,
+      1988,
+      1989
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Exodus”, ~1987, 1988, 1989)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Exodus is Otto Preminger's adaptation of Leon Uris's 1958 novel, filmed on location in Israel and Cyprus and released by United Artists on 15 December 1960. Preminger openly hired Dalton Trumbo, who had been blacklisted for more than a decade, to write it, and the film is credited along with Spartacus with ending the Hollywood blacklist. Ernest Gold's score won an Academy Award.\n\nIt is not a public-domain film. United Artists Pictures renewed the picture on 9 June 1988 as successor in interest to Carlyle-Alpina. The trap for anyone hoping to reuse just one piece is that the pieces were protected separately too: Uris renewed the novel in 1986, and Gold renewed the main theme in his own name in 1988. A new recording of the theme still uses Gold's composition, and clearing the film footage does not by itself clear the music or the book.",
+  "faq": [
+    [
+      "Is Exodus (1960) in the public domain in the US?",
+      "No. The film's copyright was renewed in 1988 (RE0000385270), and its term runs through the end of 2055. Uses of the film need permission unless an exception such as fair use applies."
+    ],
+    [
+      "Can I use the Exodus theme if I record it myself?",
+      "Not without a license for the composition. Ernest Gold renewed the main theme (RE0000370298), so making your own recording avoids copying the film's audio but still uses protected music."
+    ]
+  ]
+}
