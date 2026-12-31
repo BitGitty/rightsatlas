@@ -1,0 +1,141 @@
+{
+  "id": "flaming-star-1960",
+  "title": "Flaming Star",
+  "year": 1960,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000395268, \"Flaming star.\", type Motion Pictures, registered 7 September 1988, claimant Twentieth Century Fox Film Corporation (PWH). The 1960 film's copyright was renewed. The record shows no original registration number.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7291164"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office record data for RE0000395268 (title, claimant, date, type) as returned by the public records API.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=flaming%20star&field_type=keyword"
+        },
+        {
+          "type": "term_math",
+          "note": "The film was released in December 1960 and its copyright was renewed. A US work from 1931 to 1963 published with notice and renewed is protected for 95 years from publication, through 31 December 2055.",
+          "source": "Cornell University Library, copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Music in the film is credited to Cyril J. Mockridge and Elvis Presley. The recorded soundtrack of this sound film is treated as sharing the film's renewed status. No separate renewal for Mockridge's underscore was identified.",
+          "source": "Wikipedia (credits only)",
+          "url": "https://en.wikipedia.org/wiki/Flaming_Star"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000414556, song \"Flaming star\", words Sid Wayne, music Sherman Edwards. Renewed 3 January 1989 by Sid Wayne; original registration EU0000653740 of 10 January 1961.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7310297"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000415011, the same song. Renewed 3 January 1989 by Ingrid Edwards, Valerie Edwards and Keith E. Edwards; original registration EP0000150664 of 4 April 1961.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7310752"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000288402, \"Flaming lance. By Clair Huffaker.\", the source novel. Renewed 25 February 1986 by Huffaker as author; original registration A00000356786 of 30 September 1958.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7184903"
+        },
+        {
+          "type": "term_math",
+          "note": "A renewed 1958 US work published with notice is protected for 95 years from publication, through 31 December 2053. The screenplay is credited to Huffaker and Nunnally Johnson.",
+          "source": "Cornell University Library, copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "ELVIS PRESLEY, Reg. 2937854, is a live registration owned by ABG EPE IP LLC. The goods checked on this registration are handbags, not films. Other registrations for video or entertainment goods were not checked.",
+          "source": "USPTO TSDR",
+          "url": "https://tsdr.uspto.gov/statusview/rn2937854"
+        },
+        {
+          "type": "research_note",
+          "note": "The 20TH CENTURY FOX design mark, Reg. 1465225, is live, owned by Fox Media LLC, and covers cinematographic films and film production and distribution. It matters if a reuse keeps the studio logo. No mark in the title Flaming Star was identified.",
+          "source": "USPTO TSDR",
+          "url": "https://tsdr.uspto.gov/statusview/sn73616360"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A Twilight Time Blu-ray limited to 3,000 copies carries an isolated score track, an audio commentary by Lem Dobbs and Nick Redman, trailers and a booklet essay by Julie Kirgo. The review does not describe a new restoration.",
+          "source": "Elvis Australia, Blu-ray review",
+          "url": "https://www.elvis.com.au/presley/reviews/review-elvis-presley-flaming-star-blu-ray.shtml"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1987,
+      1988,
+      1989
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Flaming Star”, ~1987, 1988, 1989)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/trailer-for-flaming-star",
+      "label": "Theatrical trailer only, not the feature (Internet Archive)",
+      "quality": "854x480 MP4, 2:28"
+    }
+  ],
+  "editorial": "Flaming Star is a 1960 20th Century Fox Western directed by Don Siegel, with Elvis Presley, Barbara Eden, Dolores del Río, Steve Forrest and John McIntire. Clair Huffaker and Nunnally Johnson wrote it from Huffaker's 1958 novel Flaming Lance, and it was shot partly in Utah, including Skull Valley. For an editor or essayist the draw is Presley in a dramatic Western: the studio wanted four songs, and Presley asked for two of them to be removed.\n\nThe film is not in the US public domain. Fox renewed it in September 1988, which keeps the picture protected through 2055. The trap is that clearing Fox does not clear everything around it. Huffaker renewed the novel in Huffaker's own name in 1986, and the title song by Sid Wayne and Sherman Edwards was renewed in 1989 by Wayne and by members of the Edwards family. A remake, stage version or soundtrack reuse has to account for those claims separately, and the trailer on the Internet Archive is no license to use the feature.",
+  "faq": [
+    [
+      "Can I upload or re-release Flaming Star because it is from 1960?",
+      "No. Some films of that period lapsed because nobody renewed them, but this one was renewed by Twentieth Century Fox Film Corporation as RE0000395268. Under the 95-year term it stays protected through 31 December 2055, so reuse needs permission from the current rights holder or a defense such as fair use."
+    ],
+    [
+      "Can I use the song \"Flaming Star\" or adapt the novel instead?",
+      "Not freely. The song by Sid Wayne and Sherman Edwards and Clair Huffaker's novel Flaming Lance each have their own renewal records. Permission for the film should not be assumed to cover either of them, and using a particular Presley recording also involves rights in that recording."
+    ]
+  ]
+}
