@@ -1,0 +1,113 @@
+{
+  "id": "pollyanna-1960",
+  "title": "Pollyanna",
+  "year": 1960,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000370895, dated 11 January 1988, for the motion picture 'Pollyanna. By Walt Disney Productions.' It renews original registration LP0000016180, dated 16 March 1960. Claimant: the Walt Disney Company (PWH). The record data was read through the Copyright Office public records API; the linked record page needs JavaScript to display.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager/7267218"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed has a term of 95 years from publication, running to the end of the calendar year. For this 1960 film that means protection through 31 December 2055.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The recorded soundtrack, with Paul Smith's music, is part of the motion picture renewed as RE0000370895 and is treated here as sharing the film's status. Separate rights in individual compositions or recordings were not researched.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager/7267218"
+        },
+        {
+          "type": "research_note",
+          "note": "Paul Smith is credited with the film's music.",
+          "source": "Wikipedia, Pollyanna (1960 film)",
+          "url": "https://en.wikipedia.org/wiki/Pollyanna_(1960_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Eleanor H. Porter's source novel 'Pollyanna' was published in 1913. Works published before 1931 are in the US public domain by expiry of term. This covers the novel, not the new material in Disney's 1960 adaptation.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg hosts Porter's novel, gives its publication year as 1913 and marks it public domain in the USA.",
+          "source": "Project Gutenberg eBook 1450",
+          "url": "https://www.gutenberg.org/ebooks/1450"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark database search was carried out for 'Pollyanna', so no conclusion is drawn about active marks. Copyright expiry of the novel does not by itself settle trademark questions.",
+          "source": "RightsAtlas research",
+          "url": "https://www.gutenberg.org/ebooks/1450"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No specific restoration or restored home video edition of this film was researched or confirmed. The film itself remains protected, whichever copy is used.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager/7267218"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1987,
+      1988,
+      1989
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Pollyanna”, ~1987, 1988, 1989)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Walt Disney Productions' Pollyanna, written and directed by David Swift and released in May 1960, adapts Eleanor H. Porter's 1913 novel with Hayley Mills in the title role, alongside Jane Wyman, Karl Malden and Richard Egan, and music by Paul Smith. The film was registered on 16 March 1960 as LP0000016180, and the Walt Disney Company renewed it on 11 January 1988 as RE0000370895. The picture and its soundtrack are not free to reuse; on a 95-year term, protection runs through the end of 2055.\n\nThe trap is the gap between the book and the movie. A creator can work from Porter's 1913 text, including its orphaned heroine and her habit of finding something to be glad about, because the novel's US copyright has expired. That does not open up Swift's screenplay, the performances, or anything the Disney film added to the story. Build from the novel itself, check any plot turn or line of dialogue against the book before using it, and do not take a copy of the 1960 film found online as a sign that it is free.",
+  "faq": [
+    [
+      "Can I use clips from Disney's 1960 Pollyanna in my video?",
+      "Not on public domain grounds. The film's copyright was renewed in 1988 (RE0000370895) and it remains protected through the end of 2055. You would need permission from the rights holder or a use that qualifies as fair use, which is judged case by case."
+    ],
+    [
+      "Can I write or film my own Pollyanna?",
+      "You can adapt Eleanor H. Porter's 1913 novel, which is in the US public domain. Take nothing that originates in the 1960 Disney film, such as its new scenes, dialogue, designs or music. Trademark rights in the name were not researched here, so check them before using it to brand a product."
+    ]
+  ]
+}

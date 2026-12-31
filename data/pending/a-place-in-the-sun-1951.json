@@ -1,0 +1,116 @@
+{
+  "id": "a-place-in-the-sun-1951",
+  "title": "A Place in the Sun",
+  "year": 1951,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000025389, dated 1979-04-05, type Motion Pictures, title \"A Place in the sun.\", claimant Paramount Pictures Corporation (PWH). The record marks it as the renewal of original registration LP0000001149, which it dates 1951-09-02.",
+          "source": "U.S. Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6922872"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed is protected for 95 years from publication. For this 1951 film, the term runs through 2046, with public-domain entry on 1 January 2047.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The recorded soundtrack is part of the renewed motion picture and shares its status.",
+          "source": "U.S. Copyright Office, renewal RE0000025389",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6922872"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "Separate music renewal RE0000012960, dated 1979-01-03: \"A Place in the sun. From A Place in the sun.\", words by Jay Livingston and Ray Evans, music by Franz Waxman, claimant Paramount Music Corporation (PWH). It renews EP0000055665, dated 1951-06-20.",
+          "source": "U.S. Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6910443"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Theodore Dreiser's novel An American Tragedy, published in 1925, entered the US public domain on 1 January 2021. This covers the novel, not the new material in the 1951 film's adaptation.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2021",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2021/"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is credited as based on Dreiser's 1925 novel and Patrick Kearney's 1926 stage play of the same name, with a screenplay by Michael Wilson and Harry Brown.",
+          "source": "Wikipedia, A Place in the Sun (1951 film)",
+          "url": "https://en.wikipedia.org/wiki/A_Place_in_the_Sun_(1951_film)"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "The film's own adaptation, as embodied in the motion picture, is covered by the renewed film copyright.",
+          "source": "U.S. Copyright Office, renewal RE0000025389",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6922872"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Paramount's 2021 Paramount Presents Blu-ray was remastered from a 4K film transfer and adds a new Filmmaker Focus with Leonard Maltin, alongside previously released bonus material. The underlying film remains under copyright; this layer status does not make any of the film's images free. Ripping a copy-protected disc can violate 17 U.S.C. 1201.",
+          "source": "DiscDish, 23 August 2021",
+          "url": "https://discdish.com/2021/08/23/53413"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1978,
+      1979,
+      1980
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “A Place in the Sun”, ~1978, 1979, 1980)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "A Place in the Sun is George Stevens's 1951 Paramount drama with Montgomery Clift, Elizabeth Taylor and Shelley Winters, adapted by Michael Wilson and Harry Brown from Theodore Dreiser's An American Tragedy and Patrick Kearney's stage version. It won six Academy Awards, including for Stevens's direction, the screenplay and Franz Waxman's score. That makes it tempting material for video essays, remixes and new adaptations, but the film is still under copyright: Paramount renewed it on 5 April 1979 as RE0000025389, and its term runs through 2046.\n\nThe trap is that Dreiser's 1925 novel is free while Stevens's film of it is not. You can build a new work from the novel's text, but do not take dialogue, scenes, images or music that originate in the film. Paramount Music Corporation also filed its own 1979 renewal for a song from the picture by Jay Livingston, Ray Evans and Waxman, so the music needs separate clearance attention.",
+  "faq": [
+    [
+      "Is A Place in the Sun (1951) in the public domain?",
+      "No. Paramount Pictures renewed the motion picture copyright in 1979 (RE0000025389). Under the 95-year term, it is due to enter the US public domain on 1 January 2047."
+    ],
+    [
+      "Can I make my own adaptation of An American Tragedy?",
+      "Yes, from Dreiser's 1925 novel, which is in the US public domain. Work from the novel itself and leave out anything first introduced by the 1951 film. This dossier does not clear the text of Patrick Kearney's 1926 play."
+    ]
+  ]
+}
