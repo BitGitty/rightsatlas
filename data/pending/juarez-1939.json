@@ -1,0 +1,105 @@
+{
+  "id": "juarez-1939",
+  "title": "Juarez",
+  "year": 1939,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal section of the Catalog of Copyright Entries, Motion Pictures and Filmstrips, January-June 1967: 'JUAREZ, a photoplay in thirteen reels by Warner Bros. Pictures. © 10Jun39; LP8903. United Artists Television, Inc. (PWH); 3May67; R408954.' This is the 1939 Warner feature, and its copyright was renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, vol. 21 (1967)",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "For works published from 1931 through 1963 with notice and a renewed copyright, the term is 95 years after publication, running to the end of the calendar year. For this 1939 registration, protection runs through 31 December 2034.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The soundtrack is part of the 1939 photoplay renewed as R408954, so the recorded music on the film's track is not free to reuse. This entry covers the film; no separate registration or renewal for the music itself was checked.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1967",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Erich Wolfgang Korngold wrote the film's score.",
+          "source": "Wikipedia, Juarez (film)",
+          "url": "https://en.wikipedia.org/wiki/Juarez_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film draws on Franz Werfel's play Juarez and Maximilian and Bertita Harding's 1934 book The Phantom Crown. The screenplay is credited to Aeneas MacKenzie, John Huston and Wolfgang Reinhardt. The film's own dramatization falls under its renewed copyright.",
+          "source": "Wikipedia, Juarez (film)",
+          "url": "https://en.wikipedia.org/wiki/Juarez_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Open Library lists first publication of Werfel's Juarez und Maximilian in German in 1924 and of the English Juarez and Maximilian in 1926. Publications from those years are now past their US term.",
+          "source": "Open Library",
+          "url": "https://openlibrary.org/search.json?q=juarez+maximilian+werfel"
+        },
+        {
+          "type": "research_note",
+          "note": "Harding's The Phantom Crown was published by Bobbs-Merrill in 1934. Whether its copyright was renewed has not been established, so do not treat the book as free.",
+          "source": "Open Library",
+          "url": "https://openlibrary.org/books/OL6312891M/Phantom_crown"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967,
+      1968
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1967 (archive.org): see the January-June Renewal Registrations for JUAREZ, R408954",
+        "url": "https://archive.org/details/catalogofc19673211213libr"
+      },
+      {
+        "label": "US Copyright Office Public Records System (registrations and recorded documents from 1978 onward; not for finding the 1967 renewal)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Juarez is Warner Bros.' 1939 account of the struggle between Benito Juárez and the Habsburg emperor Maximilian, directed by William Dieterle and produced by Hal B. Wallis. Paul Muni plays Juárez, Bette Davis plays Carlota, Brian Aherne plays Maximilian, Claude Rains plays Napoléon III and John Garfield plays Porfirio Díaz. It opened in New York on April 24, 1939. For an essayist or documentary maker, it shows how a Hollywood studio staged nineteenth-century Mexican politics, with sets designed by Anton Grot and a score by Erich Wolfgang Korngold.\n\nThe footage is not free. Warner's registration LP8903, dated 10 June 1939, was renewed on 3 May 1967 by United Artists Television as R408954, which keeps the film protected in the US through the end of 2034. The claimant was not Warner: Warner's older feature library had been sold in 1956 to the company that became Associated Artists Productions, which United Artists acquired in 1958, and the library later passed to Turner. The trap for a reuser is to treat the history as if it freed the movie. You can dramatize Juárez, Maximilian and Carlota yourself, but copying this film's scenes, dialogue or soundtrack needs permission or a defense such as fair use.",
+  "faq": [
+    [
+      "Can I use clips from Juarez (1939) in my video?",
+      "Not as public domain material. The film's copyright was renewed in 1967 (R408954) and runs through the end of 2034 in the US. You need a license from the rights holder or a use that qualifies as fair use. A copy being posted online does not change that."
+    ],
+    [
+      "Can I make my own work about Juárez and Maximilian?",
+      "Yes, from the historical events and your own research. Franz Werfel's play, listed as published in German in 1924 and in English in 1926, is old enough to be past its US term. Do not copy material original to the 1939 film, and do not assume Bertita Harding's 1934 book The Phantom Crown is free, because its renewal status has not been established here."
+    ]
+  ]
+}

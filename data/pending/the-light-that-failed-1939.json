@@ -1,0 +1,89 @@
+{
+  "id": "the-light-that-failed-1939",
+  "title": "The Light That Failed",
+  "year": 1939,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1967: THE LIGHT THAT FAILED, 10 reels, Paramount Pictures; original © 9 Feb 1940, LP9412; renewed 15 Feb 1967 by Emka, division of Universal City Studios, Inc. (PWH), R404511 (the OCR text renders the number as R4O4511). The term runs 95 years from 1940, through the end of 2035.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, 1967",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's recorded track is treated as sharing the status of the renewed motion picture (LP9412, renewal R404511). No separate registration or renewal for the musical compositions was searched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1967",
+          "url": "https://archive.org/details/catalogofc19673211213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's credits as listed here read “Music by Victor Young”.",
+          "source": "Wikipedia, The Light That Failed (1939 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Light_That_Failed_(1939_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Rudyard Kipling's novel The Light That Failed was in print by 1891, before 1931, so its US copyright has expired. This covers the novel only, not the screenplay or other material new to the 1939 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scanned edition of the novel, catalogued with the date 1891.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/lightthatfaile00kipl"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967,
+      1968
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1967 — search the text for “LIGHT THAT FAILED” to find the renewal (R404511)",
+        "url": "https://archive.org/details/catalogofc19673211213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "William A. Wellman produced and directed this Paramount version of Rudyard Kipling's novel from a screenplay by Robert Carson. Ronald Colman plays Dick Heldar, a painter who is going blind, with Walter Huston as Torpenhow, Ida Lupino as Bessie Broke and Muriel Angelus as Maisie. Outdoor scenes were shot in White Rock Canyon in New Mexico, and the film opened in New York in December 1939.\n\nThe trap is the date. The film is usually listed as 1939, but its original copyright date is 9 February 1940 (LP9412), and Emka, a division of Universal City Studios, renewed it on 15 February 1967 (R404511). The picture and its recorded track remain protected through 2035 and are due to enter the US public domain on 1 January 2036. Kipling's novel is already free, so a new adaptation can work from the book, but it cannot borrow the film's footage, sound or newly written dialogue and scenes without permission.",
+  "faq": [
+    [
+      "Can I use clips from The Light That Failed (1939) in my own project?",
+      "Not as public domain material. The film's copyright was renewed in 1967 (R404511) and runs through the end of 2035, so reuse needs permission from the rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I make my own version of the story?",
+      "Yes, if you work from Kipling's novel, which is in the US public domain. Do not copy dialogue, scenes or other material that first appears in the 1939 film."
+    ]
+  ]
+}
