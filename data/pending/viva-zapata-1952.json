@@ -1,0 +1,109 @@
+{
+  "id": "viva-zapata-1952",
+  "title": "Viva Zapata!",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000057213, dated 14 March 1980, for the motion picture \"Viva Zapata!\". It renews original registration LP0000001623 of 7 February 1952. Claimant: Twentieth Century-Fox Film Corporation (PWH).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6954689"
+        },
+        {
+          "type": "research_note",
+          "note": "Works published from 1931 through 1963 with notice and renewed have a term of 95 years from publication. For a 1952 film that runs through the end of 2047.",
+          "source": "Cornell University Library, copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The recorded soundtrack is part of the sound motion picture renewed as RE0000057213, so the score as heard in the film is not free to reuse.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6954689"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's music is credited to Alex North.",
+          "source": "Wikipedia (background)",
+          "url": "https://en.wikipedia.org/wiki/Viva_Zapata!"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "John Steinbeck's screenplay as filmed is embodied in the renewed motion picture RE0000057213. Historical facts about Emiliano Zapata are not protected by that registration.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6954689"
+        },
+        {
+          "type": "research_note",
+          "note": "Steinbeck is described as having used Edgcumb Pinchon's 1941 book Zapata the Unconquerable as a guide for the screenplay.",
+          "source": "Wikipedia (background)",
+          "url": "https://en.wikipedia.org/wiki/Viva_Zapata!"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office card catalog records show 1941 registrations (A 152357, A 153882) for Edgcumb Pinchon's \"Zapata: The Unconquerable\". The book's renewal status has not been established here, so do not assume the book is free.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=Zapata%20the%20Unconquerable&page_number=1&records_per_page=50"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Viva Zapata!”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Viva Zapata! is a 1952 biographical Western that Elia Kazan directed from a John Steinbeck screenplay, with Darryl F. Zanuck producing and 20th Century-Fox distributing. Marlon Brando plays Emiliano Zapata, Jean Peters plays Josefa, and Anthony Quinn won the Best Supporting Actor Oscar as Eufemio Zapata. A documentary maker or video essayist might want it for its portrayal of the Mexican revolutionary, for Brando's performance, or for Alex North's music.\n\nNone of that footage is free yet. The film was registered on 7 February 1952 (LP0000001623) and renewed by Twentieth Century-Fox on 14 March 1980 (RE0000057213), which carries US protection through the end of 2047. The trap is online availability: a full-length copy has been uploaded to the Internet Archive with a Public Domain Mark. That label was attached to an upload and does not undo the renewal on record.",
+  "faq": [
+    [
+      "Can I use clips from Viva Zapata! because I found it on the Internet Archive marked as public domain?",
+      "No, not on the strength of that mark. The Copyright Office records show the film's copyright was renewed in 1980 (RE0000057213), and its US term runs through 2047. Reuse needs permission from the current rights holder or a use that qualifies under an exception such as fair use."
+    ],
+    [
+      "Can I make my own work about Emiliano Zapata?",
+      "Yes, you can work from the historical facts of Zapata's life, which copyright does not protect. Do not copy Steinbeck's dialogue, scenes or invented details, or North's music. Edgcumb Pinchon's 1941 book, described as a guide for the screenplay, has its own copyright question that has not been settled here."
+    ]
+  ]
+}

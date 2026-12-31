@@ -1,0 +1,109 @@
+{
+  "id": "don-t-bother-to-knock-1952",
+  "title": "Don't Bother to Knock",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000057892, dated 1980-06-30, renews LP0000001928 (dated 1952-07-25) for \"Don't bother to knock; motion picture photoplay\". Claimant: Twentieth Century-Fox Film Corporation (PWH).",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6955368"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice in 1931-1963 and renewed has a term of 95 years from publication, running to the end of the calendar year. Counting from 1952, the film's term runs through 2047.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's recorded soundtrack is treated as sharing the renewed film's status. Music is credited to Lionel Newman. No separate search was made for individual musical compositions used in the film.",
+          "source": "Wikipedia, Don't Bother to Knock",
+          "url": "https://en.wikipedia.org/wiki/Don%27t_Bother_to_Knock"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film adapts Charlotte Armstrong's Mischief. The Catalog of Copyright Entries, Books and Pamphlets, July-December 1977, as transcribed on Wikisource, shows R682909 (27 Dec 1977, claimant Jeremy B. Lewi) renewing \"Mischief. pt. 1\" from Good Housekeeping, April 1950. The author's name is transcribed in that entry as \"Arnstrong\".",
+          "source": "Catalog of Copyright Entries, 1977 July-December book renewals (Wikisource transcription)",
+          "url": "https://en.wikisource.org/wiki/Page:1977_Books_and_Pamphlets_July-Dec.djvu/1899"
+        },
+        {
+          "type": "research_note",
+          "note": "A keyword search for \"Mischief Armstrong\" in the US Copyright Office Public Records System on 2026-12-31 returned 18 results, none of them an RE renewal registration for the book edition or for later parts of Mischief. This was a single query, and no Catalog of Copyright Entries volumes were searched for those renewals, so it does not establish that none exists.",
+          "source": "US Copyright Office Public Records System, keyword search \"Mischief Armstrong\"",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=Mischief%20Armstrong&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "Standard Ebooks gives 1950 as the book's publication year and 1 January 2046 as its US public domain date.",
+          "source": "Standard Ebooks, Mischief by Charlotte Armstrong",
+          "url": "https://standardebooks.org/ebooks/charlotte-armstrong/mischief"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "Recordation V2644P114 (recorded 1991-05-07) covers \"Mischief\" by Charlotte Armstrong, between Jeremy Lewi as trustee of the Jack and Charlotte Lewi Family Trust and Twentieth Century Fox Film Corporation. Its notes include \"Ratification of rights\" and \"Refers to rights for the motion picture Don't bother to knock.\"",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V2644P114&field_type=keyword"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Don't Bother to Knock”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Don't Bother to Knock is a 1952 Twentieth Century-Fox picture directed by Roy Ward Baker and produced by Julian Blaustein, with Daniel Taradash adapting Charlotte Armstrong's Mischief. Richard Widmark plays Jed Towers, Marilyn Monroe plays Nell Forbes and Anne Bancroft plays Lyn Lesley, with Lucien Ballard behind the camera. Anyone building a Monroe retrospective, a video essay on her work or a study of Fox's black-and-white films has good reason to want footage from it.\n\nThe footage is not free. The film's copyright was renewed on 30 June 1980 in Fox's name (RE0000057892), so its US term runs through 2047. The source story is a separate property: part 1 of Mischief as printed in Good Housekeeping was renewed in 1977 with Jeremy B. Lewi as claimant, and in 1991 a document between a Lewi family trust and Fox, referring to rights for this film, was recorded with the Copyright Office. A license for clips should not be assumed to let you remake or re-adapt Armstrong's story.",
+  "faq": [
+    [
+      "Is Don't Bother to Knock (1952) in the public domain?",
+      "No. The film's copyright was renewed in 1980 in the name of Twentieth Century-Fox (RE0000057892, renewing LP0000001928), and the US term runs through the end of 2047. Copying, re-uploading or reusing footage or soundtrack needs permission unless an exception such as fair use applies."
+    ],
+    [
+      "Can I adapt the story instead of using the film?",
+      "Not freely. The film is based on Charlotte Armstrong's Mischief. A 1950 magazine installment of it was renewed in 1977, and Standard Ebooks dates the book's US public domain entry to 1 January 2046. Clear the story rights separately from any film license."
+    ]
+  ]
+}
