@@ -1,0 +1,116 @@
+{
+  "id": "run-silent-run-deep-1958",
+  "title": "Run Silent, Run Deep",
+  "year": 1958,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000318827, class Motion Pictures, registered 6 March 1986: 'Run silent, run deep. By Jeffrey Productions, Inc.' Claimant: United Artists Corporation as successor in interest to Jeffrey Productions, Inc. (PWH). Read from the Copyright Office public records data (record voyager_7215276). The record identifies the original registration as LP0000010310, dated 27 March 1958.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7215276"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works published 1931 through 1963 with notice and renewed a term of 95 years after publication. For a 1958 film that runs through 2053, with public domain entry on 1 January 2054.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Franz Waxman's music is heard on the film's recorded soundtrack, which shares the status of the renewed motion picture (RE0000318827). Separate registrations for the music as a composition were not researched.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7215276"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the music to Franz Waxman.",
+          "source": "Turner Classic Movies article",
+          "url": "https://www.tcm.com/articles/25880/run-silent-run-deep"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000163703, registered 30 March 1983: 'Run silent, run deep. By Edward L. Beach.' Claimant: Edward L. Beach (A). This is the renewal for the source novel (record voyager_7061179).",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7061179"
+        },
+        {
+          "type": "research_note",
+          "note": "The novel by Edward L. Beach Jr. was published in 1955 by Henry Holt. A renewed 1955 work has a 95-year term, running through 2050.",
+          "source": "Wikipedia, Run Silent, Run Deep (novel)",
+          "url": "https://en.wikipedia.org/wiki/Run_Silent,_Run_Deep"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino Lorber's KL Studio Classics Blu-ray adds a new audio commentary by Steve Mitchell and Steven Jay Rubin. The review does not report a 4K restoration. The underlying film is still under copyright in any case.",
+          "source": "The Movie Isle, Blu-ray review, 6 February 2024",
+          "url": "https://themovieisle.com/2024/02/06/blu-ray-review-kino-lorbers-run-silent-run-deep-kl-studio-classics/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1985,
+      1986,
+      1987
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Run Silent, Run Deep”, ~1985, 1986, 1987)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Internet Archive search for Catalog of Copyright Entries motion picture volumes",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/RunSilentRunDeepTrailer",
+      "label": "Trailer only (Internet Archive; the uploader's public domain mark is not verified here)",
+      "quality": "848x480, about 3 minutes"
+    }
+  ],
+  "editorial": "Run Silent, Run Deep is Robert Wise's black-and-white submarine drama, with Clark Gable as Commander Richardson and Burt Lancaster as Lieutenant Bledsoe, the second-in-command who takes control of the boat after Richardson is badly injured. John Gay wrote the screenplay from Edward L. Beach's novel, Franz Waxman wrote the music, and United Artists distributed it in 1958. According to Turner Classic Movies, its official premiere was held on 1 April 1958 aboard the submarine USS Perch, before an invited audience of senior Navy officers.\n\nThe trap is assuming that an old film registered under the name of Jeffrey Productions must have slipped out of copyright. It did not: United Artists, as Jeffrey's successor, renewed the picture on 6 March 1986. Beach had separately renewed the novel in 1983. Uploads of the film on the Internet Archive, including one described as colorized with AI, do not change either renewal. Treat the footage, the soundtrack and the story as protected, and clear both the film and the underlying novel rights before building on them.",
+  "faq": [
+    [
+      "Can I use clips from Run Silent, Run Deep because it is from 1958?",
+      "Not on public domain grounds. The film's copyright was renewed in 1986 (RE0000318827), and its 95-year term runs through 2053. Reuse needs permission from the current rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Is Edward L. Beach's novel free to adapt instead?",
+      "No. Beach renewed the 1955 novel in 1983 (RE0000163703), so it remains protected through 2050. A new adaptation needs a license for the book, and it should not borrow material that is original to the 1958 film without clearing that too."
+    ]
+  ]
+}

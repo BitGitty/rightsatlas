@@ -1,0 +1,121 @@
+{
+  "id": "the-golden-chance-1915",
+  "title": "The Golden Chance",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film dates from 1915-1916; Silent Era records its copyright as 24 January 1916. US works first published before 1931 are in the public domain through expiry of copyright.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists the copyright as 24 January 1916 by Jesse L. Lasky Feature Play Company, Incorporated, LU7488. This number was not checked against the Catalog of Copyright Entries itself.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/G/GoldenChance1916.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2005 DVD from Film Preservation Associates, distributed by Image Entertainment, has a music score compiled and arranged by Rodney Sauer and performed by the Mont Alto Motion Picture Orchestra. That modern recording is separate from the public-domain picture and should be treated as protected.",
+          "source": "Silent Era, home video listing",
+          "url": "https://silentera.com/video/goldenChanceHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The scenario is credited to Jeanie Macpherson and Cecil B. DeMille, and the pages consulted name no earlier play or novel. The story as filmed in 1915-1916 falls within the expired term for works published before 1931.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the scenario to Jeanie Macpherson and Cecil B. DeMille.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/G/GoldenChance1916.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out. No active mark for the title or its characters is known from the pages consulted."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "George Eastman Museum states that full restoration of The Golden Chance was completed in 2001, in the context of returning the color tinting of the nitrate prints to new 35mm prints.",
+          "source": "George Eastman Museum",
+          "url": "https://www.eastman.org/node/4858"
+        },
+        {
+          "type": "research_note",
+          "note": "The 2005 DVD edition, mastered from a 35mm preservation negative with tinted and black-and-white footage, adds a Rodney Sauer score performed by the Mont Alto Motion Picture Orchestra. That added material is the part to clear.",
+          "source": "Silent Era, home video listing",
+          "url": "https://silentera.com/video/goldenChanceHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1942,
+      1943,
+      1944
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Dramatic Compositions and Motion Pictures, 1942 (check the motion picture renewal lists for “The Golden Chance”)",
+        "url": "https://archive.org/details/catalogofcopyrig15libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Dramatic Compositions and Motion Pictures, 1943 (check the motion picture renewal lists)",
+        "url": "https://archive.org/details/catalogofcopyrig161libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Dramatic Compositions and Motion Pictures, 1944 (check the motion picture renewal lists)",
+        "url": "https://archive.org/details/catalogofcopyrig171libr"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/the-golden-chance-1915",
+      "label": "The Golden Chance (1915), directed by Cecil B. DeMille, about 73 minutes (Internet Archive)",
+      "quality": "720x480 user upload; source edition and soundtrack not identified, so do not reuse its audio without checking"
+    }
+  ],
+  "editorial": "The Golden Chance is a Jesse L. Lasky Feature Play Company drama directed by Cecil B. DeMille, who wrote the scenario with Jeanie Macpherson. Cleo Ridgely plays Mary Denby, who takes work as a seamstress while her husband drinks away the family income, and Wallace Reid plays Roger Manning. DeMille shot it at night while making The Cheat by day, with Alvin Wyckoff photographing and Paramount distributing. The DeMille website puts its cost at $18,710.81 and its gross at $83,504.03. DeMille remade it in 1921 as Forbidden Fruit.\n\nFor a reuser, the 1915-1916 picture and its story are free because their US term has run out, whatever happened at renewal time. The trap is the music. The 2005 Image Entertainment DVD carries a score arranged by Rodney Sauer and played by the Mont Alto Motion Picture Orchestra, and lifting that edition's soundtrack along with the images takes a modern recording that the film's age does not release. Cut from the picture alone and supply your own music. Trademark status has not been searched.",
+  "faq": [
+    [
+      "Can I use footage from The Golden Chance in my own project?",
+      "Yes, the original picture is in the US public domain by expiry of term. That does not extend to a modern score or other new material on a particular copy, so strip the audio unless you have cleared it. Separately, 17 U.S.C. 1201 bars circumventing access controls on copyright-protected works, so take care with a copy-protected disc that also carries protected material."
+    ],
+    [
+      "Why do sources give both 1915 and 1916 for this film?",
+      "It is widely dated 1915, but the release dates reported for it range from 30 December 1915 to 31 January 1916, and Silent Era records the copyright as 24 January 1916. The difference does not change the result for the picture: either year is long past the US term."
+    ]
+  ]
+}
