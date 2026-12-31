@@ -1,0 +1,106 @@
+{
+  "id": "an-american-tragedy-1931",
+  "title": "An American Tragedy",
+  "year": 1931,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1958, July-December renewals: AN AMERICAN TRAGEDY, a photoplay in ten reels by Paramount Publix Corp., registered 22 August 1931 (L2422); renewed 18 December 1958 by Emka, Ltd. as proprietor of a work made for hire (R227024).",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "A US work from 1931 published with notice and renewed has a term of 95 years after publication, running to the end of the calendar year. For this film that is 31 December 2026, so on that date it is still protected. The status changes on 1 January 2027.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's Public Domain Day 2027 page states that works from 1931 enter the US public domain on 1 January 2027.",
+          "source": "Duke Center for the Study of the Public Domain",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's recorded track is treated here as sharing the status of the renewed 1931 photoplay (R227024), protected through 31 December 2026. Any separately published or registered music used in the track was not researched and needs its own check.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is based on Theodore Dreiser's novel An American Tragedy, published in 1925. The novel entered the US public domain on 1 January 2021. This covers the novel only, not material first added by the 1931 film or by later adaptations.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2021",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2021/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Indicator (Powerhouse Films) lists a region B limited edition Blu-ray with a release date of 18 December 2023, using a 2019 restoration from a 4K scan. Its extras include a 2023 audio commentary by Josh Nelson and 2023 video pieces by Tony Rayns and Tag Gallagher. It also has new and improved English subtitles for the deaf and hard of hearing.",
+          "source": "Powerhouse Films product page",
+          "url": "https://www.powerhousefilms.co.uk/products/an-american-tragedy-le"
+        },
+        {
+          "type": "research_note",
+          "note": "Under 17 U.S.C. 103(b), copyright in a derivative work or compilation extends only to the material its author contributed. It does not give exclusive rights in the preexisting material or extend that material's protection.",
+          "source": "17 U.S.C. § 103, Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/103"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1958,
+      1959,
+      1960
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1958 (archive.org): see the July-December renewals for R227024",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
+      },
+      {
+        "label": "US Copyright Office Public Records System",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Josef von Sternberg directed this Paramount version of Theodore Dreiser's 1925 novel, with Phillips Holmes, Sylvia Sidney and Frances Dee. Sergei Eisenstein had earlier been hired to film the adaptation. Dreiser objected that Sternberg's version outraged the book, sued Paramount to stop its release, and did not succeed. For a creator working on adaptation, authorial control or the background to A Place in the Sun (1951), it is a concrete case of one novel pulled between author and studio.\n\nThe trap is timing. Paramount Publix registered the film in August 1931, and Emka, Ltd., a company MCA set up in 1958 in connection with its deal for older Paramount sound films, renewed it that December. On 31 December 2026 the picture is still protected. That 95-year term ends with 2026, so the 1931 film enters the US public domain on 1 January 2027. Dreiser's novel has been free in the US since 2021. New commentary, video essays and other added material on modern discs do not become free just because the old film does.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1931 film now?",
+      "Not on the strength of public domain as of 31 December 2026: the 1931 copyright was renewed (R227024) and runs through the end of that day. From 1 January 2027 the original film is out of US copyright by term. New material on modern releases can still be protected, separately published music needs its own check, and this answer does not cover other countries."
+    ],
+    [
+      "Can I make my own adaptation of An American Tragedy?",
+      "Yes in the US, if you work from Dreiser's 1925 novel, which has been in the public domain since 1 January 2021. Do not borrow scenes or dialogue original to the 1931 film before 1 January 2027. Do not borrow material original to A Place in the Sun (1951) without checking that film's rights."
+    ]
+  ]
+}

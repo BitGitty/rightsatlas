@@ -1,0 +1,109 @@
+{
+  "id": "les-mis-rables-1935",
+  "title": "Les Misérables",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal R312483, in the January–June 1963 motion picture renewals: \"VICTOR HUGO'S LES MISERABLES, a photo-play in twelve reels by 20th Century Pictures. © 23Apr35; L5492.\" The main entry is under V, with a cross-reference under M: \"MISERABLES. See VICTOR HUGO'S LES MISERABLES.\" The claimant and renewal-date line could not be read in the OCR text. The name index marks the title as a renewal under both Twentieth Century-Fox Film Corp. and 20th Century Pictures, Inc.",
+          "source": "Catalog of Copyright Entries, motion pictures, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration L5492, dated 23 April 1935 (the OCR text misreads the year as 1985), claimant 20th Century Pictures, Inc., New York; 12 reels; screenplay by W. P. Lipscomb, directed by Richard Boleslawski.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1935, Vol. 8",
+          "url": "https://archive.org/details/catalogofcopyrig81libr"
+        },
+        {
+          "type": "research_note",
+          "note": "For works published in the US with notice from 1931 through 1963 and renewed, the term is 95 years from publication, running to the end of the calendar year. For this 1935 film that means protection through 31 December 2030 and US public domain on 1 January 2031.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The listing for the 1935 film carries the notice \"© 1935 Twentieth Century Pictures. Renewed 1963 Twentieth Century Fox Film Corporation. All rights reserved.\"",
+          "source": "Apple TV listing",
+          "url": "https://tv.apple.com/us/movie/les-miserables/umc.cmc.r3b48x0x0ydxsigj7n33ivzm"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal R312483 is for the film and the entry does not mention music. Treat the film's recorded soundtrack as protected along with the picture. No separate registration or renewal for the music was searched.",
+          "source": "Catalog of Copyright Entries, motion pictures, 1963",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Alfred Newman.",
+          "source": "Wikipedia, Les Misérables (1935 film)",
+          "url": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(1935_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Victor Hugo's source novel dates from 1862, and its US term has expired. This covers the novel only, not what the 1935 screenplay added to it.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on Hugo's 1862 novel, with a screenplay by W. P. Lipscomb.",
+          "source": "Wikipedia, Les Misérables (1935 film)",
+          "url": "https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(1935_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1963
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, January–June 1963 motion picture renewals — entry under V, “Victor Hugo's Les Miserables” (R312483); cross-reference under M, “Miserables. See Victor Hugo's Les Miserables”",
+        "url": "https://archive.org/details/catalogofcopyr3171213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1935 — original registration L5492",
+        "url": "https://archive.org/details/catalogofcopyrig81libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Twentieth Century Pictures' Les Misérables, distributed by United Artists and released in April 1935, puts Fredric March opposite Charles Laughton's Inspector Javert. Richard Boleslawski directed from W. P. Lipscomb's screenplay, Darryl F. Zanuck produced, Gregg Toland photographed it and Alfred Newman is credited with the music. The film's copyright was renewed, so its picture, soundtrack and screenplay material are not free to reuse in the US until 1 January 2031.\n\nTo find the renewal in the January–June 1963 Catalog of Copyright Entries, skip L, where the renewal list has no entry for it. The main entry is under V, as \"Victor Hugo's Les Miserables\", and a cross-reference under M reads \"Miserables. See Victor Hugo's Les Miserables\". The renewal is R312483 and points back to the 1935 registration L5492. Hugo's 1862 novel is free to adapt, but that does not release this film's version of it.",
+  "faq": [
+    [
+      "Can I use clips from the 1935 Les Misérables in my own video?",
+      "Not as public-domain material. The film's copyright was renewed (R312483) and runs through the end of 2030 in the US. Use before then needs permission or a legal exception such as fair use."
+    ],
+    [
+      "The novel is public domain, so can I make my own adaptation?",
+      "Yes, you can work from Victor Hugo's original 1862 novel. Do not copy dialogue, scenes or other material that originated in the 1935 screenplay, and check the copyright of any modern translation you work from."
+    ]
+  ]
+}
