@@ -1,0 +1,115 @@
+{
+  "id": "elmer-gantry-1960",
+  "title": "Elmer Gantry",
+  "year": 1960,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office renewal RE0000403599, \"Elmer Gantry\", type Motion Pictures, registered 13 June 1988 by claimant Elmer Gantry Productions (PWH). It renews original registration LP0000016672, dated 29 June 1960.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7299361"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives works from this period that were published with notice and renewed a term of 95 years from publication. Counting from 1960, the film stays protected through 31 December 2055.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "André Previn wrote the music for this sound film. No separate search for a renewal of the music was carried out, and the composition's ownership was not traced.",
+          "source": "Turner Classic Movies",
+          "url": "https://www.tcm.com/articles/218258/elmer-gantry"
+        },
+        {
+          "type": "research_note",
+          "note": "US copyright law defines motion pictures to include any accompanying sounds. The soundtrack as it appears in the film is treated here as covered by the film's renewal, RE0000403599.",
+          "source": "17 U.S.C. § 101, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/101"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records include a 2006 recordation titled \"Lulu's room. From Elmer Gantry /composed by Andre Previn.\" A recordation is a filed document, not a registration or renewal.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6655975"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Sinclair Lewis's source novel was published in 1927. US works published before 1931 are in the public domain by expiry of term, so the novel is free. Richard Brooks's screenplay adaptation, as embodied in the film, is not.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Edition record for the novel: Harcourt, Brace and Company, New York, 1927.",
+          "source": "Open Library",
+          "url": "https://openlibrary.org/books/OL6699378M"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title or character names, so no conclusion is drawn about active marks.",
+          "source": "RightsAtlas research",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7299361"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Il Cinema Ritrovato reports a 4K restoration made in 2025 by Amazon MGM Studios at Motion Picture Imaging from the original 35mm camera and sound negatives. It was not determined whether the restoration adds separately protectable material. The underlying film is in copyright either way.",
+          "source": "Il Cinema Ritrovato",
+          "url": "https://ilcinemaritrovato.it/en/film/elmer-gantry/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1987,
+      1988,
+      1989
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office Public Records System, renewals filed 1978 or later (search “Elmer Gantry” or RE0000403599, registered 13 June 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Richard Brooks wrote and directed Elmer Gantry from Sinclair Lewis's 1927 novel, with Bernard Smith producing for Elmer Gantry Productions. Burt Lancaster plays the title role opposite Jean Simmons, with Arthur Kennedy, Shirley Jones, Dean Jagger and Patti Page in the cast, John Alton behind the camera and music by André Previn. Lancaster, Jones and Brooks's screenplay each won an Academy Award. For anyone making work about revivalist preaching and salesmanship, it is an obvious source of clips and images, but they are not free to take: the copyright registered on 29 June 1960 was renewed in 1988 and runs through 2055.\n\nThe trap is the gap between the book and the movie. Lewis's novel is in the US public domain, so you can adapt, quote or restage it without permission from a rights holder in the book's US copyright. That freedom does not carry over to what Brooks added in turning it into a screenplay, to the dialogue he wrote, to the performances on screen or to Previn's music. Work from the 1927 text, and check any scene or line you remember from the film against the book before using it.",
+  "faq": [
+    [
+      "Can I use clips or stills from Elmer Gantry (1960) without permission?",
+      "Not on public domain grounds. The film's copyright was renewed (RE0000403599) and runs through 31 December 2055. Unless your use qualifies as fair use, you need a license from the current rights holder, which you should confirm through the chain of title."
+    ],
+    [
+      "Can I make my own Elmer Gantry adaptation?",
+      "You can adapt Sinclair Lewis's 1927 novel, which is in the US public domain. Do not borrow plot changes, dialogue, visual staging or music that originate in the 1960 film. This answer covers US copyright only; trademark questions and the law in other countries were not checked."
+    ]
+  ]
+}
