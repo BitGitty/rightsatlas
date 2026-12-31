@@ -1,0 +1,95 @@
+{
+  "id": "the-canterville-ghost-1944",
+  "title": "The Canterville Ghost",
+  "year": 1944,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "THE CANTERVILLE GHOST, a photoplay in 9 reels by Loew's, with an original copyright date of 29 May 1944, was renewed by Metro-Goldwyn-Mayer, Inc. (PWH) on 1 June 1971 as R506846.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1971, Vol. 25, No. 1-2",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright is protected for 95 years after publication, and terms run through the end of the calendar year. Counting from 1944, the term runs through the end of 2039, and the film enters the US public domain on 1 January 2040.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "George Bassman is credited with the music. The recorded track is part of the 1944 sound film, whose copyright was renewed, so it is not free to lift from the picture. No separate registration or renewal for the music as a composition was researched.",
+          "source": "Turner Classic Movies article by Frank Miller",
+          "url": "https://www.tcm.com/articles/36120/the-canterville-ghost"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "J.W. Luce of Boston published an edition of Oscar Wilde's story The Canterville Ghost in book form in 1906. The library record says the story was first published in the Court and Society Review in 1887. US copyright in works published before 1931 has expired. This covers Wilde's text only, not the new material in the 1944 screenplay.",
+          "source": "1906 edition of The Canterville Ghost, scanned at the Internet Archive",
+          "url": "https://archive.org/details/cu31924013571207"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1971
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1971 — see the January–June renewal registrations for R506846",
+        "url": "https://archive.org/details/catalogofc19713251213libr"
+      },
+      {
+        "label": "Internet Archive search for other Motion Pictures volumes of the Catalog of Copyright Entries",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office Public Records System — for 1978 or later records such as assignments; it does not cover this 1971 renewal",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/TheCantervilleGhostTrailer1944",
+      "label": "Trailer for the 1944 film (trailer only, not the feature)",
+      "quality": "Black and white, 720x480, 1:48"
+    }
+  ],
+  "editorial": "MGM's The Canterville Ghost moves Oscar Wilde's ghost story into the Second World War, with American soldiers stationed in the ghost's ancestral home. Charles Laughton plays the ghost, Sir Simon, opposite Robert Young and Margaret O'Brien. Jules Dassin took over direction from Norman Z. McLeod, Edwin Blum wrote the screenplay and George Bassman the music. A creator might want Laughton's cowardly phantom or the collision between GIs and a ghost bound to his family home.\n\nThe trap is that Wilde's story is free while this film of it is not. The picture carries a 29 May 1944 copyright date, and Metro-Goldwyn-Mayer renewed it on 1 June 1971, so the film stays protected in the US through 2039. You can write, stage or shoot your own Canterville Ghost from Wilde's text. You cannot borrow the wartime plot changes, dialogue, footage or soundtrack that MGM's version added without clearing them.",
+  "faq": [
+    [
+      "Is the 1944 film of The Canterville Ghost in the public domain?",
+      "No. Its copyright was renewed in 1971 (R506846), and its US term runs through the end of 2039. Do not reuse footage, stills taken from the picture or its soundtrack on the assumption that they are free."
+    ],
+    [
+      "Can I make my own adaptation of The Canterville Ghost?",
+      "Yes, in the US you can work from Oscar Wilde's original story, which is in the public domain. Take nothing that first appears in MGM's version, such as its wartime American soldiers as written for the 1944 screenplay, its dialogue or its music."
+    ]
+  ]
+}
