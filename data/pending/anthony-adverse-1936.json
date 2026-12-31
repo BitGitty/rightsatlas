@@ -1,0 +1,117 @@
+{
+  "id": "anthony-adverse-1936",
+  "title": "Anthony Adverse",
+  "year": 1936,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "1963 motion picture renewal: 'Anthony Adverse, a photoplay in fifteen reels by Warner Bros. Pictures. © 15Jul36 (OCR reads 15Ju136); LP6465. United Artists Associated, Inc. (PWH); 7Aug63; R320083.'",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, July-December 1963, Renewal Registrations",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice in 1936 and renewed has a 95-year term running to the end of 2031. The film is due to enter the US public domain on 1 January 2032.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's registration LP6465 was renewed as R320083. The entry describes the photoplay and does not list the music separately. No separate search was made for renewals of Erich Wolfgang Korngold's music as written compositions.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, July-December 1963, Renewal Registrations",
+          "url": "https://archive.org/details/catalogofcopyr3171213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The current statutory definition of motion pictures includes any accompanying sounds, so the recorded soundtrack is treated here as part of the film.",
+          "source": "17 U.S.C. § 101 (Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/101"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Hervey Allen's source novel: 'Anthony Adverse. Decorations by Allan McNab. © 26Jun33; A64152. Ann Andrews Allen (W); 29Sep60; R263353.'",
+          "source": "US Copyright Office, Catalog of Copyright Entries renewals, July-December 1960 (Project Gutenberg transcription)",
+          "url": "https://www.gutenberg.org/cache/epub/11822/pg11822-images.html"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed 1933 work has a 95-year term, so this text is due to enter the US public domain on 1 January 2029.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was made for the title or characters.",
+          "source": "No source",
+          "url": null
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No search for restored or remastered releases was made.",
+          "source": "No source",
+          "url": null
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1963
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1963: go to the July-December issue (Number 2), Renewal Registrations section, and find “Anthony Adverse” (R320083)",
+        "url": "https://archive.org/details/catalogofcopyr3171213libr"
+      },
+      {
+        "label": "Copyright renewals, July-December 1960 (Project Gutenberg): search for “Anthony Adverse” to find the novel's renewal (R263353)",
+        "url": "https://www.gutenberg.org/cache/epub/11822/pg11822-images.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/AnthonyAdverseTrailer",
+      "label": "Trailer only, not the feature (about 2 minutes)",
+      "quality": "Black-and-white upload with sound. The page labels it Public Domain Mark 1.0 but gives no basis, and its rights status was not verified"
+    }
+  ],
+  "editorial": "Anthony Adverse is Warner Bros.' 1936 film of Hervey Allen's 1933 historical novel, directed by Mervyn LeRoy, with Fredric March in the title role, Olivia de Havilland as Angela and Claude Rains as Marquis Don Luis. It won four Academy Awards, including Gale Sondergaard for supporting actress and Tony Gaudio for cinematography, and it carries an Erich Wolfgang Korngold score. That makes it a tempting source for anyone working on costume drama, 1930s Hollywood craft or Korngold's film music.\n\nThe film is still under US copyright. United Artists Associated renewed it on 7 August 1963 (R320083), which carries protection through the end of 2031. The trap is assuming that a 1930s title must be free. Allen's novel was renewed separately by Ann Andrews Allen in 1960 and is due to become free on 1 January 2029, three years before the film. From that date the 1933 text can be adapted, but the film's footage, soundtrack and whatever the screenplay added to the book remain protected until the film's own term ends.",
+  "faq": [
+    [
+      "Can I use clips or music from Anthony Adverse (1936) in my own project?",
+      "Not on public domain grounds. The film's copyright was renewed in 1963 and runs through 2031, and this dossier treats the recorded soundtrack as part of the film. Before then you need permission from the current rights holder or a defensible exception such as fair use."
+    ],
+    [
+      "Can I adapt Hervey Allen's novel without licensing the film?",
+      "Not freely yet. The 1933 novel was renewed in 1960 (R263353) and is due to enter the US public domain on 1 January 2029. After that you may work from the original text, but not from material that first appears in the 1936 film."
+    ]
+  ]
+}
