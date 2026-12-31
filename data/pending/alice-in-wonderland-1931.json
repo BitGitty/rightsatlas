@@ -1,0 +1,136 @@
+{
+  "id": "alice-in-wonderland-1931",
+  "title": "Alice in Wonderland",
+  "year": 1931,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "cce_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958 (renewal window for a 1931 work). The archive.org OCR file catalogofcopyrig3121213li_djvu.txt (1,006,960 bytes) was paged through a web fetch tool to its closing library barcode line. No renewal of an Alice title was seen. In the renewal list, ALEXANDER'S RAGTIME BAND is followed by ALL EXCITED. This was a tool-assisted reading of OCR text, not a page-image inspection.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The archive.org OCR file catalogofcopyrig3131213li_djvu.txt (805,501 bytes) was paged through a web fetch tool to its closing library barcode line. No renewal of an Alice title was seen. In the renewal list, ALADDIN'S LAMP is followed by ALL SEALED UP. This was a tool-assisted reading of OCR text, not a page-image inspection.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "The archive.org OCR file catalogofcopyr3141213libr_djvu.txt (918,942 bytes) was paged through a web fetch tool to its closing library barcode line. No renewal of an Alice in Wonderland title was seen. The renewal entries around that position include ALIAS THE PROFESSOR and ALL'S WET THAT ENDS WET. This was a tool-assisted reading of OCR text, not a page-image inspection.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, 1960",
+          "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Original registration check, covering only part of the 1912-1939 cumulative catalog's OCR text: the run of Alice titles shows Paramount's 1933 Alice in Wonderland (LP4386) and no 1931 entry under that title. The rest of the catalog was not searched for other titles or claimant names.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in 1931 with notice and properly renewed has a 95-year term, which runs out at the end of 2026. A renewal missed by this search would therefore not extend protection past 31 December 2026.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia says the film begins with a theme song by Irving Berlin and, without a footnote for this point, identifies it with the music of the 'Alice in Wonderland' dance number in Puttin' on the Ritz (1930), featured in the 1931 release. The recording on this soundtrack has not been compared with that song.",
+          "source": "Wikipedia, Alice in Wonderland (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/Alice_in_Wonderland_(1931_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "The AFI Catalog entry for Puttin' on the Ritz (1930), as surfaced in web search, credits Irving Berlin with a song titled 'Alice in Wonderland'. The AFI page itself refused a direct fetch. The song's publication and rights status have not been checked.",
+          "source": "AFI Catalog, Puttin' on the Ritz (1930)",
+          "url": "https://catalog.afi.com/Catalog/moviedetails/11485"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A University of Michigan Library exhibit records that an initial printing of Alice's Adventures in Wonderland was completed in June 1865 and recalled, and that a new impression finished in autumn 1865 was dated 1866 on its title page.",
+          "source": "University of Michigan Library, Publishing the First Edition",
+          "url": "https://apps.lib.umich.edu/online-exhibits/exhibits/show/curiouser-and-curiouser/publishing-the-first-edition"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's credits as listed here name Lewis Carroll for the book, with adaptation by John E. Goodson and screenplay by Ashley Ayer Miller.",
+          "source": "Wikipedia, Alice in Wonderland (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/Alice_in_Wonderland_(1931_film)"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Works published in the US before 1931 are in the public domain through copyright expiration. Carroll's novel, dating from the 1860s, falls well within that rule.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Alpha Video's made-on-demand DVD-R pairs the 1915 and 1931 versions and is listed as released 30 September 2014. Whether that or any other edition of the 1931 film adds new material has not been determined.",
+          "source": "OLDIES.com product listing",
+          "url": "https://www.oldies.com/product-view/7480D.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1958,
+      1959,
+      1960
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (covers filings from 1978 on, so not the 1958-1960 renewals)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/BillSpragueCollectionAliceInWonderland-RuthGilbert-1931",
+      "label": "Bill Sprague Collection print on the Internet Archive",
+      "quality": "720x480 MP4, about 51 minutes (Wikipedia lists 58 minutes); uploader notes the print has flaws"
+    }
+  ],
+  "editorial": "This Alice in Wonderland was directed by Bud Pollard and filmed at Metropolitan Studios in Fort Lee, New Jersey, with Ruth Gilbert as Alice. It opened at the Warner Theatre in New York City. For a creator, it offers an early sound-film staging of Carroll's book, made on a low budget. No renewal for it turned up in the 1958, 1959 or 1960 motion picture catalogs, so the print is treated here as public domain.\n\nThe loose end is the music. The theme is reported to be Irving Berlin's 'Alice in Wonderland' from Puttin' on the Ritz (1930), but the recording used here and its rights status have not been verified, so check both before lifting the audio on its own. Also keep the two early-1930s Alices apart: the film registered to Paramount Productions in December 1933 is a different one, and nothing said here about Pollard's picture carries over to it. The copy on the Internet Archive runs about seven minutes short of the length Wikipedia lists, so check it for missing material before building an edit around it.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1931 Alice in Wonderland?",
+      "The picture itself can be treated as US public domain: no renewal was found in the catalogs covering its renewal window, and even a renewed 1931 term would end with 2026. The theme is reported to be Irving Berlin's 'Alice in Wonderland' from Puttin' on the Ritz (1930), but the recording used here and its rights status have not been verified. Material added by any later edition needs its own check."
+    ],
+    [
+      "Is this the same film as Paramount's Alice in Wonderland?",
+      "No. This is Bud Pollard's Metropolitan Studios production with Ruth Gilbert. Paramount's film was registered separately in December 1933, and its rights were not assessed here."
+    ]
+  ]
+}
