@@ -1,0 +1,112 @@
+{
+  "id": "the-circle-1925",
+  "title": "The Circle",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The Circle is a US Metro-Goldwyn-Mayer film released in 1925. Cornell's chart, current as of 1 January 2026, lists US works published before 1931 as in the public domain because copyright has expired. A 1925 publication falls inside that group, whether or not it was ever renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era reports a copyright date of 14 September 1925 (LP21825) and a general release of 2 December 1925, and marks the film as public domain in the US. This is a secondary listing, not the registration record itself.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/C/Circle1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. The Warner Archive DVD-R released in 2012 has an orchestral score composed by Garth Neustadter. That modern score and its recording are separate from the 1925 film and should be treated as protected.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/circleHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts W. Somerset Maugham's play The Circle. The George H. Doran edition, The Circle: A Comedy in Three Acts, is dated 1921, and its archive.org record notes a visible copyright notice with that date. A 1921 US publication is past its US term.",
+          "source": "George H. Doran edition of the play, 1921 (University of California Libraries scan)",
+          "url": "https://archive.org/details/circlecomedyinth00maug"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Cornell's chart, current as of 1 January 2026, lists US works published before 1931 as in the public domain because copyright has expired. This covers the 1921 US edition of the play.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain in the United States",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or characters, so no conclusion is drawn about marks.",
+          "source": "RightsAtlas research",
+          "url": "https://silentera.com/PSFL/data/C/Circle1925.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era reports that the 2012 Warner Archive DVD-R was mastered from a 35mm print and carries a score composed by Garth Neustadter. The added music should be treated as protected.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/circleHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era reports that the George Eastman Museum holds the film in a 35mm positive and a 16mm reduction positive.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/C/Circle1925.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952 (Online Books Page): open the Motion Pictures and Filmstrips renewal sections for both halves of the year",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953 (Online Books Page): open the Motion Pictures and Filmstrips renewal sections for both halves of the year",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Frank Borzage's The Circle is a silent Metro-Goldwyn-Mayer comedy-drama that Kenneth B. Clarke adapted from Somerset Maugham's play. Eleanor Boardman plays Elizabeth Cheney, who is tempted to leave her husband Arnold (Creighton Hale) for Teddy Luton (Malcolm McGregor), thirty years after Lady Catherine walked out on Lord Clive Cheney. Joan Crawford appears as the young Catherine. For a remixer, the film and the play offer two different outcomes: Maugham's lovers run off together, while the screen version has Arnold pose as the chauffeur, punch Teddy and take Elizabeth home.\n\nThe 1925 picture and the 1921 play are both out of US copyright by age. The trap is the soundtrack on the disc. Warner Archive's 2012 DVD-R carries an orchestral score by Garth Neustadter, which is new work and not part of what expired. If you take footage from that release, strip the audio and use music you have the rights to.",
+  "faq": [
+    [
+      "Can I reuse footage from The Circle (1925) in my own video?",
+      "The 1925 images are in the US public domain, and so is the 1921 play behind them. Do not carry over Garth Neustadter's score from the Warner Archive DVD-R without permission. Trademark status has not been checked, and this answer covers US rights only. If a disc uses technical protection that controls access to copyrighted material, such as a newer score, bypassing it can violate 17 U.S.C. 1201."
+    ],
+    [
+      "Where can I find a copy of the film?",
+      "Warner Archive released it on DVD-R in 2012, and Silent Era reports that the George Eastman Museum holds 35mm and 16mm prints. Our searches of the Internet Archive did not turn up a copy of the film, so no streaming link is listed."
+    ]
+  ]
+}
