@@ -1,0 +1,107 @@
+{
+  "id": "room-at-the-top-1959",
+  "title": "Room at the Top",
+  "year": 1959,
+  "country": "GB",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000288059, registered 24 February 1986: 'Room at the top; motion picture. By Remus Films, Ltd.', claimant Alan Enterprises, Inc. (PWH). The record gives the original registration date as 1 March 1959, with 1958 in the copyright notice.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7184560"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000307403, registered 29 September 1986, supplements RE0000288059 and names Remus Films, Ltd. as claimant (on the original application: Alan Enterprises, Inc.).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7203852"
+        },
+        {
+          "type": "research_note",
+          "note": "Works published from 1931 through 1977 in compliance with US formalities have a term of 95 years from publication. Counted from the 1958 notice year, the film's US term runs through 2053.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Mario Nascimbene is credited with the music. The recorded soundtrack is part of the renewed motion picture, so it is not free to lift from the film. No separate registration for the music was searched.",
+          "source": "Wikipedia, Room at the Top (film); renewal RE0000288059 covers the motion picture",
+          "url": "https://en.wikipedia.org/wiki/Room_at_the_Top_(1959_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000233996, registered 29 January 1985: 'Room at the top. By John Braine', claimant John Braine (author). It renews the 1957 registrations of the novel on which the film is based. On a 95-year term from 1957, the novel is protected in the US through 2052.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7130831"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title or characters, so no conclusion is drawn either way."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The BFI announced a 2019 Blu-ray premiere featuring a previously unreleased 2K restoration. The underlying film remains protected whichever copy is used.",
+          "source": "BFI, DVD and Blu-ray releases, spring 2019",
+          "url": "https://www.bfi.org.uk/news/bfi-dvds-blu-ray-releases-spring-2019"
+        },
+        {
+          "type": "research_note",
+          "note": "StudioCanal's Vintage Classics edition, reviewed in February 2024, lists extras including an item with Delena Kidd marked as new, audio commentaries by Jo Botting and Neil Sinyard, and an extract from an interview with Sir John Woolf. These are separate material from the film and should be cleared separately.",
+          "source": "Blueprint: Review",
+          "url": "https://blueprintreview.co.uk/2024/02/room-at-the-top-studiocanal/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Room at the Top”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Room at the Top is Jack Clayton's first feature, produced by John and James Woolf for Romulus Films from John Braine's 1957 novel. Laurence Harvey plays the ambitious Joe Lampton and Simone Signoret plays Alice Aisgill. Signoret won the Academy Award for Best Actress and Neil Paterson won for the adapted screenplay, which makes the film an obvious target for anyone cutting an essay or documentary on British screen realism and class.\n\nIt is not free to reuse in the United States. The film's copyright was renewed in February 1986, and a supplementary filing that September put the claim in the name of Remus Films. The record carries a 1958 notice against a 1959 registration date, and counting from 1958 the US term runs through 2053. Braine renewed the novel separately in 1985, so a new adaptation cannot treat the book as open material either. An online upload of the film does not change any of this.",
+  "faq": [
+    [
+      "Can I use clips from Room at the Top without permission?",
+      "Not on public-domain grounds. The motion picture's US copyright was renewed (RE0000288059), so use of clips needs a licence or must qualify as fair use, which depends on the particular use."
+    ],
+    [
+      "Can I make my own adaptation of John Braine's novel instead of using the film?",
+      "Not without permission in the US. Braine renewed the copyright in the novel (RE0000233996), and on a 95-year term from 1957 it stays protected through 2052."
+    ]
+  ]
+}
