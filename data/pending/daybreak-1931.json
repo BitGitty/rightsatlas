@@ -1,0 +1,103 @@
+{
+  "id": "daybreak-1931",
+  "title": "Daybreak",
+  "year": 1931,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal Registrations section of the 1958 Motion Pictures volume: 'DAYBREAK, a photoplay in nine reels by Metro-Goldwyn-Mayer Distributing Corp. © 15Sep31; L2476. Loew's, Inc. (PWH); 19Sep58; R221582.' The MGM film's copyright was renewed. The entry's 1931 copyright date is later than the reported 2 May 1931 release; both fall in 1931, so the expiry year is the same.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in 1931 with notice and renewed has a 95-year term, which runs to the end of the calendar year. For this film that is 31 December 2026. It is still protected on the date of this review and enters the US public domain on 1 January 2027.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's Public Domain Day 2027 page states that works from 1931 enter the US public domain on 1 January 2027. It cautions that only the original 1931 films become public domain and that later versions may have newly added material that is still copyrighted. The page does not name Daybreak.",
+          "source": "Duke Center for the Study of the Public Domain",
+          "url": "https://cspd.law.duke.edu//publicdomainday/2027/"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This review treats the music and sound on the film's own original track as following the film, which is protected through 31 December 2026 under renewal R221582. Any pre-existing composition heard in the film needs its own check, and music added to a later release is a separate matter. No composer credit was confirmed for this review.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1958 (film renewal)",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Arthur Schnitzler's novella 'Spiel im Morgengrauen', first published in 1926-1927. William A. Drake's English translation, 'Daybreak', was published by Simon & Schuster in New York in 1927. Both dates are before 1931, so the US terms have expired. This covers the novella and that 1927 translation, not material that first appeared in the MGM film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "A Schnitzler bibliography lists 'Daybreak' (Spiel im Morgengrauen), translated by William A. Drake, Simon & Schuster, New York, 1927.",
+          "source": "Schnitzler microfilm archive, Austrian Academy of Sciences",
+          "url": "https://schnitzler-mikrofilme.acdh.oeaw.ac.at/1429070_0121.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The novella was serialized in the Berliner Illustrirte Zeitung from 5 December 1926 to 9 January 1927 and issued as a book by S. Fischer in 1927. The 1931 Feyder film is listed as an adaptation.",
+          "source": "German Wikipedia, Spiel im Morgengrauen",
+          "url": "https://de.wikipedia.org/wiki/Spiel_im_Morgengrauen"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1958
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958: see “Daybreak” under Renewal Registrations (R221582)",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
+      },
+      {
+        "label": "US Copyright Office public records: use for 1978-or-later records such as assignments, not for the 1958 renewal",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Daybreak is Metro-Goldwyn-Mayer's 1931 film of Arthur Schnitzler's gambling novella, directed by Jacques Feyder from a screenplay by Cyril Hume and Ruth Cummings. Ramon Novarro plays Willi, who ends up 14,000 kroner in debt to Jean Hersholt's Herr Schnabel at baccarat, and Helen Chandler plays Laura. For a writer or filmmaker, the draw is a compact story about a gambling debt, available in both a Hollywood treatment and its literary original.\n\nThe date is the trap. Loew's renewed the film on 19 September 1958 (R221582), so the MGM picture and its soundtrack remain protected through 31 December 2026 and become free by term on 1 January 2027. Schnitzler's novella and William A. Drake's 1927 English translation are already out of US copyright. Work from those texts if you need the story before the new year, and do not borrow dialogue, scenes or changes that first appeared in the film.",
+  "faq": [
+    [
+      "Can I use clips from Daybreak (1931) now?",
+      "Not on the strength of the public domain as of 31 December 2026: the film's renewed copyright runs through the end of that day. From 1 January 2027 the original 1931 film is free in the US by expiry of its term. That does not automatically cover material added in later releases, and it does not settle rights outside the US."
+    ],
+    [
+      "Can I make my own adaptation of the Schnitzler story?",
+      "Yes, in the US, if you work from the 1926-1927 German novella or the 1927 Drake translation, whose terms have expired. A newer translation may carry its own copyright, and anything original to the MGM film stays protected until the film's term ends."
+    ]
+  ]
+}

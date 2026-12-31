@@ -1,0 +1,133 @@
+{
+  "id": "hands-over-the-city-1963",
+  "title": "Hands Over the City",
+  "year": 1963,
+  "country": "IT",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Italy. First released in Italy in 1963; the listed US release is 17 September 1964, well outside the 30-day window. The film was still protected in Italy on 1 January 1996: director Francesco Rosi was then alive, and Italy's film term runs from the death of the last survivor among the director, scenario and dialogue authors and the specially commissioned composer. It had not expired in the US by full term, since a 1963 publication runs 95 years, through 31 December 2058. Any US public-domain status from missed formalities would therefore have been reversed by URAA restoration.",
+          "source": "US Copyright Office, Circular 38b, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Italian Law No. 633/1941, Article 32 (WIPO Lex English text, as amended to 2001): film exploitation rights lapse at the end of the 70th year after the death of the last survivor among the artistic director, the scenario authors including the dialogue author, and the composer of specially created music.",
+          "source": "WIPO Lex, Italy, Law No. 633 of 22 April 1941",
+          "url": "https://www.wipo.int/wipolex/en/text/128286"
+        },
+        {
+          "type": "research_note",
+          "note": "Francesco Rosi lived from 15 November 1922 to 10 January 2015.",
+          "source": "Wikipedia, Francesco Rosi",
+          "url": "https://en.wikipedia.org/wiki/Francesco_Rosi"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists release in Italy in September 1963 and in the US on 17 September 1964, with Warner Bros. Pictures as distributor.",
+          "source": "Wikipedia, Hands over the City",
+          "url": "https://en.wikipedia.org/wiki/Hands_over_the_City"
+        },
+        {
+          "type": "research_note",
+          "note": "US Copyright Office Public Records system, searched 31 December 2026 through its search API, by phrase with no year filter, for \"hands over the city\" and \"le mani sulla città\". The Office describes the system's coverage as 1898-1945 and 1978 to the present (https://www.copyright.gov/public-records/), so it includes 1990-1992, when renewals for a 1963 or 1964 publication would have been filed. No renewal or registration for the film was returned. The English phrase returned three records: two security-interest recordations under that title (V3607D119, 2011; V3622D507, 2012), whose parties were not shown, and an unrelated music registration. The Italian phrase returned nothing. A missing renewal would not free a restored foreign work.",
+          "source": "US Copyright Office Public Records system",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22hands%20over%20the%20city%22"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Italy. Piero Piccioni's music is part of the sound film's recorded track, first published with the 1963 Italian film, which was still protected in Italy on 1 January 1996 and had not reached the end of its full US term. Treat the track as sharing the film's restored status. Separate music-publishing or soundtrack-album rights were not researched.",
+          "source": "US Copyright Office, Circular 38b",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Piero Piccioni for the music.",
+          "source": "Italian Wikipedia, Le mani sulla città",
+          "url": "https://it.wikipedia.org/wiki/Le_mani_sulla_citt%C3%A0"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Italy. The story is credited to Francesco Rosi and Raffaele La Capria, and the screenplay to Enzo Forcella, La Capria, Enzo Provenzale and Rosi. These credits name no earlier novel or play as a source. The story and screenplay as embodied in the 1963 film follow its restored status.",
+          "source": "US Copyright Office, Circular 38b",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Soggetto (story): Rosi and La Capria. Sceneggiatura (screenplay): Forcella, La Capria, Provenzale, Rosi.",
+          "source": "Italian Wikipedia, Le mani sulla città",
+          "url": "https://it.wikipedia.org/wiki/Le_mani_sulla_citt%C3%A0"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out, so the trademark status of the title and characters has not been determined.",
+          "source": "RightsAtlas research",
+          "url": "https://en.wikipedia.org/wiki/Hands_over_the_City"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The announcement says the restoration was designed, curated and financed by the Cineteca Nazionale with the collaboration of the rights holders, Société Cinématographique Lyre and Galatea, working from the original negatives and two positive duplicates, with a 2K scan of the picture negative and digital restoration of picture and sound. It announced a Venice pre-opening screening on 27 August 2013. The underlying film is itself likely restored.",
+          "source": "CinemaItaliano.info, Cineteca Nazionale restoration announcement, 16 July 2013",
+          "url": "https://www.cinemaitaliano.info/news/19227/whatsapp:/whatsapp:/send"
+        },
+        {
+          "type": "research_note",
+          "note": "The Criterion Collection two-disc DVD has optional English subtitles, interviews and Rosi's 1992 Neapolitan Diary.",
+          "source": "The DVD Journal review",
+          "url": "https://www.dvdjournal.com/quickreviews/h/handsoverthecity_cc.q.shtml"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1990,
+      1991,
+      1992
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Hands Over the City”, ~1990, 1991, 1992)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Francesco Rosi's Le mani sulla città casts Rod Steiger as Nottola, a Neapolitan land developer who also sits on the city council and uses political power to profit from a large suburban property deal. A residential building collapses beside a construction site managed by his son, and Councilman De Vita opens an inquiry. Rosi wrote the story with Raffaele La Capria, Gianni Di Venanzo shot it in black and white, Piero Piccioni wrote the music, and it won the Golden Lion at Venice in 1963. Anyone making work about zoning, building safety or municipal corruption has an obvious reason to quote it.\n\nThe trap is reading an old Italian film with no visible US renewal as free. It was first released in Italy and was still protected there on 1 January 1996, so the URAA restored any US copyright lost through missed formalities. Its 95-year US term runs through 2058, covering the picture, the story and the soundtrack. The Cineteca Nazionale's 2013 restoration announcement names Société Cinématographique Lyre and Galatea as rights holders, which gives a starting point for clearance, though current ownership should be confirmed.",
+  "faq": [
+    [
+      "Can I reuse footage from Hands Over the City in the US without permission?",
+      "Not on the basis of public-domain status. The film is likely under restored US copyright through 2058. Get a license, or assess whether your particular use qualifies as fair use."
+    ],
+    [
+      "I could not find a US copyright renewal. Doesn't that make it public domain?",
+      "No. For a qualifying foreign film, URAA restoration reverses a loss caused by failure to renew or to meet other US formalities. Restoration was automatic. A notice of intent to enforce matters for reliance parties, such as those who were already using the work in reliance on its public-domain status before 8 December 1994."
+    ]
+  ]
+}

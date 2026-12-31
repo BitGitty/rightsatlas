@@ -1,0 +1,104 @@
+{
+  "id": "equinox-flower-1958",
+  "title": "Equinox Flower",
+  "year": 1958,
+  "country": "JP",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country Japan: Shochiku film released there on 7 September 1958. Japan's pre-2003 rule protected a cinematographic work for 50 years after it was made public, so the film was still protected in Japan on 1 January 1996. Its 95-year US term had not run out, so it was not in the US public domain by expiry of term. Any US loss for lack of notice or renewal would be the kind of formality failure that URAA restoration cures. No US renewal search was completed for this dossier. Restoration also assumes the film was not published in the US within 30 days of its Japanese release; no such publication was identified, but this was not exhaustively searched. A restored term runs through the end of 2053.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Japan's Copyright Act as amended up to 2000 gives cinematographic works a term of fifty years following their being made public (Art. 54).",
+          "source": "WIPO Lex, Copyright Act of Japan (as amended up to Act No. 56 of 2000)",
+          "url": "https://www.wipo.int/wipolex/en/text/479884"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the Japanese theatrical release date of 7 September 1958, Shochiku as distributor, and Yasujiro Ozu as director.",
+          "source": "eiga.com film record",
+          "url": "https://eiga.com/movie/38976/"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The music is credited to Takanobu (Kojun) Saito (斎藤高順). The recorded music on the soundtrack is part of the 1958 sound film and is treated as sharing the film's restored status. Rights in the musical composition apart from the film were not researched, so do not assume the music can be lifted or re-recorded.",
+          "source": "eiga.com film record",
+          "url": "https://eiga.com/movie/38976/"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The screenplay by Kogo Noda and Ozu is based on an original story by Ton Satomi. The first publication date and US status of Satomi's text were not established. It needs clearance separately from the film.",
+          "source": "Turner Classic Movies article on Equinox Flower",
+          "url": "https://www.tcm.com/articles/1150452/equinox-flower"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Shochiku lists a digitally restored Equinox Flower with the line ©1958/2013, including a Venice Classics presentation. The underlying film is itself treated as restored to US copyright. Any protectable new material in the restoration is an additional layer; faithful cleanup alone adds no new US copyright.",
+          "source": "Shochiku international site, awards and festival selections",
+          "url": "https://www.shochiku.co.jp/global/en/cinema/award"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1985,
+      1986,
+      1987
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Equinox Flower”, ~1985, 1986, 1987)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Equinox Flower (Higanbana) is Yasujiro Ozu's first film in color, made for Shochiku and released in Japan on 7 September 1958. Ozu had resisted color for years until the studio insisted. He and Kogo Noda wrote the screenplay from an original story by Ton Satomi, with Shin Saburi and Kinuyo Tanaka leading a cast that includes Ineko Arima, Fujiko Yamamoto and Chishu Ryu. For an essayist or editor, it is the point where Ozu's domestic drama first meets color.\n\nThe trap is treating a missing US renewal as permission. Japan still protected this film on 1 January 1996, so URAA restoration would bring back a US copyright lost through missed formalities, running through 2053. Treat the picture and soundtrack as protected, clear Satomi's story as its own question, and do not take an Internet Archive upload of the feature as a license. Shochiku's digital restoration may carry further rights in whatever new material it added.",
+  "faq": [
+    [
+      "Can I use clips or stills from Equinox Flower because it is from 1958?",
+      "Not on the strength of its age. The film is assessed here as restored to US copyright under the URAA, with a term running through 2053. Get permission from the rights holder, or make sure your use qualifies as fair use."
+    ],
+    [
+      "If no US copyright renewal turns up, is the film free to use?",
+      "No. A foreign film that lost US protection for lack of renewal can have had it restored automatically on 1 January 1996, provided it was still protected at home and met the other URAA conditions. Japan still protected this 1958 film on that date."
+    ]
+  ]
+}
