@@ -3,7 +3,7 @@
   "title": "A Man Walks in the City",
   "year": 1950,
   "country": "FR",
-  "last_verified": "2026-12-30",
+  "last_verified": "2026-12-31",
   "byline": null,
   "layers": {
     "print": {
@@ -11,19 +11,19 @@
       "evidence": [
         {
           "type": "uraa_analysis",
-          "note": "Source country: France, where the film was released on 22 March 1950. Director and co-writer Marcello Pagliero died in 1980, so the film was still protected in France on 1 January 1996. Circular 38B says eligible foreign works that were in the US public domain for failure to comply with formalities are restored automatically. A published work must not have been published in the US within 30 days of first publication in the eligible country. The Wikipedia pages consulted mention no US release, but no dedicated search for one was made. The circular gives a general term of 95 years from first publication for pre-1978 works, which for 1950 runs through 31 December 2045.",
+          "note": "Source country: France. Sacha Gordine's French production was released in France on 22 March 1950. Director and co-writer Marcello Pagliero died in 1980, so the film was still protected in France on 1 January 1996 and had not reached the end of its full term. Circular 38B restores eligible foreign works that had fallen into the US public domain through failure to comply with formalities, provided they were not published in the US within 30 days of first publication abroad. No US release was found in the pages consulted. The US term of a restored 1950 work is 95 years from publication, running through 31 December 2045.",
           "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
           "url": "https://www.copyright.gov/circs/circ38b.pdf"
         },
         {
           "type": "cce_entry",
-          "note": "Searched on 30 December 2026 with the Internet Archive's search-inside tool on this item's OCR index, not by reading the pages. The item is titled Motion Pictures, Jan-Dec 1977, and search hits show statistics pages for both January-June and July-December. The phrases \"man walks in the city\", \"walks in the city\", \"homme marche\" and \"marche dans la ville\", and the names Gordine and Pagliero, returned no matches. Renewal Registrations headings appear in the introductory pages of both halves, but this check did not confirm that a list of renewal entries follows them. This is a registration catalog, and the result does not show that no renewal was filed. A missing renewal would not free a foreign film whose copyright URAA restored.",
-          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977",
+          "note": "Only the opening portion of this volume's full text was read (front matter and early A entries), and it showed no listing for the film. The M and U entries were not reached, so the volume has not been searched and this says nothing about whether a renewal exists. The archive.org title reads January-December 1977, while the scanned front matter is headed Number 1, January-June 1977.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1977",
           "url": "https://archive.org/details/1977motionpictur3311213libr"
         },
         {
           "type": "cce_entry",
-          "note": "Searched on 30 December 2026 with the Internet Archive's search-inside tool on this item's OCR index, not by reading the pages. The item is titled Renewals, Jan-June 1978. The phrases \"man walks in the city\", \"walks in the city\", \"homme marche\" and \"marche dans la ville\", and the names Gordine and Pagliero, returned no matches. OCR errors or another form of the title could be missed. The July-December 1978 Renewals volume was not searched: the HathiTrust copy refused access. The 1978 Motion Pictures volumes (Part 4) were not fully searched either. A missing renewal would not free a foreign film whose copyright URAA restored.",
+          "note": "Only the opening portion of this volume's full text was read (front matter and part of the A entries), and it showed no listing for the film. The rest was not searched, so this says nothing about whether a renewal exists. The July-December 1978 renewals volume was not located in an archive.org search and was not searched.",
           "source": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, January-June 1978",
           "url": "https://archive.org/details/catalogofcopyrig18libr"
         },
@@ -46,18 +46,30 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The film's recorded track as released is treated as sharing the film's restored status. This page names no composer, and any separately published music in the track has not been traced.",
-          "source": "Wikipédia (French), Un homme marche dans la ville",
-          "url": "https://fr.wikipedia.org/wiki/Un_homme_marche_dans_la_ville"
+          "note": "This chapter quotes a review of 17 October 1949 saying the film does not contain a single note of music, and an April 1950 review praising its use of the sound of the Le Havre docks in place of music. No composer was found in the credits consulted. The recorded soundtrack as released is treated as sharing the film's restored status. Music added to any later edition would need separate clearance.",
+          "source": "Presses universitaires de Rennes, D'Italie et d'ailleurs, chapter on Un homme marche dans la ville",
+          "url": "https://books.openedition.org/pur/49183?lang=en"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "likely_restored",
       "evidence": [
         {
+          "type": "uraa_analysis",
+          "note": "Source country: France. Jean Jausion's novel Un homme marche dans la ville was published by Gallimard in 1945, after the author's death, which is reported as 6 September 1944. A term of 70 years after that date runs past 1 January 1996, so the novel appears to have been protected in France then and not to have expired by full term. If so, any US loss through formalities was restored, and a 1945 publication would be protected in the US through 31 December 2040. This is an inference: the French statute text was not retrieved, and no separate search for a US edition of the novel was made.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
           "type": "research_note",
-          "note": "The film adapts Jean Jausion's novel Un homme marche dans la ville, published by Gallimard in 1945 after Jausion's death in 1944. The novel's own US status, including how French rules for a posthumous work applied on 1 January 1996, has not been established.",
+          "note": "Council Directive 93/98/EEC set the authors' term at life plus 70 years, applied from 1 July 1995 to works then protected in at least one member state.",
+          "source": "Council Directive 93/98/EEC, as adopted (legislation.gov.uk)",
+          "url": "https://www.legislation.gov.uk/eudr/1993/98/pdfs/eudr_19930098_adopted_en.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "States that Jausion's novel appeared from Gallimard in 1945 and was adapted for the cinema under the same title, and gives Jausion's death as 6 September 1944.",
           "source": "Wikipédia (French), Annette Zelman",
           "url": "https://fr.wikipedia.org/wiki/Annette_Zelman"
         }
@@ -65,16 +77,29 @@
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was made.",
+          "source": null,
+          "url": null
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
       "evidence": [
         {
           "type": "research_note",
-          "note": "The Il Cinema Ritrovato festival listed a 35mm copy from the Cinémathèque française for its 2018 edition. The listing does not describe a restoration or any newly added material.",
+          "note": "Il Cinema Ritrovato screened a 35mm copy from the Cinémathèque française in its 2018 edition. The listing does not describe a restoration or any newly added material.",
           "source": "Il Cinema Ritrovato, Bologna",
           "url": "https://festival.ilcinemaritrovato.it/en/film/un-homme-marche-dans-la-ville/"
+        },
+        {
+          "type": "research_note",
+          "note": "René Chateau Vidéo has a product page for the film, giving it as 85 minutes in black and white. The page mentions no restoration or bonus material.",
+          "source": "René Chateau Vidéo",
+          "url": "https://www.renechateauvideo.com/fr/article-211-un_homme_marche_dans_la_ville.php"
         }
       ]
     }
@@ -82,35 +107,30 @@
   "renewal_search": {
     "renewal_years": [
       1977,
-      1978,
-      1979
+      1978
     ],
     "negative_result": null,
     "diy_links": [
       {
-        "label": "US Copyright Office public records — renewals filed 1978 or later (search “A Man Walks in the City”, ~1977, 1978, 1979)",
+        "label": "US Copyright Office public records — records catalogued since 1978 (search “A Man Walks in the City” and “Un homme marche dans la ville”)",
         "url": "https://publicrecords.copyright.gov/"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "label": "Catalog of Copyright Entries (archive.org) — browse the 1977 and 1978 volumes by hand",
         "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
-      },
-      {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
-        "url": "https://publicrecords.copyright.gov/"
       }
     ]
   },
   "watch": [],
-  "editorial": "A Man Walks in the City (Un homme marche dans la ville) is Marcello Pagliero's film shot in Le Havre in June and July 1949, with Jean-Pierre Kérien, Ginette Leclerc and Robert Dalban, photographed by Nicolas Hayer and produced by Sacha Gordine. It was released in France on 22 March 1950 and was boycotted by the French Communist Party, the CGT union and the Centrale catholique du cinéma; Le Havre itself banned it that April. For a documentary maker or essayist interested in the port city or in that controversy, this history is the draw.\n\nThe trap is reading an apparently empty renewal record as permission. Our phrase and name searches of the 1977 motion picture catalog and the January-June 1978 renewals volume returned no match, but the July-December 1978 renewals volume was not searched. Either way, this is a French film that was still protected at home on 1 January 1996, so the URAA appears to have restored any US copyright lost for want of formalities. Treat the picture and its soundtrack as protected through 2045. Jean Jausion's source novel, issued by Gallimard in 1945, is a separate question that remains open.",
+  "editorial": "A Man Walks in the City (Un homme marche dans la ville) is Marcello Pagliero's drama of Le Havre dockers, shot in the port in June and July 1949 with Jean-Pierre Kérien, Ginette Leclerc and Robert Dalban, photographed by Nicolas Hayer and produced by Sacha Gordine. It opened in Paris on 22 March 1950. The Communist Party, the CGT union and the Centrale catholique du cinéma all boycotted it, and Le Havre banned it that April. A documentary maker or essayist gets two subjects at once: a port city still marked by wartime destruction, and a film attacked from opposite camps.\n\nThe trap is assuming that a missing renewal would make the film free. The renewal record has not been searched in full here: only the opening portions of a 1977 motion picture catalog and the January-June 1978 renewals volume were read, and the July-December 1978 volume was not searched. In any case, this is a French film that was still protected at home on 1 January 1996, so the URAA appears to have restored whatever US copyright it lost through formalities. Treat the picture and its soundtrack as protected through 2045. Jean Jausion's novel, published by Gallimard in 1945, carries its own claim, which likely runs through 2040.",
   "faq": [
     [
-      "If no US renewal turns up, can I use clips from A Man Walks in the City freely?",
-      "No. For this French film a missing renewal does not settle the matter, because URAA restored qualifying foreign works that had lost US protection through formalities. The film is likely protected in the US through 31 December 2045, so get permission from the rights holder or assess whether your use is fair use."
+      "If I find no US renewal for A Man Walks in the City, can I use clips freely?",
+      "No. For this French film a missing renewal does not settle the matter, because the URAA restored qualifying foreign works that had lost US protection through formalities. The film is likely protected in the US through 31 December 2045, so get permission from the rights holder or assess whether your use qualifies as fair use."
     ],
     [
-      "Can I adapt Jean Jausion's novel instead of the film?",
-      "Do not assume so. The novel was published by Gallimard in 1945, after Jausion's death in 1944, and its US status has not been established here. Check with the publisher or the author's rights holders, and do not borrow material that appears only in Pagliero's film."
+      "Can I adapt Jean Jausion's novel instead of using the film?",
+      "Not without clearance. The 1945 Gallimard novel is likely protected in the US through 31 December 2040 as a restored French work. Ask the publisher or the author's rights holders, and do not borrow material that appears only in Pagliero's film."
     ]
   ]
 }
