@@ -1,0 +1,104 @@
+{
+  "id": "jezebel-1938",
+  "title": "Jezebel",
+  "year": 1938,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1965, January–June issue, Renewal Registrations: 'JEZEBEL, a photoplay in twelve reels by Warner Bros. Pictures. © 26Jan38; LP7936. United Artists Television, Inc. (PWH); 14May65; R3561367.' The renewal number is quoted as the OCR text reads. The reading 'R3561367' has one digit too many and is probably R361367. That is an inference from neighbouring entries dated 14May65, and it should be confirmed against the page scan.",
+          "source": "Catalog of Copyright Entries, 1965 Motion Pictures volume (archive.org)",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed is protected for 95 years from publication, running to the end of the calendar year. For this 1938 film the term runs through 2033, with US public-domain entry on 1 January 2034.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewal entry (LP7936) covers the photoplay and does not list its music separately. We treat the music on the film's soundtrack as covered as part of the film. Any separate registrations for individual compositions were not researched.",
+          "source": "Catalog of Copyright Entries, 1965 Motion Pictures volume (archive.org)",
+          "url": "https://archive.org/details/catalogofc19653191213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Max Steiner is credited with the music and was nominated for Best Scoring for the film.",
+          "source": "Wikipedia, Jezebel (1938 film)",
+          "url": "https://en.wikipedia.org/wiki/Jezebel_(1938_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Owen Davis Sr.'s 1933 play Jezebel, with a screenplay by Clements Ripley, Abem Finkel and John Huston. The play's own registration and renewal status was not established. Whatever the status of the play, material that is new in the film is not freed by it.",
+          "source": "Wikipedia, Jezebel (1938 film)",
+          "url": "https://en.wikipedia.org/wiki/Jezebel_(1938_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2019 review describes a Warner Archive Blu-ray with a 1080p remaster cleaned of scratches, dirt and other flaws, a commentary by Jeanine Basinger and other bonus features.",
+          "source": "High-Def Watch review",
+          "url": "https://highdefwatch.com/post/bette-davis-jezebel-warner-archive-collection-sparkles-in-new-remaster"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright in a derivative work extends only to the material contributed by its author. It does not affect or enlarge the scope or duration of any copyright protection in the preexisting material.",
+          "source": "17 U.S.C. § 103(b), Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/103"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1965
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1965 Motion Pictures, January–June issue (archive.org) — see Renewal Registrations under J",
+        "url": "https://archive.org/details/catalogofc19653191213libr"
+      },
+      {
+        "label": "US Copyright Office Public Records System",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Jezebel is the Warner Bros. drama directed by William Wyler and released in March 1938, adapted from Owen Davis Sr.'s 1933 play by Clements Ripley, Abem Finkel and John Huston. Bette Davis won the Best Actress Oscar for it and Fay Bainter won Best Supporting Actress, with music by Max Steiner. For anyone cutting a video essay on Davis, Wyler or Steiner, it is an obvious source of footage.\n\nThat footage is not free. The film's copyright, LP7936, dates from 26 January 1938 under Warner Bros. Pictures, and United Artists Television renewed it on 14 May 1965. The trap is the claimant's name: a search for a Warner renewal alone can miss that another company filed it. With the renewal in place, the US term runs through 2033 and the film reaches the public domain on 1 January 2034. The status of Davis's play is a separate question that this entry leaves open.",
+  "faq": [
+    [
+      "Can I reuse clips or the soundtrack from Jezebel (1938)?",
+      "Not as public-domain material. The film was renewed in 1965 and is protected in the US through 2033, and we treat its soundtrack as covered with it. Use before 1 January 2034 needs permission from the current rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Does the story become free if I go back to Owen Davis's play instead of the film?",
+      "That is not settled here. We did not establish whether the 1933 play's copyright was renewed. Check its registration and renewal before adapting it, and do not borrow material that first appears in the film."
+    ]
+  ]
+}

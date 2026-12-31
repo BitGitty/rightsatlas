@@ -1,0 +1,99 @@
+{
+  "id": "a-guy-named-joe-1943",
+  "title": "A Guy Named Joe",
+  "year": 1943,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal Registrations, January-June 1971: 'A GUY NAMED JOE, a photoplay in 12 reels by Loew's. © 18Jan44; L12564. Metro-Goldwyn-Mayer, Inc. (PWH); 21Jan71; R498857.' The OCR text shows the registration number as '112564' and the renewal date as '2lJan71'. The original copyright date is in 1944, not 1943.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1971 renewals",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office card catalog record: registration L 12564, 'A Guy Named Joe' (12 reels), claimant Loew's Incorporated, first published 18 January 1944. This matches the number and date in the renewal entry.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=L12564"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: copyright dated 1944 and renewed in 1971 gives a 95-year term that runs through 31 December 2039. The film is due to enter the US public domain on 1 January 2040.",
+          "source": "Term calculation from the 1971 renewal entry",
+          "url": "https://archive.org/details/catalogofc19713251213libr"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film, and its recorded soundtrack is treated as sharing the status of the renewed photoplay. TCM lists music by Herbert Stothart, with Alberto Colombo uncredited. Rights in any individual song or composition were not traced separately.",
+          "source": "Turner Classic Movies",
+          "url": "https://www.tcm.com/articles/442/a-guy-named-joe"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Recordation V2372P080, dated 8 June 1988, between Metro-Goldwyn-Mayer Film Company and Universal Pictures and MGM, describes the photoplay as based on the original story 'Three guys named Joe' by Chandler Sprague and David Boehm, with a treatment by Frederick Hazlitt Brennan and a screenplay by Dalton Trumbo. It cites renewal R498857 (1971). The separate publication and renewal history of the original story was not established.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=R498857"
+        },
+        {
+          "type": "research_note",
+          "note": "A book titled 'A Guy Named Joe' was registered as A 178739 to Loew's Incorporated, published 15 February 1944 (Kingsport Press). Its contents and renewal status were not checked.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22A%20178739%22"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1970,
+      1971,
+      1972
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1971 motion picture volume (renewal R498857, January-June 1971, under G)",
+        "url": "https://archive.org/details/catalogofc19713251213libr"
+      },
+      {
+        "label": "US Copyright Office public records (search “A Guy Named Joe” for registration L 12564 and the 1988 recordation)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "A Guy Named Joe is a black-and-white MGM wartime fantasy directed by Victor Fleming and produced by Everett Riskin, with a screenplay by Dalton Trumbo. Spencer Tracy plays Pete Sandidge, Irene Dunne plays Dorinda Durston and Van Johnson plays Ted Randall, with Ward Bond and James Gleason in the cast. Steven Spielberg remade it in 1989 as Always, so a filmmaker drawn to its premise is looking at material with a later screen life.\n\nThe trap is the date. The film is commonly listed as 1943, but Loew's copyright entry is dated 18 January 1944. Metro-Goldwyn-Mayer renewed it on 21 January 1971 as R498857. A renewal search tied to a 1943 copyright date can miss that entry and wrongly suggest the film lapsed. It did not: the picture and its soundtrack remain protected through 2039, and the story as told on screen is not free to adapt without permission.",
+  "faq": [
+    [
+      "Can I use clips from A Guy Named Joe without permission because it dates from 1943?",
+      "No public-domain basis allows it. The copyright is dated 1944 and was renewed in 1971 (R498857), so it runs through 31 December 2039. Any use before then needs a license or must qualify under an exception such as fair use."
+    ],
+    [
+      "Can I remake the story or adapt it for the stage?",
+      "Not on public-domain grounds. The film's story, credited as based on 'Three guys named Joe' by Chandler Sprague and David Boehm, is part of a renewed work. Clear the rights before adapting it; a 1988 recordation involving MGM and Universal is one place to start tracing the chain of title."
+    ]
+  ]
+}

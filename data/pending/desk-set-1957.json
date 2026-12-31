@@ -1,0 +1,117 @@
+{
+  "id": "desk-set-1957",
+  "title": "Desk Set",
+  "year": 1957,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000237366, \"Desk set\" (motion picture), registered 28 February 1985 by claimant Twentieth Century-Fox Film Corporation.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7134015"
+        },
+        {
+          "type": "term_math",
+          "note": "The film was released in 1957 and its copyright was renewed in 1985. A renewed copyright of this period lasts 95 years from when it was originally secured, running to the end of the calendar year, so this one runs to the end of 2052. Public domain on 1 January 2053 under current law.",
+          "source": "17 U.S.C. 304 and 305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The motion picture was renewed as RE0000237366. This dossier treats its recorded soundtrack as sharing the film's protected status.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7134015"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Cyril J. Mockridge. Any separate rights in individual music cues were not traced.",
+          "source": "Wikipedia, Desk Set",
+          "url": "https://en.wikipedia.org/wiki/Desk_Set"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000159146, \"The Desk set; a comedy in 3 acts\" by William Marchant, registered 5 January 1983.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7056622"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000189350, \"The Desk set; a comedy in three acts\" by William Marchant, registered 5 January 1984.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7086828"
+        },
+        {
+          "type": "term_math",
+          "note": "Renewed works of this period run 95 years from when copyright was secured, to the end of that calendar year. The timing of the two renewals, in 1983 and 1984, indicates original copyrights of 1955 and 1956. On that inference, the material covered by the first is protected through 2050 and any material first covered by the second through 2051.",
+          "source": "17 U.S.C. 304 and 305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's screenplay is by Phoebe Ephron and Henry Ephron, based on William Marchant's 1955 play.",
+          "source": "Wikipedia, Desk Set",
+          "url": "https://en.wikipedia.org/wiki/Desk_Set"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title, the character names or EMERAC, so no conclusion is drawn either way."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No information was confirmed about a specific restoration or about new material added to modern releases. The underlying film is itself still under copyright."
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1984,
+      1985,
+      1986
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Desk Set”; the film's renewal is RE0000237366, filed 1985)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Desk Set is Walter Lang's 1957 romantic comedy, distributed by 20th Century-Fox, with Katharine Hepburn as Bunny Watson, who runs the reference library at a broadcasting network, and Spencer Tracy as Richard Sumner, the efficiency expert whose computer, EMERAC, looks ready to replace the staff. Phoebe and Henry Ephron adapted it from William Marchant's play. Its picture of office workers facing an answering machine makes it tempting material for anyone making a video essay or documentary about automation and AI.\n\nThe film is not in the public domain. Its copyright was renewed on 28 February 1985 (RE0000237366), which keeps it protected through 2052. The trap is that there are two chains of rights: Marchant's play was renewed separately, with registrations in 1983 and 1984. A remake, stage version or new adaptation has to account for the play as well as the film, and finding an upload of the movie online does not change either one.",
+  "faq": [
+    [
+      "Is Desk Set (1957) in the public domain?",
+      "No. Twentieth Century-Fox renewed the film's copyright in 1985 (RE0000237366). Under current US law it enters the public domain on 1 January 2053. Using clips before then needs permission or a valid exception such as fair use."
+    ],
+    [
+      "Can I adapt the story if I don't use any footage from the film?",
+      "Not freely. William Marchant's play The Desk Set was also renewed (RE0000159146 and RE0000189350). Based on when those renewals were filed, the play's protection runs through 2050, and through 2051 for any material first covered by the second renewal. Material that is new in the film's screenplay is also still protected."
+    ]
+  ]
+}
