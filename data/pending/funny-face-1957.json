@@ -1,0 +1,97 @@
+{
+  "id": "funny-face-1957",
+  "title": "Funny Face",
+  "year": 1957,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000221349, registered 13 November 1984, claimant Paramount Pictures Corporation. It is the renewal registration for LP8017, registered 28 March 1957 (year in notice: 1956). The film's copyright was renewed, so the film is still protected.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7118186"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The musical compositions \"Funny Face\" and \"'S Wonderful\" by George and Ira Gershwin, from the 1927 stage musical Funny Face, entered the US public domain on 1 January 2023. This covers the original 1927 compositions only, not later recordings or adaptations.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "The 1957 film, including its recorded soundtrack as part of the motion picture, was renewed by Paramount under RE0000221349.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7118186"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Leonard Gershe's screenplay grew out of Wedding Day, Gershe's unproduced musical play. It does not use the plot of the 1927 stage musical Funny Face. The story as told in the film is covered by the renewed 1957 motion picture.",
+          "source": "Turner Classic Movies, article on Funny Face",
+          "url": "https://www.tcm.com/articles/102790/funny-face"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "Renewal of the motion picture, LP8017, by Paramount.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7118186"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1984,
+      1985,
+      1986
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Funny Face”, ~1984, 1985, 1986)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Funny Face is Stanley Donen's Paramount musical of February 1957, with Audrey Hepburn, Fred Astaire and Kay Thompson, produced by Roger Edens from a screenplay by Leonard Gershe. It took its title and several songs from the Gershwins' 1927 stage musical but not that show's plot. Edens had bought Gershe's unproduced Wedding Day for MGM and acquired the Gershwin score rights from Warner Bros. The project then moved to Paramount, which would not lend Hepburn out.\n\nThe trap is the shared title. The 1927 compositions \"Funny Face\" and \"'S Wonderful\" are in the US public domain, but that does not release Hepburn's or Astaire's performances of them, the film's soundtrack or its pictures. Paramount renewed the film in November 1984 (RE0000221349), and the renewal record notes that the copyright notice carried the year 1956. A creator can make a new arrangement and recording from the original 1927 music and lyrics, but should not lift clips, audio or stills from the movie on the strength of the songs' age.",
+  "faq": [
+    [
+      "Is the 1957 film Funny Face in the public domain?",
+      "No. Paramount Pictures renewed the motion picture's copyright on 13 November 1984 (RE0000221349, renewing LP8017). Reusing footage or soundtrack audio calls for permission or a separate legal basis such as fair use."
+    ],
+    [
+      "Can I use the Gershwin songs from Funny Face?",
+      "The original 1927 compositions \"Funny Face\" and \"'S Wonderful\" are in the US public domain, so you can perform or record your own version from the 1927 material. The film's recordings and arrangements are not freed by this. Check every other song in the film individually, including the numbers added for the movie such as \"Think Pink!\" and \"Bonjour, Paris!\"."
+    ]
+  ]
+}
