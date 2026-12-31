@@ -1,0 +1,105 @@
+{
+  "id": "man-of-the-west-1958",
+  "title": "Man of the West",
+  "year": 1958,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000286351, dated 18 February 1986: 'Man of the West. By Ashton Productions, Inc.', type Motion Pictures, claimant United Artists Corporation as successor in interest to Ashton Productions, Inc. The data was read from the Copyright Office public records API; the permalink page returned only its title when fetched.",
+          "source": "U.S. Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7182852"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "Assignment V2103P376, recorded 29 April 1985, identifies the photoplay as LP12203 (1958) and runs from the Azimuth Company (previously known as The Mirisch Company, formerly Ashton Productions) to United Artists Corporation.",
+          "source": "U.S. Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_795716"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in the US with notice from 1931 through 1963 and renewed has a term of 95 years after publication. Under 17 U.S.C. 305 the term runs to the end of the calendar year, which for a 1958 film is the end of 2053.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000286351 renews the motion picture. Wikipedia credits the film's music to Leigh Harline. The renewal data does not itself mention the music; treating the recorded soundtrack as covered with the film is an inference.",
+          "source": "U.S. Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7182852"
+        },
+        {
+          "type": "research_note",
+          "note": "EU519940 (10 April 1958) is the original registration of Bobby Troup's song 'Man of the west', renewed by Troup as RE0000278006 (8 January 1986). The later blanket recordation V3629D842 (2013) lists the same number as 'Man of the west (cues)'. Clearing the film would not by itself clear the song.",
+          "source": "U.S. Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Reginald Rose's screenplay as expressed in the film is treated as covered by the renewal of the motion picture, RE0000286351.",
+          "source": "U.S. Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7182852"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on Will C. Brown's novel 'The Border Jumpers' (1955). The novel's own renewal status was not established, so do not treat the book as free.",
+          "source": "Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Man_of_the_West"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1985,
+      1986,
+      1987
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Man of the West”, ~1985, 1986, 1987)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Man of the West is Anthony Mann's 1958 Western, released by United Artists, with Gary Cooper as Link Jones, Julie London as Billie Ellis and Lee J. Cobb as Dock Tobin. Reginald Rose adapted it from Will C. Brown's 1955 novel The Border Jumpers, Ernest Haller photographed it and Leigh Harline wrote the music. Its train scenes were shot on the Sierra Railroad in Jamestown, California, which makes it a tempting source for editors looking for period rail and frontier imagery.\n\nThat footage is not free to take. United Artists, as successor to Ashton Productions, renewed the picture in February 1986 (RE0000286351), so its US term runs through 2053. The renewal's title statement names Ashton Productions, while United Artists Corporation appears as claimant. A song with the film's title also carries a separate renewal in Bobby Troup's name.",
+  "faq": [
+    [
+      "Is Man of the West (1958) in the public domain in the US?",
+      "No. The film was renewed in 1986 as RE0000286351, and a renewed work of 1958 is protected for 95 years, so it is due to enter the US public domain on 1 January 2054."
+    ],
+    [
+      "Can I reuse clips, the music or the plot in my own project?",
+      "Not on a public-domain basis. The film's renewal protects the picture, and we treat its soundtrack and screenplay as covered with it. Bobby Troup's song of the same title was renewed separately. Get permission from the rights holders, or assess whether your particular use qualifies as fair use."
+    ]
+  ]
+}
