@@ -1,0 +1,79 @@
+{
+  "id": "the-penalty-1915",
+  "title": "The Penalty",
+  "year": 1915,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is dated 1915. The Cornell copyright term chart places US publications from before 1931 in the public domain due to copyright expiration, so no renewal question remains for the original 1915 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikidata identifies this item as a 1915 film by Ray Myers, with the United States as country of origin. It is a different film from the 1920 feature of the same title.",
+          "source": "Wikidata Q9086999",
+          "url": "https://www.wikidata.org/wiki/Q9086999"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is listed as silent, and no particular score for this title was identified. Music or recordings added to a modern copy may be separately protected.",
+          "source": "Spanish Wikipedia entry for the 1915 short",
+          "url": "https://es.wikipedia.org/wiki/The_Penalty_(pel%C3%ADcula_de_1915)"
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The pages consulted for the 1915 short name no writer or source work. The Gouverneur Morris novel The Penalty is credited as the basis of the 1920 film, and nothing consulted links it to this one.",
+          "source": "Internet Archive metadata for the 1920 film",
+          "url": "https://archive.org/metadata/ThePenalty_201312"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Historical lookup only: Catalog of Copyright Entries, motion-picture volumes for the 1940s (index at the Online Books Page). The result does not affect the film's public-domain status.",
+        "url": "https://onlinebooks.library.upenn.edu/cce/to1949.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Penalty of 1915 is a silent, black-and-white American short drama directed by Ray Myers, with a cast listed as Eugene Pallette, R.J. Bowles, Lilian Webster and A.E. Witting. The original film's US copyright term has expired. No surviving or viewable copy of the 1915 short was confirmed during research, so its survival status is unknown. Anyone hoping to reuse its images would first need to locate an authentic copy, and then check any music or other new material added to it.\n\nThe trap here is the shared title. The better-known The Penalty is the 1920 Goldwyn feature directed by Wallace Worsley, starring Lon Chaney and based on Gouverneur Morris's novel. Its cast, plot, source and video files do not belong to this short. The Internet Archive upload identified under this title during research was of the 1920 picture, so no viewing link is given. Check the director and cast on any copy before labelling it as the 1915 film.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1915 The Penalty?",
+      "Only if you can locate an authentic copy: no surviving or viewable copy of the 1915 short was confirmed. The original 1915 film is in the US public domain because its term has expired. Music and other additions on a later copy need their own check, and the story and trademark layers here remain undetermined."
+    ],
+    [
+      "Is this the Lon Chaney film?",
+      "No. The Lon Chaney picture is a separate 1920 feature directed by Wallace Worsley for Goldwyn. This entry is the 1915 short directed by Ray Myers, so confirm which one any copy is before using it."
+    ]
+  ]
+}
