@@ -3093,3 +3093,4 @@
 {"date": "2026-12-31", "id": "secrets-1924", "result": "queued", "reasons": []}
 {"date": "2026-12-31", "id": "rope-1948", "result": "queued", "reasons": []}
 {"date": "2026-12-31", "id": "letter-from-an-unknown-woman-1948", "result": "queued", "reasons": []}
+{"date": "2026-12-31", "id": "johnny-belinda-1948", "result": "blocked", "reasons": ["fact-check: layers.print.evidence[0].note: The quoted renewal entry gives the original registration number as '11886' and says OCR digits were normalised. The AFI Catalog, as shown in web search results (the page itself refused a direct fetch), gives the film's 1948 registration as LP1886, Warner Bros. Pictures, Inc., 27 October 1948. '11886' appears to be an OCR misreading of the 'LP' prefix, so the quotation publishes a wrong registration number. -> Check the scan of the July-December 1975 entry and change '© 27Oct48; 11886' to '© 27Oct48; LP1886'."]}
