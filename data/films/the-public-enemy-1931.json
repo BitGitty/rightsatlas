@@ -3,28 +3,40 @@
   "title": "The Public Enemy",
   "year": 1931,
   "country": "US",
-  "last_verified": "2026-10-16",
+  "last_verified": "2026-12-31",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
+          "type": "cce_renewal_entry",
+          "note": "Renewed. The January-June 1958 Renewal Registrations section reads: 'PUBLIC ENEMY, a photoplay in nine reels by Warner Bros. Pictures, Inc, © 4Apr31; L2194. Associated Artists Productions Corp. (PWH); 29May58; R215569.'",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1958, Vol. 12",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
           "type": "research_note",
-          "note": "A 1931 US film is not public domain by term. It is free only if its copyright was never renewed. I read the 1959 (Jul-Dec renewal section) and 1958 and 1960 Catalog of Copyright Entries Motion Pictures volumes through an automated text reader. It found no 'Public Enemy' entry in the portions it covered. Those passes were not exhaustive, and I did not search the rest of the Copyright Office's Catalog of Copyright Entries by hand, so non-renewal is not established.",
-          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1959",
-          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+          "note": "A copyright in its renewal term when the 1998 term extension took effect lasts 95 years from the date it was secured (17 U.S.C. 304(b)), and runs to the end of that calendar year (section 305). For a 1931 copyright, the term ends on 31 December 2026. The film is still protected on that date and enters the US public domain on 1 January 2027.",
+          "source": "U.S. Copyright Office, Title 17, Chapter 3",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's Public Domain Day 2027 page says works from 1931 enter the US public domain on 1 January 2027 and lists The Public Enemy, directed by William A. Wellman, among the films.",
+          "source": "Duke Center for the Study of the Public Domain",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2027/"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "This is a sound film. The recorded track most likely follows the film's own copyright status, which is unresolved. I did not research the music separately.",
-          "source": "Internal analysis",
-          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+          "type": "cce_renewal_entry",
+          "note": "The soundtrack as recorded in the 1931 sound film is treated here as sharing the film's renewed copyright (R215569), whose term ends on 31 December 2026. Individual musical compositions heard in the film were not researched and may have their own status.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958, Vol. 12",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
         }
       ]
     },
@@ -33,9 +45,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The Internet Archive item description says the film is based on 'Beer and Blood' and credits the screenplay to Harvey F. Thew. I did not confirm the source's publication or copyright status.",
-          "source": "Internet Archive item metadata",
-          "url": "https://archive.org/details/the-public-enemy-1931-james-cagney-joan-blondell-jean-harlow-dir.-william-a.-wellman-720p"
+          "note": "TCM says John Bright and Kubec Glasmon adapted the screen story from their novel 'Beer and Blood'. The page does not say whether or when that source was published, and its copyright status was not established.",
+          "source": "Turner Classic Movies",
+          "url": "https://www.tcm.com/articles/31288/the-public-enemy"
         }
       ]
     },
@@ -50,22 +62,20 @@
   },
   "renewal_search": {
     "renewal_years": [
-      1958,
-      1959,
-      1960
+      1958
     ],
-    "negative_result": "Inconclusive. An automated text scan of the 1958, 1959 and 1960 CCE motion-picture volumes found no 'Public Enemy' entry in the portions it covered. The full volumes were not searched by hand, so a manual check is still required.",
+    "negative_result": "Not a negative result: a renewal was found. R215569, dated 29 May 1958, renews the 4 April 1931 copyright (L2194) in the name of Associated Artists Productions Corp.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries (archive.org) — motion-picture renewal volumes — search “The Public Enemy” (renewals ~1958, 1959, 1960)",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1958 (archive.org): see PUBLIC ENEMY, R215569, in the January-June renewals",
+        "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+        "label": "17 U.S.C. chapter 3: duration of copyright",
+        "url": "https://www.copyright.gov/title17/92chap3.html"
       },
       {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records (1978+ renewals and assignments)",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
@@ -73,19 +83,19 @@
   "watch": [
     {
       "url": "https://archive.org/details/the-public-enemy-1931-james-cagney-joan-blondell-jean-harlow-dir.-william-a.-wellman-720p",
-      "label": "The Public Enemy (1931) on the Internet Archive, user upload (84 min)",
-      "quality": "user upload, quality unverified"
+      "label": "The Public Enemy (1931) on the Internet Archive (84 min). No license is stated, and the film remains in US copyright through 31 December 2026.",
+      "quality": "user upload, 720p, quality unverified"
     }
   ],
-  "editorial": "The Public Enemy is the 1931 Warner Bros. gangster film directed by William A. Wellman, with James Cagney, Joan Blondell and Jean Harlow. The Internet Archive's copy of the film is dated April 23, 1931, and its description credits Harvey F. Thew with the screenplay, based on 'Beer and Blood'. It is a well-known title, and a user upload is available for viewing.\n\nThe rights trap is that this is a 1931 film, so it is not public domain by term. It is free only if the copyright was not renewed. My scan of the 1958, 1959 and 1960 renewal catalogs was automated and incomplete, and the full volumes were not searched by hand. Treat the print's status as unconfirmed. Confirm it yourself with the links above before reusing the film. The score and the underlying story have not been cleared either.",
+  "editorial": "The Public Enemy is William A. Wellman's gangster picture for Warner Bros., produced by Darryl F. Zanuck, with James Cagney as Tom Powers and Edward Woods as Matt Doyle. Jean Harlow, Mae Clarke and Joan Blondell are also in the cast. John Bright and Kubec Glasmon adapted the screen story from their own 'Beer and Blood', and share screenplay credit with Harvey Thew. For a creator working on Prohibition-era crime, it offers Cagney's performance and a key studio gangster film of the early sound period.\n\nThe copyright was renewed: Associated Artists Productions filed R215569 on 29 May 1958 for the registration of 4 April 1931. That renewal keeps the film protected in the United States through 31 December 2026, and the film enters the public domain on 1 January 2027. From that date, the thing to watch is what you copy from. The status of 'Beer and Blood' as a separate work has not been established, and material added to a later edition can carry its own protection.",
   "faq": [
     [
       "Is The Public Enemy (1931) public domain?",
-      "Not confirmed. A 1931 film is free in the US only if its copyright was never renewed. My automated check of the 1958 to 1960 renewal catalogs found no entry in the portions it covered, but it was incomplete. Check the full 1958–1960 Catalog of Copyright Entries volumes before relying on it."
+      "Not on 31 December 2026. Its copyright was renewed in 1958 (R215569), and the 95-year term runs to the end of 2026. The 1931 film enters the US public domain on 1 January 2027. This answer covers the United States only."
     ],
     [
-      "Can I use the Internet Archive copy?",
-      "The Internet Archive item is a user upload and carries no license in its metadata. The upload does not settle the film's rights. Clear the renewal question first. If you need a newer transfer, check whether it adds protected material."
+      "Can I reuse footage from any copy once the term ends?",
+      "The original 1931 picture and its recorded soundtrack will be usable in the US from 1 January 2027. That does not automatically cover new material added to later releases, the separate source work 'Beer and Blood', individual songs, or any trademark rights. Check those separately, and do not break copy protection on a disc to get footage."
     ]
   ]
 }
