@@ -1,0 +1,111 @@
+{
+  "id": "the-man-in-the-iron-mask-1939",
+  "title": "The Man in the Iron Mask",
+  "year": 1939,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion picture renewal entry: THE MAN IN THE IRON MASK, a photoplay in twelve reels by Edward Small Productions. Original copyright 19 July 1939, LP8985. Renewed 22 July 1966 by Edward Small Productions, Inc. (proprietor of a work made for hire), R390108.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1966, Vol. 20 No. 1-2",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed is protected for 95 years after publication, running to the end of the calendar year. For a 1939 film that is through 31 December 2034.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewal R390108 covers the 1939 photoplay; the entry lists no separate music credit. We treat the film's recorded soundtrack as sharing the film's protected status.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1966",
+          "url": "https://archive.org/details/catalogofc19663201213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's original score nomination is listed under Lud Gluskin and Lucien Moraweck.",
+          "source": "Wikipedia, 12th Academy Awards",
+          "url": "https://en.wikipedia.org/wiki/12th_Academy_Awards"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's screenplay is by George Bruce, very loosely adapted from the last section of Alexandre Dumas's The Vicomte de Bragelonne.",
+          "source": "Wikipedia, The Man in the Iron Mask (1939 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Man_in_the_Iron_Mask_(1939_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Dumas's novel was first serialized in French from 1847 to 1850. Its third part is titled The Man in the Iron Mask.",
+          "source": "Wikipedia, The Vicomte of Bragelonne",
+          "url": "https://en.wikipedia.org/wiki/The_Vicomte_of_Bragelonne:_Ten_Years_Later"
+        },
+        {
+          "type": "term_expiry",
+          "note": "US works published before 1931 are in the public domain through expiry, and a novel of 1847-1850 is far older than that. This does not extend to George Bruce's screenplay or other material new to the 1939 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Imprint's James Whale Blu-ray set includes this film in 1080p with a new audio commentary by Daniel Kremer and David Del Valle. The listing states no restoration for this disc. The new commentary is separate from the 1939 film.",
+          "source": "JB Hi-Fi product listing, Directed by James Whale (Imprint Collection)",
+          "url": "https://www.jbhifi.com.au/products/directed-by-james-whale-imprint-collection-limited-edition-1932-5-blu-ray"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1966,
+      1967
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1966 (contains renewal R390108; search “Man in the Iron Mask”)",
+        "url": "https://archive.org/details/catalogofc19663201213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1967 (the other year of the renewal window)",
+        "url": "https://archive.org/details/catalogofc19673211213libr"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "James Whale directed this 1939 swashbuckler for Edward Small Productions, released through United Artists, with Louis Hayward playing both Louis XIV and his twin Philippe. George Bruce's screenplay very loosely adapts the last section of Alexandre Dumas's The Vicomte de Bragelonne, and Joan Bennett, Warren William and Joseph Schildkraut co-star. Lud Gluskin and Lucien Moraweck's music earned an Academy Award nomination for original score.\n\nThe trap is assuming that a famous old novel makes its Hollywood version free. Dumas's story is available to anyone, but this film was copyrighted on 19 July 1939 as LP8985, and Edward Small Productions renewed it on 22 July 1966 as R390108. The picture and its soundtrack remain protected in the US through 2034. A new adaptation should be built from Dumas, not from Bruce's dialogue, added plot turns or the film's images and music.",
+  "faq": [
+    [
+      "Can I use clips from the 1939 The Man in the Iron Mask in my own video?",
+      "Not as public domain material. The film's copyright was renewed in 1966 (R390108) and runs through 31 December 2034, so reuse needs permission from the current rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I make my own Man in the Iron Mask story?",
+      "Yes, you can work from Dumas's novel, which is in the US public domain. Do not copy what is new in the 1939 film, and check the rights in any modern translation you use."
+    ]
+  ]
+}

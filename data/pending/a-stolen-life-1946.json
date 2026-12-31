@@ -1,0 +1,103 @@
+{
+  "id": "a-stolen-life-1946",
+  "title": "A Stolen Life",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2026-12-31",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal R555068: 'A Stolen life', by Warner Brothers Pictures, Inc., 107 min., original registration L429 of 29 June 1946, renewal claimant United Artists Television, Inc. (PWH). This matches the 1946 Warner film. The copyright was renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1973 (vol. 27), renewal registrations",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright is protected for 95 years after publication. For this 1946 film the term runs through the end of 2041.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Sound film with music credited to Max Steiner.",
+          "source": "TCM article on A Stolen Life",
+          "url": "https://www.tcm.com/articles/80713/a-stolen-life"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's renewal, R555068, covers the motion picture. The recorded soundtrack as part of the film is treated as sharing that status. No separate search was made for registrations of individual musical compositions.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1973, renewal registrations",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Karel J. Beneš's novel Uloupený život, listed with the year 1935. Beneš was born in 1896 and died on 27 March 1969.",
+          "source": "Czech Wikipedia, Karel Josef Beneš",
+          "url": "https://cs.wikipedia.org/wiki/Karel_Josef_Bene%C5%A1"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "This analysis assumes the novel was first published in Czechoslovakia and treats the Czech Republic as the source country; the place of first publication was not confirmed. The author died in 1969, so even a life-plus-50 term would have run past 1 January 1996. The Czech statute itself was not checked. If the novel met the URAA conditions, including no US publication within 30 days of first publication, any US copyright lost for reasons such as missed formalities was restored and runs through the end of 2030. No US registration or renewal for the novel was searched.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists the Czech Republic's Berne membership as dating from 1 January 1993.",
+          "source": "US Copyright Office, Circular 38A, International Copyright Relations of the United States",
+          "url": "https://www.copyright.gov/circs/circ38a.pdf"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1973 (archive.org): search the full text for R555068",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      },
+      {
+        "label": "US Copyright Office Public Records System (for records from 1978 onward, such as later transfers)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "A Stolen Life is the Warner Bros. drama in which Bette Davis plays twin sisters, Kate and Pat, opposite Glenn Ford, under director Curtis Bernhardt. It was a B.D. Inc. production, with Davis as producer. The music is by Max Steiner, and the story comes from Karel J. Beneš's novel Uloupený život, which had already been the basis for a 1939 British film with Elisabeth Bergner. For an editor or essayist, the draw is Davis acting opposite Davis.\n\nThe footage is not free to reuse. The film's original registration, L429, is dated 29 June 1946, and the copyright was renewed as R555068, with United Artists Television, Inc. named as claimant. That keeps the film protected in the US through 2041. The novel is a separate layer, likely protected through 2030, so a new adaptation needs its own look at Beneš's rights even though the book predates the movie.",
+  "faq": [
+    [
+      "Can I use clips or stills from A Stolen Life (1946) as public-domain material?",
+      "No. The film's copyright was renewed (R555068), so it remains protected in the US through 2041. Reuse needs permission from the current rights holder or a defensible exception such as fair use. The renewal names the claimant at the time of filing, so confirm who holds the rights today."
+    ],
+    [
+      "Can I make my own version from the original novel instead?",
+      "Not freely yet, as far as this research shows. Karel J. Beneš's Uloupený život is listed with the year 1935 and its author died in 1969, so its US copyright is likely in force, restored if it had lapsed, through 2030. Check the novel's US history and rights ownership before adapting it."
+    ]
+  ]
+}
