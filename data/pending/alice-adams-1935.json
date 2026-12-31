@@ -1,0 +1,116 @@
+{
+  "id": "alice-adams-1935",
+  "title": "Alice Adams",
+  "year": 1935,
+  "country": "US",
+  "last_verified": "2026-12-30",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal Registrations list: ALICE ADAMS, a photoplay by RKO Radio Pictures, original registration LP5743 (August 1935), renewed 3 December 1962 as R305958 by RKO Radio Pictures, a division of RKO General, Inc. The entry reads 'one reel', although the feature runs 99 minutes; the title, studio and August 1935 date match this film.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1962 (vol. 16, parts 12-13)",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed has a term of 95 years from publication. For this 1935 film, protection runs through the end of 2030, with US public domain entry on 1 January 2031.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the film and shares the status of the renewed motion picture registration (LP5743, renewal R305958). This entry does not show the separate renewal status of the song as published music.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1962",
+          "url": "https://archive.org/details/catalogofcopyr3161213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the musical score to Max Steiner, and the song 'I Can't Waltz Alone' to Max Steiner and Dorothy Fields.",
+          "source": "Toronto Film Society film notes",
+          "url": "https://torontofilmsociety.com/film-notes/alice-adams-1935/"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists the film's music as by Max Steiner and Roy Webb.",
+          "source": "Wikipedia, Alice Adams (1935 film)",
+          "url": "https://en.wikipedia.org/wiki/Alice_Adams_(1935_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Booth Tarkington's source novel Alice Adams was published in 1921. Works published before 1931 are in the US public domain because their copyright term has expired. This covers the novel only, not new material in the 1935 screenplay and film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Novel first published in the United States in June 1921 by Doubleday, Page & Co.; it received the 1922 Pulitzer Prize for Fiction.",
+          "source": "Wikipedia, Alice Adams (novel)",
+          "url": "https://en.wikipedia.org/wiki/Alice_Adams_(novel)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Notes a Warner Archive DVD reissue of the film. No restoration with newly added material was identified in this research.",
+          "source": "R. Emmet Sweeney, Movin' On Up: Alice Adams (1935)",
+          "url": "https://r-emmetsweeney.com/tag/alice-adams/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1962,
+      1963,
+      1964
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Alice Adams”, ~1962, 1963, 1964)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Alice Adams is George Stevens's 1935 RKO picture, produced by Pandro S. Berman, with Katharine Hepburn in the title role alongside Fred MacMurray, Fred Stone and Evelyn Venable. Dorothy Yost, Mortimer Offner and Jane Murfin are credited with the screenplay from Booth Tarkington's Pulitzer-winning novel. The film was nominated for Best Picture, and Hepburn for Best Actress, which makes its scenes and stills attractive to anyone working on Hepburn, Stevens or 1930s RKO.\n\nThe trap is that the old novel and the film have different answers. Tarkington's 1921 book is free to adapt in the United States, but RKO General renewed the motion picture on 3 December 1962 (R305958), so the film and its soundtrack remain protected through 2030. Build a new adaptation from the novel itself, and leave out dialogue, scenes, performances and music that come from the 1935 production.",
+  "faq": [
+    [
+      "Can I use clips from the 1935 Alice Adams in my video?",
+      "Not as public domain material. The film's copyright was renewed in 1962 (R305958) and runs through the end of 2030 in the US. Before then you need permission from the current rights holder or a use that qualifies under an exception such as fair use."
+    ],
+    [
+      "Can I write my own play or film of Alice Adams?",
+      "Yes, in the US you can work from Booth Tarkington's 1921 novel, which is in the public domain. Do not borrow material that first appears in the 1935 film, including its screenplay changes and the song 'I Can't Waltz Alone', without clearing it. Rights outside the US need a separate check."
+    ]
+  ]
+}
