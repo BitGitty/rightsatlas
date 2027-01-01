@@ -1,0 +1,114 @@
+{
+  "id": "black-angel-1946",
+  "title": "Black Angel",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewed. The July-December 1973 renewal registrations list: 'R560646. Black angel. By Universal Pictures Company, Inc. 9 reels.' The claimant is Universal Pictures (PWH). Read from imperfect OCR, the original registration is dated 14 August 1946 and the renewal 7 September 1973. The 95-year term runs through 31 December 2041.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1973, vol. 27",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A Copyright Office public records query for R560646 returned one record, 'Black angel /R560646 (1973)', a court-action document (V1678P200) recorded on 1 September 1978. It is a later recordation that refers to the renewal number, not the renewal registration itself.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=R560646&field_type=keyword&page_number=1&records_per_page=10"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published from 1931 through 1963 with notice and a renewed copyright has a term of 95 years after publication. For a 1946 film that means public domain on 1 January 2042.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The recorded soundtrack as part of the picture shares the status of the renewed film (R560646). Separate registrations or renewals for individual songs or compositions were not researched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1973",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Cornell Woolrich's novel was renewed. The January-June 1971 book renewals list, under Woolrich: 'The black angel. © 5Feb43; A171400. Chase Manhattan Bank. N.A. (E); 21Jan71; R499157.' This was read in Project Gutenberg's transcription of the Catalog; the page image was not checked. The 95-year term from 1943 runs through 31 December 2038.",
+          "source": "Catalog of Copyright Entries, Book Renewals, January-June 1971 (Project Gutenberg transcription)",
+          "url": "https://www.gutenberg.org/files/11843/11843-0.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is broadly adapted from Woolrich's 1943 novel The Black Angel.",
+          "source": "Wikipedia, Black Angel (1946 film)",
+          "url": "https://en.wikipedia.org/wiki/Black_Angel_(1946_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Arrow's Blu-ray advertises a new restoration from original film elements, with a new audio commentary by Alan K. Rode and a new video appreciation by Neil Sinyard. New material of this kind can carry its own rights. The underlying film remains protected regardless of which copy is used.",
+          "source": "Arrow Video product page",
+          "url": "https://www.arrowvideo.com/p/black-angel-blu-ray/12946719/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974,
+      1975
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — search “R560646” for the later recordation that cites the renewal",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Black Angel is a Universal film noir released in August 1946, the final feature film directed by Roy William Neill. Roy Chanslor's screenplay is broadly adapted from Cornell Woolrich's 1943 novel. In it, the wife of a man convicted of murder investigates the killing, and an alcoholic pianist is drawn into the case. June Vincent plays the wife, Dan Duryea the pianist Martin Blair, and Peter Lorre appears as Marko.\n\nThe trap for a reuser is that copies circulate online as if the film were free, including an Internet Archive upload tagged with a Public Domain Mark. The Catalog of Copyright Entries shows otherwise: Universal renewed the film in 1973 as R560646. The picture and its soundtrack stay protected in the United States through 2041, so clips, stills taken from the film and remixes need permission or a defensible exception such as fair use. The novel was renewed separately in 1971 as R499157 and stays protected through 2038.",
+  "faq": [
+    [
+      "Is Black Angel (1946) in the public domain in the US?",
+      "No. Universal Pictures renewed its copyright on 7 September 1973 (R560646). The film is due to enter the US public domain on 1 January 2042."
+    ],
+    [
+      "Is Cornell Woolrich's novel The Black Angel in the public domain in the US?",
+      "No. It was renewed on 21 January 1971 (R499157) and is due to enter the US public domain on 1 January 2039."
+    ],
+    [
+      "Can I reuse a copy labelled public domain on the Internet Archive?",
+      "No, not on the strength of that label. An uploader's Public Domain Mark does not cancel a registered renewal. Arrow's restored edition also includes newly made extras that can carry separate rights."
+    ]
+  ]
+}

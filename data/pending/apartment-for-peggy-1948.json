@@ -1,0 +1,120 @@
+{
+  "id": "apartment-for-peggy-1948",
+  "title": "Apartment for Peggy",
+  "year": 1948,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The July-December 1975 index in this volume lists \"Apartment for Peggy\" under R616926, with a reference to page 106. The main renewal entry on that page was not reached, so its claimant and renewal date were not read.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1975 (archive.org)",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "copyright_gov_record",
+          "note": "Recorded documents name \"Apartment for Peggy\" with renewal number R616926, including V1942P001 (recorded 1982, marked 1975), V3489D364 (2002, naming Twentieth Century Fox Film Corporation) and V3594D316 (2010).",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22apartment%20for%20peggy%22&field_type=keyword&page_number=1&records_per_page=50"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: Twentieth Century-Fox Film Corp., 30 September 1948, LP2082.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1940-1949",
+          "url": "https://archive.org/details/Motionpict19401949librrich0010"
+        },
+        {
+          "type": "term_math",
+          "note": "Copyright secured in 1948 and renewed, so the term is 95 years. It runs through 31 December 2043, and the film enters the US public domain on 1 January 2044.",
+          "source": "17 U.S.C. 304 and 305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1940-1949 motion picture catalog describes the film as sound and credits music to David Raksin, with Lionel Newman as music director. The Copyright Office public records also show documents titled \"Apartment for Peggy;cues.\", including assignments V1978P005, V2001P014 and V2002P014 (recorded 1983) and V2224P038 (1986). These were found by a keyword search for \"apartment for peggy\" on 1 January 2027. Their parties and terms were not established. No printed music or renewal volumes of the Catalog of Copyright Entries were searched for the cues, so the ownership and separate copyright status of the cues are undetermined.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=%22apartment%20for%20peggy%22&field_type=keyword&page_number=1&records_per_page=50"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Faith Baldwin's \"An Apartment for Jenny\", © 4 March 1947, B66514, was renewed by the author on 6 March 1974 as R584104. This printed entry gives the magazine issue as March 1974, which conflicts with the 1947 copyright date.",
+          "source": "US Copyright Renewals, 1974 July-December (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/cache/epub/11850/pg11850.txt"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "A second renewal entry for the same work and original registration (B66514, © 4 March 1947) is dated 27 January 1975, R596390, with Faith Baldwin Cuthrell as author-claimant. It shows the Hearst International-Cosmopolitan issue as March 1947.",
+          "source": "US Copyright Renewals, 1975 January-June (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/cache/epub/11851/pg11851.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "The film catalog says the film is based on a story by Faith Baldwin without naming it. Wikipedia identifies that work as the 1947 novelette \"An Apartment for Jenny\".",
+          "source": "Wikipedia, Apartment for Peggy",
+          "url": "https://en.wikipedia.org/wiki/Apartment_for_Peggy"
+        },
+        {
+          "type": "research_note",
+          "note": "V3507D491, recorded 6 January 2004, is a notice of termination of grant under 17 U.S.C. 304(c) concerning \"An Apartment for Jenny\" (B66514), with termination effective 10 December 2005. The first party is described as beginning with Phyllis Westberg, as literary agent, acting on behalf of Stephen Cuthrell and Ann Cuthrell Schubert; the second party is Twentieth Century-Fox. The legal effect of the notice was not determined.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=V3507D491&field_type=keyword&page_number=1&records_per_page=50"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1975,
+      1976
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "For the renewal entry, check the printed Catalog of Copyright Entries, Motion Pictures, 1975 volume (the July-December index points to page 106 for R616926)",
+        "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org): look for the Motion Pictures 1975 and 1976 volumes",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records: useful only for post-1977 recordations and assignments that mention R616926",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Apartment for Peggy is a Twentieth Century-Fox comedy written and directed by George Seaton and produced by William Perlberg, with Jeanne Crain, William Holden and Edmund Gwenn, and music by David Raksin. Its subject is the postwar housing shortage: a young GI couple expecting a child make their home in an attic. That makes it an appealing source for anyone working on veterans or late-1940s domestic life.\n\nThe film is still under US copyright. Fox registered it on 30 September 1948 (LP2082), and it was renewed as R616926, so its term runs through the end of 2043. The trap is that a second right sits underneath. Faith Baldwin's story \"An Apartment for Jenny\" has its own renewal entries, dated 1974 and 1975, and a notice terminating a grant in it was recorded in 2004. A copy being available online is not permission to reuse it, and clearing footage with the studio does not by itself clear a new adaptation of the story.",
+  "faq": [
+    [
+      "Can I use clips from Apartment for Peggy because I found it free online?",
+      "Not on that basis. The film's copyright was renewed (R616926) and runs through 31 December 2043. Reuse needs permission from the rights holder or a valid exception such as fair use, which depends on the particular use."
+    ],
+    [
+      "Can I write a new adaptation from Faith Baldwin's original story?",
+      "Not without permission. \"An Apartment for Jenny\" has renewal entries R584104 and R596390 and is protected through 31 December 2042. A termination notice concerning the story, effective 10 December 2005, was also recorded, so confirm who currently controls adaptation rights before approaching anyone."
+    ]
+  ]
+}
