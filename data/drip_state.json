@@ -1,5 +1,5 @@
 {
-  "last_release": "2026-12-31",
+  "last_release": "2027-01-01",
   "log": [
     {
       "date": "2026-08-31",
@@ -452,6 +452,10 @@
     {
       "date": "2026-12-31",
       "film": "a-man-walks-in-the-city-1950"
+    },
+    {
+      "date": "2027-01-01",
+      "film": "a-damsel-in-distress-1937"
     }
   ],
   "class_releases": {
@@ -477,6 +481,41 @@
       "the-sin-of-madelon-claudet-1931",
       "the-speckled-band-1931",
       "the-stolen-jools-1931"
+    ],
+    "2027-01-01": [
+      "24-hours-in-the-life-of-a-woman-1931",
+      "alice-in-wonderland-1931",
+      "an-american-tragedy-1931",
+      "annabelle-s-affairs-1931",
+      "bad-girl-1931",
+      "beau-ideal-1931",
+      "berlin-alexanderplatz-1931",
+      "blonde-crazy-1931",
+      "charlie-chan-carries-on-1931",
+      "city-streets-1931",
+      "daddy-long-legs-1931",
+      "dance-fools-dance-1931",
+      "danton-1931",
+      "daybreak-1931",
+      "dirigible-1931",
+      "emil-and-the-detectives-1931",
+      "kameradschaft-1931",
+      "limite-1931",
+      "madchen-in-uniform-1931",
+      "mountains-on-fire-1931",
+      "murder-by-the-clock-1931",
+      "my-cousin-from-warsaw-1931",
+      "my-heart-longs-for-love-1931",
+      "private-lives-1931",
+      "ronny-1931",
+      "shooting-festival-in-schilda-1931",
+      "sooky-1931",
+      "the-big-attraction-1931",
+      "the-black-camel-1931",
+      "the-captain-from-k-penick-1931",
+      "the-road-to-reno-1931",
+      "the-threepenny-opera-1931",
+      "unfaithful-1931"
     ]
   }
 }
