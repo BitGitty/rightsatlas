@@ -1,0 +1,137 @@
+{
+  "id": "uncle-tom-s-cabin-1927",
+  "title": "Uncle Tom's Cabin",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film with a 1927 copyright. It is in the US public domain whether or not it was renewed. Without renewal, protection ended after the first 28-year term. With renewal, the 95-year term ran through 31 December 2022, and the film entered the public domain on 1 January 2023.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "term_expiry",
+          "note": "The chart, current as of 1 January 2026, lists US works published before 1931 as in the public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists the copyright as 11 October 1927, Universal Pictures Corporation, LP24673, with a New York premiere on 4 November 1927 and general release on 2 September 1928.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/U/UncleTomsCabin1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The title cards of the 1928 Movietone release read 'Copyright MCMXXVII by Universal Pictures Corporation' and 'Musical Score synchronised and recorded by Erno Rapee'.",
+          "source": "Wikisource transcription of the 1928 Movietone release",
+          "url": "https://en.wikisource.org/wiki/Uncle_Tom's_Cabin_(1927_film,_1928_Movietone_release)"
+        },
+        {
+          "type": "research_note",
+          "note": "David Pierce's 1998 Film History article says the 1927 premiere used a score compiled by Hugo Riesenfeld and played by a live orchestra, and that the 1928 general release added a Movietone score synchronised and recorded by Erno Rapee. Some reference pages name Riesenfeld for the 1928 soundtrack.",
+          "source": "David Pierce, Film History vol. 10 (1998)",
+          "url": "https://davidpiercefilm.com/wp-content/uploads/2019/05/1998-film-history-pierce-laemmle-uncle-toms-cabin.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Duke's page on works from 1927 cautions that newly added material such as musical accompaniment might still be copyrighted.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        },
+        {
+          "type": "research_note",
+          "note": "An Internet Archive upload of the film states that its music was composed and copyrighted by Edward Rolf Boensnes. That newer music is not cleared by the film's expiry.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/UncleTom_201902"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts Harriet Beecher Stowe's novel, whose first book edition appeared in March 1852. Its US copyright term has long expired.",
+          "source": "Library of Congress, Books That Shaped America",
+          "url": "https://www.loc.gov/exhibits/books-that-shaped-america/1850-to-1900.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Reviews Kino Lorber's 2019 release: a new 2K restoration with the Movietone score by Erno Rapee, plus the 1958 reissue introduced and narrated by Raymond Massey, an audio commentary by Edward J. Blum and a booklet.",
+          "source": "Video Librarian review by Sean Axmaker",
+          "url": "https://videolibrarian.com/reviews/classic-film/uncle-toms-cabin/"
+        },
+        {
+          "type": "research_note",
+          "note": "Says restorations are protected only for original and creative additions.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1954: check the renewal registrations in both half-year issues for “Uncle Tom's Cabin” (LP24673)",
+        "url": "https://archive.org/details/catalogofcopyrig381213lib"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1955: check the renewal registrations in both half-year issues for “Uncle Tom's Cabin” (LP24673)",
+        "url": "https://archive.org/details/catalogofcopyrig391213lib"
+      },
+      {
+        "label": "Online Books Page: 1954 Catalog of Copyright Entries, with links to the renewal pages",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Online Books Page: 1955 Catalog of Copyright Entries, with links to the renewal pages",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/uncle-toms-cabin_1928",
+      "label": "Uncle Tom's Cabin, item dated 1928 (about 112 minutes)",
+      "quality": "Internet Archive upload, MPEG4; source print not stated"
+    }
+  ],
+  "editorial": "Harry A. Pollard's Uncle Tom's Cabin is Universal's large-scale adaptation of Harriet Beecher Stowe's 1852 novel, with James B. Lowe as Tom, Margarita Fischer as Eliza, George Siegmann as Simon Legree and Virginia Grey as Eva. Charles Gilpin, a stage actor who had created the title role in The Emperor Jones, was first cast as Tom and was replaced by Lowe. Accounts differ on whether Gilpin quit or was fired. The film premiered in New York on 4 November 1927 and went into general release in 1928 with a synchronized Movietone score. For a documentary maker or video essayist, it offers a late silent-era studio staging of a much-debated American story.\n\nThe 1927 film and Stowe's novel are free to use in the United States. The trap is that copies with the same title can carry different added material. At least one Internet Archive upload has newer music that its description says is copyrighted by Edward Rolf Boensnes. The picture also came back in 1958, from the distributor Colorama Features, with its intertitles removed and narration by Raymond Massey, and the rights in those additions were not checked here. Start from the 1927 or 1928 version, identify whose soundtrack you are hearing, and leave out later narration, commentary and booklet text unless you have cleared them.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1927 Uncle Tom's Cabin in my own video?",
+      "Yes, the 1927 film's images are in the US public domain by expiry of term, and so is the novel it adapts. Check the soundtrack and any added material on your copy. Rights outside the United States and any trademark questions were not determined here."
+    ],
+    [
+      "Can I use the music on the copy I found?",
+      "Only after identifying it. The 1928 Movietone release credits its score to Erno Rapee, while some later uploads carry different, newer music. An Internet Archive copy crediting Edward Rolf Boensnes describes that music as copyrighted."
+    ]
+  ]
+}
