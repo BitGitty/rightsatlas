@@ -3,33 +3,33 @@
   "title": "Danton",
   "year": 1931,
   "country": "DE",
-  "last_verified": "2026-12-28",
+  "last_verified": "2027-01-01",
   "byline": null,
   "layers": {
     "print": {
-      "status": "likely_restored",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "uraa_analysis",
-          "note": "Rule: Circular 38B requires, among other things, an author who was a national or domiciliary of an eligible country, protection not expired in the source country, US public-domain status for a reason such as missed formalities, and, if published, no US publication within 30 days of first publication abroad. Restoration for works from countries then in Berne or the WTO took effect on 1 January 1996, for the rest of the term. Application: this analysis treats Germany as the source country and 1931 as the year of first publication. US publication within 30 days of the German premiere was not researched, so the restored status assumes there was none.",
-          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA (legal rule only)",
-          "url": "https://www.copyright.gov/circs/circ38b.pdf"
-        },
-        {
-          "type": "research_note",
-          "note": "Terms under sections 302 to 304 run to the end of the calendar year. A 95-year term for a 1931 work therefore lasts through 31 December 2026, and the work enters the US public domain on 1 January 2027.",
+          "type": "term_expiry",
+          "note": "The film premiered in 1931. A 95-year term for a 1931 work runs to the end of calendar year 2026 (17 U.S.C. sections 304 and 305), so the original film is in the US public domain from 1 January 2027.",
           "source": "17 U.S.C. chapter 3, sections 304 and 305",
           "url": "https://www.copyright.gov/title17/92chap3.html"
         },
         {
-          "type": "research_note",
-          "note": "German premiere 22 January 1931 at the Mozartsaal; production company Allianz-Tonfilm GmbH, Berlin; director Hans Behrendt; screenplay Heinz Goldberg; dialogue Hans Rehfisch; music Artur Guttmann.",
-          "source": "filmportal.de",
-          "url": "https://www.filmportal.de/film/danton_6c668ae83d6d4b67986159ced173d47d"
+          "type": "uraa_analysis",
+          "note": "Source country: Germany. The film was still protected there on 1 January 1996, since screenplay author Heinz Goldberg died in 1969 and German film copyright runs 70 years past the last of the listed contributors. Its full US term had not expired on that date. A restored copyright lasts only for the remainder of the term the work would otherwise have had, which for a 1931 publication ended on 31 December 2026. US publication within 30 days of the German premiere was not researched. It does not change today's result, because a 95-year term from 1931 has ended either way.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
         },
         {
           "type": "research_note",
-          "note": "Heinz Goldberg, born in Königsberg on 30 May 1891, died in West Berlin in July 1969.",
+          "note": "The film premiered in Berlin in January 1931 (Wikipedia gives 21 January). It was directed by Hans Behrendt and produced by Arnold Pressburger. Heinz Goldberg is credited with the screenplay, Hans Rehfisch with the dialogue and Artur Guttmann with the music.",
+          "source": "German Wikipedia: Danton (1931)",
+          "url": "https://de.wikipedia.org/wiki/Danton_(1931)"
+        },
+        {
+          "type": "research_note",
+          "note": "Heinz Goldberg was born in Königsberg on 30 May 1891 and died in West Berlin in July 1969.",
           "source": "Wikipedia: Heinz Goldberg",
           "url": "https://en.wikipedia.org/wiki/Heinz_Goldberg"
         },
@@ -47,26 +47,32 @@
         },
         {
           "type": "cce_entry",
-          "note": "Searched the Renewal Registrations sections for both January–June and July–December 1958 in the OCR text file catalogofcopyrig3121213li_djvu.txt for Danton, DANTON, Dantón, Dauton, Dantan and Banton. No match. Both sections were reached and read, apart from two 110-character breaks between read segments in the January–June section. Alternative titles were not searched.",
+          "note": "The Renewal Registrations lists of both 1958 issues (January–June and July–December) were checked in the scan's OCR text, by reading the titles where Danton would sort. The July–December list carries running page numbers from 116; the January–June list carries them from 47. No Danton entry appears in either. This was a reading of the OCR text, not a check of every page image.",
           "source": "Catalog of Copyright Entries, Third Series, Vol. 12, Parts 12-13, Motion Pictures and Filmstrips, 1958",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
         },
         {
           "type": "cce_entry",
-          "note": "Searched the Renewal Registrations sections for both January–June and July–December 1959 in the OCR text file catalogofcopyrig3131213li_djvu.txt for Danton, DANTON, Dantón, Dauton, Dantan and Banton. No match. Both sections were reached and read, apart from one 110-character break between read segments in each. Alternative titles were not searched.",
+          "note": "The Renewal Registrations lists of both 1959 issues were checked in the scan's OCR text, by reading the titles where Danton would sort: January–June (pp. 39–46) and July–December (running page numbers 91–100). No Danton entry appears in either. The OCR text continues past the July–December cover and preface to that issue's renewal list and name index. This was a reading of the OCR text, not a check of every page image.",
           "source": "Catalog of Copyright Entries, Third Series, Vol. 13, Parts 12-13, Motion Pictures and Filmstrips, 1959",
           "url": "https://archive.org/details/catalogofcopyrig3131213li"
         }
       ]
     },
     "score": {
-      "status": "likely_restored",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "This status covers the soundtrack as recorded in the original 1931 sound film. It shares the film's term, which ran through the end of 2026. Any separately published edition of Artur Guttmann's music, and any new score or recording added to a later copy, was not researched and is not covered.",
+          "source": "17 U.S.C. chapter 3, sections 304 and 305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        },
+        {
           "type": "research_note",
-          "note": "The film has sound credits and music by Artur Guttmann. The recorded track, as part of the film, is treated as following the film's restored US term through 31 December 2026. The US status of Guttmann's music as a separately published composition was not researched.",
-          "source": "filmportal.de",
-          "url": "https://www.filmportal.de/film/danton_6c668ae83d6d4b67986159ced173d47d"
+          "note": "The article credits the music to Artur Guttmann and quotes a film lexicon that calls the film an early German sound film.",
+          "source": "German Wikipedia: Danton (1931)",
+          "url": "https://de.wikipedia.org/wiki/Danton_(1931)"
         }
       ]
     },
@@ -75,7 +81,7 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The biography of dialogue author Hans Rehfisch (died 1960) says their book about Danton was made into a German film in 1931. The page gives no title or publication date for that book, so its US status is not established.",
+          "note": "The biography of dialogue author Hans Rehfisch says their book about Danton was made into a German film in 1931. It gives no title or publication date for the book, so the book's US status is not established.",
           "source": "Wikipedia: Hans Rehfisch",
           "url": "https://en.wikipedia.org/wiki/Hans_Rehfisch"
         }
@@ -87,7 +93,14 @@
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The German Wikipedia article on the film gives no restoration information. Whether a modern restoration or edition with new material exists was not established.",
+          "source": "German Wikipedia: Danton (1931)",
+          "url": "https://de.wikipedia.org/wiki/Danton_(1931)"
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -102,7 +115,7 @@
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, 1959: check the Renewal Registrations for both halves of the year",
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1959: check the Renewal Registrations for both halves of the year (January–June pp. 39–46; July–December around pp. 91–100)",
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
@@ -112,15 +125,15 @@
     ]
   },
   "watch": [],
-  "editorial": "Danton is Hans Behrendt's German sound film, made by Allianz-Tonfilm of Berlin and produced by Arnold Pressburger. Fritz Kortner plays Danton, Gustaf Gründgens plays Robespierre, Lucie Mannheim plays Louise Gély and Alexander Granach plays Marat. It premiered at the Mozartsaal on 22 January 1931.\n\nThe trap is the calendar combined with restoration. No renewal turned up in the 1958 or 1959 catalog volumes, but that alone does not free a German film. Assuming it was not published in the US within 30 days of its German release, which was not researched, the URAA restored its US copyright through 31 December 2026, with US public-domain entry on 1 January 2027. That date does not apply in Germany, where Heinz Goldberg's death in 1969 keeps the film protected through at least 2039. The book attributed to Hans Rehfisch and any modern additions to a copy need their own check.",
+  "editorial": "Danton is Hans Behrendt's German sound film of the French Revolution, a Cine-Allianz Tonfilm production produced by Arnold Pressburger. Fritz Kortner plays Danton, Gustaf Gründgens plays Robespierre, Lucie Mannheim plays Louise Gély and Alexander Granach plays Marat. It premiered in Berlin in January 1931. The US term on the 1931 picture and its recorded track ended with 2026.\n\nThe trap is the border. Germany counts from the deaths of the film's principal contributors, and screenwriter Heinz Goldberg lived until 1969, so the film stays protected there through at least 2039. A release that reaches German audiences needs permission even though the US term is over. The book about Danton attributed to dialogue author Hans Rehfisch has not been identified or cleared, and anything a later edition adds to the film needs its own check.",
   "faq": [
     [
-      "Can I reuse footage from the 1931 Danton in the US today?",
-      "Not without permission or an exception such as fair use: as of 28 December 2026 the film appears to be under restored US copyright. That term ends on 31 December 2026, so the original 1931 film enters the US public domain on 1 January 2027. The underlying book, any separately published music and any later additions to a particular copy are separate questions, and Germany still protects the film."
+      "Can I reuse footage and sound from the 1931 Danton in the US?",
+      "Yes for the original 1931 picture and its recorded soundtrack, whose US term ended on 31 December 2026. This does not cover new scores, subtitles or other additions on a particular copy, the underlying book attributed to Hans Rehfisch, or use in Germany, where the film is still protected."
     ],
     [
       "Is the Danton on the Internet Archive with Emil Jannings the same film?",
-      "No. The item listing Emil Jannings and Werner Krauss is Dimitri Buchowetzki's 1921 silent Danton. The 1931 sound film was directed by Hans Behrendt and stars Fritz Kortner, so the status of the 1921 picture says nothing about this one."
+      "No. The item listing Emil Jannings and Werner Krauss is Dimitri Buchowetzki's 1921 Danton. The 1931 sound film was directed by Hans Behrendt and stars Fritz Kortner."
     ]
   ]
 }
