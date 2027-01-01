@@ -1,0 +1,111 @@
+{
+  "id": "paid-to-love-1927",
+  "title": "Paid to Love",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Fox Film Corporation claimed copyright in this US film on 15 May 1927. Cornell's chart, current as of 1 January 2026, lists US publications from before 1931 as public domain because copyright has expired, with no further conditions. That covers the original 1927 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists the copyright claim as 15 May 1927, Fox Film Corporation, LP24014, with a New York premiere on 23 July 1927 and release on 14 August 1927.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/P/PaidToLove1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. Silent Era lists an Alpha Home Entertainment DVD-R (ALP 8645D, released 19 November 2024) with a soundtrack compiled from preexisting low-fidelity orchestral recordings. The rights in those recordings were not checked.",
+          "source": "Silent Era, home video page",
+          "url": "https://silentera.com/video/paidToLoveHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The Harvard Film Archive listed its 15 July 2019 screening with live musical accompaniment by Robert Humphreville. Rights in any recording of a modern accompaniment need to be checked separately from the film.",
+          "source": "Harvard Film Archive",
+          "url": "https://harvardfilmarchive.org/calendar/the-cradle-snatchers-paid-to-love-2019-07"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The story as told in this 1927 film is out of US copyright by term along with the film. The sources consulted identify a screen story by Harry Carr and name no earlier published play or novel.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the scenario to William M. Conselman and Seton I. Miller, with an adaptation by Benjamin Glazer of a screen story by Harry Carr.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/P/PaidToLove1927.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Il Cinema Ritrovato credits the Museum of Modern Art as source and restorer of the copy it listed, with a contribution from The Film Foundation's World Cinema Project. It describes the copy as mute with English intertitles.",
+          "source": "Il Cinema Ritrovato",
+          "url": "https://ilcinemaritrovato.it/en/film/paid-to-love/"
+        },
+        {
+          "type": "research_note",
+          "note": "States that the film was preserved by the Museum of Modern Art with support from the Celeste Bartos Fund for Film Preservation.",
+          "source": "Harvard Film Archive",
+          "url": "https://harvardfilmarchive.org/calendar/the-cradle-snatchers-paid-to-love-2019-07"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954: open both Motion Pictures and Filmstrips volumes (Parts 12-13) and check their Renewals sections for “Paid to Love”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955: open both Motion Pictures and Filmstrips volumes (Parts 12-13) and check their Renewals sections for “Paid to Love”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Paid to Love is a silent romantic comedy that Howard Hawks directed for Fox in 1927. George O'Brien plays Crown Prince Michael opposite Virginia Valli, with J. Farrell MacDonald and William Powell, who plays Prince Eric. L. William O'Connell photographed it, and the scenario by William M. Conselman and Seton I. Miller came with an adaptation by Benjamin Glazer of a screen story by Harry Carr. It offers reusers early Hawks, a pre-sound Powell and a royal-court comedy, though Hawks himself later disowned the picture.\n\nThe 1927 film and the story it tells are out of US copyright by term. Take care with the copy you use. Music supplied with a silent picture is a separate matter: an Alpha Home Entertainment DVD-R released in 2024, for one, carries a compiled orchestral soundtrack. Work from the 1927 images and intertitles, leave off any soundtrack you cannot clear, and check a restored or reissued edition for newly added material.",
+  "faq": [
+    [
+      "Can I reuse footage from Paid to Love (1927)?",
+      "Yes, in the United States the original 1927 images and intertitles are public domain because the term has expired. Check the copy you use for added music, new titles or other new material, and check the law separately for use outside the US."
+    ],
+    [
+      "Can I use the music on a DVD or online copy of the film?",
+      "Not on the strength of the film's public-domain status. The film is silent, so check the rights in any soundtrack separately. The safest course is to mute it and use music you have the rights to."
+    ]
+  ]
+}

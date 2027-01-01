@@ -1,0 +1,140 @@
+{
+  "id": "upstream-1927",
+  "title": "Upstream",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Upstream is a Fox Film Corp. production released on January 30, 1927. The Cornell chart places US works published before 1931 in the public domain through copyright expiration, so the 1927 film is free by term even though its copyright was renewed.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists the copyright as 23 January 1927, Fox Film Corporation, LP23638. This is a secondary listing.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/U/Upstream1927.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The Catalog of Copyright Entries lists a renewal for Upstream: original copyright 23 January 1927, Fox Film Corp.; renewed by Twentieth Century-Fox Film Corp. on 12 February 1954, R125485. This was read in the machine-read text of the January-June 1954 motion picture volume.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, January-June 1954, Renewals",
+          "url": "https://archive.org/stream/catalogofcopyrig381213lib/catalogofcopyrig381213lib_djvu.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "The National Film Preservation Foundation identifies the production company as Fox Film Corp., the director as John Ford, and the release date as January 30, 1927.",
+          "source": "National Film Preservation Foundation",
+          "url": "https://www.filmpreservation.org/preserved-films/screening-room/upstream-1927"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, and its images are free by term. The National Film Preservation Foundation credits new music for its presentation to Donald Sosin (score, piano), Marshall Coid (violin), Rob Jost (bass) and Brook Martinez (drums). That modern music and its recording are separate from the 1927 film and should not be reused without permission.",
+          "source": "National Film Preservation Foundation",
+          "url": "https://www.filmpreservation.org/preserved-films/screening-room/upstream-1927"
+        },
+        {
+          "type": "research_note",
+          "note": "The Foundation's film notes say the DVD music was recorded in March 2013 and that Joanna Seaton wrote lyrics for one of the tunes.",
+          "source": "National Film Preservation Foundation, DVD film notes",
+          "url": "https://www.filmpreservation.org/dvds-and-books/clips/upstream-1927"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Wallace Smith's short story \"The Snake's Wife\", published in the May 1926 issue of Hearst's Cosmopolitan. A US work published in 1926 is past its copyright term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The Foundation's film notes identify the story, its May 1926 Cosmopolitan appearance and its later collection in Are You Decent? (G.P. Putnam's Sons, 1927). They credit Randall H. Faye as writer, working from the story.",
+          "source": "National Film Preservation Foundation, DVD film notes",
+          "url": "https://www.filmpreservation.org/dvds-and-books/clips/upstream-1927"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or characters. Copyright expiry does not settle trademark questions.",
+          "source": "RightsAtlas research",
+          "url": "https://www.filmpreservation.org/preserved-films/screening-room/upstream-1927"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film was preserved from a 35mm tinted nitrate print through a partnership of Twentieth Century Fox, the Academy of Motion Picture Arts and Sciences and the New Zealand Film Archive, with the work completed by Park Road Post Production. Newly added music is a separate matter from the 1927 images.",
+          "source": "National Film Preservation Foundation",
+          "url": "https://www.filmpreservation.org/preserved-films/screening-room/upstream-1927"
+        },
+        {
+          "type": "research_note",
+          "note": "Upstream is included in the Foundation's DVD Lost and Found: American Treasures from the New Zealand Film Archive, which carries newly recorded music.",
+          "source": "National Film Preservation Foundation",
+          "url": "https://www.filmpreservation.org/dvds-and-books/treasures-new-zealand"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, motion picture renewals, January-June 1954 (the Upstream entry, R125485, is on printed page 50)",
+        "url": "https://archive.org/stream/catalogofcopyrig381213lib#page/50/mode/1up"
+      },
+      {
+        "label": "University of Pennsylvania index to 1954 Catalog of Copyright Entries volumes, including motion picture renewals",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "University of Pennsylvania index to 1955 Catalog of Copyright Entries volumes, including motion picture renewals",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/upstream_1927",
+      "label": "Upstream (1927), Internet Archive user copy; source print and soundtrack not identified, so do not assume the audio is free",
+      "quality": "SD 640x480"
+    }
+  ],
+  "editorial": "Upstream is John Ford's 1927 film for Fox, set almost entirely in a New York theatrical boarding house, with Nancy Nash, Earle Foxe and Grant Withers. Randall H. Faye wrote it from Wallace Smith's \"The Snake's Wife\", a story that ran in Cosmopolitan in May 1926. A print in the New Zealand Film Archive was identified in 2009, and Park Road Post Production in New Zealand completed the preservation work.\n\nFor a creator, this is a chance to work with a backstage story from Ford's silent years, including a boarding-house setting and a knife-throwing act. The 1927 images and the source story are free in the US by term. The trap is the sound. A copy of the restoration may carry Donald Sosin's modern score, recorded with other musicians and including lyrics by Joanna Seaton. Strip that audio and use your own music, or license it. The surviving print also lacks the title card with the director's credit, so a credit card you find on a later copy should be checked before you treat it as original.",
+  "faq": [
+    [
+      "Can I reuse footage from Upstream in my own project?",
+      "The 1927 images are in the US public domain by term, including for commercial use. Take them from a faithful copy and leave off any modern music or newly added material. This answer covers US copyright only; trademark status was not determined."
+    ],
+    [
+      "Can I use the music on the restored DVD?",
+      "Not without permission. The music by Donald Sosin and the other performers is a modern addition, recorded for the DVD in 2013, and its protection is separate from the expired copyright in the 1927 film. Pair the silent images with your own or separately licensed music."
+    ]
+  ]
+}

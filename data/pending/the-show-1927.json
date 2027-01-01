@@ -1,0 +1,115 @@
+{
+  "id": "the-show-1927",
+  "title": "The Show",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Copyrighted on 24 January 1927. The cited Cornell chart, current as of 1 January 2026, places works published before 1931 in the US public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "registration",
+          "note": "Renewal entry, July-December 1954, page 116, read from the scan's OCR text: \"THE SHOW, a photoplay in seven reels by Metro-Goldwyn-Mayer Corp. © 24Jan27; L23586.\" The same entry records the renewal: \"Loew's Incorporated (PWH); 17Dec54; R140596\".",
+          "source": "Catalog of Copyright Entries, 1954, Motion pictures and filmstrips, renewals",
+          "url": "https://archive.org/details/catalogofcopyrig381213lib"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent. TCM's article credits music dated 2006 to Darrell Raby. That later score is separate from the 1927 picture and should not be treated as public domain with it.",
+          "source": "Turner Classic Movies, article by Bret Wood",
+          "url": "https://www.tcm.com/articles/152143/the-show"
+        },
+        {
+          "type": "research_note",
+          "note": "The 2012 Warner Archive Collection DVD is accompanied by an orchestral score composed by Darrell Raby.",
+          "source": "Silent Era home video listing",
+          "url": "https://silentera.com/video/show1927HV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source novel, Charles Tenney Jackson's The Day of Souls, is dated 1910, so its US term has expired. The film's own 1927 scenario material falls within the expired term of the 1927 film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Library scan of The Day of Souls: a novel by Charles Tenney Jackson, Indianapolis, Bobbs-Merrill, 1910.",
+          "source": "Internet Archive book record",
+          "url": "https://archive.org/details/dayofsoulsnovelackrich"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2012 Warner Archive DVD was mastered from a 35mm release print and presents the film as it originally appeared on the Turner Classic Movies network, and it carries Darrell Raby's score. The listing makes no further restoration claim.",
+          "source": "Silent Era home video listing",
+          "url": "https://silentera.com/video/show1927HV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954 motion picture volume (The Show's renewal is in the July-December renewals, p. 116)",
+        "url": "https://archive.org/details/catalogofcopyrig381213lib"
+      },
+      {
+        "label": "Online Books Page: 1954 Catalog of Copyright Entries, including motion picture renewals",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Online Books Page: 1955 Catalog of Copyright Entries, including motion picture renewals",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/rec-20231113112436_202311",
+      "label": "The Show (1927) at the Internet Archive",
+      "quality": "User upload; feature file about 75 minutes at 574x480. The item also holds two short video files. Soundtrack source is not documented, so do not reuse the audio."
+    }
+  ],
+  "editorial": "The Show is a Tod Browning film for Metro-Goldwyn-Mayer, filmed under the title Cock o' the Walk. John Gilbert plays Cock Robin, a ballyhoo man at a small Hungarian attraction called the Palace of Illusions, opposite Renée Adorée as Salome and Lionel Barrymore as the Greek. Waldemar Young wrote the screenplay from Charles Tenney Jackson's novel The Day of Souls, keeping little beyond the blind-father and moral-redemption subplots. For creators, it offers Browning's sideshow world, with characters such as Arachnida and Neptuna in the cast list.\n\nThe seven-reel film was copyrighted on 24 January 1927 (L23586), and Loew's Incorporated renewed it on 17 December 1954 (R140596). Its US term has since expired despite that renewal. The trap is the music. The version shown on Turner Classic Movies and issued by Warner Archive in 2012 carries an orchestral score by Darrell Raby, which TCM dates to 2006. Take the picture and intertitles from the 1927 work, remove any modern soundtrack, and supply music you have the right to use.",
+  "faq": [
+    [
+      "Can I reuse footage from The Show (1927) in my own project?",
+      "The 1927 picture is public domain in the US because its term has expired, and so is the 1910 source novel. A modern soundtrack such as Darrell Raby's score is not covered by that, and trademark questions have not been determined. This answer addresses US rights only."
+    ],
+    [
+      "Can I copy the Warner Archive DVD?",
+      "Do not reuse its Darrell Raby score without permission. The 1927 picture is free of copyright in the US, but the DMCA (17 U.S.C. 1201) bars circumventing access controls on protected works, and the disc also carries the later score. Use a copy you can lawfully extract footage from."
+    ]
+  ]
+}
