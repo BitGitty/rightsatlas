@@ -1,0 +1,110 @@
+{
+  "id": "3-godfathers-1948",
+  "title": "3 Godfathers",
+  "year": 1948,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "registration",
+          "note": "Original registration in the 1940-1949 Motion Pictures cumulative volume, filed as THREE GODFATHERS: Argosy Pictures Corp., c1948, an MGM picture based on the story by Peter B. Kyne; © Loew's Inc., 17Nov48, LP1958.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1940-1949",
+          "url": "https://archive.org/details/Motionpict19401949librrich0010"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "July-December 1975 renewals: '3 godfathers. By Loew's, Inc. 105 min. © 17Nov48' renewed by Metro-Goldwyn-Mayer, Inc. (PWH) on 24Nov75, R618927. The OCR prints the original number as 11958, matching LP1958.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1975",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A renewed work from 1948 published with notice has a 95-year US term. For this film that runs through the end of 2043, with public domain entry on 1 January 2044.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack, including Richard Hageman's score as heard in the film, is part of the sound motion picture renewed as R618927. This entry does not settle the status of any older song performed in the film.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1975",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Peter B. Kyne's The Three Godfathers carries a 1913 copyright notice (Cosmopolitan Book Corporation), so the book is public domain in the US by term. What the 1948 screenplay and film add to it remains protected with the renewed film.",
+          "source": "Internet Archive scan of Kyne, The Three Godfathers (copyright 1913)",
+          "url": "https://archive.org/details/threegodfathers00kyneiala"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg offers the Kyne text, illustrated by Dean Cornwell, and marks it public domain in the USA.",
+          "source": "Project Gutenberg ebook 51942",
+          "url": "https://www.gutenberg.org/ebooks/51942"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A Warner Archive Collection Blu-ray was released on 26 March 2024. What, if anything, it adds that is separately protectable was not established. The underlying film is itself still under copyright.",
+          "source": "Wikipedia, 3 Godfathers",
+          "url": "https://en.wikipedia.org/wiki/3_Godfathers"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1975,
+      1976,
+      1977
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “3 Godfathers”, ~1975, 1976, 1977)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "3 Godfathers is John Ford's Technicolor Western from Argosy Pictures, released through MGM, with a screenplay by Laurence Stallings and Frank S. Nugent from Peter B. Kyne's story. John Wayne, Pedro Armendáriz and Harry Carey Jr. lead the cast. Ford dedicated it to Harry Carey, who had starred in a 1916 film of the same story and died in 1947.\n\nThe film is not public domain. Loew's Inc. registered it on 17 November 1948, and Metro-Goldwyn-Mayer renewed it on 24 November 1975 (R618927), so its US term runs through 2043. The trap is the free source: Kyne's 1913 book is open to new adaptations, but that does not release Ford's images, the screenplay's additions or the soundtrack. Build from the book, and do not borrow what is original to the 1948 picture.",
+  "faq": [
+    [
+      "Can I use clips from 3 Godfathers (1948) in my own project without permission?",
+      "Not on public-domain grounds. The copyright was renewed in 1975 and lasts through 2043 in the US. Without a licence you would need an exception such as fair use, which depends on how you use the clip."
+    ],
+    [
+      "Can I make my own version of the Three Godfathers story?",
+      "You can adapt Peter B. Kyne's 1913 book, which is public domain in the US. Work from that text and avoid characters' details, dialogue, scenes or music that first appear in the 1948 film or another version still under copyright. William Wyler's Hell's Heroes (1929), an earlier screen version, is old enough to be out of US term, though a modern copy may carry separately protected additions."
+    ]
+  ]
+}
