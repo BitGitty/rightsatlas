@@ -3266,3 +3266,4 @@
 {"date": "2027-01-01", "id": "my-friend-irma-1950", "result": "blocked", "reasons": ["title/year does not match the queue row"]}
 {"date": "2027-01-01", "id": "dead-reckoning-1947", "result": "queued", "reasons": []}
 {"date": "2027-01-01", "id": "cheaper-by-the-dozen-1950", "result": "queued", "reasons": []}
+{"date": "2027-01-01", "id": "-", "result": "idle", "reasons": ["topic list empty and no thin pages: add new topics"]}
