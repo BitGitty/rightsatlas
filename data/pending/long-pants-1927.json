@@ -1,0 +1,112 @@
+{
+  "id": "long-pants-1927",
+  "title": "Long Pants",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released in the US in 1927. The Cornell chart lists US publications from before 1931 as public domain through copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a Harry Langdon Corporation production distributed by First National Pictures, released 26 March 1927, and gives its current rights holder as \"Public domain [USA].\"",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/L/LongPants1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so music on a modern copy is separate from the picture. Kino's 2000 DVD carries a piano score composed and performed by Donald Sosin, which the film's 1927 publication date does not free. The music on other copies needs its own clearance.",
+          "source": "Silent Era, home video listing",
+          "url": "https://silentera.com/video/longPantsHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The story as told in the 1927 film falls with the film among US publications from before 1931, which the Cornell chart lists as public domain through copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era credits the scenario to Arthur Ripley and, in brackets, Frank Capra, from an adaptation by Robert Eddy. The listing names no pre-existing novel or play.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/L/LongPants1927.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or for Harry Langdon's name or likeness.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/L/LongPants1927.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Kino's 2000 DVD edition, produced by David Shepard and mastered from a 35mm print, has a piano score by Donald Sosin. The expiry of the film's term does not free that added music.",
+          "source": "Silent Era, home video listing",
+          "url": "https://silentera.com/video/longPantsHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954 — open Parts 12-13 (Motion Pictures and Filmstrips), check the renewals pages in both halves for “Long Pants”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955 — open Parts 12-13 (Motion Pictures and Filmstrips), check the renewals pages in both halves for “Long Pants”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/long-pants_1927",
+      "label": "Long Pants (1927) on Internet Archive, about 58 minutes; any music track is not cleared by this dossier",
+      "quality": "567x432 MP4"
+    }
+  ],
+  "editorial": "Long Pants is a 1927 silent comedy directed by Frank Capra and starring Harry Langdon as Harry Shelby, with Priscilla Bonner, Gladys Brockwell and Alan Roscoe. The Harry Langdon Corporation produced it and First National distributed it. Silent Era credits the scenario to Arthur Ripley and, in brackets, Frank Capra, from an adaptation by Robert Eddy. It also notes, with a question mark, that a reel of Technicolor may have been shot and cut before national release.\n\nFor a creator, the 1927 picture and its story are free to reuse in the US because their term has expired, whatever happened at renewal time. The trap is the sound on the copy in your hand. Kino's 2000 DVD, produced by David Shepard, has a piano score by Donald Sosin that is not freed along with the film. Take the images, then write, license or commission your own music. Trademark questions about the title or Langdon's likeness have not been checked.",
+  "faq": [
+    [
+      "Can I cut clips from Long Pants into my own video?",
+      "Yes for the 1927 picture itself, which is public domain in the US by expiry of its term. Remove the soundtrack unless you know its source and have the rights, and leave out anything a modern edition added. This answer covers US copyright only."
+    ],
+    [
+      "Can I use the Kino DVD as my source?",
+      "Its piano score by Donald Sosin should not be reused without permission. Also, 17 U.S.C. 1201 bars circumventing a technological measure that effectively controls access to a protected work, so do not assume you may break any copy protection on a disc."
+    ]
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "id": "sun-up-1925",
+  "title": "Sun-Up",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Silent Era dates the Metro-Goldwyn-Mayer film to 1925, with a New York premiere on 17 August 1925, and lists it as public domain in the USA. A 1925 US publication is past its maximum 95-year term, which ran through the end of 2020, whether or not it was renewed.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/S/SunUp1925.html"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Cornell's chart lists works registered or first published in the US before 1931 as public domain through expiry of copyright (chart current as of 1 January 2026). This covers a 1925 publication.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a silent film, and the Silent Era listing shows no score. Music added to a later copy is a separate work and recording that may be protected.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/S/SunUp1925.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was made from Lula Vollmer's play Sun-Up. Brentano's published the play in book form in 1924, so that publication's 95-year term ran through the end of 2019. Cornell's chart lists US works published before 1931 as public domain.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists Vollmer's Sun-Up in Brentano's Contemporary Drama Series, first issued in 1924 and later reprinted.",
+          "source": "Series of Series, Brentano's Contemporary Drama Series",
+          "url": "https://seriesofseries.com/brentanos-contemporary-drama-series/"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the play's 1923 stage premiere and its production at the Provincetown Theater. The same post dates the book to 1925, which conflicts with the 1924 Brentano's edition.",
+          "source": "NC Department of Natural and Cultural Resources",
+          "url": "https://www.dncr.nc.gov/blog/2016/05/24/dramatist-lula-vollmer-acclaimed-sun"
+        },
+        {
+          "type": "research_note",
+          "note": "States that the film was made from an adaptation by Edmund Goulding of Vollmer's play Sun-Up.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/S/SunUp1925.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or its characters.",
+          "source": "RightsAtlas research",
+          "url": "https://silentera.com/PSFL/data/S/SunUp1925.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era reports that a print exists. Its listing shows no restoration or home-video edition.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/S/SunUp1925.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Internet Archive advanced search run on 1 January 2027 with the query title:(\"Sun-Up\") AND mediatype:movies returned 83 items, none of them the 1925 Metro-Goldwyn-Mayer film. The search covered titles of video items only.",
+          "source": "Internet Archive advanced search",
+          "url": "https://archive.org/advancedsearch.php?q=title%3A%28%22Sun-Up%22%29+AND+mediatype%3Amovies&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=year&rows=200&output=json"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953,
+      1954
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “Sun-Up”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Internet Archive search: Catalog of Copyright Entries, motion pictures",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Sun-Up is Metro-Goldwyn-Mayer's 1925 silent film from Lula Vollmer's play about people of the southern mountains, which was staged in 1923 and produced at the Provincetown Theater. Edmund Goulding directed and adapted it, with a scenario by Arthur Statter. Pauline Starke plays Emmy, Conrad Nagel plays Rufe and Lucille La Verne plays the Mother. John Arnold photographed it and Joseph Farnham wrote the intertitles. For a filmmaker or archivist, it offers a studio treatment of southern mountain material whose stage source, as published in 1924, is also out of US copyright.\n\nThe 1925 picture's maximum US term has run out, so renewal no longer matters. The trap is in the copy you work from: music added to a later release, or new titles and other added material, can carry their own protection. Silent Era reports that a print exists, but our Internet Archive title search of video items on 1 January 2027 found no copy of this film. Check the provenance and additions of any transfer before reusing it.",
+  "faq": [
+    [
+      "Can I reuse footage from Sun-Up (1925)?",
+      "Yes, the original 1925 picture is in the US public domain by expiry of its term. Leave out any later-added score or other new material unless you have cleared it. This answer covers US law and does not settle trademark questions or rights in other countries."
+    ],
+    [
+      "Can I adapt Lula Vollmer's play as well as the film?",
+      "The play as published by Brentano's in 1924 is out of US copyright, so you can work from that text. Later revisions, new editions with added matter and newer adaptations can have their own protection. Check which version you are using."
+    ]
+  ]
+}

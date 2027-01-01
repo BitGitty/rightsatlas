@@ -1,0 +1,98 @@
+{
+  "id": "jesse-james-1927",
+  "title": "Jesse James",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "General rule: on 1 January 2023, copyrighted works from 1927 entered the US public domain.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        },
+        {
+          "type": "term_expiry",
+          "note": "Cornell's chart, stated as of 1 January 2026, places works published in the US before 1931 in the public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a release date of 15 October 1927, a registration of 22 October 1927 by Paramount Famous Lasky Corporation (LP24572), a length of eight reels, and the survival status 'Print exists'. The registration was not checked against the Catalog of Copyright Entries itself.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/J/JesseJames1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "General caution, not a finding about this film: music added to later copies of a public-domain film might still be copyrighted. No score or released version of Jesse James (1927) has been identified or checked.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "General rule: on 1 January 2023, copyrighted works from 1927 entered the US public domain.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2023/"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits read: 'Scenario by Frank M. Clifton (Frances Marion), from a screen story by Frank M. Clifton (Frances Marion).' The listing credits no novel or play as a source.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/J/JesseJames1927.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954 — open the Motion Pictures and Filmstrips renewal pages and search by hand for “Jesse James”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955 — open the Motion Pictures and Filmstrips renewal pages and search by hand for “Jesse James”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Jesse James is a 1927 silent film from Paramount, directed by Lloyd Ingraham, with Fred Thomson as the outlaw and his horse Silver King. Frances Marion wrote the story and scenario as Frank M. Clifton. Jesse E. James, the outlaw's son, served as technical advisor, and the cast includes Nora Lane, Montagu Love, Mary Carr, James Pierce as Frank James and Harry Woods as Bob Ford. For anyone working on the James legend, it is a 1920s screen version of the story whose US copyright term has expired.\n\nGetting hold of it is the harder part. Silent Era reports that a print exists, while Wikipedia notes that IMDb and Lost Film Files list the film as lost. We have no verified copy to link. A matching title is not enough: one Internet Archive upload titled Jesse James is described with German text about the 2007 Andrew Dominik film. If a copy of the 1927 picture reaches you with music or other new material, clear those additions separately from the original images.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1927 Jesse James?",
+      "The original 1927 picture and its story are in the US public domain because the term has expired. That does not cover music or other new material added to a later copy, and we have not resolved trademark questions. Rules outside the United States may differ."
+    ],
+    [
+      "Where can I watch or download it?",
+      "We have no verified copy to link. Sources disagree on survival: Silent Era says a print exists, while Wikipedia notes that other references list the film as lost. Check the title, year and cast of any upload, because other works share the name Jesse James."
+    ]
+  ]
+}
