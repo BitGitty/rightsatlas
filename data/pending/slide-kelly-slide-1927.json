@@ -1,0 +1,107 @@
+{
+  "id": "slide-kelly-slide-1927",
+  "title": "Slide, Kelly, Slide",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released 12 March 1927; the copyright catalog entry is dated 1 April 1927. A 1927 US publication is past the maximum 95-year term, which ran through the end of 2022, whether or not it was renewed. The Cornell chart lists US works published before 1931 as public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "registration",
+          "note": "Entry reads: Slide, Kelly, Slide. 1927. 8 reels. Director Edward Sedgwick; original screenplay A. P. Younger; film editor Frank Sullivan. © Metro-Goldwyn-Mayer Corp.; 1Apr27; LP23805. Read from the volume's OCR text.",
+          "source": "Catalog of Copyright Entries, Cumulative Series: Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, and the registration entry credits no composer or score. The Internet Archive metadata lists its copy's sound as silent. Silent Era says the 2024 DVD-R is likely accompanied either by music compiled from pre-existing recordings or by no music at all, so its soundtrack is not established. Any music added to a modern copy may carry its own rights and should be cleared or removed before reuse.",
+          "source": "Silent Era home video listing",
+          "url": "https://www.silentera.com/video/slideKellySlideHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The Catalog of Copyright Entries credits an original screenplay by A. P. Younger, registered as part of the 1927 film. No earlier novel or play is credited in the sources checked. Story material first published with a 1927 film is past its 95-year term.",
+          "source": "Catalog of Copyright Entries, Cumulative Series: Motion Pictures 1912-1939",
+          "url": "https://archive.org/details/Motionpict19121939librrich0010"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was run for the film title. Any baseball team names or insignia that appear on screen may be active marks independent of copyright, and using real players' likenesses in advertising can raise separate publicity-rights questions.",
+          "source": "Silent Era film listing",
+          "url": "https://www.silentera.com/PSFL/data/S/SlideKellySlide1927.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No restoration was identified. Silent Era lists a 2024 DVD-R edition from Silent Hall of Fame Enterprises; the listing does not establish what new material, if any, it adds.",
+          "source": "Silent Era home video listing",
+          "url": "https://www.silentera.com/video/slideKellySlideHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office records collections — use the Virtual Card Catalog (1870-1977) or the Catalog of Copyright Entries to look for renewals of “Slide, Kelly, Slide” (~1954, 1955, 1956)",
+        "url": "https://www.copyright.gov/public-records/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/slide-kelly-slide-m-g-m-1927",
+      "label": "Slide, Kelly, Slide (M-G-M, 1927) on the Internet Archive",
+      "quality": "640x480, about 83 minutes; listed as silent"
+    }
+  ],
+  "editorial": "Slide, Kelly, Slide is a Metro-Goldwyn-Mayer baseball comedy released on 12 March 1927, directed by Edward Sedgwick from an original screenplay by A. P. Younger. William Haines plays Jim Kelly, a pitcher, opposite Sally O'Neil and Harry Carey. The draw for a documentary maker or baseball historian is the company around them: Tony Lazzeri, Bob Meusel, Irish Meusel and Mike Donlin appear as themselves, and the picture includes documentary footage from World Series games.\n\nMGM's copyright registration, LP23805, is dated 1 April 1927, and the film's US copyright term has run out, so the picture and its screen story are free to reuse. The thing to watch is any sound attached to a modern copy: music added later can be protected even though the images are not. The Internet Archive lists its copy as silent, but we could not establish what, if anything, accompanies the 2024 DVD-R. Clear any added music or remove it. Any team insignia and the players' likenesses also deserve a separate check before they go into advertising or merchandise.",
+  "faq": [
+    [
+      "Can I use clips of the ballplayers in my own documentary?",
+      "The 1927 images are out of US copyright, so copyright does not stop you from excerpting them. Use your own or cleared music, and check trademark and publicity-rights issues separately, especially if a player's face or a team mark will help sell or promote your project."
+    ],
+    [
+      "Can I upload a copy I found online, soundtrack and all?",
+      "Check the soundtrack first. The film's picture is free, but any later-added music may have its own rights. The Internet Archive lists its copy as silent; other copies may differ. Uploading the images silently or with music you have rights to avoids that problem."
+    ]
+  ]
+}

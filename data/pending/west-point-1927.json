@@ -1,0 +1,118 @@
+{
+  "id": "west-point-1927",
+  "title": "West Point",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film premiered in New York on 31 December 1927, and a copyright date of 7 January 1928 is reported for it. The Cornell chart lists US works published before 1931 as in the public domain through expiration, and both 1927 and 1928 fall within that.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the 31 December 1927 New York premiere and a notice of 7 January 1928 by Metro-Goldwyn-Mayer Pictures Corporation, LP25328 (number bracketed in the listing). The Catalog of Copyright Entries entry itself was not retrieved.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/W/WestPoint1928.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 2009 Warner Archive DVD-R carries a music score composed by David Davidson in 2002. That modern score and its recording are separate from the silent picture and are not freed by the film's term expiry.",
+          "source": "Silent Era, home video review",
+          "url": "https://silentera.com/video/westPointHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The screen story and scenario are credited to Raymond L. Schrock, with titles by Joe Farnham. As used in this film, released at the turn of 1927-1928, they are past the US term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits: scenario by Raymond L. Schrock from a screen story by Schrock; titles by Joe Farnham.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/W/WestPoint1928.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A US Military Academy art sheet (revision dated 13 July 2015) marks \"West Point\" with the registered symbol and says use of the Academy's marks requires written approval through its licensing program. This concerns brand use such as merchandise and endorsement-style branding, not the copyright in the film.",
+          "source": "USMA licensed indicia sheet",
+          "url": "https://s3.amazonaws.com/usma-media/inline-images/about/trademark/licensed_indicia_sheet.pdf"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Warner Archive DVD-R is described as mastered from a very good to excellent but worn 35mm print, with a 2002 score. No documented restoration of the picture was identified.",
+          "source": "Silent Era, home video review",
+          "url": "https://silentera.com/video/westPointHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1955 (Online Books Page) — open the Motion Pictures and Filmstrips renewal sections for both halves of the year and look for “West Point”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries by year (Online Books Page) — choose 1954 and 1956, then check the Motion Pictures renewals",
+        "url": "https://onlinebooks.library.upenn.edu/cce/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/west-point_1928",
+      "label": "West Point (Internet Archive upload dated 1928, about 95 minutes; soundtrack rights not checked)",
+      "quality": "640x480"
+    },
+    {
+      "url": "https://archive.org/details/west-point-1927_202507",
+      "label": "West Point (1927) (second Internet Archive upload, about 95 minutes; soundtrack rights not checked)",
+      "quality": "640x480"
+    }
+  ],
+  "editorial": "West Point is an MGM silent directed by Edward Sedgwick, with William Haines as cadet Brice Wayne and Joan Crawford as Betty Channing. Raymond L. Schrock wrote the story and scenario, Joe Farnham the titles, and Ira Morgan photographed it. The company spent about five weeks in the summer of 1927 filming on and around the Academy campus, with War Department permission and the Academy's cooperation. That gives editors and documentary makers location footage of the Academy in the 1920s, alongside a role for Crawford.\n\nThe picture premiered in New York on 31 December 1927, and its US copyright term has run out, as has the term for the story as filmed. The music is the trap. The 2009 Warner Archive DVD-R has a score David Davidson composed in 2002, so lifting the disc's audio with the images takes a modern work. Replace the soundtrack or license it. Separately, the Academy treats \"West Point\" as a registered mark, which matters if you plan to sell merchandise or brand a product with the name.",
+  "faq": [
+    [
+      "Can I reuse footage from West Point (1927) in my own video?",
+      "The silent picture and its story are out of US copyright by expiry of term. Do not assume the music on any copy is free: the 2009 Warner Archive DVD-R uses a score composed in 2002. Use your own or separately cleared music, and check the audio on any online upload before reusing it."
+    ],
+    [
+      "Can I put the title West Point on posters or merchandise?",
+      "Term expiry does not clear trademarks. A US Military Academy art sheet shows \"West Point\" as a registered mark whose use requires written approval. Referring to the film by its title is a different matter from branding goods with the name, so get advice before selling West Point-branded items."
+    ]
+  ]
+}
