@@ -1,0 +1,109 @@
+{
+  "id": "dear-ruth-1947",
+  "title": "Dear Ruth",
+  "year": 1947,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The title index of the July-December 1974 motion picture catalog lists 'Dear Ruth' with renewal number R587024 (printed in the scan text as 'R587 024'). Only the index line was read. The full renewal entry, including the claimant and exact dates, was not.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1974 (vol. 28)",
+          "url": "https://archive.org/stream/catalogofcopyrig3281213li/catalogofcopyrig3281213li_djvu.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "Term calculation, taking 1947 as the year copyright was secured: a renewed copyright of that date lasts 95 years and runs to the end of the calendar year, through 31 December 2042. The film is due to enter the US public domain on 1 January 2043.",
+          "source": "17 U.S.C. chapter 3, sections 304 and 305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is treated here as part of the motion picture, which is indexed as renewed under R587024. Separate registrations for individual songs or cues were not searched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1974",
+          "url": "https://archive.org/stream/catalogofcopyrig3281213li/catalogofcopyrig3281213li_djvu.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "Robert Emmett Dolan is credited with the film's music.",
+          "source": "Wikipedia, Dear Ruth (film)",
+          "url": "https://en.wikipedia.org/wiki/Dear_Ruth_(film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as expressed in the film are part of the motion picture, which is indexed as renewed under R587024.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1974",
+          "url": "https://archive.org/stream/catalogofcopyrig3281213li/catalogofcopyrig3281213li_djvu.txt"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "Norman Krasna's play was renewed: 'Dear Ruth; a comedy. © 1May45; D93326. Norman Krasna (A); 7Jun72; R530736.'",
+          "source": "Catalog of Copyright Entries, Dramas, 1972, renewal registrations (January-June)",
+          "url": "https://archive.org/stream/catalogofcop197232634libr/catalogofcop197232634libr_djvu.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on the 1944 Broadway play of the same name by Norman Krasna.",
+          "source": "Wikipedia, Dear Ruth (film)",
+          "url": "https://en.wikipedia.org/wiki/Dear_Ruth_(film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Term calculation for the renewed 1945 registration: 95 years, through 31 December 2040. Whether the play was also registered as an unpublished work in 1944, and whether any such registration was renewed, was not confirmed.",
+          "source": "17 U.S.C. chapter 3, sections 304 and 305",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1974
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1974: Dear Ruth, R587024, in the July-December title index",
+        "url": "https://archive.org/stream/catalogofcopyrig3281213li/catalogofcopyrig3281213li_djvu.txt"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Dramas, 1972: Krasna's renewal of the play, R530736",
+        "url": "https://archive.org/stream/catalogofcop197232634libr/catalogofcop197232634libr_djvu.txt"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Dear Ruth is Paramount's 1947 film of Norman Krasna's Broadway comedy, directed by William D. Russell, with William Holden as Lieutenant William Seacroft, Joan Caulfield as Ruth Wilkins, Mona Freeman as Miriam and Edward Arnold as Judge Wilkins. The play opened on Broadway in December 1944, was directed by Moss Hart and ran for 680 performances. The film was followed by Dear Wife (1949) and Dear Brat (1951), which makes it the starting point for anyone tracing the Wilkins family on screen.\n\nThe film is not in the US public domain. The 1974 copyright catalog indexes its renewal under number R587024, and the renewed term runs through the end of 2042. Krasna's play is a separate work with its own renewal: the 1945 registration was renewed in Krasna's name on 7 June 1972 under R530736. Anyone seeking permission should check the current ownership of both the film and the play.",
+  "faq": [
+    [
+      "Can I upload or re-edit Dear Ruth (1947) because it is an old film?",
+      "No, not without permission or an exception such as fair use. The copyright was renewed (R587024) and runs through 31 December 2042, so the film is due to become free in the US on 1 January 2043."
+    ],
+    [
+      "Can I stage or adapt the story from Norman Krasna's play instead?",
+      "Not on the assumption that it is free. Krasna renewed the 1945 registration of the play in 1972 (R530736), and that term runs through 31 December 2040. We have not confirmed the status of any earlier unpublished version from 1944. To research one, check the drama renewals for 1971 and 1972. Contact the play's rights holder or licensing agent before using it."
+    ]
+  ]
+}

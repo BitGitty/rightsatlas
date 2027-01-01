@@ -1,0 +1,97 @@
+{
+  "id": "kim-1950",
+  "title": "Kim",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal entry: 'KIM. BY LOEW'S, INC. © 29NOV50; LP560. METRO-GOLDWYN-MAYER, INC. (PWH); 15DEC77; R680032.' The claimant, studio and 1950 date match MGM's film. The copyright was renewed.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Term of a renewed 1950 copyright: 95 years from the date it was secured (17 U.S.C. 304), running to the end of the calendar year (17 U.S.C. 305). Counted from 29 November 1950, protection lasts through 31 December 2045.",
+          "source": "17 U.S.C. 304, Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "André Previn is credited with the original music. This is a sound film, and the recorded track as used in the film shares the status of the renewed picture. It is not free to lift from any copy.",
+          "source": "TCM article on Kim",
+          "url": "https://www.tcm.com/articles/88450/kim"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is based on Rudyard Kipling's novel Kim, published in 1901. Works published in 1931 or earlier are public domain in the US by term, so the novel is free. This does not free the material the 1950 screenplay added.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2027",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+        },
+        {
+          "type": "research_note",
+          "note": "Scanned Doubleday copy of Kipling's Kim with a stated date of 1901.",
+          "source": "Internet Archive item record",
+          "url": "https://archive.org/details/kim_____00kipl"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Kim”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "MGM's Kim is a Technicolor adaptation of Rudyard Kipling's 1901 novel, directed by Victor Saville and produced by Leon Gordon, with Dean Stockwell as the boy Kim, Errol Flynn as the horse trader Mahbub Ali and Paul Lukas as the Lama. The production combined work in India with shooting around Lone Pine, California, and André Previn wrote the music. A creator might want it for its color images of bazaars, mountain country and frontier intrigue.\n\nThe trap is assuming that an old book means a free film. Kipling's novel is in the US public domain, but the movie is not: Loew's copyright of 29 November 1950 (LP560) was renewed by Metro-Goldwyn-Mayer on 15 December 1977 (R680032), which keeps the picture protected through 2045. Adapt the novel directly, and leave the film's frames, dialogue, screenplay additions and soundtrack alone unless you have permission or another legal basis such as fair use.",
+  "faq": [
+    [
+      "Can I use clips or stills from the 1950 Kim in my video?",
+      "Not as public-domain material. The film's copyright was renewed in 1977 and runs through 31 December 2045, so reuse needs permission or a valid legal exception such as fair use."
+    ],
+    [
+      "Can I make my own adaptation of Kim?",
+      "Yes, in the US you can work from Kipling's 1901 novel, which is public domain there. Do not borrow scenes, dialogue, designs or music that first appear in the MGM film, and check the law separately for other countries."
+    ]
+  ]
+}
