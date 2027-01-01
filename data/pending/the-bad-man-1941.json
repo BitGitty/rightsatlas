@@ -1,0 +1,111 @@
+{
+  "id": "the-bad-man-1941",
+  "title": "The Bad Man",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal list, January-June 1968: 'THE BAD MAN, a photoplay in seven reels by Loew's', renewed 25 March 1968 by Metro-Goldwyn-Mayer, Inc. (PWH), R452288. The OCR garbles the original registration date and L number in this line; the 1940-1949 catalog gives them as 24 March 1941, LP10371. A 95-year term from 1941 runs through the end of 2036.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1968",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        },
+        {
+          "type": "registration",
+          "note": "Original registration: THE BAD MAN, Loew's Inc., 7 reels, sound, based on the play by Porter Emerson Browne; director Richard Thorpe, screenplay Wells Root; © 24 March 1941, LP10371.",
+          "source": "Catalog of Copyright Entries, Motion Pictures 1940-1949",
+          "url": "https://archive.org/details/Motionpict19401949librrich0010"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's recorded soundtrack is treated as sharing the status of the motion picture, which was renewed as R452288. No separate registration or renewal for the music was checked.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1968",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Music is credited to Franz Waxman.",
+          "source": "Wikipedia, The Bad Man (1941 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Bad_Man_(1941_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The novel The Bad Man by Charles Hanson Towne, based on Porter Emerson Browne's play, was published by G. P. Putnam's Sons with a 1921 copyright notice. A 1921 publication is public domain in the US by term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scan of the 1921 Putnam edition, showing the title page and copyright notice.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/badmannovel00town"
+        },
+        {
+          "type": "research_note",
+          "note": "Browne's three-act comedy opened at the Comedy Theatre, New York, on 30 August 1920.",
+          "source": "Wikipedia, The Bad Man (play)",
+          "url": "https://en.wikipedia.org/wiki/The_Bad_Man_(play)"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "New material in the 1941 adaptation, including Wells Root's screenplay as filmed, is covered by the renewed motion picture.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1968",
+          "url": "https://archive.org/details/catalogofc19683221213libr"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969,
+      1970
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1968: see the January-June renewal list for “The Bad Man” (R452288)",
+        "url": "https://archive.org/details/catalogofc19683221213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1940-1949: original 1941 registration (LP10371)",
+        "url": "https://archive.org/details/Motionpict19401949librrich0010"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Bad Man is Metro-Goldwyn-Mayer's 1941 film of Porter Emerson Browne's stage comedy, directed by Richard Thorpe from a Wells Root screenplay. Wallace Beery leads a cast that includes Lionel Barrymore, Laraine Day and Ronald Reagan, with music credited to Franz Waxman. Browne's play opened in New York in 1920 and had already been filmed in 1923, with Holbrook Blinn, and in 1930, with Walter Huston.\n\nThe trap is that the age of the story says nothing about this picture. The 1921 novel based on the play is free to use in the US, but Loew's registered the 1941 film on 24 March 1941 and Metro-Goldwyn-Mayer renewed it on 25 March 1968 as R452288. The film remains protected through 2036. Anyone wanting Browne's comedy should work from the older source and take no dialogue, scenes, images or sound that first appear in the MGM version.",
+  "faq": [
+    [
+      "Can I use clips from the 1941 The Bad Man without permission?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1968 (R452288) and its term runs through 31 December 2036. Reuse before then needs a license from the current rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I make my own adaptation of the story?",
+      "You can work from the 1921 novel by Charles Hanson Towne, based on Browne's play, which is public domain in the US. Do not borrow material that is new in the 1941 film, and check separately for trademark issues if you plan to market under the title."
+    ]
+  ]
+}
