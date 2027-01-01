@@ -282,6 +282,15 @@ def t_flipped_page_never_says_not_yet():
         assert g["editorial"].startswith("Update: this film has been public domain"), i
 
 
+def t_lost_film_never_says_watch_it_free():
+    """2027-01-01: London After Midnight (lost in 1965) was titled "Yes: watch it free" over a slideshow of stills."""
+    for p in FILMS.glob("*.json"):
+        f = json.loads(p.read_text(encoding="utf-8"))
+        text = f.get("editorial", "").lower()
+        if "no original print survives" in text or "only lost film" in text:
+            assert not f.get("watch"), f"{p.stem}: a lost film lists a copy to watch"
+
+
 def t_spanish_twin_same_verdict_never_stale():
     """12-26: a Spanish page shows the SAME verdict and layer badges as its English page, and a translation of an
     older English text is never rendered (a fix to the English page retires the twin until it is re-translated)."""
