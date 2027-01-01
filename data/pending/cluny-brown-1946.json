@@ -1,0 +1,105 @@
+{
+  "id": "cluny-brown-1946",
+  "title": "Cluny Brown",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Printed page 44, in the January-June 1973 renewal registrations of this Motion Pictures volume, lists: 'CLUNY BROWN, a photoplay in 10 reels by Twentieth Century-Fox Film Corp. © 1Jun46; L477. Twentieth Century-Fox Film Corp. (PWH); 4Jun73; R553109.' (checked against the page image). The title, studio and 1946 date identify this film.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, January-December 1973",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Works published from 1931 through 1963 with notice and a renewed copyright are protected for 95 years after publication. Copyright terms run to the end of the calendar year (17 U.S.C. 305), so this 1946 film enters the US public domain on 1 January 2042.",
+          "source": "Cornell University Library copyright term chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film's copyright was renewed as R553109, and US law defines a motion picture to include its accompanying sounds, if any (17 U.S.C. 101). Separate registrations for individual compositions were not researched.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, January-December 1973",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Music credit: Cyril J. Mockridge.",
+          "source": "Wikipedia, Cluny Brown",
+          "url": "https://en.wikipedia.org/wiki/Cluny_Brown"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Margery Sharp's novel Cluny Brown: © 5Jun44, AI-29244; 21Aug44, A182332; renewed by the author 18Oct71, R514648. The 95-year term for this 1944 work runs through the end of 2039.",
+          "source": "U.S. Copyright Renewals, 1971 July-December (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/ebooks/11844"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "The 1944 Ladies' Home Journal serialization was also renewed, under R509600-509601 (June-July installments, 23Jul71) and R518267-518268 (August-September installments, 5Nov71).",
+          "source": "U.S. Copyright Renewals, 1971 July-December (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/ebooks/11844"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Criterion's disc edition uses a 4K master made from a composite 35mm fine-grain intermediate and adds supplements, including a featurette with Molly Haskell and Farran Smith Nehme and a video essay by Kristin Thompson. New material of this kind can carry its own protection. The underlying film also remains under its renewed copyright.",
+          "source": "High-Def Watch review of the Criterion edition, October 2019",
+          "url": "https://www.highdefwatch.com/post/the-lubitsch-touch-shines-in-criterion-s-new-cluny-brown"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1973: see printed page 44 of the January-June renewal registrations for CLUNY BROWN (4Jun73, R553109)",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      },
+      {
+        "label": "US Copyright Office Public Records System: covers 1898-1945 and 1978 to the present, so it will not show this 1973 renewal; it can be used to look for later records such as assignments",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Cluny Brown is Ernst Lubitsch's 1946 film for Twentieth Century-Fox, with Jennifer Jones in the title role opposite Charles Boyer. Samuel Hoffenstein and Elizabeth Reinhardt wrote the screenplay from Margery Sharp's 1944 novel. Fox's copyright in the film dates from 1 June 1946 and was renewed on 4 June 1973 (R553109), so neither its images nor its soundtrack enters the US public domain until 1 January 2042.\n\nThe trap for a creator is a copy that looks cleared. Internet Archive hosts uploads of the film, one of them labeled with a Creative Commons Attribution license, but that label does not undo Fox's renewal. The novel is a separate property: Sharp renewed both the book and its Ladies' Home Journal serialization in 1971. A new adaptation taken straight from the book still needs permission from whoever now holds those rights.",
+  "faq": [
+    [
+      "Can I use clips or the soundtrack from Cluny Brown in my own project?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1973 (R553109) and lasts through the end of 2041 in the US. You would need a license from the current rights holder or a use that qualifies as fair use. A Creative Commons label on an uploaded copy does not change the film's renewed copyright."
+    ],
+    [
+      "When can I adapt Margery Sharp's novel without permission?",
+      "In the US, the 1944 novel and its serialization are due to enter the public domain on 1 January 2040, because their copyrights were renewed in 1971. That will not free the 1946 film, which stays protected for two more years, so anything original to the screen version remains off limits until 2042."
+    ]
+  ]
+}
