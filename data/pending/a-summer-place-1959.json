@@ -1,0 +1,108 @@
+{
+  "id": "a-summer-place-1959",
+  "title": "A Summer Place",
+  "year": 1959,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000342423, registered 1987-06-29: 'A Summer place; motion picture. By Warner Brothers Pictures, Inc.' It renews LP0000017467, dated 1959-11-28. The claimant is Warner Brothers, Inc. (PWH).",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7238867"
+        },
+        {
+          "type": "research_note",
+          "note": "17 U.S.C. 304 governs the term of works copyrighted before 1978. For this renewed 1959 registration, the 95-year term runs through the end of 2054.",
+          "source": "17 U.S.C. 304 (Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000325854, registered 1987-01-20: 'Theme from \"A Summer place.\"' with music by Max Steiner. It renews EP0000134300, dated 1959-10-13. The claimant is listed as Max Steiner (A).",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7222298"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "The soundtrack as embodied in the film is covered with the motion picture, which was renewed as RE0000342423.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7238867"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000299780, registered 1986-08-04: Sloan Wilson's 'A Summer place', renewing A00000333676, dated 1958-03-14. The claimant is Sloan Wilson (A).",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7196229"
+        },
+        {
+          "type": "renewal_registration",
+          "note": "RE0000299773, registered 1986-08-04: renewal for the McCall's magazine serial appearance of 'A Summer place' (April 1958 issue), original registration BB0000007996. Companion renewals RE0000299774 and RE0000299775 cover the February and March 1958 issues.",
+          "source": "US Copyright Office Public Records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7196222"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No modern restoration with separately protectable additions was confirmed. The underlying film is itself still under copyright, so any restored or remastered copy carries at least that restriction."
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “A Summer Place”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "A Summer Place is Delmer Daves's 1959 Warner Bros. drama, which Daves wrote, produced and directed from Sloan Wilson's 1958 novel. Richard Egan and Dorothy McGuire play the older couple, Sandra Dee and Troy Donahue the younger one, and Max Steiner wrote the music. Its theme is a draw in its own right: Percy Faith's version spent nine weeks at number one on the Billboard Hot 100 in 1960.\n\nThe film is not in the public domain. Warner Brothers renewed the motion picture in 1987 (RE0000342423), Steiner's theme was also renewed that year (RE0000325854), and Wilson had renewed the novel and its McCall's serialization in 1986. Clearing one of these does not clear the others. In particular, permission to use the theme music does not cover footage, and a licence for film clips should not be assumed to cover a new adaptation of Wilson's story or a separate recording such as Percy Faith's.",
+  "faq": [
+    [
+      "Can I use clips or stills from A Summer Place without permission?",
+      "Not on public-domain grounds. The motion picture's copyright was renewed in 1987 and its 95-year term runs through the end of 2054. Any use before then needs a licence or a defensible exception such as fair use."
+    ],
+    [
+      "Is the Theme from A Summer Place free to record or use?",
+      "No. Max Steiner's theme has its own renewal, RE0000325854. A new recording or a sync use needs the appropriate music licence, and using an existing recording such as Percy Faith's also involves the rights in that recording."
+    ]
+  ]
+}

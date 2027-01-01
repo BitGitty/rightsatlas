@@ -1,0 +1,104 @@
+{
+  "id": "the-nun-s-story-1959",
+  "title": "The Nun's Story",
+  "year": 1959,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000288115, dated 1986-03-03: 'The Nun's story; motion picture. By Warner Brothers Pictures, Inc.' Claimant: Warner Brothers, Inc. (PWH). It renews LP0000016817, whose registration date is recorded as 1959-07-04 (in notice: 1958).",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7184616"
+        },
+        {
+          "type": "research_note",
+          "note": "When the year in the notice is earlier than actual publication, the term is computed from the notice year. Counted from 1958, the March 1986 renewal falls in the renewal year and the 95-year term runs through the end of 2053.",
+          "source": "US Copyright Office Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Franz Waxman's score as heard on the sound track is part of the motion picture renewed by Warner Brothers under RE0000288115.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7184616"
+        },
+        {
+          "type": "research_note",
+          "note": "A separate soundtrack album, 'The Nun's Story (Original Film Score)', is catalogued as a 1959 Warner Bros. Records LP, WS 1306. An upload of it on the Internet Archive is not evidence that it is free to reuse.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/lp_the-nuns-story-original-film-score_franz-waxman"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000222917, dated 1984-11-19: 'The Nun's story. By Kathryn C. Hulme.' It renews A00000247528, registered 1956-08-15. Claimant recorded as 'Marie L. Habbis (E)'. The 95-year term of this 1956 novel runs through the end of 2051.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7119754"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2024 Warner Archive Blu-ray is described by a reviewer as a 1080p master sourced from a 4K restoration of the original camera negatives, with the theatrical trailer as its only extra. The underlying film remains protected whichever copy is used.",
+          "source": "Geek Vibes Nation Blu-ray review",
+          "url": "https://geekvibesnation.com/the-nuns-story-blu-ray-review/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Nun's Story”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Nun's Story is Fred Zinnemann's 1959 Warner Bros. drama, with Audrey Hepburn as Sister Luke and a screenplay by Robert Anderson from Kathryn Hulme's 1956 novel. Henry Blanke produced, Franz Waxman wrote the score, and the production worked in the Belgian Congo, Rome and Bruges. It received eight Academy Award nominations and won none. For a creator, the draw is its convent ritual and its Congo hospital scenes, but neither the picture nor the book behind it is free in the US.\n\nThe trap is in the dates. The film opened in June 1959, yet the Copyright Office record gives the year in its notice as 1958, and Warner renewed it in March 1986. Counting only from the release year can make that filing look early. The term is computed from the earlier notice year, which puts the renewal on time and carries protection through 2053. Hulme's novel was renewed separately in 1984 and runs through 2051, so permission for the film footage does not by itself settle rights in the story.",
+  "faq": [
+    [
+      "Can I use clips or stills from The Nun's Story because it is an old film?",
+      "Not on the strength of its age. Warner Brothers renewed the motion picture under RE0000288115, and its US term runs through the end of 2053. Reuse needs permission or a defensible exception such as fair use."
+    ],
+    [
+      "Can I adapt the story from Hulme's book instead of the film?",
+      "Not without permission. The 1956 novel was renewed under RE0000222917 and is protected in the US through the end of 2051. The book was inspired by the experiences of Hulme's friend Marie Louise Habets, and facts about a life are not copyrightable, but Hulme's expression and invented material are."
+    ]
+  ]
+}
