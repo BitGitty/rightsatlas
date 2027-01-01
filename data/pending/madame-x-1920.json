@@ -1,0 +1,116 @@
+{
+  "id": "madame-x-1920",
+  "title": "Madame X",
+  "year": 1920,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The Cornell chart, current as of 1 January 2027, lists works registered or first published in the US before 1932 as public domain because copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/c.php?g=999376&p=11787743"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a copyright registration dated 17 July 1920 to Goldwyn Pictures Corporation, LP15370, and a September 1920 release.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/M/MadameX1920.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Frank Lloyd Films page lists the film's sound mix as silent. As a caution, any music added to a modern copy must be cleared separately.",
+          "source": "Frank Lloyd Films, Madame X (1920)",
+          "url": "https://franklloydfilms.com/silent-films-1916-1920-madame-x/"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The Cornell chart lists works registered or first published in the US before 1932 as public domain because copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/c.php?g=999376&p=11787743"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's scenario, by J. E. Nash and Frank Lloyd, is from Alexandre Bisson's play La Femme X.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/M/MadameX1920.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Wikipedia dates Bisson's play Madame X to 1908.",
+          "source": "Wikipedia, Madame X (1920 film)",
+          "url": "https://en.wikipedia.org/wiki/Madame_X_(1920_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Record for the book Madame X: a story of mother-love, credited to J. W. McConaughy and Alexandre Bisson and published by Grosset & Dunlap in 1910.",
+          "source": "Internet Archive",
+          "url": "https://archive.org/details/madamexastorymo01bissgoog"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 35mm print is held by the George Eastman Museum. The Silent Era entry for Madame X (1920), last updated 28 June 2024, lists no restoration or home video edition.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/M/MadameX1920.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1947,
+      1948,
+      1949
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office Public Records System (covers 1898–1945 and 1978 to present, so not renewals filed in 1947–1949)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1891–1978, on Internet Archive (linked from the Copyright Office)",
+        "url": "https://archive.org/details/copyrightrecords"
+      },
+      {
+        "label": "US Copyright Office records portal (includes the Virtual Card Catalog, 1870–1977, and the Catalog of Copyright Entries, 1891–1978)",
+        "url": "https://www.copyright.gov/public-records/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Frank Lloyd directed this seven-reel Goldwyn feature, with Pauline Frederick as Jacqueline Floriot, from Alexandre Bisson's play La Femme X. Lloyd wrote the scenario with J. E. Nash, and J. Devereaux Jennings photographed it. For a creator, it offers a 1920 screen treatment of a much-adapted story, with both the picture and the 1910 book version out of US copyright. The practical obstacle is access: the surviving copy identified in research is a 35mm print at the George Eastman Museum.\n\nThe trap is confusing versions that share the title. Later films called Madame X include a 1966 version with Lana Turner and a 1981 version with Tuesday Weld. The expiry of Goldwyn's 1920 film does not release those later productions, their script additions, recorded performances or music. Work from the 1920 picture or the 1910 book, and treat any soundtrack attached to a copy of the silent film as a separate item to clear.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1920 Madame X?",
+      "Yes, the 1920 picture is in the US public domain because its term has expired. That does not cover music or other new material added to a modern copy, and the score, trademark and restoration layers are undetermined here. You also need a source copy: a 35mm print is held by the George Eastman Museum."
+    ],
+    [
+      "Can I write my own adaptation of Madame X?",
+      "In the US you can adapt the story as found in the 1910 book by McConaughy and Bisson. Do not borrow plot changes, dialogue or characters that first appeared in a later adaptation that is still protected."
+    ]
+  ]
+}
