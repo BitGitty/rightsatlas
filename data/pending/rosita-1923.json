@@ -1,0 +1,121 @@
+{
+  "id": "rosita-1923",
+  "title": "Rosita",
+  "year": 1923,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Rosita dates from 1923. The longest US term for a 1923 work was 95 years, which ran out at the end of 2018, so the original film is public domain in the US whether or not it was renewed.",
+          "source": "17 U.S.C. chapter 3, sections 304 and 305 (US Copyright Office)",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        },
+        {
+          "type": "research_note",
+          "note": "The Progressive Silent Film List gives the copyright notice as 17 October 1923 by The Mary Pickford Company, LP19505, with United Artists Corporation as distributor.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/R/Rosita1923.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era credits a 1923 music score arranged by Louis F. Gottschalk. Music on a modern copy has to be checked for its own rights, including rights in the recording.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/R/Rosita1923.html"
+        },
+        {
+          "type": "research_note",
+          "note": "For the MoMA restoration, Gillian Anderson reconstructed the original score, working from a 1923 cue sheet based on Gottschalk's now-lost score. The expiry of the film's copyright does not by itself clear a modern recording of that music, or any new arrangement or other new material Anderson added.",
+          "source": "Il Cinema Ritrovato, Rosita programme entry",
+          "url": "https://ilcinemaritrovato.it/en/film/rosita/"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The Mary Pickford Foundation identifies the source as the 1844 play Don César de Bazan by Adolphe Philippe Dennery and Philippe François Pinel. A play of 1844 is long past any US copyright term.",
+          "source": "17 U.S.C. chapter 3 (US Copyright Office)",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits: screenplay by Edward Knoblock and Hanns Kräly, story by Norbert Falk, from the play Don César de Bazan.",
+          "source": "Mary Pickford Foundation filmography",
+          "url": "https://marypickford.org/filmography/rosita/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "MoMA's restoration, made from a 1960s duplicate negative of a nitrate print that survived in the Soviet Union, has reconstructed English intertitles and digital tinting, and was given a score by Gillian Anderson. The underlying 1923 images are public domain; that does not by itself clear protectable new material or a modern music recording.",
+          "source": "UCLA Film & Television Archive blog, Jan-Christopher Horak",
+          "url": "https://cinema.ucla.edu/blog/rosita-restored"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1950,
+      1951,
+      1952
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office Virtual Card Catalog, 1870–1977 (proof of concept; look for “Rosita”)",
+        "url": "https://vcc.copyright.gov/browse"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1950 (Online Books Page) — see the Motion Pictures and Filmstrips renewals; 1951 and 1952 have their own year pages",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1950r.html"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/Rosita1923MaryPickfordErnstLubitsch",
+      "label": "Rosita (1923), silent copy with no added music, about 87 minutes",
+      "quality": "sd"
+    },
+    {
+      "url": "https://archive.org/details/ptp_rosita_ernst-lubitsch_raoul-walsh_unknown_xvid_avi_640x480_201241",
+      "label": "Rosita (1923), copy labelled \"Russian Print\", about 83 minutes, with a separate subtitle file",
+      "quality": "sd"
+    }
+  ],
+  "editorial": "Rosita is the 1923 costume picture that Mary Pickford produced through her own company, released through United Artists, and brought Ernst Lubitsch to direct. Pickford plays a street singer in a story drawn from the play Don César de Bazan, with Charles Rosher behind the camera and William Cameron Menzies among the designers. Film historian Jan-Christopher Horak writes that Pickford did not renew the copyright and ordered existing prints destroyed. A nitrate print survived in the Soviet Union and later reached the Museum of Modern Art, whose restoration premiered at the Venice festival in 2017.\n\nFor a reuser, the 1923 images and the old play behind them are free in the US. The trap is the version most likely to look and sound best: MoMA's restoration carries reconstructed English intertitles, digital tinting and Gillian Anderson's reconstruction of the original score. Do not lift that soundtrack, and do not assume the added material is free because the film is. Start from an unrestored copy, check where its titles or subtitles came from, and supply music you have the right to use.",
+  "faq": [
+    [
+      "Can I reuse footage from Rosita in my own project?",
+      "The original 1923 film is public domain in the US because its term has expired, so you can copy, edit and redistribute that footage in the US. Music, new intertitles, subtitles and other material added to modern copies need to be checked separately. Rights outside the US follow each country's own rules."
+    ],
+    [
+      "Can I use the MoMA restoration and its music?",
+      "Not on the strength of the film's age alone. Gillian Anderson reconstructed the original 1923 score for the restoration, working from a 1923 cue sheet based on Louis F. Gottschalk's now-lost score. The expiry of the film's copyright does not by itself clear a modern recording of that music, or any new arrangement or other new material Anderson added. Get permission for those and for any other new material in the restoration, or work from an unrestored copy with music you have the right to use."
+    ]
+  ]
+}

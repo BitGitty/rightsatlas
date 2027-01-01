@@ -1,0 +1,105 @@
+{
+  "id": "main-street-1923",
+  "title": "Main Street",
+  "year": 1923,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film dates from 1923: Silent Era records a copyright of 28 May 1923 to Warner Brothers Pictures. Works from 1923 entered the US public domain on 1 January 2019, so the film's US term has expired.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2019",
+          "url": "https://cspd.law.duke.edu/publicdomainday/2019/"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists copyright 28 May 1923, Warner Brothers Pictures, Incorporated, LP19003; premiere 25 April 1923 in Los Angeles. This is a secondary listing; the Catalog of Copyright Entries page for the registration was not checked.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/M/MainStreet1923.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Wikipedia describes this as a silent film. The page identifies no original score and no modern scored release. Any music added to a copy that turns up would need its own rights check.",
+          "source": "Wikipedia, Main Street (1923 film)",
+          "url": "https://en.wikipedia.org/wiki/Main_Street_(1923_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "All works published in the United States before 1 January 1931 are in the US public domain. This covers Sinclair Lewis's novel Main Street, published in 1920.",
+          "source": "US Copyright Office, Circular 15A, Duration of Copyright",
+          "url": "https://www.copyright.gov/circs/circ15a.pdf"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the novel's publisher as Harcourt, Brace and Howe and its publication date as 1920.",
+          "source": "Wikipedia, Main Street (novel)",
+          "url": "https://en.wikipedia.org/wiki/Main_Street_(novel)"
+        },
+        {
+          "type": "research_note",
+          "note": "Project Gutenberg distributes the novel's text and marks it public domain in the USA.",
+          "source": "Project Gutenberg eBook #543",
+          "url": "https://www.gutenberg.org/ebooks/543"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is reported lost. The page mentions no restoration or modern reissue.",
+          "source": "Wikipedia, Main Street (1923 film)",
+          "url": "https://en.wikipedia.org/wiki/Main_Street_(1923_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1950,
+      1951
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1950 renewal volumes: open the Motion Pictures and Filmstrips volumes (Parts 12-13) for January-June and July-December and search for “Main Street”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1950r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1951 renewal volumes: open the Motion Pictures and Filmstrips volume (Parts 12-13) for January-June and search for “Main Street”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1951r.html"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Main Street is Warner Bros.' 1923 silent version of Sinclair Lewis's novel, directed by Harry Beaumont from a scenario by Julien Josephson. Florence Vidor plays Carol and Monte Blue plays Dr. Will Kennicott, with Noah Beery and Alan Hale in the supporting cast. The nine-reel picture premiered in Los Angeles on 25 April 1923. Its US copyright term has run out, but the film is reported lost: Warner Bros. records for the negative carry the notation \"Junked 12/27/48\", while Silent Era lists its survival status as unknown.\n\nFor a creator, the practical prize is the story. Lewis's 1920 novel about Carol Kennicott and the town of Gopher Prairie is public domain in the US and can be adapted directly from its text. The trap is treating that freedom, or the 1923 film's, as covering every later version. Warner Bros. returned to the novel in 1936 with I Married a Doctor, a separate film whose rights this entry does not assess. Take dialogue, scenes and characterisation from the novel itself.",
+  "faq": [
+    [
+      "Can I adapt Main Street into a new film, play or comic?",
+      "Yes, in the US you can work from Sinclair Lewis's 1920 novel, which is public domain. Do not borrow material that first appeared in later adaptations without checking their rights, and note that this entry does not establish the status of the novel outside the US or clear any trademark use."
+    ],
+    [
+      "Where can I get footage from the 1923 film?",
+      "This entry has no source for footage. Wikipedia reports the film as lost, while Silent Era lists its survival status as unknown. If material surfaces, the original 1923 images are out of US copyright, but added music, new titles or other new material on that copy may be protected."
+    ]
+  ]
+}
