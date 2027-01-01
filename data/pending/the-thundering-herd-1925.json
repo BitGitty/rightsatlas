@@ -1,0 +1,110 @@
+{
+  "id": "the-thundering-herd-1925",
+  "title": "The Thundering Herd",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film was registered on 23 February 1925 (LP21180). A 1925 publication is past the US term whether or not it was renewed; even a renewed 95-year term would have ended on 31 December 2020.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Renewal entry: 'THE THUNDERING HERD, a photoplay in seven reels by Famous Players-Lasky Corp.' © 23Feb25, L21180. R92398, 26Mar52, Paramount Pictures Corp. (PWH). The film's copyright was renewed in 1952; that renewed term has since expired.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1952 (January-June renewals, p. 70)",
+          "url": "https://archive.org/stream/catalogofcopyrig361213lib/catalogofcopyrig361213lib_djvu.txt"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a silent film listed as presumed lost, and no modern scored edition was identified. Any newly composed or recorded accompaniment would need its own rights check.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/T/ThunderingHerd1925.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film is based on Zane Grey's novel The Thundering Herd, published by Harper & Brothers with a 1925 date. A 1925 publication is past the US term.",
+          "source": "Internet Archive scan record for the Harper & Brothers edition; term rule in the Cornell University Library chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Catalog record for the novel: Grey, Zane, 'The thundering herd', New York and London, Harper & Brothers, 1925.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/thunderingherd00grey"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title, the characters or Zane Grey's name. Copyright expiry does not settle trademark questions.",
+          "source": "RightsAtlas research",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1925 film is listed as presumed lost, and no restoration or home-video edition of it was identified.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/T/ThunderingHerd1925.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1952 — open the Motion Pictures and Filmstrips renewal listings (the renewal of “The Thundering Herd” is in January–June)",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1952r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1953 — Motion Pictures and Filmstrips renewal listings",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1953r.html"
+      },
+      {
+        "label": "US Copyright Office public records — use the 1978-onward records only to check later filings and assignments",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Thundering Herd is a seven-reel silent film that William K. Howard directed from Lucien Hubbard's adaptation of Zane Grey's novel. Adolph Zukor and Jesse L. Lasky presented it through Paramount, with Jack Holt, Lois Wilson, Noah Beery and Raymond Hatton in the cast, and Famous Players-Lasky registered it on 23 February 1925. The 1925 film and Grey's novel are both out of US copyright by age, so a writer or filmmaker can go back to this story without licensing either one. The film itself is listed as presumed lost.\n\nThe trap is the 1933 Paramount remake of the same name, directed by Henry Hathaway with Randolph Scott in Holt's role, and also known by the reissue title Buffalo Stampede. It reuses Holt footage from the silent picture, and Beery and Hatton returned to their parts, so it can easily be mistaken for the original. An Internet Archive upload under the title The Thundering Herd is this 1933 sound film. The 1925 term expiry does not clear what the remake added; its new scenes and soundtrack need a separate copyright check.",
+  "faq": [
+    [
+      "Can I watch or download the 1925 The Thundering Herd?",
+      "No copy of it was identified. The Silent Era survival list records the film as presumed lost. The Internet Archive video titled The Thundering Herd (1933) aka Buffalo Stampede is the later sound remake, not this film."
+    ],
+    [
+      "Can I adapt the story or remake the film?",
+      "The 1925 film and Zane Grey's 1925 novel are both past their US copyright terms, so you can work from either. Do not borrow new material from the 1933 remake without checking its status, and check trademark questions separately, since no trademark search was done here."
+    ]
+  ]
+}

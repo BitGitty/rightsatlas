@@ -1,0 +1,103 @@
+{
+  "id": "casey-jones-1927",
+  "title": "Casey Jones",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "A US film that premiered in December 1927 and was released in January 1928. The Cornell chart shows that works first published in the US before 1931 are in the public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era lists a premiere on 20 December 1927 in New York and a release in January 1928. It records a Trem Carr Productions production distributed by Rayart, no copyright registration, and public domain status in the USA.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/C/CaseyJones1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "General guidance: the copyright in a derivative work covers only the new material added to it and does not extend to public domain material. Original music added to a later copy of this film may therefore be protected and need its own clearance. No particular modern scored edition was identified.",
+          "source": "U.S. Copyright Office, Circular 14, Copyright in Derivative Works and Compilations",
+          "url": "https://www.copyright.gov/circs/circ14.pdf"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film draws on the 1909 song Casey Jones and a screen story by Arthur Hoerl used in this 1927 film. The Cornell chart shows that works first published in the US before 1931 are in the public domain.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "IMSLP records the song with Eddie Newton as composer and T. Lawrence Seibert as librettist, published in Los Angeles by Southern California Music Co. in 1909.",
+          "source": "IMSLP",
+          "url": "https://imslp.org/wiki/Casey_Jones_(Newton,_Eddie)"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits the scenario to Arthur Hoerl, from Hoerl's own screen story based on the Seibert and Newton song.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/C/CaseyJones1927.html"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office Public Records System (search “Casey Jones”)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Internet Archive — search for Catalog of Copyright Entries motion picture volumes, then check the 1954–1956 renewals by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office Public Records System",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Casey Jones is a seven-reel silent drama produced by Trem Carr Productions and distributed by Rayart Pictures. Charles J. Hunt directed, Ralph Lewis played the title role, and the cast included Kate Price, Al St. John and Jason Robards. Arthur Hoerl wrote the scenario from Hoerl's own screen story, which was based on the song by T. Lawrence Seibert and Eddie Newton. The film premiered in New York on 20 December 1927 and was released in January 1928.\n\nThe film's copyright term has expired, and so has that of the 1909 song behind it, which makes both useful to anyone working with railroad folklore. The practical obstacle may be getting a copy: Silent Era reports prints at the French CNC film archive and the Cinémathèque Royale de Belgique, and our title search of the Internet Archive turned up no copy of this feature. Original music added to a later edition, or a modern recording of the song, can carry its own rights even though the 1927 film does not.",
+  "faq": [
+    [
+      "Can I reuse footage from the 1927 Casey Jones in my own project?",
+      "Yes, the film's US copyright has expired. That does not cover original music or other new material added to a later copy."
+    ],
+    [
+      "Can I use the Casey Jones song with the film?",
+      "The 1909 song by Seibert and Newton is in the US public domain, so you can perform or record it yourself. Someone else's later recording or new arrangement may need separate clearance."
+    ]
+  ]
+}
