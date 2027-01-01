@@ -1,0 +1,110 @@
+{
+  "id": "quality-street-1927",
+  "title": "Quality Street",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film dates from 1927: Silent Era records a copyright of 17 October 1927, a New York premiere on 2 November 1927 and release on 31 December 1927. Cornell's chart, current as of 1 January 2026, lists US works published before 1931 as public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Lists the film as © 17 October 1927 by Cosmopolitan Productions, LP24506, distributed by Metro-Goldwyn-Mayer.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/Q/QualityStreet1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Quality Street appears as a supplemental feature on Milestone's 2002 DVD of the 2001 documentary 'Captured on Film: The True Story of Marion Davies', with an original music score performed on piano. That score and its recording are separate from the 1927 film and should not be reused on the strength of the film's expiry.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/qualityStreetHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film adapts J. M. Barrie's play Quality Street, first staged in 1901 and printed by Hodder & Stoughton in an edition dated 1913. Cornell's chart lists US works published before 1931 as public domain because their copyright has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Scan of the Hodder & Stoughton edition of 'Quality street; a comedy in four acts', dated 1913, from Cornell University Library.",
+          "source": "Internet Archive item record",
+          "url": "https://archive.org/details/cu31924013211457"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Milestone's 2002 DVD, distributed by Image Entertainment, is a release of the 2001 documentary 'Captured on Film: The True Story of Marion Davies'. Quality Street is included as a supplemental feature, from what the reviewer describes as apparently a 16mm reduction print, with piano music. The disc also has a photo gallery. The film's expiry does not clear the music or the documentary.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/qualityStreetHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, 1954: open the Motion Pictures and Filmstrips volumes and check the renewals pages for “Quality Street”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1954r.html"
+      },
+      {
+        "label": "Catalog of Copyright Entries, 1955: open the Motion Pictures and Filmstrips volumes and check the renewals pages for “Quality Street”",
+        "url": "https://onlinebooks.library.upenn.edu/cce/1955r.html"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/quality-street-1927",
+      "label": "Quality Street (1927), Internet Archive upload with MKV and MP4 files",
+      "quality": "640x480, about 111 minutes; transfer source and soundtrack not stated"
+    },
+    {
+      "url": "https://archive.org/details/quality-street_1927",
+      "label": "Quality Street (1927), second Internet Archive copy in MP4",
+      "quality": "640x480, about 111 minutes; transfer source and soundtrack not stated"
+    }
+  ],
+  "editorial": "Quality Street is Marion Davies's 1927 silent version of J. M. Barrie's comedy, made by Cosmopolitan Productions, distributed by Metro-Goldwyn-Mayer and directed by Sidney Franklin. Davies plays Phoebe Throssel opposite Conrad Nagel's Doctor Valentine Brown, who goes off to fight in the Napoleonic Wars. Ten years later, Phoebe is running a school. Albert Lewin and Hans Kraly wrote the scenario, Hendrik Sartov photographed it, and Marian Ainslee and Ruth Cummings wrote the intertitles. For a creator, it offers period costume comedy from a play whose US copyright has also expired.\n\nThe 1927 picture and Barrie's play are free to reuse in the United States. The trap is in the copy you work from. Quality Street appears as a supplemental feature on Milestone's 2002 DVD of the 2001 documentary 'Captured on Film: The True Story of Marion Davies', with a piano score. The film's expiry does not clear that music or the documentary. The Internet Archive uploads listed here do not say where their transfers or any soundtrack came from, so use the images and supply your own music. RKO's 1937 remake with Katharine Hepburn is a different film, and nothing said here about the 1927 version clears it.",
+  "faq": [
+    [
+      "Can I use footage from the 1927 Quality Street in my own video?",
+      "Yes, as far as US copyright in the 1927 picture goes: its term has expired. Do not carry over music from a modern release or an online upload unless you can establish the rights to that recording. If you work from the Milestone DVD, do not copy the documentary on the same disc."
+    ],
+    [
+      "Can I adapt the story or stage Barrie's play from this?",
+      "In the United States, Barrie's Quality Street is out of copyright, so you can adapt the play itself. Later works based on it, including the 1937 RKO film, need their own rights check, and this page does not assess rights outside the US."
+    ]
+  ]
+}
