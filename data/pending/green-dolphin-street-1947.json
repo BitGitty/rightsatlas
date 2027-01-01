@@ -1,0 +1,102 @@
+{
+  "id": "green-dolphin-street-1947",
+  "title": "Green Dolphin Street",
+  "year": 1947,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion picture renewal entry, OCR text: \"Green Dolphin Street. By Loew's, Inc. 8 reels. © 220ct47; 11283. Metro-Goldwyn-Mayer, Inc. (PWH); 18Nov74; R590967.\" The OCR date \"220ct47\" reads as 22 October 1947, and the renewal by Metro-Goldwyn-Mayer is dated 18 November 1974. It appears in the July–December 1974 renewal section, printed page 161. The 95-year term of a renewed 1947 work runs through the end of 2042.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1974",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "RightsAtlas infers that the soundtrack as embodied in the film, including Bronisław Kaper's score as heard there, is covered by the film's renewal (R590967). The catalog entry names only the motion picture, and no separate renewal for the score or music was searched.",
+          "source": "RightsAtlas inference from Catalog of Copyright Entries, Motion Pictures, 1974, renewal R590967",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        },
+        {
+          "type": "research_note",
+          "note": "The song \"On Green Dolphin Street\" (music by Bronisław Kaper, lyrics by Ned Washington, 1947) was written for the film and became a jazz standard. It is a musical composition in its own right, and its own renewal record was not searched for this entry.",
+          "source": "Wikipedia: On Green Dolphin Street (song)",
+          "url": "https://en.wikipedia.org/wiki/On_Green_Dolphin_Street_(song)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on Elizabeth Goudge's 1944 novel. A transcription of the July–December 1971 book renewals lists, under Goudge, \"Green Dolphin Street. © 28Aug44; A182515. Elizabeth Goudge (A); 31Aug71; R512141.\" A renewed 1944 work is protected through the end of 2039.",
+          "source": "Project Gutenberg: U.S. Copyright Renewals, 1971 July - December",
+          "url": "http://www.gutenberg.org/files/11844/11844-0.txt"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A review of the Warner Archive Blu-ray describes a new 4K scan transferred in 1080p, with a 1949 Lux Radio Theater broadcast and the theatrical trailer among the extras. The underlying film is still under its renewed copyright, whichever transfer is used.",
+          "source": "Classic Cinema Magazine review, April 2021",
+          "url": "https://classiccinemamagazine.blogspot.com/2021/04/green-dolphin-street.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1974
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1974 (printed volume, scanned) — see the July–December renewal section, p. 161, for “Green Dolphin Street” (R590967)",
+        "url": "https://archive.org/details/catalogofcopyrig3281213li"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — search for other Motion Pictures volumes",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office Public Records System",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/GreenDolphinStreetTrailer",
+      "label": "Theatrical trailer only, not the feature (about 3½ minutes, black and white)",
+      "quality": "trailer"
+    }
+  ],
+  "editorial": "Green Dolphin Street is Metro-Goldwyn-Mayer's 1947 adaptation of Elizabeth Goudge's novel, directed by Victor Saville, produced by Carey Wilson and written for the screen by Samson Raphaelson. Lana Turner and Donna Reed play the sisters Marianne and Marguerite Patourel, with Van Heflin and Richard Hart in the male leads. The film won the Academy Award for visual effects, particularly for its depiction of a devastating earthquake, which makes it a tempting source of period spectacle.\n\nThe picture is not free to reuse: Metro-Goldwyn-Mayer renewed it on 18 November 1974 (R590967), and its term runs through 2042. The music carries its own trap. \"On Green Dolphin Street\", by Bronisław Kaper and Ned Washington, became a jazz standard, with recordings by Ahmad Jamal and Miles Davis. Being a jazz standard does not put a 1947 song in the public domain, so clear the composition and any particular recording separately from the film.",
+  "faq": [
+    [
+      "Is Green Dolphin Street (1947) in the public domain in the US?",
+      "No. The motion picture was renewed by Metro-Goldwyn-Mayer on 18 November 1974 (R590967). Its 95-year term runs through the end of 2042, so on that record it enters the US public domain on 1 January 2043."
+    ],
+    [
+      "Can I use the song \"On Green Dolphin Street\" if I record my own version?",
+      "Do not assume so. Your new recording would not give you rights in the underlying 1947 composition by Bronisław Kaper and Ned Washington. Its renewal was not searched here, so check its status and obtain the appropriate music license before releasing a cover."
+    ]
+  ]
+}
