@@ -1,0 +1,110 @@
+{
+  "id": "the-sea-wolf-1941",
+  "title": "The Sea Wolf",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion picture renewals, 1969 catalog volume: SEA WOLF, a photoplay in eleven reels by Warner Bros. Pictures, originally registered 22 February 1941; renewed by United Artists Television, Inc. (PWH) on 27 December 1968, R452010.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work of this period with a renewed copyright has a 95-year term running to the end of the calendar year. Counted from the 1941 registration, the term runs through 2036, and the film enters the US public domain on 1 January 2037.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Erich Wolfgang Korngold is credited with the music. The score as recorded on the soundtrack is part of the 1941 sound film and shares the status of the renewed photoplay. Separate ownership of the underlying musical compositions was not researched.",
+          "source": "Wikipedia, The Sea Wolf (1941 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Sea_Wolf_(1941_film)"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "Renewal R452010 for the photoplay of which the recorded score is a part.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Jack London's novel The Sea-Wolf was published by Macmillan in 1904. Its US copyright term has expired. This covers the novel only, not what Robert Rossen's 1941 screenplay changed or added.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Publication year and publisher of the novel.",
+          "source": "Wikipedia, The Sea-Wolf",
+          "url": "https://en.wikipedia.org/wiki/The_Sea-Wolf"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Warner Archive released a restoration on DVD and Blu-ray on 10 October 2017, reinserting footage cut for a 1947 reissue and working from a nitrate fine grain master. The underlying film is still under copyright. Whether the restoration carries any separate new claim was not determined.",
+          "source": "DVDReview.com, Warner adds restored The Sea Wolf to its Archive Collection",
+          "url": "https://dvdreview.com/?p=22065"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969,
+      1970
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Sea Wolf”, ~1968, 1969, 1970)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Michael Curtiz directed The Sea Wolf for Warner Bros. from Robert Rossen's adaptation of Jack London, with Edward G. Robinson as the captain Wolf Larsen, Ida Lupino, John Garfield and Alexander Knox, and music by Erich Wolfgang Korngold. A 1947 reissue, paired with The Sea Hawk, cut the film down. Warner Archive's 2017 release put the missing footage back, which makes the long version attractive to anyone studying or excerpting Curtiz.\n\nThe film is not in the US public domain. Warner's 1941 photoplay was renewed on 27 December 1968 by United Artists Television as R452010, so its term runs through 2036. The trap is the source: London's 1904 novel is free to adapt, but that freedom does not extend to Rossen's changes. Rossen split the novel's idealistic hero into two men and gave the rebellious seaman a love interest, played by Lupino. Build a new version from the book, not from the movie.",
+  "faq": [
+    [
+      "Can I use clips or stills from the 1941 The Sea Wolf because it is old?",
+      "Age alone does not free it. The film's copyright was renewed in 1968 and runs through 2036, entering the US public domain on 1 January 2037. Before then, get permission from the current rights holder or rely on an exception such as fair use."
+    ],
+    [
+      "Can I make my own adaptation of The Sea Wolf?",
+      "Yes, from Jack London's 1904 novel, which is in the US public domain. Do not copy material that originates in the 1941 film, including its screenplay changes, dialogue, images or recorded Korngold score. Trademark status for the title was not determined."
+    ]
+  ]
+}
