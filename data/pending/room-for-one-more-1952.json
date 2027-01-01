@@ -1,0 +1,97 @@
+{
+  "id": "room-for-one-more-1952",
+  "title": "Room for One More",
+  "year": 1952,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000012215, registered 1979-01-19, claimant Warner Brothers, Inc. (PWH), type Motion Pictures: 'Room for one more. By Warner Brothers Pictures, Inc.' It renews LP1603, registered 1952-03-26 (the record gives the year in the notice as 1951). The film's copyright was renewed, so the print did not fall into the public domain for non-renewal.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6909698"
+        },
+        {
+          "type": "research_note",
+          "note": "A different work with the same title: RE0000069363, registered 1980-10-02, claimant Brown & Bigelow (PWH), type Visual Material, 'Room for one more. By Lawson Wood.' It renews K35025, dated 1952-09-26. It is not the renewal for this film.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_6966839"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "TCM credits the music to Max Steiner. The recorded soundtrack is part of the sound film whose copyright was renewed as RE0000012215, so do not treat the music on the film as free. This dossier did not separately trace any registrations for individual musical compositions.",
+          "source": "Turner Classic Movies article on the film",
+          "url": "https://www.tcm.com/articles/409940/room-for-one-more"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Jack Rose and Melville Shavelson wrote the screenplay from Anna Perrott Rose's 1950 book. The adaptation as it appears on screen belongs to the renewed film. The book is a separate work, and its own renewal status is not established here.",
+          "source": "Turner Classic Movies article on the film",
+          "url": "https://www.tcm.com/articles/409940/room-for-one-more"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office recordation V3492D161, dated 2003-04-28, is titled 'Jimmy John; by Anna Perrott Rose (Wright), (In Ladies Homes Journal) /R666333'. It is a recorded document that cites an R number. It is not itself a renewal registration for the book.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_5391181"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1979,
+      1980,
+      1981
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Room for One More”, ~1979, 1980, 1981)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — search for scanned volumes",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Room for One More is a Warner Bros. family comedy-drama released in January 1952, directed by Norman Taurog and produced by Henry Blanke, with Cary Grant and Betsy Drake as George and Anna Rose. The Roses take in Jane, a 13-year-old foster child, and later Jimmy-John, a 12-year-old in leg braces who has trouble fitting in and goes on to become an Eagle Scout. Jack Rose and Melville Shavelson adapted it from Anna Perrott Rose's 1950 book, and a television sitcom of the same name followed about a decade later.\n\nAnyone hoping to reuse its scenes of foster-family life should know that Warner renewed the film. The renewal, RE0000012215, was filed on 19 January 1979 and points back to registration LP1603 of March 1952, whose record notes a 1951 notice date. A search that starts in 1980 would miss it. A 1980 renewal under the same title, RE0000069363 for a work by Lawson Wood, is not this film, so match the claimant and the original LP number before drawing any conclusion.",
+  "faq": [
+    [
+      "Can I upload or re-edit Room for One More as a public domain film?",
+      "No. Warner Brothers renewed the film's copyright in January 1979 (RE0000012215), so footage and soundtrack should not be reused on a public domain theory. Seek a licence from the rights holder, or assess whether your particular use qualifies as fair use."
+    ],
+    [
+      "Does the renewal of the film also settle the rights to Anna Perrott Rose's book?",
+      "No. The book is a separate work from the film, and this dossier has not established whether its own copyright was renewed. Check that separately before adapting the memoir itself, and do not take anything from the film's screenplay or added scenes."
+    ]
+  ]
+}

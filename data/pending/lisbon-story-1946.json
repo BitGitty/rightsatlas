@@ -1,0 +1,126 @@
+{
+  "id": "lisbon-story-1946",
+  "title": "Lisbon Story",
+  "year": 1946,
+  "country": "GB",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: United Kingdom (production company British National Films; UK release 20 May 1946). The film was still within UK protection on 1 January 1996: even a 50-year term counted from 1946 runs past that date, and screenwriter Jack Whittingham died in 1972, so a term based on an author's life was also still running. A 95-year US term from 1946 publication runs through 2041. The film page checked gives no US release information, and publication in the US within 30 days of the UK release has not been ruled out. If there was no such publication, any US public-domain status caused by missing formalities, including non-renewal, was reversed by URAA restoration on 1 January 1996. The conclusion is therefore 'likely' rather than certain.",
+          "source": "17 U.S.C. 104A (restored works)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "UK Intellectual Property Office guidance on copyright duration. It gives films a term of 70 years after the death of the last surviving author, director, writer or composer. It also has a 50-years-after-publication row for films not registrable under former enactments, or registered before 1 August 1989, but only where publication was more than 20 years after the death of the author, composer and director and before 1 August 1989. That row does not appear to apply to a film released in 1946, not long after it was made. The guidance does not specifically address how films made before June 1957 are classified.",
+          "source": "UK Intellectual Property Office, Copyright notice: duration of copyright (term)",
+          "url": "https://www.gov.uk/government/publications/copyright-notice-duration-of-copyright-term/copyright-notice-duration-of-copyright-term"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Motion Pictures volume for January-December 1973. Checked the OCR text file catalogofc19733271213libr_djvu.txt (949,469 characters). In the January-June number, the renewal list, arranged by title, was read from character 271,339 to 351,119; nothing for Lisbon appears between \"Lightning Underground\" and \"Little Mister Jim\". In the July-December number, the renewal list, arranged by registration number, was read from character 750,019 to its end (within a passage ending at 869,689). No entry containing \"Lisbon\", \"Lisb\", \"L1sbon\" or \"British National\" was seen in these passages. This was a reading through an AI fetch tool, not a machine string search of the whole file, and OCR errors could hide a match. Large parts of the volume outside these passages were not read.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, vol. 27, nos. 1-2",
+          "url": "https://archive.org/download/catalogofc19733271213libr/catalogofc19733271213libr_djvu.txt"
+        },
+        {
+          "type": "cce_entry",
+          "note": "Motion Pictures volume for January-December 1974. Checked the OCR text file catalogofcopyrig3281213li_djvu.txt (989,951 characters). The renewal sections of both half-year numbers were read, within passages running from character 419,120 to 578,680 for January-June and from 870,281 to the end of the file for July-December. No renewal entry containing \"Lisbon\", \"Lisb\", \"L1sbon\" or \"British National\" was seen. This was a reading through an AI fetch tool, not a machine string search of the whole file, and OCR errors could hide a match. Large parts of the volume outside these passages were not read.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, vol. 28, nos. 1-2",
+          "url": "https://archive.org/download/catalogofcopyrig3281213li/catalogofcopyrig3281213li_djvu.txt"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "Searched the Copyright Office public records by keyword for Lisbon Story and reviewed all three pages of results (113 hits). They include Chappell music entries from the stage show, a 2003 soundtrack registration (SR0000343187) whose record gives a 1995 creation and publication date, a 1998 Republic Entertainment motion picture registration for \"Green fingers, and other titles\" (PA0000899957) and a number of recorded transfer and security documents. No renewal registration for this 1946 film was identified. The underlying recorded documents were not examined.",
+          "source": "US Copyright Office Public Records System",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=Lisbon%20Story&field_type=keyword&page_number=1&records_per_page=50"
+        },
+        {
+          "type": "research_note",
+          "note": "The public records include V8002P530, dated 27 December 1996: a GATT notice of intent to enforce a copyright for \"Lisbon story\", naming Republic Entertainment, Inc. as owner and British National Films, Ltd. as author. The search result does not state the film's release year, and the document itself was not examined. It indicates that a claim to restored rights was filed; it does not by itself establish current ownership.",
+          "source": "US Copyright Office Public Records System, recordation V8002P530",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=Lisbon%20Story&field_type=keyword&page_number=2&records_per_page=50"
+        }
+      ]
+    },
+    "score": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "The soundtrack of this British sound film follows the film's restoration analysis. Songs from the stage show are also separate works. The show's music is by Harry Parr-Davies (died 1955) and its book by Harold Purcell (died 1977), a British writer and lyricist; their work was still within UK protection on 1 January 1996.",
+          "source": "17 U.S.C. 104A (restored works)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "registration",
+          "note": "US foreign registrations by Chappell & Co. Ltd. for songs from The Lisbon Story: \"Pedro, the Fisherman\" (E for. 68760, first published 4 October 1943), \"Never Say Good-Bye\" (E for. 68624) and \"Someday We Shall Meet Again\" (E for. 68625), both first published 1 July 1943, and \"Paris in My Heart\" (E for. 1264, first published 20 March 1946).",
+          "source": "US Copyright Office Public Records System (card catalog records)",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=Lisbon%20Story&field_type=keyword&page_number=1&records_per_page=50"
+        }
+      ]
+    },
+    "story": {
+      "status": "likely_restored",
+      "evidence": [
+        {
+          "type": "uraa_analysis",
+          "note": "The film adapts the British stage musical The Lisbon Story (book by Harold Purcell, music by Harry Parr-Davies), first staged at Brighton on 31 May 1943. Purcell died in 1977, so the work was still protected in the UK on 1 January 1996, and a 95-year US term counted from 1943 has not run out. The US publication history of the play's book was not traced.",
+          "source": "17 U.S.C. 104A (restored works)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+        },
+        {
+          "type": "research_note",
+          "note": "Stage history: premiere at the Imperial Theatre, Brighton, on 31 May 1943, then 493 performances at the London Hippodrome from 17 June 1943.",
+          "source": "Wikipedia, The Lisbon Story (musical)",
+          "url": "https://en.wikipedia.org/wiki/The_Lisbon_Story_(musical)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974
+    ],
+    "negative_result": "No renewal for the film was seen in the renewal sections of the 1973 and 1974 Motion Pictures catalog volumes (OCR text read through an AI fetch tool, not string-matched by machine) or identified in the Copyright Office public records results. This does not make the film public domain, because URAA restoration can apply to British works that lost US protection for non-renewal.",
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (search “Lisbon Story”; 1973-1974 renewals should be checked in the catalog volumes)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1973 (archive.org)",
+        "url": "https://archive.org/details/catalogofc19733271213libr"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures 1974 (archive.org)",
+        "url": "https://archive.org/details/catalogofcopyrig3281213li"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Lisbon Story is a British National Films picture directed by Paul L. Stein from Jack Whittingham's screenplay. Patricia Burke plays Gabrielle Girard, a cabaret singer who goes to Berlin with a British intelligence officer, played by David Farrar, to rescue an atomic scientist. It comes from the Harold Purcell and Harry Parr-Davies stage show that ran for 493 performances at the London Hippodrome, and Richard Tauber appears to sing \"Pedro the Fisherman\". For a creator, the draw is that mix of wartime espionage plot and stage numbers.\n\nThe trap is reading an empty renewal search as a green light. No renewal for the film was seen in the renewal sections of the 1973 or 1974 catalog volumes, but this is a British work, and the Uruguay Round Agreements Act restored US copyright in eligible foreign films that had lapsed for want of formalities. The public records also show a 1996 notice of intent to enforce under the title, naming Republic Entertainment as owner and British National Films as author. Treat the picture, soundtrack and source show as likely protected. The songs have their own paper trail: Chappell registered \"Pedro, the Fisherman\" and other numbers from the show with the US Copyright Office, so clearing footage would not by itself clear the music.",
+  "faq": [
+    [
+      "No renewal was found, so can I reuse Lisbon Story in the US?",
+      "Do not assume so. The film is British and was still within UK protection on 1 January 1996, so its US copyright was likely restored under URAA even without a renewal. The main fact that could change this is proof that it was published in the US within 30 days of its UK release, which has not been ruled out."
+    ],
+    [
+      "Can I use \"Pedro the Fisherman\" from the film?",
+      "Not without clearing it. The song, credited to Harry Parr-Davies and Harold Purcell, was published in 1943 and registered by Chappell, and should be treated as protected in the US. Richard Tauber also recorded the song; a recording is separate from the song and may carry its own rights."
+    ]
+  ]
+}
