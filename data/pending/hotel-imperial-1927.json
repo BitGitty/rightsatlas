@@ -1,0 +1,128 @@
+{
+  "id": "hotel-imperial-1927",
+  "title": "Hotel Imperial",
+  "year": 1927,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film dates from 1927. Works from 1927 entered the US public domain on 1 January 2023, so the original release is free by expiry of term, whatever its renewal history.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2023",
+          "url": "https://cspd.law.duke.edu//publicdomainday/2023/"
+        },
+        {
+          "type": "term_expiry",
+          "note": "The Cornell chart, in its version current as of 1 January 2026, lists works published in the US before 1931 as in the public domain due to copyright expiration. A 1927 film falls inside that group.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era reports a copyright entry dated 26 February 1927 in the name of Famous Players-Lasky Corporation, LP23701, with a New York premiere on 1 January 1927.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://www.silentera.com/PSFL/data/H/HotelImperial1927.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, so music on a modern copy raises a separate rights question. One Internet Archive upload describes added synchronized symphonic music. Its public domain mark is an upload label and does not establish rights in the music.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/hotel-imperial-1927-with-synced-music_202007"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era quotes a review describing the Grapevine Video DVD-R soundtrack as compiled from preexisting low-fidelity orchestral music recordings. The rights in those recordings were not traced. Mute or replace the music unless its rights can be documented.",
+          "source": "Silent Era, home video listing",
+          "url": "https://www.silentera.com/video/hotelImperialHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Lajos Bíró's Hungarian play of 1917. The Cornell chart lists works first published outside the US before 1931 as in the public domain, with a special case for certain non-English works in Ninth Circuit states and territories, which treats them as unpublished. The unpublished term is the author's life plus 70 years, and Bíró died in 1948, so the 1917 text is free on either route. This does not cover later adaptations or new translations.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "The author's bibliography lists 'Hotel Imperial. Színmű', Légrády, Budapest, 1917, and gives the year of death as 1948.",
+          "source": "Hungarian Wikipedia, Bíró Lajos",
+          "url": "https://hu.wikipedia.org/wiki/B%C3%ADr%C3%B3_Lajos_(%C3%ADr%C3%B3)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Il Cinema Ritrovato lists a copy from MoMA: an acetate print made in 1968 by Paramount from their new dupe negative, with English intertitles and no sound. The page does not describe new creative additions.",
+          "source": "Il Cinema Ritrovato festival catalogue",
+          "url": "https://festival.ilcinemaritrovato.it/en/film/hotel-imperial/"
+        },
+        {
+          "type": "research_note",
+          "note": "An Internet Archive upload advertises synchronized music, digital image enhancement, reproduced title cards, a new opening titles sequence, a new Galician history montage and two new World War I battle montages. The added sequences are not 1927 picture. They need separate clearance and should be cut unless cleared. Other new material in that version also needs clearance.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/hotel-imperial-1927-with-synced-music_202007"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1954,
+      1955
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Parts 12-13, Motion Pictures and Filmstrips, 1954 (includes renewals; search “Hotel Imperial” by hand)",
+        "url": "https://archive.org/details/catalogofcopyrig381213lib"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Parts 12-13, Motion Pictures and Filmstrips, 1955 (includes renewals; search “Hotel Imperial” by hand)",
+        "url": "https://archive.org/details/catalogofcopyrig391213lib"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/hotel-imperial_1927",
+      "label": "Hotel Imperial (1927), Internet Archive, about 77 minutes",
+      "quality": "640x480 MP4; check any soundtrack separately"
+    },
+    {
+      "url": "https://archive.org/details/hotel-imperial-1927",
+      "label": "Hotel Imperial (1927), second Internet Archive upload, about 77 minutes",
+      "quality": "480x360 MP4; check any soundtrack separately"
+    }
+  ],
+  "editorial": "Hotel Imperial is a Famous Players-Lasky production released through Paramount, directed by Mauritz Stiller and produced by Erich Pommer, with Pola Negri as Anna Sedlak and James Hall as Paul Almasy. Jules Furthman and Stiller are credited with the scenario, adapted from Lajos Bíró's 1917 Hungarian play, and Bert Glennon photographed it. The story places Negri, as a hotel chambermaid, in Austria-Hungary during the First World War. For an editor or essayist, it offers Stiller, Negri and Pommer together in footage whose US term has run out.\n\nThe trap is the copy you pick up. The 1927 images and the 1917 play are free in the US, but a download or disc may carry music added later. One Internet Archive version with synced music also advertises image enhancement, reproduced title cards, a new opening titles sequence, a new Galician history montage and two new World War I battle montages. Those added sequences need separate clearance, so cut them unless they are cleared. Use footage you can identify as 1927 picture, supply your own or licensed music, and do not rely on an upload's public domain mark to clear the extras. Paramount's 1939 Hotel Imperial, with Ray Milland and Isa Miranda, is a different film and is not covered by this entry.",
+  "faq": [
+    [
+      "Can I reuse footage from Hotel Imperial (1927) commercially in the US?",
+      "Yes for the original 1927 picture, which entered the US public domain by expiry of term on 1 January 2023. Added music, added sequences and other new material on a modern copy are not cleared by that, trademark status is undetermined, and this answer does not cover law outside the US."
+    ],
+    [
+      "Can I keep the music on the copy I downloaded?",
+      "Not without tracing it. The film is silent, so the music on a modern copy was added separately and may be a protected recording. Mute it and use your own or licensed music unless you can document the rights."
+    ]
+  ]
+}

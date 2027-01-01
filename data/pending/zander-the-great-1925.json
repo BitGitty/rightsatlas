@@ -1,0 +1,120 @@
+{
+  "id": "zander-the-great-1925",
+  "title": "Zander the Great",
+  "year": 1925,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "US film of 1925. Even with a valid renewal, a 95-year term would have run only through 31 December 2020, so the original picture is public domain in the US by expiry. The Cornell chart lists works registered or first published in the US before 1931 as public domain due to copyright expiration.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "Silent Era records a copyright notice of 20 May 1925 by Cosmopolitan Pictures Corporation, LP21491, with distribution by Metro-Goldwyn-Mayer.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/Z/ZanderTheGreat1925.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is silent, but the 2022 Undercrank Productions release carries a score composed and performed by Ben Model on virtual theatre pipe organ. That modern recording is separate from the 1925 picture and is not freed by the film's expiry.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/zanderTheGreatHV.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The source is Salisbury Field's play Zander the Great, a comedy in a prologue and three acts, published by Samuel French with the notice 'Copyright, 1923, by Salisbury Field'. A 1923 publication's US term has expired.",
+          "source": "Library of Congress copy of the 1923 Samuel French edition, scanned on Internet Archive",
+          "url": "https://archive.org/details/zandergreatacome00fiel"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was carried out for the title or characters. Copyright expiry does not by itself settle trademark questions.",
+          "source": "RightsAtlas research",
+          "url": "https://silentera.com/PSFL/data/Z/ZanderTheGreat1925.html"
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Undercrank Productions issued the film on Blu-ray and DVD-R in 2022. The Blu-ray was mastered from a 35mm preservation print held by the Library of Congress, scanned in 2K, and has a Ben Model score. That score is a modern addition, separate from the 1925 picture.",
+          "source": "Silent Era home video review",
+          "url": "https://silentera.com/video/zanderTheGreatHV.html"
+        },
+        {
+          "type": "research_note",
+          "note": "A review of the Undercrank Blu-ray states that the original tinting scheme was reintroduced based on the colors in a nitrate print, and that the disc has original scores by Ben Model.",
+          "source": "Geek Vibes Nation Blu-ray review",
+          "url": "https://geekvibesnation.com/zander-the-great-blu-ray-review"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1952,
+      1953
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures renewals, January–June 1952",
+        "url": "https://archive.org/stream/catalogofcopyrig361213lib#page/67/mode/1up"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures renewals, July–December 1952",
+        "url": "https://archive.org/stream/catalogofcopyrig361213lib#page/149/mode/1up"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures renewals, January–June 1953",
+        "url": "https://archive.org/stream/catalogofcopyrig371213lib#page/71/mode/1up"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures renewals, July–December 1953",
+        "url": "https://archive.org/stream/catalogofcopyrig371213lib#page/125/mode/1up"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/BillSpragueCollectionZanderTheGreat1925",
+      "label": "Bill Sprague Collection copy, about 82 minutes, low resolution (320x240); the uploader notes the print was defaced by a VHS distributor",
+      "quality": "low"
+    }
+  ],
+  "editorial": "Zander the Great is a Marion Davies vehicle from Cosmopolitan Pictures Corporation, distributed by Metro-Goldwyn-Mayer in 1925. Davies plays Mamie Smith, who heads west to Arizona with a boy named Zander to find his father. Frances Marion wrote the scenario from Lillie Hayward's adaptation of Salisbury Field's play. George Hill directed, Joseph Urban designed the settings, Gretl Urban the costumes, and the cast includes Holbrook Blinn, Harrison Ford and Hedda Hopper.\n\nThe 1925 picture and Field's 1923 play are both out of US copyright, so the images, intertitles and story are open to remix, excerpting or a new adaptation. The trap is the soundtrack. Undercrank Productions' 2022 edition, drawn from Library of Congress material, has a score by Ben Model that is not free to reuse just because the film under it is. If you work from that disc or a file copied from it, remove the audio and supply your own music.",
+  "faq": [
+    [
+      "Can I put my own music on Zander the Great and publish it?",
+      "Yes, as far as US copyright in the 1925 picture is concerned: it has expired. Use music you wrote or licensed, and do not carry over Ben Model's score from the Undercrank release or any other modern soundtrack. Trademark status has not been checked."
+    ],
+    [
+      "Can I adapt the story for a new play or film?",
+      "The film's source, Salisbury Field's play published by Samuel French in 1923, is out of US copyright, as is the 1925 film. Work from those two. New material added by later editions or adaptations is not covered by that expiry, and the law outside the US may differ."
+    ]
+  ]
+}
