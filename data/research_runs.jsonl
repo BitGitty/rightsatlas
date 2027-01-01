@@ -3224,3 +3224,9 @@
 {"date": "2027-01-01", "id": "huckleberry-finn-1931", "result": "blocked", "reasons": ["copyright records show a renewal of the film: catalogofcopyrig3131213li: HUCKLEBERRY FINN, A PHOTOPLAY IN EIGHT REELS BY PARAMOUNT PUBLIX CORP. © 15AUG31; L2400. EMKA, LTD. (PWH); 8JAN59; R228895. HUDDLE, A PHOTOPLAY IN ELEVEN REELS BY METRO-GOLDWYN-MAYER DISTRIBUTING CORP"]}
 {"date": "2027-01-01", "id": "flying-high-1931", "result": "blocked", "reasons": ["copyright records show a renewal of the film: catalogofcopyrig3121213li: FLYING HIGH, A PHOTOPLAY IN NINE REELS BY METRO-GOLDWYN-MAYER DISTRIBUTING CORP. © 9NOV31; L2608. LOEW'S, INC. (PWH); 12NOV58; R2E2K624. FOOD AND GROWTH, A MOTION PICTURE IN 994 FEET BY GEORGE W. HOKE"]}
 {"date": "2027-01-01", "id": "main-street-1923", "result": "queued", "reasons": []}
+{"date": "2027-01-01", "id": "kid-boots-1926", "result": "queued", "reasons": []}
+{"date": "2027-01-01", "id": "madame-x-1920", "result": "blocked", "reasons": ["pre-1923 work mentions a 95-year term (tests t16 would block every deploy): drop the phrase"]}
+{"date": "2027-01-01", "id": "mantrap-1926", "result": "deferred", "reasons": ["crash KeyError: 'layers'"]}
+{"date": "2027-01-01", "id": "indiscreet-1931", "result": "queued", "reasons": []}
+{"date": "2027-01-01", "id": "kismet-1920", "result": "queued", "reasons": []}
+{"date": "2027-01-01", "id": "hollywood-party-1934", "result": "queued", "reasons": []}

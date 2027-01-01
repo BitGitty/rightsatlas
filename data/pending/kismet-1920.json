@@ -1,0 +1,109 @@
+{
+  "id": "kismet-1920",
+  "title": "Kismet",
+  "year": 1920,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Released 14 November 1920 and copyrighted 24 November 1920 (LP16920, Robertson-Cole Distributing Corporation). US works published before 1932 are in the public domain by expiry of term.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/c.php?g=999376&p=11787743"
+        },
+        {
+          "type": "research_note",
+          "note": "Gives the release date, the copyright claimant and number LP16920, the Waldorf Film Corporation production and Robertson-Cole distribution credits, and reports that a 16mm reduction positive survives.",
+          "source": "Silent Era, Progressive Silent Film List",
+          "url": "https://silentera.com/PSFL/data/K/Kismet1920.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Grapevine Video edition copied to the Internet Archive carries an orchestra score credited to Lou McMahon and a 'Special Contents © 1999' notice. The public-domain status of the 1920 pictures does not clear that recording.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/kismet-1920-otis-skinner"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film's scenario by Charles E. Whittaker is from Edward Knoblock's play Kismet, published by Methuen in 1912 under the spelling Knoblauch. A 1912 publication is before 1932, so its US term has expired.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/c.php?g=999376&p=11787743"
+        },
+        {
+          "type": "research_note",
+          "note": "Transcription of the play, giving the original publication as London: Methuen & Co., 1912, and marked public domain in the USA.",
+          "source": "Project Gutenberg eBook #78198",
+          "url": "https://www.gutenberg.org/ebooks/78198"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Silent Era lists DVD-R editions from Grapevine Video (2009), Alpha Video (2021) and Loving the Classics (2026). The listing does not describe any of them as a restoration. Music or other material added to an edition needs separate clearance.",
+          "source": "Silent Era home video listing",
+          "url": "https://silentera.com/video/kismetHV.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1947,
+      1948
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries index, 1948 section (Online Books Page). Use the renewal volumes for 1947 and 1948, Part 14A (Literature, Art, Film). The Copyright Office's main online database, the Copyright Public Records System, covers 1898–1945 and 1978 onward, so it does not cover 1947–48. The Office's pre-1978 historical records online, including the Virtual Card Catalog (1870–1977) and digitized record books, are another way to check; see copyright.gov/historic-records/.",
+        "url": "https://onlinebooks.library.upenn.edu/cce/to1949.html#y1948"
+      },
+      {
+        "label": "Renewals for Literature, Art, Film, January–December 1947 (scan on archive.org): search for “Kismet”",
+        "url": "https://archive.org/details/catalogofcopyrig3114libr"
+      },
+      {
+        "label": "Renewals for Literature, Art, Film, 1948 (scan on archive.org). This one scan contains both 1948 issues, January–June (No. 1) and July–December (No. 2), each with its own title page. Search both halves for “Kismet”.",
+        "url": "https://archive.org/details/catalogofcopyri3214lib"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/kismet-1920-otis-skinner",
+      "label": "Grapevine Video 1999 VHS edition of the 1920 film (the added score is not cleared for reuse)",
+      "quality": "VHS transfer, 640x480, about 91 minutes"
+    }
+  ],
+  "editorial": "Kismet puts Otis Skinner's stage role on screen. Skinner played the beggar Hajj when Edward Knoblock's \"Arabian night\" was produced at New York's Knickerbocker Theatre on 25 December 1911, and returned to the part for this silent version, directed by Louis J. Gasnier. Waldorf Film Corporation produced it and Robertson-Cole released it on 14 November 1920, with Rosemary Theby and Elinor Fair in the cast. For a creator, it offers a record of a stage star in a part Skinner had played in the theatre, in a story drawn from a play that is also out of US copyright.\n\nThe trap is the soundtrack. The Internet Archive copy identified as this film comes from a Grapevine Video VHS edition, with an orchestra score credited to Lou McMahon and a 1999 notice on the edition's special contents. You can reuse the 1920 pictures, but lifting the file with its audio takes the later music too. Mute it and use your own score or one you have licensed. Skinner also made a sound Kismet in 1930, so check that any still, clip or credit you borrow belongs to the 1920 picture.",
+  "faq": [
+    [
+      "Can I use footage from the 1920 Kismet in my own video?",
+      "Yes, the 1920 picture is in the US public domain because its term has expired, and so is the 1912 published play behind it. Do not reuse the score on a modern edition without permission. Trademark status has not been determined, and this answer covers US law only."
+    ],
+    [
+      "Is the copy on the Internet Archive safe to reuse as it stands?",
+      "Not as it stands. It is a transfer of Grapevine Video's 1999 VHS edition, which includes an orchestra score credited to Lou McMahon. Strip the audio, and check any material the edition added to the picture before using it."
+    ]
+  ]
+}
