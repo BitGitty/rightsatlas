@@ -3272,3 +3272,4 @@
 {"date": "2027-01-01", "id": "destination-moon-1950", "result": "queued", "reasons": []}
 {"date": "2027-01-01", "id": "my-friend-irma-1950", "result": "blocked", "reasons": ["title/year does not match the queue row", "my-friend-irma-1950: bad status 'protected' on print"]}
 {"date": "2027-01-01", "id": "andy-hardy-s-private-secretary-1941", "result": "queued", "reasons": []}
+{"date": "2027-01-01", "id": "-", "result": "idle", "reasons": ["topic list empty and no thin pages: add new topics"]}
