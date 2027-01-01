@@ -1,0 +1,99 @@
+{
+  "id": "porgy-and-bess-1959",
+  "title": "Porgy and Bess",
+  "year": 1959,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Motion picture renewal RE0000338733, 'Porgy and Bess.', claimant Samuel Goldwyn Productions (PWH), dated 1987-05-21. The record reads as a renewal of original registration LP0000014519, dated 1959-06-24. The film is therefore renewed, and its 95-year term runs through the end of 2054.",
+          "source": "US Copyright Office public records, RE0000338733",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7235177"
+        },
+        {
+          "type": "research_note",
+          "note": "Record data for RE0000338733, showing the link to LP0000014519 (1959-06-24) and the Motion Pictures type.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000338733&field_type=keyword&records_per_page=10&page_number=1"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The recorded soundtrack is part of the 1959 motion picture, which was renewed as RE0000338733. André Previn's adaptation of the score for the film is therefore not free to lift from a copy of it.",
+          "source": "US Copyright Office public records, RE0000338733",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7235177"
+        },
+        {
+          "type": "research_note",
+          "note": "The underlying opera has its own registration: 'Porgy and Bess' vocal score, E pub. 50619, claimant George Gershwin, first published 1935-09-28. Its renewal was not checked for this dossier, so clear the music separately from the film.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=porgy%20and%20bess%20vocal%20score%20gershwin%201935&field_type=keyword&records_per_page=10&page_number=1"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "DuBose Heyward's novel 'Porgy' was published in 1925 (New York, George H. Doran). As a work published in 1931 or earlier, it is public domain in the US by term. This frees the novel only, not material first added by the opera libretto or by the 1959 screenplay.",
+          "source": "Internet Archive scan of the 1925 Doran edition",
+          "url": "https://archive.org/details/porgy00heyw"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's screenplay is by N. Richard Nash, based on the libretto by DuBose Heyward. Lyrics are by Heyward and Ira Gershwin.",
+          "source": "Gershwin.com, Porgy and Bess (film, 1959)",
+          "url": "https://gershwin.com/publications/porgy-and-bess-film-1959/"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Porgy and Bess”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Samuel Goldwyn's film of Porgy and Bess, directed by Otto Preminger from a screenplay by N. Richard Nash, was released by Columbia Pictures and opened at the Warner Theatre in New York on June 24, 1959. Sidney Poitier and Dorothy Dandridge play the title roles, with Sammy Davis Jr., Pearl Bailey, Brock Peters and Diahann Carroll in the cast, and André Previn won an Academy Award for adapting the score. Goldwyn's rights later lapsed, and the film has remained generally unavailable to see.\n\nThat scarcity is the trap: a film that is hard to see can look abandoned, but this one was renewed. Samuel Goldwyn Productions filed renewal RE0000338733 in May 1987, which keeps the 1959 picture and its soundtrack protected through 2054. Finding a copy online would not change that. A creator looking for free material should go back to DuBose Heyward's 1925 novel Porgy, which is public domain in the US, and take nothing that first appears in the Gershwin opera or in this film without checking its rights.",
+  "faq": [
+    [
+      "Can I use clips or songs from the 1959 Porgy and Bess film?",
+      "Not without permission. The film was renewed in 1987 (RE0000338733) and stays protected in the US through 2054, including its recorded soundtrack. The Gershwin music and lyrics should also be checked and cleared as works separate from the film."
+    ],
+    [
+      "Can I adapt the Porgy story without licensing the film?",
+      "You can adapt DuBose Heyward's 1925 novel Porgy, which is public domain in the US. Do not borrow songs, lyrics or anything first introduced by the opera libretto or the 1959 screenplay without checking its rights."
+    ]
+  ]
+}

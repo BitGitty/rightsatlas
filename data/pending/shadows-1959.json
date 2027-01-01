@@ -1,0 +1,122 @@
+{
+  "id": "shadows-1959",
+  "title": "Shadows",
+  "year": 1959,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "copyright_gov_record",
+          "note": "PA0000297604, 'Shadows / produced by Maurice McEndree ; directed by John Cassavetes'. Claimant John Cassavetes; registered 2 May 1985; notice year 1959; first published 10 December 1960; nation of first publication stated on the application: Great Britain. A work of this date had to be renewed in its 28th year to keep US copyright.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=PA0000297604&field_type=keyword&records_per_page=50&type=keyword"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "Keyword search for 'cassavetes' (226 hits, all five result pages checked). The renewal (RE) records found are for Faces and related material, Husbands, and Minnie and Moskowitz. No renewal for Shadows is listed.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=cassavetes&field_type=keyword&records_per_page=50&type=keyword"
+        },
+        {
+          "type": "renewal_absence_search",
+          "note": "Keyword search for 'McEndree', the producer named on the registration. It returns the 1985 registration of Shadows and no renewal record.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=McEndree&field_type=keyword&records_per_page=50&type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "The registration states Great Britain as the nation of first publication. URAA restoration applies to foreign works with at least one eligible foreign author or rightholder. The registration credits John Cassavetes and Maurice McEndree, and this is treated here as a US work that restoration does not reach.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.copyright.gov/title17/92chap1.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The Library of Congress record credits music to Charles Mingus and saxophone solos to Shafi Hadi. The soundtrack as fixed in the 1959 film has no renewal of its own in the searches above, but separate rights in the underlying Mingus compositions have not been checked.",
+          "source": "Library of Congress",
+          "url": "https://www.loc.gov/item/88708404/?fo=json"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "copyright_gov_record",
+          "note": "The registration gives 'story, film: John Cassavetes' and names no earlier published source. The story as told in the film falls under the same unrenewed registration.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=PA0000297604&field_type=keyword&records_per_page=50&type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "The Library of Congress record says the film is based on a drama workshop improvisation.",
+          "source": "Library of Congress",
+          "url": "https://www.loc.gov/item/88708404/?fo=json"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The 1959 version was restored with funding from the Hollywood Foreign Press Association and The Film Foundation. Faithful restoration of the original picture adds no new US copyright; any newly added material, such as new subtitles or disc supplements, can be protected.",
+          "source": "The Film Foundation",
+          "url": "https://www.film-foundation.org/shadows-hfpa"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": true,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Shadows”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/shadows-john-cassavetes-1959",
+      "label": "Shadows (John Cassavetes, 1959), about 82 minutes, listed with Spanish subtitles",
+      "quality": "Low resolution (464x352)"
+    }
+  ],
+  "editorial": "Shadows is John Cassavetes's black-and-white feature that grew out of a drama workshop improvisation, with Lelia Goldoni, Ben Carruthers and Hugh Hurd in the cast and music credited to Charles Mingus with saxophone solos by Shafi Hadi. A 16mm version running about an hour was completed in 1958, and a revised, longer version followed in 1959. Its paper trail is unusual: the prints carried a 1959 notice, publication is recorded as 10 December 1960 with Great Britain named as the country, and Cassavetes did not register it until May 1985. Our searches of Copyright Office records found that registration but no renewal, which leaves the 1959 picture free to reuse in the US.\n\nThe trap is the music. A missing film renewal does not by itself settle rights in compositions that Mingus may own separately, and we have not cleared them, so a clip with the score audible carries more risk than a silent excerpt or a still frame. Work from the 1959 picture itself and leave out anything a later release added, including new subtitles and supplements. This finding also says nothing about the 1958 version, which is a different cut.",
+  "faq": [
+    [
+      "Can I reuse footage from Shadows in my own project?",
+      "In the US, the picture and story of the 1959 version can be reused: it was registered in 1985 and our searches found no renewal. The music is not cleared, because rights in the underlying compositions have not been checked, and this finding does not cover other countries."
+    ],
+    [
+      "Can I copy the restored edition from a disc or streaming service?",
+      "A faithful restoration adds no new US copyright to the original picture, but new subtitles, supplements and other added material can be protected. Breaking copy protection on a disc or stream can violate 17 U.S.C. 1201 even when the underlying film is free."
+    ]
+  ]
+}

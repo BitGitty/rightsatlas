@@ -1,0 +1,121 @@
+{
+  "id": "dark-city-1950",
+  "title": "Dark City",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "cce_entry",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, Jan-Dec 1977",
+          "url": "https://archive.org/details/1977motionpictur3311213libr",
+          "note": "Only parts of the OCR text were searched: characters 0-39,886 and 2,867,199 to the end (3,146,515), which includes the July-December 1977 renewal list (R659401 to R682921). No 'Dark City', 'LP392' or 'R682938' appears in those parts. The rest, including the January-June renewals and most of the index, was not searched. The July-December list shows 1977 Paramount renewals of other 1950 films, including Sunset Boulevard (LP260, renewed 9 September 1977) and Copper Canyon (LP391, renewed 30 December 1977)."
+        },
+        {
+          "type": "cce_entry",
+          "source": "Catalog of Copyright Entries, Fourth Series, Part 8: Renewals, Jan-June 1978",
+          "url": "https://archive.org/details/catalogofcopyrig18libr",
+          "note": "The titles beginning 'Dark' were checked where Dark City would fall (within OCR characters 189,896-229,792), and no Dark City entry appears. The whole volume was not searched. Part 8 does not include pre-1978 renewals that had not appeared in earlier issues, so it cannot rule out R682938."
+        },
+        {
+          "type": "renewal_absence_search",
+          "source": "US Copyright Office public records (1978 onward)",
+          "url": "https://publicrecords.copyright.gov/",
+          "note": "A title query for \"dark city\" matches words loosely and reports 13 renewal-class (RE) records. Ten of them were read. Two have 'Dark City' in the title: RE0000202292 (music, Philip J. Lang) and RE0000123064 (The Dark City, a text by Hartvig Andersen). None of the ten is this film. The other three were not read. The Copyright Office describes its online records system as covering 1898-1945 and 1978 to the present, so a renewal filed in 1977 falls outside it."
+        },
+        {
+          "type": "research_note",
+          "source": "User review on an Internet Archive item (unverified, not a catalog record)",
+          "url": "https://archive.org/metadata/1950-dark-city-ciudad-en-sombras-william-dieterle-vose",
+          "note": "Unresolved contrary lead. A 2023 user review quotes what appears to be a renewal entry: \"Dark City. (c) 6Oct50; LP392. Paramount Pictures Corporation (PWH); 3Nov77; R682938.\" No catalog or Copyright Office record confirming it was found. It is plausible in form: Copper Canyon, with the adjacent number LP391 and the same 6 October 1950 date, was renewed by Paramount in 1977. The July-December 1977 renewal list in the catalog volume ends at R682921, just below the claimed number. R682938 should be checked before any public-domain finding."
+        },
+        {
+          "type": "research_note",
+          "source": "Online Books Page, 1978 Catalog of Copyright Entries listing",
+          "url": "https://onlinebooks.library.upenn.edu/cce/1978r.html",
+          "note": "The 1978 motion picture volumes have separate sections for pre-1978 registrations and renewals (listed as including 12 renewals for January-June and 1 for July-December). Those sections were not checked."
+        },
+        {
+          "type": "research_note",
+          "source": "Cornell University Library, copyright term chart",
+          "url": "https://guides.library.cornell.edu/c.php?g=999376&p=11787743",
+          "note": "A 1950 US work published with notice is public domain if it was not renewed, and protected for 95 years from publication if it was. If the reported renewal is genuine, the film enters the public domain on 1 January 2046."
+        }
+      ]
+    },
+    "score": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "source": "Wikipedia, Dark City (1950 film)",
+          "url": "https://en.wikipedia.org/wiki/Dark_City_(1950_film)",
+          "note": "Franz Waxman is credited as composer. US law defines motion pictures to include any accompanying sounds (17 U.S.C. 101), and the film's status is unresolved here. No separate registration or renewal for the music or songs was researched."
+        }
+      ]
+    },
+    "story": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "source": "Wikipedia, Dark City (1950 film)",
+          "url": "https://en.wikipedia.org/wiki/Dark_City_(1950_film)",
+          "note": "The infobox names \"No Escape\" by Larry Marcus as the source, while the production section says the story Hal Wallis bought was written by John Meredyth Lucas. Whether that story was ever published, registered or renewed was not established."
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "source": "TheaterByte review of Kino Lorber's Film Noir: The Dark Side of Cinema XIX",
+          "url": "https://theaterbyte.com/film-noir-the-dark-side-of-cinema-xix-dark-city-no-man-of-her-own-beware-my-lovely-blu-ray-review",
+          "note": "The June 2024 Blu-ray set uses a new HD master by Paramount from a 4K scan and adds an audio commentary on Dark City by Alan K. Rode. The commentary is new material with its own protection. Copyright Office practice treats mere copies, such as scans, as adding no new authorship (Compendium 313.4(A)). Whether the new master includes creative restoration work was not assessed."
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Dark City”, ~1977, 1978)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Dark City is a 1950 film noir directed by William Dieterle, produced by Hal Wallis and distributed by Paramount. Wikipedia describes it as Charlton Heston's first appearance in a professional film production. The cast also includes Lizabeth Scott, Viveca Lindfors, Dean Jagger, Don DeFore, Jack Webb and Harry Morgan, with music by Franz Waxman. For a creator, the draw is an early Heston performance in a studio noir.\n\nThe trap is treating a blank renewal search as clearance. Our partial searches of the 1977 and January-June 1978 catalog volumes and of the Copyright Office's online records found no renewal for this film. However, a user note on the Internet Archive quotes a 1977 Paramount renewal, R682938, that we could neither confirm nor rule out. Treat the picture and soundtrack as possibly protected until that number is checked against an official record.",
+  "faq": [
+    [
+      "Can I reuse clips from Dark City (1950)?",
+      "Not on the strength of this research. The film's renewal status is unresolved: no official record of a renewal was found, but there is an unconfirmed report of one (R682938, dated November 1977). If it is genuine, the film is protected until 1 January 2046. We have not linked a free copy for that reason. Confirm the number with the Copyright Office or get permission before reusing footage."
+    ],
+    [
+      "Is the Kino Lorber Blu-ray a safe source?",
+      "No disc settles the underlying rights. The 2024 Kino Lorber edition uses a new Paramount HD master and adds Alan K. Rode's commentary, which is separately protected. Circumventing copy protection on a disc can also violate the DMCA (17 U.S.C. 1201)."
+    ]
+  ]
+}

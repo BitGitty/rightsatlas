@@ -1,0 +1,116 @@
+{
+  "id": "the-shaggy-dog-1959",
+  "title": "The Shaggy Dog",
+  "year": 1959,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Copyright Office record RE0000321005, dated 9 January 1987, class Motion Pictures: 'Shaggy dog. By Walt Disney Productions.' Claimant: the Walt Disney Company (PWH). It renews LP13829, registered 20 January 1959. This is the 1959 feature.",
+          "source": "US Copyright Office Public Records, RE0000321005",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7217449"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: a US work from 1959, published with notice and renewed, is protected for 95 years, through the end of 2054.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/c.php?g=999376&p=11787743"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "This is a sound film, and its recorded soundtrack as part of the motion picture shares the status of the renewed film (RE0000321005).",
+          "source": "US Copyright Office Public Records, RE0000321005",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7217449"
+        },
+        {
+          "type": "research_note",
+          "note": "TCM credits the music to Hazel George, Will Schaefer and Paul J. Smith. No separate search was made for renewals of individual compositions.",
+          "source": "Turner Classic Movies article",
+          "url": "https://www.tcm.com/articles/184261/the-shaggy-dog-1959"
+        }
+      ]
+    },
+    "story": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "Felix Salten's novel in English, The Hound of Florence, was published in New York by Simon and Schuster in 1930. A work of that year has passed its maximum US term. This frees the novel's 1930 edition, not the material Disney added in the film.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/c.php?g=999376&p=11787743"
+        },
+        {
+          "type": "research_note",
+          "note": "Library catalog data for the 1930 Simon and Schuster edition of The Hound of Florence.",
+          "source": "Open Library, work OL4459240W",
+          "url": "https://openlibrary.org/works/OL4459240W"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's screenplay, by Bill Walsh and Lillie Hayward, draws on Salten's novel; TCM describes it as 'suggested by' the book. The film's own story material falls under the renewed motion picture.",
+          "source": "Turner Classic Movies article",
+          "url": "https://www.tcm.com/articles/184261/the-shaggy-dog-1959"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A US DVD called The Wild & Woolly Edition includes a colorized version alongside the black-and-white one. Colorization is a separate addition. The black-and-white footage beneath it is not free either, because the film's copyright was renewed.",
+          "source": "Wikipedia, The Shaggy Dog (1959 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Shaggy_Dog_(1959_film)"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “The Shaggy Dog”, ~1986, 1987, 1988)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Shaggy Dog is Walt Disney Productions' black-and-white comedy, released on 19 March 1959, in which teenager Wilby Daniels, played by Tommy Kirk, turns into a large sheepdog after repeating a Latin inscription from a ring. Charles Barton directed, Bill Walsh and Lillie Hayward wrote the screenplay, and the cast includes Fred MacMurray, Jean Hagen and Annette Funicello. The film is not in the US public domain: its 1959 registration, LP13829, was renewed in January 1987 as RE0000321005, which keeps it protected through the end of 2054. Footage, stills taken from the frame and the soundtrack need permission unless a use qualifies as fair use.\n\nThe opening for a creator is the source. Felix Salten's The Hound of Florence, published in English by Simon and Schuster in 1930, is out of US copyright by age. You can adapt that book, but the film is only loosely based on it. The trap is working from memory of the movie and carrying over what Disney added, such as Wilby Daniels and his family. Take your characters and incidents from the 1930 text and check each one against it.",
+  "faq": [
+    [
+      "Can I use clips from The Shaggy Dog (1959) in my video or film?",
+      "Not as public-domain material. Disney renewed the film in 1987 (RE0000321005), so in the US it stays protected through the end of 2054. Ask Disney for a license, or get advice on whether your particular use is fair use. The colorized DVD version is not a way around this."
+    ],
+    [
+      "Can I write my own story based on The Hound of Florence?",
+      "In the US, yes, if you work from Salten's novel, whose 1930 English edition is out of copyright by term. Do not borrow characters, dialogue or plot turns that appear only in Disney's film. This answer covers US rights only, and trademark questions about using the film's title have not been determined here."
+    ]
+  ]
+}
