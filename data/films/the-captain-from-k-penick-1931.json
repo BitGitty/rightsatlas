@@ -3,29 +3,23 @@
   "title": "The Captain from Köpenick",
   "year": 1931,
   "country": "DE",
-  "last_verified": "2026-12-28",
+  "last_verified": "2027-01-01",
   "byline": "Directed by Richard Oswald; screenplay by Carl Zuckmayer and Albrecht Joseph",
   "layers": {
     "print": {
-      "status": "likely_restored",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "uraa_analysis",
-          "note": "This analysis treats Germany as the source country. German Wikipedia dates the premiere to 22 December 1931 and says the film had also run in the US by January 1933; no dated US release within 30 days of the premiere was found. Director Richard Oswald died in 1963, co-writer Carl Zuckmayer in 1977 and co-writer Albrecht Joseph in 1991, so the film was still protected in Germany on 1 January 1996. On these facts URAA restored the US copyright for the rest of a 95-year term, which runs through 31 December 2026. The film should enter the US public domain on 1 January 2027. This assumes first publication in 1931.",
-          "source": "17 U.S.C. 104A (restored copyright lasts for the remainder of the term the work would otherwise have had)",
-          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
-        },
-        {
-          "type": "research_note",
-          "note": "German law gives a film a term of 70 years after the death of the last to die of the principal director, the screenplay author, the dialogue author and the composer of the film music.",
-          "source": "German Copyright Act (UrhG) § 65(2)",
-          "url": "https://dejure.org/gesetze/UrhG/65.html"
-        },
-        {
-          "type": "research_note",
-          "note": "Cornell's chart gives a term of 95 years from publication for works first published abroad from 1931 through 1977 that were published solely abroad, without compliance with US formalities or republication in the US, and were still protected at home on 1 January 1996. Its restoration conditions include no US publication within 30 days of publication abroad and at least one author who was not a US citizen or resident.",
+          "type": "term_expiry",
+          "note": "The film premiered on 22 December 1931, and this analysis treats 1931 as its year of first publication. A 95-year term from 1931 ran to the end of 2026, so the US copyright in the film, including any restored copyright, expired on 1 January 2027.",
           "source": "Cornell University Library, Copyright Term and the Public Domain",
           "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: Germany. The film was still protected there on 1 January 1996, because co-screenwriter Albrecht Joseph died in 1991, with protection running through at least 2061. A US copyright restored under URAA lasts only for the rest of the term the work would otherwise have had. For a 1931 work that term ended on 31 December 2026.",
+          "source": "17 U.S.C. 104A",
+          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
         },
         {
           "type": "research_note",
@@ -35,47 +29,89 @@
         },
         {
           "type": "research_note",
-          "note": "Duke's Public Domain Day 2027 page states that on 1 January 2027 copyrighted works from 1931 enter the US public domain.",
+          "note": "Duke's Public Domain Day 2027 page states that thousands of copyrighted works from 1931 enter the US public domain on 1 January 2027.",
           "source": "Duke Center for the Study of the Public Domain",
-          "url": "https://cspd.law.duke.edu/publicdomainday/2027/"
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+        },
+        {
+          "type": "research_note",
+          "note": "English Wikipedia dates the film's release to 22 December 1931 and names Roto Film as the production company.",
+          "source": "English Wikipedia, The Captain from Köpenick (1931 film)",
+          "url": "https://en.wikipedia.org/wiki/The_Captain_from_K%C3%B6penick_(1931_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Under German law a film's copyright expires 70 years after the death of the last to die of the principal director, the screenplay author, the dialogue author and the composer of music composed for that film. Co-screenwriter Albrecht Joseph died in 1991, so the film remains protected in Germany through at least 2061.",
+          "source": "German Copyright Act (UrhG) § 65(2)",
+          "url": "https://dejure.org/gesetze/UrhG/65.html"
+        },
+        {
+          "type": "research_note",
+          "note": "Albrecht Joseph died on 28 April 1991.",
+          "source": "English Wikipedia, Albrecht Joseph",
+          "url": "https://en.wikipedia.org/wiki/Albrecht_Joseph"
+        },
+        {
+          "type": "research_note",
+          "note": "Carl Zuckmayer died on 18 January 1977.",
+          "source": "German Wikipedia, Carl Zuckmayer",
+          "url": "https://de.wikipedia.org/wiki/Carl_Zuckmayer"
+        },
+        {
+          "type": "research_note",
+          "note": "A Zeughauskino listing for a screening on 12 January 2020 gives a 35mm print running 97 minutes.",
+          "source": "Deutsches Historisches Museum, Zeughauskino",
+          "url": "https://www.dhm.de/zeughauskino/vorfuehrung/der-hauptmann-von-koepenick-5469/"
         },
         {
           "type": "cce_entry",
-          "note": "Searched with archive.org's search-inside service (OCR index) for Kopenick, Köpenick, Koepenick and \"Captain from\". The two hits for the title are a title cross-reference and a listing dated 22 April 1956, LP9590, which belongs with the Telephone Time television entries. Neither is in the Renewal Registrations pages, and no renewal for the 1931 film was found. OCR errors could hide an entry. A missing renewal would not free this German film if URAA restoration covers it.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips (1958, vol. 12), including its Renewal Registrations section",
+          "note": "Only about the first 40,000 of roughly 998,000 characters of the OCR file catalogofcopyrig3121213li_djvu.txt were read verbatim. That portion had no match for Köpenick, Koepenick, Kopenick, Copenick, Hauptmann, 'Captain from' or 'Captain of'. The rest of the volume was not checked, so this does not show that no renewal is listed. The print's status rests on expiry of the term.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1958 (vol. 12)",
           "url": "https://archive.org/details/catalogofcopyrig3121213li"
         },
         {
           "type": "cce_entry",
-          "note": "Searched with archive.org's search-inside service (OCR index) for Kopenick, Köpenick, Koepenick and \"Captain from\". No hits. OCR errors could hide an entry. A missing renewal would not free this German film if URAA restoration covers it.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips (1959, vol. 13), including its Renewal Registrations section",
+          "note": "Only about the first 40,000 of roughly 800,000 characters of the OCR file catalogofcopyrig3131213li_djvu.txt were read verbatim. That portion had no match for Köpenick, Koepenick, Kopenick, Copenick, Hauptmann, 'Captain from' or 'Captain of'. The rest of the volume was not checked, so this does not show that no renewal is listed. The print's status rests on expiry of the term.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1959 (vol. 13)",
           "url": "https://archive.org/details/catalogofcopyrig3131213li"
-        },
-        {
-          "type": "cce_entry",
-          "note": "Searched with archive.org's search-inside service (OCR index) for Kopenick, Köpenick, Koepenick and \"Captain from\". No hits. OCR errors could hide an entry.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips (1960, vol. 14), including its Renewal Registrations section",
-          "url": "https://archive.org/details/catalogofcopyr3141213libr"
         }
       ]
     },
     "score": {
-      "status": "likely_restored",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "uraa_analysis",
-          "note": "This is a sound film, and the recorded track as part of the 1931 German film shares its restored term through 31 December 2026. German Wikipedia credits music to Anton Rubinstein. Individual musical works and any separate recordings in the track were not traced.",
-          "source": "17 U.S.C. 104A",
-          "url": "https://www.law.cornell.edu/uscode/text/17/104A"
+          "type": "term_expiry",
+          "note": "US law defines a motion picture to include its accompanying sounds, so the 1931 soundtrack shares the film's term, which ended on 31 December 2026. This does not cover later recordings or new scores.",
+          "source": "17 U.S.C. 101 (definition of motion pictures)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/101"
+        },
+        {
+          "type": "research_note",
+          "note": "The Zeughauskino page describes Max Adalbert's performance in this film as a sensation of the early sound film era.",
+          "source": "Deutsches Historisches Museum, Zeughauskino",
+          "url": "https://www.dhm.de/zeughauskino/vorfuehrung/der-hauptmann-von-koepenick-5469/"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "The film adapts Carl Zuckmayer's play, which the German National Library records as published by Propyläen in Berlin in 1931. A 95-year US term from 1931 ended on 31 December 2026. Later translations and adaptations are separate works.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
           "type": "research_note",
-          "note": "The film adapts Carl Zuckmayer's play Der Hauptmann von Köpenick, which premiered in Berlin on 5 March 1931. The year of the play's first printing was not confirmed from a primary source, and no US registration or renewal for it was checked. If it was first published in 1930 it is already out of US copyright by term; if in 1931, its term would run through 31 December 2026. A different first-publication history could change this. The 1906 Köpenick incident itself is historical fact.",
+          "note": "Catalog record: Der Hauptmann von Köpenick, a German fairy tale in three acts, Berlin, Propyläen-Verlag, 1931, 189 pages.",
+          "source": "Deutsche Nationalbibliothek catalog record (IDN 578517248)",
+          "url": "https://services.dnb.de/sru/dnb?version=1.1&operation=searchRetrieve&query=tit%3DHauptmann+von+K%C3%B6penick+and+per%3DZuckmayer+and+jhr%3D1931&recordSchema=oai_dc"
+        },
+        {
+          "type": "research_note",
+          "note": "The play premiered at the Deutsches Theater in Berlin on 5 March 1931, directed by Heinz Hilpert with Werner Krauß in the title role.",
           "source": "German Wikipedia, Der Hauptmann von Köpenick (Zuckmayer)",
           "url": "https://de.wikipedia.org/wiki/Der_Hauptmann_von_K%C3%B6penick_(Zuckmayer)"
         }
@@ -87,58 +123,51 @@
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": [
-        {
-          "type": "research_note",
-          "note": "German Wikipedia reports a DVD released by Alive on 4 July 2014 in its Juwelen der Filmgeschichte series. No information was found on whether it carries restoration work or new material.",
-          "source": "German Wikipedia, Der Hauptmann von Köpenick (1931)",
-          "url": "https://de.wikipedia.org/wiki/Der_Hauptmann_von_K%C3%B6penick_(1931)"
-        }
-      ]
+      "evidence": []
     }
   },
   "renewal_search": {
     "renewal_years": [
       1958,
-      1959,
-      1960
+      1959
     ],
-    "negative_result": "No renewal for the 1931 film was found in the Motion Pictures and Filmstrips catalogs for 1958, 1959 and 1960 (Third Series, Parts 12-13, vols. 12-14). Each was searched with archive.org's search-inside service for Kopenick, Köpenick, Koepenick and \"Captain from\". The only title hits, in the 1958 volume, concern a 1956 Telephone Time television listing. This relies on OCR text, and the pages were not read by eye. The absence does not put the film in the public domain, because its US copyright appears to have been restored under URAA through 31 December 2026.",
+    "negative_result": "The search of the 1958 and 1959 motion picture renewal volumes is incomplete. Only about the first 40,000 characters of each volume's OCR text were read verbatim, with no match there for Köpenick, Koepenick, Kopenick, Copenick, Hauptmann, 'Captain from' or 'Captain of'. Whether a renewal is listed elsewhere in these volumes was not established. The original US registration was not checked. The film's US status does not depend on either point, because a 95-year term from 1931 has expired.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958 (vol. 12): check the Renewal Registrations section",
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958 (vol. 12)",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1959 (vol. 13): check the Renewal Registrations section",
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1959 (vol. 13)",
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1960 (vol. 14): check the Renewal Registrations section",
-        "url": "https://archive.org/details/catalogofcopyr3141213libr"
-      },
-      {
-        "label": "US Copyright Office public records, for later assignments and records (1978 to present)",
+        "label": "US Copyright Office public records",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
   },
   "watch": [
     {
+      "url": "https://archive.org/details/DerHauptmannVonKopenick1931",
+      "label": "Der Hauptmann von Köpenick (1931), German-language upload",
+      "quality": "User upload, MP4, 720x576, about 81 minutes. Source of the transfer is not stated."
+    },
+    {
       "url": "https://archive.org/details/the-captain-from-kopenick-1931-eng-sub_202603",
       "label": "The Captain from Köpenick (1931), English-subtitled upload",
       "quality": "User upload, MP4, 978x720, about 82 minutes. Source of the transfer and rights in the subtitles are unknown."
     }
   ],
-  "editorial": "Richard Oswald's 1931 German comedy puts Max Adalbert in the role of Wilhelm Voigt, the shoemaker who in 1906 put on a Prussian captain's uniform, took command of a group of soldiers, arrested the mayor of Köpenick and seized the town's money. Carl Zuckmayer wrote the screenplay with Albrecht Joseph from Zuckmayer's own play, which had opened in Berlin in March 1931. Roto-Film produced it, and it premiered on 22 December 1931. For a creator, it offers an early sound-era telling of a true story about how far a uniform can carry a man with no authority at all.\n\nThe trap is the missing renewal. Searches of the 1958, 1959 and 1960 motion picture catalogs turned up no renewal for this film, but it is a German film, and the URAA appears to have restored its US copyright through 31 December 2026. The film should become free in the US on 1 January 2027. That date does not clear subtitles added to a modern copy, anything new on a later disc release, or the separate Köpenick films, such as Helmut Käutner's 1956 version with Heinz Rühmann.",
+  "editorial": "Richard Oswald's 1931 German comedy casts Max Adalbert as Wilhelm Voigt, the shoemaker who in October 1906 dressed as a Prussian captain, led a squad of soldiers into Köpenick town hall, arrested the mayor and walked off with the town's cash. Carl Zuckmayer and Albrecht Joseph adapted it from Zuckmayer's play, which had opened at Berlin's Deutsches Theater that March. For a creator it offers early sound footage of a true story about how far a uniform can carry a man with no authority at all. In the US, the 1931 film, its soundtrack and the underlying play are now out of copyright.\n\nThe trap is the border. This is a German film, and because co-screenwriter Albrecht Joseph died in 1991 it stays protected in Germany through at least 2061, so a video that is lawful to publish for US viewers may not be lawful to distribute there. English subtitles on an online copy can carry their own rights, and Helmut Käutner's 1956 version with Heinz Rühmann is a separate film. Check your source copy too: the two linked uploads run about 81 and 82 minutes, while a Berlin museum screening listed a 35mm print at 97 and English Wikipedia gives 107.",
   "faq": [
     [
-      "Can I reuse footage from The Captain from Köpenick in the US now?",
-      "Not without permission as of 28 December 2026, unless an exception such as fair use applies. The film appears to be under a URAA-restored copyright through 31 December 2026, and its 1931 images and soundtrack should be free in the US from 1 January 2027. This says nothing about its status in Germany or other countries."
+      "Can I reuse footage from The Captain from Köpenick in a US project?",
+      "Yes, as to the 1931 images and soundtrack: their US term ended on 31 December 2026. Leave out anything added later, such as subtitles, new music or disc extras, unless you have cleared it. Distribution in Germany and other countries follows their own law."
     ],
     [
-      "Can I use the English subtitles from an online copy once the film is free?",
-      "Do not assume so. A translation added later can carry its own copyright, and the origin of the subtitles on the Internet Archive upload is unknown. Make your own translation from the German dialogue or get permission."
+      "Can I use the English subtitles from an online copy?",
+      "Do not assume so. A translation made later can carry its own copyright, and the origin of the subtitles on the Internet Archive upload is unknown. Make your own translation from the German dialogue or get permission."
     ]
   ]
 }
