@@ -1,0 +1,98 @@
+{
+  "id": "berlin-express-1948",
+  "title": "Berlin Express",
+  "year": 1948,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1975, July-December renewals: R609090, Berlin express, by RKO Radio Pictures, Inc., 9 reels, original copyright date 6 May 1948, renewed in 1975 by RKO General, Inc. (PWH).",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures, 1975",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published in the US from 1931 through 1963 with notice and a renewed copyright has a term of 95 years after publication. For this 1948 film the term runs through the end of 2043.",
+          "source": "Cornell University Library, copyright term and public domain chart",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the motion picture renewed as R609090. The music is credited to Frederick Hollander. Separate registrations or renewals for individual music cues were not searched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1975",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Credit source for the composer, Frederick Hollander.",
+          "source": "Wikipedia, Berlin Express",
+          "url": "https://en.wikipedia.org/wiki/Berlin_Express"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as expressed in the film are covered by the renewed motion picture copyright, R609090.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1975",
+          "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The film credits a story by Curt Siodmak and a screenplay by Harold Medford. The page consulted names no separately published source work; no separate search for one was made.",
+          "source": "Wikipedia, Berlin Express",
+          "url": "https://en.wikipedia.org/wiki/Berlin_Express"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1975,
+      1976
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13 (Motion Pictures), 1975, July-December renewals (the index lists “Berlin express” as R609090)",
+        "url": "https://archive.org/details/catalogofcopyrig3291213libr"
+      },
+      {
+        "label": "US Copyright Office public records (covers 1978-and-later records such as assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Berlin Express is an RKO film released in 1948, directed by Jacques Tourneur, produced by Bert Granet and photographed by Lucien Ballard, with Merle Oberon, Robert Ryan, Charles Korvin and Paul Lukas. Harold Medford wrote the screenplay from a story by Curt Siodmak. Its draw for a documentary editor or video essayist is the location work in postwar Frankfurt and Berlin, which the opening credits say was photographed with authorization from the US, British and Soviet occupation armies.\n\nThose street scenes are not free to lift. RKO General renewed the film's copyright in 1975 as R609090, and the 95-year term runs through the end of 2043. The trap is that an Internet Archive upload of the film, with a reviewer noting a Spanish dub, carries a Public Domain Mark. That label does not undo the renewal recorded in the Copyright Office's own catalog, so do not treat the upload as clearance.",
+  "faq": [
+    [
+      "Is Berlin Express (1948) in the public domain in the US?",
+      "No. Its copyright was renewed in 1975 (R609090, claimant RKO General, Inc.). On the 95-year term it is due to enter the US public domain on 1 January 2044."
+    ],
+    [
+      "Can I reuse the shots of ruined Frankfurt and Berlin if I cut out the actors and the music?",
+      "Removing the cast or soundtrack does not make the footage free, because the pictures themselves are part of the renewed film. You would need permission from the current rights holder or a use that qualifies as fair use."
+    ]
+  ]
+}
