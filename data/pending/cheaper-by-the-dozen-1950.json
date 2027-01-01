@@ -1,0 +1,116 @@
+{
+  "id": "cheaper-by-the-dozen-1950",
+  "title": "Cheaper by the Dozen",
+  "year": 1950,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, 1977. The OCR text reads 'CHEAPER BY THE DOZEN. © 22MAR50; LP71 TWENTIETH CENTURY-FOX FILM CORPORATION (PWH); 21APR77; K659130'. The renewal number is R659130: 'K' is a scanning error, and Copyright Office recordations cite R659130 for this title. The following number, R659131, belongs to the next entry, Under My Skin.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1977 (Internet Archive)",
+          "url": "https://archive.org/details/1977motionpictur3311213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office recordations cite R659130 under this title, including V3489D364 (2002), titled 'Cheaper by the dozen /By Twentieth Century Fox Film Corporation. R659130', and V3594D315 (2010). These are later transfer records, not the renewal registration itself.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=cheaper%20by%20the%20dozen&page_number=1&records_per_page=100"
+        },
+        {
+          "type": "research_note",
+          "note": "Term: copyright dated 22 March 1950 and renewed in 1977. Under 17 U.S.C. 304(b), a work in its renewal term when the 1998 extension took effect has 95 years from when copyright was first secured. The term runs through the end of 2045, so the film is due to enter the US public domain on 1 January 2046.",
+          "source": "17 U.S.C. 304 (Legal Information Institute)",
+          "url": "https://www.law.cornell.edu/uscode/text/17/304"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film with music credited to Cyril J. Mockridge. The recorded soundtrack as part of the 1950 picture shares the film's renewed status. Separate rights in individual compositions were not researched.",
+          "source": "Wikipedia film article (credit); film renewal in the 1977 Catalog of Copyright Entries",
+          "url": "https://en.wikipedia.org/wiki/Cheaper_by_the_Dozen_(1950_film)"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film is based on the 1948 book by Frank B. Gilbreth Jr. and Ernestine Gilbreth Carey.",
+          "source": "Wikipedia film article",
+          "url": "https://en.wikipedia.org/wiki/Cheaper_by_the_Dozen_(1950_film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office recordations cite renewal number R622066 for the book. V3496D057 (2003) gives 'R622066 (1975)' and names the Gilbreth–Carey estate and Twentieth Century Fox as parties. The original 1975 renewal entry was not inspected. A 1948 book renewed in time is protected through the end of 2043.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=R622066"
+        },
+        {
+          "type": "research_note",
+          "note": "RE0000516443, registered 2 January 1991, renews A659821 (1963) for an edition of the book with new matter: chapter 20, drawings by Mircea Vasiliu and updates throughout. It covers that added material and is not the renewal of the 1948 text.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000516443"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A 2004 review of Fox's Region 1 DVD lists an English stereo track, described as a stereo remix, alongside English and Spanish mono. No restoration of the picture was identified.",
+          "source": "Film Freak Central DVD review",
+          "url": "https://filmfreakcentral.net/2004/03/cheaper-by-the-dozen-1950-belles-on-their-toes-1952-dvds/"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1977,
+      1978,
+      1979
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Cheaper by the Dozen”, ~1977, 1978, 1979)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Cheaper by the Dozen is Twentieth Century-Fox's 1950 Technicolor comedy from the Gilbreth family memoir, directed by Walter Lang and written and produced by Lamar Trotti. Clifton Webb and Myrna Loy play the parents of the twelve children, and Jeanne Crain narrates. A creator might want it for its large-family set pieces or its picture of an efficiency expert running a household like a work study. It is not available for free reuse: Fox renewed the film on 21 April 1977 as R659130, which keeps it protected in the United States through 2045.\n\nThe trap is treating the true-life family story as open material. The facts of the Gilbreths' lives are not owned by anyone, but the book by Frank B. Gilbreth Jr. and Ernestine Gilbreth Carey has its own copyright, cited in Copyright Office records under renewal R622066. A 1948 book renewed in time stays protected through 2043, so a new adaptation cannot borrow its scenes or wording without permission. An old-looking copy of the film or a missing notice on a disc sleeve changes none of this.",
+  "faq": [
+    [
+      "Can I use clips from the 1950 film in my own project without permission?",
+      "Not on public-domain grounds. The film's copyright was renewed in 1977 (R659130) and is due to expire at the end of 2045. Use needs a license unless it qualifies as fair use or another statutory exception, which depends on the facts of your project."
+    ],
+    [
+      "Can I adapt the Gilbreth book instead of the movie?",
+      "Not freely yet. The 1948 book has a separate renewal, cited as R622066, and is protected through 2043. A later revised edition also has its added chapter and drawings renewed under RE0000516443. Check who currently controls adaptation rights before starting, since Copyright Office records show transfers involving the authors' estate and Twentieth Century Fox."
+    ]
+  ]
+}
