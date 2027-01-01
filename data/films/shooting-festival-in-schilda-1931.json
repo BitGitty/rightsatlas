@@ -3,61 +3,73 @@
   "title": "Shooting Festival in Schilda",
   "year": 1931,
   "country": "DE",
-  "last_verified": "2026-12-31",
+  "last_verified": "2027-01-01",
   "byline": null,
   "layers": {
     "print": {
-      "status": "likely_restored",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "The film dates from 1931 and filmportal.de gives its premiere as 19 October 1931. Works from 1931 entered the US public domain on 1 January 2027. This holds even if the US copyright in this German film had been restored, because a restored work only keeps the remainder of the term it would otherwise have had.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2027",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+        },
+        {
           "type": "uraa_analysis",
-          "note": "Source country Germany. Adolf Trotz is credited as director of this 1931 film. German law protects a film work until 70 years after the death of the last survivor among its principal director, screenplay author, dialogue author and the composer of its film music (UrhG §§ 64, 65(2)). Since Trotz was alive when the film was made in 1931, protection ran past 1 January 1996. A 1931 publication had not reached the end of a 95-year US term by 1996. Restoration under 17 U.S.C. 104A also requires that a published film was not published in the US within the 30 days after its first publication abroad. No US release was identified in the sources read, but that does not prove there was none. A restored work keeps the remainder of the term it would otherwise have had.",
-          "source": "17 U.S.C. § 104A (Legal Information Institute); UrhG § 65 (dejure.org)",
+          "note": "filmportal.de identifies this as a German production of 1931. German law measures a film's term from the death of the last survivor among the principal director, screenplay author, dialogue author and composer of the film music. Director Adolf Trotz made the film in 1931, so the 70-year German term could not have ended before 1 January 1996. A 1931 work had also not reached the end of a 95-year US term on that date. If URAA restored the copyright, the restored term ended on 31 December 2026. The film is therefore out of US copyright by term whether or not it was restored.",
+          "source": "17 U.S.C. § 104A (Legal Information Institute)",
           "url": "https://www.law.cornell.edu/uscode/text/17/104A"
         },
         {
           "type": "research_note",
-          "note": "Term arithmetic: 1931 plus 95 years is 2026, and US terms run to the end of the calendar year. The restored US term therefore ends on 31 December 2026, and the film enters the US public domain on 1 January 2027.",
+          "note": "Under section 65(2) of the German Copyright Act, copyright in a film expires 70 years after the death of the last survivor among the principal director, the screenplay author, the dialogue author and the composer of music created for the film.",
+          "source": "§ 65 UrhG (dejure.org)",
+          "url": "https://dejure.org/gesetze/UrhG/65.html"
+        },
+        {
+          "type": "research_note",
+          "note": "US copyright terms under sections 302 to 304 run to the end of the calendar year in which they would otherwise expire.",
           "source": "17 U.S.C. § 305",
           "url": "https://www.law.cornell.edu/uscode/text/17/305"
         },
         {
           "type": "research_note",
-          "note": "For works published abroad from 1931 through 1977 without US formalities and not in the public domain in the home country on 1 January 1996, the chart gives a US term of 95 years after publication.",
-          "source": "Cornell University Library, Copyright Term and the Public Domain",
-          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
-        },
-        {
-          "type": "cce_entry",
-          "note": "Searched the whole-volume OCR text of the 1958 Motion Pictures and Filmstrips catalog with archive.org's search-inside tool for 'Schilda', 'Schützenfest', 'Schutzenfest', the phrase 'Shooting Festival', 'Trotz' and 'Gottschalk'. Each returned no match, while a control search for 'Paramount' returned matches. OCR errors could hide an entry. For a qualifying German work restored under URAA, a missing renewal does not put the film in the public domain.",
-          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958",
-          "url": "https://archive.org/details/catalogofcopyrig3121213li"
-        },
-        {
-          "type": "cce_entry",
-          "note": "Searched the whole-volume OCR text of the 1959 Motion Pictures and Filmstrips catalog with archive.org's search-inside tool for 'Schilda', 'Schützenfest', 'Schutzenfest', the phrase 'Shooting Festival', 'Trotz' and 'Gottschalk'. Each returned no match, while a control search for 'Paramount' returned matches. OCR errors could hide an entry. For a qualifying German work restored under URAA, a missing renewal does not put the film in the public domain.",
-          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1959",
-          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+          "note": "filmportal.de lists a German production of 1931, directed by Adolf Trotz for Gottschalk Tonfilm-Produktions GmbH of Berlin, with censorship review on 5 October 1931 and premiere on 19 October 1931.",
+          "source": "filmportal.de",
+          "url": "https://www.filmportal.de/film/schuetzenfest-in-schilda_8cb6d56f53334564941ba2a3808432e4"
         }
       ]
     },
     "score": {
-      "status": "likely_restored",
+      "status": "verified_pd",
       "evidence": [
         {
-          "type": "uraa_analysis",
-          "note": "This is a sound film: the 1931 programme booklet names the Tobis-Klangfilm sound system. The recorded track as part of the film is treated as sharing the film's restored US term, which ends on 31 December 2026. The composer is not legible or confirmed in the sources read. Songs or music published separately from the film, and any newer recordings, need their own check.",
+          "type": "term_expiry",
+          "note": "This is a sound film, and its programme booklet names the Tobis-Klangfilm system. The music on the original 1931 soundtrack, as part of the film, is out of US copyright with other works from 1931. This does not cover separately issued recordings of music from the film, since the sound recordings entering the public domain on 1 January 2027 are those from 1926. It also does not cover any score added later.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2027",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+        },
+        {
+          "type": "research_note",
+          "note": "The programme booklet, Illustrierter Film-Kurier no. 1641, identifies the sound system as Tobis-Klangfilm. The composer is not confirmed here: no name is legible after the musical direction credit in the booklet's OCR text.",
           "source": "Illustrierter Film-Kurier no. 1641 (1931)",
           "url": "https://archive.org/details/schtzenfestinsch0000illu"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "The story and dialogue as presented in the 1931 film are out of US copyright with other works from 1931. This does not cover any later retelling or adaptation.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2027",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
+        },
+        {
           "type": "research_note",
-          "note": "A biographical filmography credits the screenplay to Willy Prager with Alexander Alexander. No earlier literary source was identified, and the rights in the script apart from the film were not traced.",
+          "note": "A filmography of Willy Prager credits Prager with the screenplay together with Alexander Alexander, and also lists Prager as an actor in the film.",
           "source": "steffi-line.de, Willy Prager",
           "url": "https://www.steffi-line.de/archiv_text/nost_buehne/15p_prager_willy.htm"
         }
@@ -65,41 +77,54 @@
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the German or English title. Expiry of copyright does not by itself end any trademark rights.",
+          "source": "RightsAtlas research",
+          "url": "https://www.filmportal.de/film/schuetzenfest-in-schilda_8cb6d56f53334564941ba2a3808432e4"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The filmportal.de page for the film mentions no restoration or home video edition. This does not establish that none exists. Any new music, subtitles, titles or other added material on a later edition needs its own check.",
+          "source": "filmportal.de",
+          "url": "https://www.filmportal.de/film/schuetzenfest-in-schilda_8cb6d56f53334564941ba2a3808432e4"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
       1958,
-      1959,
-      1960
+      1959
     ],
-    "negative_result": "No match for this title was found in searches of the whole-volume OCR text of the 1958 and 1959 Catalog of Copyright Entries motion picture volumes (terms: 'Schilda', 'Schützenfest', 'Schutzenfest', 'Shooting Festival', 'Trotz', 'Gottschalk'). OCR errors could hide an entry, and the 1960 volume was not searched. A missing renewal does not make the film public domain before its term ends, because URAA restoration applies to qualifying German works regardless of renewal.",
+    "negative_result": "No entry for “Schützenfest”, “Schutzenfest”, “Schuetzenfest”, “Schilda” or “Shooting Festival” was found in the portions searched of the OCR text of Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1958 and 1959. Only the opening portion of each text was examined, and the Renewal Registrations section was not reached. This is not a completed renewal search and does not show whether a renewal was filed. The US public domain status rests on expiry of the 1931 term, not on this result.",
     "diy_links": [
       {
-        "label": "US Copyright Office public records (search “Shooting Festival in Schilda”; also check the printed renewal volumes)",
+        "label": "US Copyright Office public records (try “Schützenfest in Schilda” and “Shooting Festival in Schilda”)",
         "url": "https://publicrecords.copyright.gov/"
       },
       {
-        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "label": "Catalog of Copyright Entries (archive.org): check the Renewal Registrations sections of the 1958 and 1959 motion picture volumes",
         "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
       }
     ]
   },
   "watch": [],
-  "editorial": "Shooting Festival in Schilda (Schützenfest in Schilda) is a 1931 German sound comedy directed by Adolf Trotz for Gottschalk-Tonfilm. The programme booklet sets out the joke: the small town of Schilda wants to become a big city, so it schemes to draw a visiting monarch, the Negus of Neptropien, to its shooting festival. The townspeople mistake a film extra named Kasimir Czipczek for the royal guest, and he is forced to play the part. For anyone interested in early German talkies or in impostor farce, that is a compact premise with a clear period setting.\n\nThe trap is that an empty renewal search does not settle this film. As a German work it appears to fall under the 1996 URAA restoration, which gives it a US term of 95 years from 1931. That term runs through 31 December 2026, so the film itself reaches the US public domain on 1 January 2027. That date does not clear the film in Germany, where the term depends on when its principal director, screenplay and dialogue authors and film composer died, and it does not cover material added by any later restoration or release.",
+  "editorial": "Shooting Festival in Schilda (Schützenfest in Schilda) is a German sound feature that Adolf Trotz directed for Gottschalk Tonfilm, premiering on 19 October 1931. In the programme booklet's account, little Schilda wants to become a big city, and a lawyer proposes a plan to welcome the Negus of Neptropia, who has stopped in Hamburg. The townspeople take Kasimir Czipczek, a film extra in Bedouin costume from a nearby shoot, for the royal visitor. A trick of theirs makes Czipczek the marksmen's king before the real Negus arrives unexpectedly. It is ready material for anyone working with impostor farce, small-town vanity or early German talkies.\n\nSince 1 January 2027 the 1931 picture, its original soundtrack and its story as filmed have been out of US copyright by age. The trap is the border: this is a German film, and Germany counts 70 years from the death of the last survivor among the principal director, screenplay author, dialogue author and film composer. US expiry does not clear a use there. A later edition may also carry new subtitles or music with rights of their own, and we have not searched for trademarks.",
   "faq": [
     [
       "Can I reuse Shooting Festival in Schilda in the United States?",
-      "Not without permission through 31 December 2026, on our reading that URAA restored its copyright. From 1 January 2027 the 1931 film is public domain in the US by expiry of its term. Newly added music, titles or other material on a later release can still be protected, and other countries apply their own terms."
+      "You can reuse the original 1931 picture, soundtrack and story as filmed, because their US term has expired. Material added to a later edition, such as new music or subtitles, may still be protected. Trademark rights have not been checked, and other countries apply their own terms."
     ],
     [
-      "No renewal was found, so why was it not already public domain?",
-      "URAA restored qualifying foreign works that had lost US protection for failure to meet formalities such as renewal. The exception would matter if the film had been published in the US within 30 days of its first release abroad. We identified no such release, but we have not ruled it out."
+      "Does the URAA restoration of foreign films still block use of this one?",
+      "Not in the United States. A restored copyright lasts only for the remainder of the term the work would otherwise have had, and for a 1931 work that term ended on 31 December 2026."
     ]
   ]
 }
