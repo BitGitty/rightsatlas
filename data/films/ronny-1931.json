@@ -3,97 +3,109 @@
   "title": "Ronny",
   "year": 1931,
   "country": "DE",
-  "last_verified": "2026-12-30",
+  "last_verified": "2027-01-01",
   "byline": null,
   "layers": {
     "print": {
-      "status": "likely_restored",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "The film premiered in Berlin on 22 December 1931. Taking 1931 as the year of first publication, the 95-year US term ran through 31 December 2026, so the original 1931 German release is in the US public domain from 1 January 2027. A public performance alone is not publication under 17 U.S.C. 101, and the pages consulted do not date the first distribution of copies.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "All copyright terms provided by sections 302 through 304 run to the end of the calendar year in which they would otherwise expire, so a 95-year term counted from 1931 ended with 31 December 2026.",
+          "source": "17 U.S.C. 305 (US Copyright Office, Title 17 chapter 3)",
+          "url": "https://www.copyright.gov/title17/92chap3.html"
+        },
+        {
           "type": "uraa_analysis",
-          "note": "Source country Germany: a German film that premiered in Berlin on 22 December 1931. Director and co-writer Reinhold Schünzel died in 1954 and co-writer Emeric Pressburger in 1988, so the film was still protected in Germany on 1 January 1996. Its 95-year US term, counted from 1931, had not expired on that date. A missing US renewal therefore does not by itself put it in the public domain, because 17 U.S.C. 104A restores eligible foreign works for the rest of the term they would otherwise have had. Restoration does not apply to a work published in the US within 30 days after its publication in the eligible country; whether there was such a US publication was not checked exhaustively. The Alien Property Custodian exception in 104A(a)(2) was not checked.",
+          "note": "Source country: Germany. The film was still protected there on 1 January 1996, since co-writer Emeric Pressburger had died only in 1988. Where a foreign work meets the conditions for restoration, 17 U.S.C. 104A protects it only for the remainder of the US term it would otherwise have had. For a 1931 publication that term ended on 31 December 2026. The result is therefore the same whether or not the film qualified for restoration.",
           "source": "17 U.S.C. 104A (US Copyright Office, Title 17 chapter 1)",
           "url": "https://www.copyright.gov/title17/92chap1.html"
         },
         {
+          "type": "cce_entry",
+          "note": "In the archive.org OCR text of this volume, the January-June and July-December renewal lists were each read at the alphabetical place where Ronny would file (between Romance and Rough Waters, and between Roman Punch and Rough Seas). No Ronny entry appears there. The whole volume was not read. Public domain status rests on term expiry, not on this absence.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Vol. 12, nos. 1-2, 1958",
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
+        },
+        {
+          "type": "cce_entry",
+          "note": "In the archive.org OCR text of this volume, the January-June and July-December renewal lists were each read at the alphabetical place where Ronny would file (between Road to Reno and Roots of Plants, and between Romantic Melodies and The Rookie). No Ronny entry appears there. The whole volume was not read. Public domain status rests on term expiry, not on this absence.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Vol. 13, nos. 1-2, 1959",
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
+        },
+        {
           "type": "research_note",
-          "note": "German copyright in a film work ends 70 years after the death of the last survivor among the principal director, screenplay author, dialogue author and composer of music made for the film (UrhG 65(2)).",
+          "note": "Premiere on 22 December 1931 at the Gloria-Palast in Berlin; produced at the UFA studios in Neubabelsberg; directed by Reinhold Schünzel; screenplay by Schünzel and Emeric Pressburger. This is a secondary source.",
+          "source": "German Wikipedia, Ronny (Film)",
+          "url": "https://de.wikipedia.org/wiki/Ronny_(Film)"
+        },
+        {
+          "type": "research_note",
+          "note": "German copyright in a film work ends 70 years after the death of the last survivor among the principal director, screenplay author, dialogue author and composer of music made for the film. Under UrhG § 69 the period is counted from the end of the calendar year of that death.",
           "source": "UrhG § 65",
           "url": "https://dejure.org/gesetze/UrhG/65.html"
         },
         {
           "type": "research_note",
-          "note": "Premiere on 22 December 1931 at the Gloria-Palast in Berlin; shot at the UFA studios in Neubabelsberg; director Reinhold Schünzel; screenplay by Schünzel and Emeric Pressburger. Plot: Ronny, a costume designer, travels to the principality of Perusa to deliver designs for a stage operetta composed by its ruling prince. This is a secondary source.",
-          "source": "German Wikipedia, Ronny (Film)",
-          "url": "https://de.wikipedia.org/wiki/Ronny_(Film)"
+          "note": "Emeric Pressburger died on 5 February 1988. This is a secondary source.",
+          "source": "English Wikipedia, Emeric Pressburger",
+          "url": "https://en.wikipedia.org/wiki/Emeric_Pressburger"
         },
         {
           "type": "research_note",
           "note": "Reinhold Schünzel died in Munich on 11 September 1954. This is a secondary source.",
           "source": "German Wikipedia, Reinhold Schünzel",
           "url": "https://de.wikipedia.org/wiki/Reinhold_Sch%C3%BCnzel"
-        },
+        }
+      ]
+    },
+    "score": {
+      "status": "verified_pd",
+      "evidence": [
         {
-          "type": "research_note",
-          "note": "Emeric Pressburger died on 5 February 1988.",
-          "source": "English Wikipedia, Emeric Pressburger",
-          "url": "https://en.wikipedia.org/wiki/Emeric_Pressburger"
-        },
-        {
-          "type": "research_note",
-          "note": "The chart gives a US term of 95 years after publication for works from 1931 through 1977 that were published solely abroad without compliance with US formalities or republication in the US, and were not in the public domain in their home country on 1 January 1996.",
+          "type": "term_expiry",
+          "note": "The music and lyrics as first released in the 1931 film, and the soundtrack as part of that film, reached the end of the 95-year US term on 31 December 2026. This does not cover separately issued sound recordings, later arrangements or new recordings.",
           "source": "Cornell University Library, Copyright Term and the Public Domain",
           "url": "https://guides.library.cornell.edu/copyright/publicdomain"
         },
         {
           "type": "research_note",
-          "note": "US copyright terms under sections 302 to 304 run to the end of the calendar year in which they would otherwise expire. For a 1931 publication, the 95-year term therefore runs through 31 December 2026.",
-          "source": "17 U.S.C. 305 (US Copyright Office, Title 17 chapter 3)",
-          "url": "https://www.copyright.gov/title17/92chap3.html"
+          "note": "Duke's 2027 page distinguishes 1931 compositions from recordings of them: the compositions enter the US public domain in 2027, while sound recordings entering that year date from 1926. A record of a Ronny song released separately in 1931 is therefore not cleared by the film's expiry.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2027",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2027/"
         },
         {
           "type": "research_note",
-          "note": "Incomplete renewal check of archive.org item catalogofcopyrig3121213li, the combined January-December 1958 Motion Pictures and Filmstrips volume (Vol. 12, nos. 1-2). Only the opening part of the combined scan was read, about the first 39,900 characters of roughly 913,700 characters of OCR text. \"Ronny\" did not appear in that portion, but the renewal sections of both half-years were not reached. This is not a negative search result.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Vol. 12, nos. 1-2, 1958",
-          "url": "https://archive.org/details/catalogofcopyrig3121213li"
-        },
-        {
-          "type": "research_note",
-          "note": "Incomplete renewal check of archive.org item catalogofcopyrig3131213li, the combined January-December 1959 Motion Pictures and Filmstrips volume (Vol. 13, nos. 1-2). Only the opening part of the combined scan was read, about the first 39,900 characters of roughly 808,600 characters of OCR text. \"Ronny\" did not appear in that portion, but the renewal sections of both half-years were not reached. This is not a negative search result.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Vol. 13, nos. 1-2, 1959",
-          "url": "https://archive.org/details/catalogofcopyrig3131213li"
-        }
-      ]
-    },
-    "score": {
-      "status": "likely_restored",
-      "evidence": [
-        {
-          "type": "uraa_analysis",
-          "note": "This is a film with much music, and the soundtrack as released in 1931 is treated as sharing the film's restored status. Source country Germany, and the US term from 1931 had not expired on 1 January 1996. Songs or sheet music published separately, and later recordings, need their own check.",
-          "source": "17 U.S.C. 104A (US Copyright Office, Title 17 chapter 1)",
-          "url": "https://www.copyright.gov/title17/92chap1.html"
-        },
-        {
-          "type": "research_note",
-          "note": "Emmerich Kálmán's list of works includes Ronny (1931) as a sound-film operetta. Kálmán died on 30 October 1953.",
-          "source": "German Wikipedia, Emmerich Kálmán",
-          "url": "https://de.wikipedia.org/wiki/Emmerich_K%C3%A1lm%C3%A1n"
-        },
-        {
-          "type": "research_note",
-          "note": "Credits music to Emmerich Kálmán, lyrics to Rudolf Schanzer and Ernst Welisch, and musical direction to Franz Grothe. Check the lyrics separately before clearing individual numbers.",
+          "note": "Music by Emmerich Kálmán, lyrics by Rudolf Schanzer and Ernst Welisch, musical direction by Franz Grothe. This is a secondary source.",
           "source": "German Wikipedia, Ronny (Film)",
           "url": "https://de.wikipedia.org/wiki/Ronny_(Film)"
+        },
+        {
+          "type": "research_note",
+          "note": "Kálmán's list of operettas includes Ronny (1931), described as a sound-film operetta. Kálmán died on 30 October 1953. This is a secondary source.",
+          "source": "German Wikipedia, Emmerich Kálmán",
+          "url": "https://de.wikipedia.org/wiki/Emmerich_K%C3%A1lm%C3%A1n"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "The story and dialogue as presented in the 1931 film reached the end of the 95-year US term on 31 December 2026.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
           "type": "research_note",
-          "note": "The screenplay is credited to Reinhold Schünzel and Emeric Pressburger. The page names no earlier literary or stage source, which does not establish that none exists.",
+          "note": "The screenplay is credited to Reinhold Schünzel and Emeric Pressburger. The page names no earlier literary or stage source. This is a secondary source.",
           "source": "German Wikipedia, Ronny (Film)",
           "url": "https://de.wikipedia.org/wiki/Ronny_(Film)"
         }
@@ -101,45 +113,58 @@
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark register search was carried out for the title or the character name. Copyright expiry does not end any trademark rights.",
+          "source": "German Wikipedia, Ronny (Film)",
+          "url": "https://de.wikipedia.org/wiki/Ronny_(Film)"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film page consulted mentions no restoration or home-video edition. This does not establish that none exists. Any newly added material in a modern copy, such as new subtitles or music, needs its own check.",
+          "source": "German Wikipedia, Ronny (Film)",
+          "url": "https://de.wikipedia.org/wiki/Ronny_(Film)"
+        }
+      ]
     }
   },
   "renewal_search": {
     "renewal_years": [
       1958,
-      1959,
-      1960
+      1959
     ],
-    "negative_result": "The renewal search is incomplete. Only the opening part of each combined January-December scan, Vol. 12, nos. 1-2 (1958) and Vol. 13, nos. 1-2 (1959), was read for \"Ronny\"; the renewal sections of both half-years were not reached in either year. 1960 was not searched. No conclusion is drawn about whether a renewal exists. For a German film eligible for URAA restoration, a missing renewal would not by itself make it public domain.",
+    "negative_result": "In the archive.org OCR text of the 1958 and 1959 Motion Pictures and Filmstrips volumes, the January-June and July-December renewal lists were read at the alphabetical place where Ronny would file, and no Ronny entry appears there. The volumes were not read in full. The US status of the 1931 film rests on expiry of the 95-year term, not on the absence of a renewal.",
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, 1958 Motion Pictures (Jan-Dec): check the renewal registrations sections of both half-years for \"Ronny\"",
+        "label": "Catalog of Copyright Entries, 1958 Motion Pictures (Jan-Dec)",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "Catalog of Copyright Entries, 1959 Motion Pictures (Jan-Dec): check the renewal registrations sections of both half-years for \"Ronny\"",
+        "label": "Catalog of Copyright Entries, 1959 Motion Pictures (Jan-Dec)",
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
-        "label": "US Copyright Office public records portal: find the Catalog of Copyright Entries, including 1960, and the Virtual Card Catalog (1870-1977)",
+        "label": "US Copyright Office public records",
         "url": "https://www.copyright.gov/public-records/"
       }
     ]
   },
   "watch": [],
-  "editorial": "Ronny is a German musical comedy shot at UFA's Neubabelsberg studios and directed by Reinhold Schünzel, who wrote it with Emeric Pressburger. Käthe von Nagy plays a costume designer who travels to the principality of Perusa, where Willy Fritsch's prince has composed an operetta. Emmerich Kálmán's list of works counts it as a sound-film operetta. For anyone interested in early German screen musicals, or in Pressburger's early screenwriting, it is a compact case study. A French-language version was shot at the same time, with Roger Le Bon as Schünzel's co-director. This dossier assesses the German version.\n\nThe trap is reading a missing renewal as freedom. This review did not complete a renewal search, and this German film is likely covered by the URAA rules that restored US copyright in eligible foreign works. On the date of this review, 30 December 2026, the picture and soundtrack are treated as still protected. Counted from a 1931 publication, the 95-year US term ends on 31 December 2026, so the original German release should be free in the US by term from 1 January 2027. That does not carry over to Germany, where Pressburger's death in 1988 keeps the film protected at least through 2058. Story sources, trademarks and any later restoration additions remain unconfirmed.",
+  "editorial": "Ronny is a German musical comedy made at UFA's Neubabelsberg studios in 1931, directed by Reinhold Schünzel and written by Schünzel with Emeric Pressburger. Käthe von Nagy plays a costume designer who delivers costumes to the principality of Perusa for an operetta composed by its prince, played by Willy Fritsch, and a mix-up leads to her being asked to play the singer. With music by Emmerich Kálmán, it offers reusers a screen operetta and an early Pressburger script in one work. In the United States, the picture, story and film soundtrack of the 1931 German release are free by term from 1 January 2027.\n\nThe trap is the border. Germany counts from the lives of the film's authors, and Pressburger's death in 1988 keeps Ronny protected there at least through 2058. A US release that is lawful by term can still infringe if it is offered to viewers in Germany. In the US, keep the film apart from records of its songs issued on their own, which follow a longer timetable for sound recordings. A French-language version was shot at the same time, with Roger Le Bon as co-director; this dossier assesses only the German one.",
   "faq": [
     [
-      "If no US renewal turns up, can I use Ronny in the US today?",
-      "Not on that basis. As a German film it is likely covered by URAA copyright restoration, which does not depend on a US renewal. Based on a 1931 publication, the US term for the original film ends on 31 December 2026, so the position changes on 1 January 2027."
+      "Can I use Ronny in the United States now?",
+      "Yes for the picture, story and soundtrack of the original 1931 German film, whose 95-year US term ended on 31 December 2026. Separately released recordings of the songs, material added to modern copies and any trademark rights are not covered by that answer."
     ],
     [
-      "Once the US term ends, can I distribute it worldwide?",
-      "No. US expiry has no effect on German copyright, which runs at least through 2058 because co-writer Emeric Pressburger died in 1988. Check each country where you plan to distribute, and clear separately any new music, subtitles or other material added to a modern copy."
+      "Can I distribute it worldwide?",
+      "No. US expiry has no effect on German copyright, which runs at least through 2058 because co-writer Emeric Pressburger died in 1988. Check the law in each country where you plan to distribute."
     ]
   ]
 }

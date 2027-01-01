@@ -3,100 +3,94 @@
   "title": "The Big Attraction",
   "year": 1931,
   "country": "DE",
-  "last_verified": "2026-12-30",
+  "last_verified": "2027-01-01",
   "byline": null,
   "layers": {
     "print": {
-      "status": "likely_restored",
+      "status": "verified_pd",
       "evidence": [
         {
+          "type": "term_expiry",
+          "note": "The film dates from 1931. The longest US term for a published work of that year, 95 years from publication, ran through 31 December 2026, so it expired on 1 January 2027. This also covers a foreign work first published abroad whose US copyright was restored.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "term_expiry",
+          "note": "US copyright terms under sections 302 through 304 run to the end of the calendar year in which they would otherwise expire.",
+          "source": "17 U.S.C. 305, Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/305"
+        },
+        {
           "type": "uraa_analysis",
-          "note": "Working source country: Germany, but the place and date of first publication are unresolved. German Wikipedia dates the start of shooting to 3 January 1931 and the interiors to 20 January through 7 February 1931. It calls 7 August 1931 in Cologne the world premiere, while filmportal.de lists that event as the German premiere (\"Uraufführung (DE)\"). The same Wikipedia article cites reviews in two Vienna newspapers, Die Stunde and Der Tag, both dated 29 April 1931, and English Wikipedia reports a release date of 23 April 1931 without naming a place. The film may therefore have been first published in Austria, which would change the source-country analysis under 17 U.S.C. 104A. The likely_restored status assumes first publication in Germany. An Austrian source-country analysis was not carried out. It also assumes no US publication within 30 days of first publication and a rightholder who meets the nationality or domicile condition. Neither point was verified.",
-          "source": "German Wikipedia, Die große Attraktion (1931)",
-          "url": "https://de.wikipedia.org/wiki/Die_gro%C3%9Fe_Attraktion_(1931)"
-        },
-        {
-          "type": "research_note",
-          "note": "Filmportal lists German censorship approval on 27 March 1931 and the German premiere (\"Uraufführung (DE)\") on 7 August 1931 in Cologne.",
-          "source": "filmportal.de, Die große Attraktion",
-          "url": "https://www.filmportal.de/en/movie/die-grosse-attraktion_ea43d4a706125006e03053d50b37753d"
-        },
-        {
-          "type": "research_note",
-          "note": "English Wikipedia gives a release date of 23 April 1931. It does not say where that release took place.",
-          "source": "English Wikipedia, The Big Attraction",
-          "url": "https://en.wikipedia.org/wiki/The_Big_Attraction"
-        },
-        {
-          "type": "research_note",
-          "note": "Under German law a film work's copyright ends 70 years after the death of the last survivor among the principal director, screenplay author, dialogue author and composer of music composed for the film. Co-screenwriter Richard Schneider-Edenkoben died in 1986, so German protection runs at least through 31 December 2056, and the film was still protected in Germany on 1 January 1996.",
-          "source": "German Copyright Act (UrhG) section 65(2), text at dejure.org",
-          "url": "https://dejure.org/gesetze/UrhG/65.html"
-        },
-        {
-          "type": "research_note",
-          "note": "German copyright terms of this kind are counted from the end of the calendar year in which the triggering event occurred.",
-          "source": "UrhG section 69, text at dejure.org",
-          "url": "https://dejure.org/gesetze/UrhG/69.html"
-        },
-        {
-          "type": "research_note",
-          "note": "17 U.S.C. 104A restores qualifying foreign works that are in the US public domain for reasons including noncompliance with formalities. The restored copyright lasts for the rest of the term the work would otherwise have had. For source countries that were Berne members or WTO members on 1 January 1996, that is the restoration date. A missing renewal therefore does not by itself free a qualifying film.",
+          "note": "Working source country: Germany, the production country. The film was still protected there on 1 January 1996, because co-screenwriter Richard Schneider-Edenkoben died in 1986 and German film copyright lasts 70 years after the death of the last of the specified contributors. Any US copyright restored under 17 U.S.C. 104A lasted only for the remainder of the term the work would otherwise have had. For a 1931 publication that term ended on 31 December 2026. Reports of April 1931 reviews and release leave the exact date and place of first publication open. This does not extend the US term beyond that date for a 1931 publication.",
           "source": "17 U.S.C. 104A, Cornell Legal Information Institute",
           "url": "https://www.law.cornell.edu/uscode/text/17/104A"
         },
         {
           "type": "research_note",
-          "note": "The circular lists Berne Convention dates of 5 December 1887 for Germany and 1 October 1920 for Austria.",
-          "source": "US Copyright Office Circular 38A",
-          "url": "https://www.copyright.gov/circs/circ38a.pdf"
-        },
-        {
-          "type": "research_note",
-          "note": "Cornell's chart gives a term of 95 years after publication for qualifying works of this period that were published solely abroad and were not in the public domain in the home country on 1 January 1996, subject to special cases. For a 1931 first publication the US term ends on 31 December 2026 and expiry takes effect on 1 January 2027. This status needs updating on that date.",
-          "source": "Cornell University Library, Copyright Term and the Public Domain",
-          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
-        },
-        {
-          "type": "research_note",
-          "note": "US copyright terms provided by sections 302 through 304 run to the end of the calendar year in which they would otherwise expire.",
-          "source": "17 U.S.C. 305",
-          "url": "https://www.law.cornell.edu/uscode/text/17/305"
-        },
-        {
-          "type": "cce_entry",
-          "note": "The renewal sections of both half-year issues for 1958 were read in OCR text. No entry for The Big Attraction or Die große Attraktion was seen. One gap of about 100 characters in the January-June section, following an entry beginning \"Lady\", was not read; it is not where either title would be alphabetized. OCR errors or filing under another title cannot be ruled out.",
+          "note": "The renewal listings in this 1958 volume have not been checked. Only the opening of the scanned text was read (about the first 40,000 of some 914,000 characters: front matter and the start of the current registrations under A). No search for either the English or the German title has been completed. The renewal sections still need checking.",
           "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1958",
-          "url": "https://archive.org/stream/catalogofcopyrig3121213li/catalogofcopyrig3121213li_djvu.txt"
+          "url": "https://archive.org/details/catalogofcopyrig3121213li"
         },
         {
-          "type": "cce_entry",
-          "note": "The renewal sections of both half-year issues for 1959 were read in OCR text. No entry for The Big Attraction or Die große Attraktion was seen. Three gaps of about 100 characters each were not read; none is where either title would be alphabetized. OCR errors or filing under another title cannot be ruled out.",
+          "type": "research_note",
+          "note": "The renewal listings in this 1959 volume have not been checked. Only the opening of the scanned text was read (about the first 40,000 of some 809,000 characters: front matter and the start of the current registrations, into B). No search for either the English or the German title has been completed. The renewal sections still need checking.",
           "source": "Catalog of Copyright Entries, Third Series, Motion Pictures and Filmstrips, 1959",
-          "url": "https://archive.org/stream/catalogofcopyrig3131213li/catalogofcopyrig3131213li_djvu.txt"
+          "url": "https://archive.org/details/catalogofcopyrig3131213li"
         },
         {
           "type": "research_note",
-          "note": "Richard Schneider-Edenkoben, born 25 June 1899, died on 23 September 1986. The page records that Schneider-Edenkoben contributed to the screenplay of Die große Attraktion.",
-          "source": "German Wikipedia, Richard Schneider-Edenkoben",
-          "url": "https://de.wikipedia.org/wiki/Richard_Schneider-Edenkoben"
-        }
-      ]
-    },
-    "score": {
-      "status": "likely_restored",
-      "evidence": [
-        {
-          "type": "research_note",
-          "note": "German Wikipedia credits the music to Franz Lehár, Nikolaus Brodszky and Bronisław Kaper, with lyrics by Fritz Rotter and Armin Robinson, and says the film's songs were published by Alrobi-Musikverlag in Berlin. This dossier assesses the soundtrack as part of the 1931 film. The songs as separate works, their publication history, and any later recordings or arrangements were not checked.",
+          "note": "German Wikipedia dates the start of shooting to 3 January 1931 and the interiors to 20 January through 7 February 1931. It gives 7 August 1931 in Cologne as the world premiere, but also cites reviews dated 29 April 1931 in the newspapers Die Stunde and Der Tag, describing the latter as Viennese.",
           "source": "German Wikipedia, Die große Attraktion (1931)",
           "url": "https://de.wikipedia.org/wiki/Die_gro%C3%9Fe_Attraktion_(1931)"
         },
         {
           "type": "research_note",
-          "note": "Filmportal's music credits differ: it names Nicholas Brodszky, Bronislau Kaper, Walter Jurmann and Franz Grothe (arrangements), and does not list Lehár. The discrepancy is unresolved.",
-          "source": "filmportal.de, Die große Attraktion",
-          "url": "https://www.filmportal.de/en/movie/die-grosse-attraktion_ea43d4a706125006e03053d50b37753d"
+          "note": "English Wikipedia gives a release date of 23 April 1931 without naming a place.",
+          "source": "English Wikipedia, The Big Attraction",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Attraction"
+        },
+        {
+          "type": "research_note",
+          "note": "German Wikipedia gives Richard Schneider-Edenkoben's date of death as 23 September 1986 and lists Die große Attraktion among the films, noting a contribution to the screenplay.",
+          "source": "German Wikipedia, Richard Schneider-Edenkoben",
+          "url": "https://de.wikipedia.org/wiki/Richard_Schneider-Edenkoben"
+        },
+        {
+          "type": "research_note",
+          "note": "Under section 65(2) of the German Copyright Act, copyright in a film work expires 70 years after the death of the last survivor among the principal director, the author of the screenplay, the author of the dialogue and the composer of music composed for the film.",
+          "source": "Section 65 UrhG, dejure.org",
+          "url": "https://dejure.org/gesetze/UrhG/65.html"
+        }
+      ]
+    },
+    "score": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "This concerns the 1931 film's own soundtrack and music first published in 1931. The longest US term for the film and for such music ran through 31 December 2026. The pages consulted do not date the separate publication of the songs. This does not cover separately released sound recordings, which follow different US terms (100 years from publication for 1931 recordings), or later recordings and new arrangements.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        },
+        {
+          "type": "research_note",
+          "note": "US law defines motion pictures to include any accompanying sounds, and excludes the sounds accompanying a motion picture from the separate category of sound recordings.",
+          "source": "17 U.S.C. 101, Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/17/101"
+        },
+        {
+          "type": "research_note",
+          "note": "German Wikipedia lists songs sung by Richard Tauber with music by Bronisław Kaper, Nikolaus Brodszky and Franz Lehár and lyrics by Fritz Rotter and Armin Robinson. It says the songs were published by Alrobi-Musikverlag in Berlin.",
+          "source": "German Wikipedia, Die große Attraktion (1931)",
+          "url": "https://de.wikipedia.org/wiki/Die_gro%C3%9Fe_Attraktion_(1931)"
+        },
+        {
+          "type": "research_note",
+          "note": "English Wikipedia's music credit differs: Nicholas Brodszky, Franz Grothe, Walter Jurmann and Bronislau Kaper, without Lehár.",
+          "source": "English Wikipedia, The Big Attraction",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Attraction"
         }
       ]
     },
@@ -113,11 +107,25 @@
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark tied to the title or its characters is mentioned on the page consulted. No trademark register was searched.",
+          "source": "English Wikipedia, The Big Attraction",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Attraction"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No modern restoration or home video edition is mentioned on the page consulted. This does not establish that none exists.",
+          "source": "English Wikipedia, The Big Attraction",
+          "url": "https://en.wikipedia.org/wiki/The_Big_Attraction"
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -128,11 +136,11 @@
     "negative_result": null,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, 1958: check the renewal sections of both half-year issues for “The Big Attraction” and “Die große Attraktion”",
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1958: check the renewal sections for “The Big Attraction” and “Die große Attraktion”",
         "url": "https://archive.org/details/catalogofcopyrig3121213li"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, 1959: check the renewal sections of both half-year issues for “The Big Attraction” and “Die große Attraktion”",
+        "label": "Catalog of Copyright Entries, Motion Pictures, 1959: check the renewal sections for “The Big Attraction” and “Die große Attraktion”",
         "url": "https://archive.org/details/catalogofcopyrig3131213li"
       },
       {
@@ -142,11 +150,11 @@
     ]
   },
   "watch": [],
-  "editorial": "The Big Attraction (Die große Attraktion) is a 1931 German singer film directed by Max Reichmann, with Richard Tauber as Riccardo, alongside Marianne Winkelstern and Margo Lion. Tauber also produced it. Sources disagree on the music credits, including whether Franz Lehár contributed.\n\nThe trap is that a missing renewal does not settle the US status. No renewal under either title was seen in the 1958 and 1959 film catalogs, but a qualifying foreign film still protected at home in 1996 had its US copyright restored even without a renewal. This dossier treats Germany as the source country, although reports of April 1931 reviews and release leave the place of first publication open, possibly Austria. On the German assumption, the restored US term for this 1931 film runs through 31 December 2026 and expires on 1 January 2027. US expiry does not clear the film in Germany, where protection is measured from certain contributors' deaths. Because co-screenwriter Richard Schneider-Edenkoben died in 1986, German protection runs at least through 31 December 2056. Later restorations with new material would need their own check.",
+  "editorial": "The Big Attraction (Die große Attraktion) is a 1931 German singer film directed by Max Reichmann. Richard Tauber, who also produced it, plays Riccardo alongside Marianne Winkelstern and Margo Lion. For a creator, the draw is Tauber singing in the film, in numbers that include Kaper's \"Du warst mir ein Roman\" and Lehár's \"Was wär' ich ohne Euch, ihr wunderschönen Frauen\".\n\nThe US term for the 1931 picture and its soundtrack expired on 1 January 2027, and that does not carry over to Germany. Co-screenwriter Richard Schneider-Edenkoben died in 1986, so German protection runs at least through 31 December 2056. A release that reaches German audiences still needs clearance there. In the US, no underlying story source has been ruled out, and any newer restoration or added material needs its own check.",
   "faq": [
     [
-      "Can I reuse The Big Attraction in the United States today?",
-      "Do not rely on a missing renewal. As of 30 December 2026 the film and its soundtrack are likely under restored US copyright through 31 December 2026, on the assumption that it was first published in Germany. That assumption is unresolved. A qualifying 1931 film's US term is due to end on 1 January 2027. Story sources and trademarks remain undetermined, as do any modern restorations."
+      "Can I reuse The Big Attraction in the United States?",
+      "The 1931 film and its original soundtrack are out of US copyright by expiry of term as of 1 January 2027. Underlying story sources and trademarks remain undetermined. Separately released recordings, and new material in any later restoration, arrangement or recording, are a separate matter."
     ],
     [
       "Does US expiry also clear the film for use in Germany?",
