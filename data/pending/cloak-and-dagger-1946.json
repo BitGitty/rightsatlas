@@ -1,0 +1,97 @@
+{
+  "id": "cloak-and-dagger-1946",
+  "title": "Cloak and Dagger",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "R560762, renewed 5 October 1973: 'Cloak and dagger. By United States Pictures, Inc. 11 reels. © 28Sep46', claimant Richard Feiner and Company, Inc. (PWH). The title, producer and 1946 date match this film.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1973, Renewal Registrations",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "A work published with notice from 1931 through 1963 and renewed has a term of 95 years after publication. For a 1946 publication the term runs through 31 December 2041.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The renewed registration R560762 covers the 11-reel motion picture. Max Steiner's score as recorded on its soundtrack is treated as sharing the film's status. No separate music registrations were searched, so this says nothing further about rights in the compositions.",
+          "source": "Catalog of Copyright Entries, Motion Pictures, 1973, Renewal Registrations",
+          "url": "https://archive.org/details/catalogofc19733271213libr"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "R555310, 11 June 1973: 'Cloak and dagger; the secret story of OSS' by Corey Ford and Alastair MacBain, © 25Feb46, A1375. The entry notes earlier serial publication in Collier's, 6 to 27 October 1945, and lists the new matter as revision and additional text. The serial's own renewal status was not checked.",
+          "source": "U.S. Copyright Renewals, 1973 July - December (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/cache/epub/11848/pg11848.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "The film's sources are credited as Ford and MacBain's book, with a story by Boris Ingster and John Larkin and a screenplay by Albert Maltz and Ring Lardner Jr.",
+          "source": "Wikipedia, Cloak and Dagger (1946 film)",
+          "url": "https://en.wikipedia.org/wiki/Cloak_and_Dagger_(1946_film)"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974,
+      1975
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Cloak and Dagger”, ~1973, 1974, 1975)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Cloak and Dagger is Fritz Lang's 1946 spy picture for United States Pictures, released by Warner Bros., with Gary Cooper as Professor Alvah Jesper and Lilli Palmer as Gina. Albert Maltz and Ring Lardner Jr. wrote the screenplay, Max Steiner the music, and the source credit goes to Corey Ford and Alastair MacBain's book about the Office of Strategic Services. A creator might want it for its wartime intelligence setting, its star, or Lang's staging, but the film was renewed and is still under US copyright through 2041.\n\nThe trap is assuming that an old Warner release with an unfamiliar ownership trail was allowed to lapse. The renewal, R560762, was filed on 5 October 1973 by Richard Feiner and Company, Inc., not under the Warner name or by United States Pictures. The Ford and MacBain book was renewed separately that June as R555310, so permission for the film and rights in the book are two different questions. The 1973 entry shows who renewed the film then, not who controls it today.",
+  "faq": [
+    [
+      "Can I use clips or the soundtrack from Cloak and Dagger (1946) without permission?",
+      "Not on a public-domain basis. The film's copyright was renewed in 1973 (R560762) and its 95-year term runs through 2041, and the recorded soundtrack is treated as sharing that status. Use would need a license or a defense such as fair use."
+    ],
+    [
+      "Can I adapt the OSS book instead of the film?",
+      "The 1946 book was also renewed (R555310), so it is not free to adapt either. It first appeared in a shorter or earlier form as a Collier's serial in October 1945, and the renewal status of that serial was not checked here. Historical facts about the OSS are not protected by copyright, but the authors' expression and the film's invented story are."
+    ]
+  ]
+}

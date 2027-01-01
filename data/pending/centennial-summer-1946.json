@@ -1,0 +1,91 @@
+{
+  "id": "centennial-summer-1946",
+  "title": "Centennial Summer",
+  "year": 1946,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, 1974 Motion Pictures volume (Vol. 28, Parts 12-13), renewal R567997: 'Centennial summer', 12 reels, claimant Twentieth Century-Fox Film Corporation (proprietor of a work made for hire), renewed 10 January 1974. The OCR of the original registration date and number is imperfect; it reads as 10 July 1946, L568. A renewed 1946 registration runs 95 years, through the end of 2041.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1974",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the motion picture renewed as R567997. Jerome Kern's songs are also musical works in their own right. Their separate registrations and renewals were not verified for this entry, so nothing here clears any song for reuse.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1974",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The story and dialogue as filmed are covered by the renewed motion picture, R567997.",
+          "source": "Catalog of Copyright Entries, Third Series, Motion Pictures, 1974",
+          "url": "https://archive.org/details/catalogofcopyrig3281213li"
+        },
+        {
+          "type": "research_note",
+          "note": "The film is based on Albert E. Idell's novel Centennial Summer, published in New York by Henry Holt and Company in 1943. Whether the novel's own copyright was renewed has not been determined.",
+          "source": "Internet Archive bibliographic record for the 1943 Holt edition",
+          "url": "https://archive.org/details/centennialsummer00idel"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": []
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1973,
+      1974,
+      1975
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records — renewals filed 1978 or later (search “Centennial Summer”, ~1973, 1974, 1975)",
+        "url": "https://publicrecords.copyright.gov/"
+      },
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Centennial Summer is Otto Preminger's 1946 Technicolor-era studio musical for 20th Century Fox, adapted by Michael Kanin from Albert E. Idell's 1943 novel. Set in Philadelphia at the time of the 1876 Centennial Exposition, it has Jeanne Crain and Linda Darnell as sisters drawn to the same Frenchman, played by Cornel Wilde, with Walter Brennan, Constance Bennett and Dorothy Gish in the cast. Its draw for creators is the Jerome Kern song score, including \"All Through the Day\" with lyrics by Oscar Hammerstein II, which earned an Academy Award nomination after Kern's death, and \"In Love in Vain\" with lyrics by Leo Robin.\n\nThe trap is assuming that a 1946 film has probably lapsed. This one did not: Twentieth Century-Fox renewed it on 10 January 1974 as R567997, which keeps the picture and its soundtrack under US copyright through 2041. An online upload of the whole film does not change that. Anyone wanting a song alone also has to clear the musical work itself, which is a separate question from permission to use the film.",
+  "faq": [
+    [
+      "Is Centennial Summer in the public domain in the US?",
+      "No. The film's copyright was renewed in 1974 (R567997), so the picture is protected through the end of 2041 and is due to enter the public domain on 1 January 2042."
+    ],
+    [
+      "Can I use \"All Through the Day\" or a clip of a musical number in my own project?",
+      "Not on the strength of public domain status. A clip uses the renewed film and its soundtrack, and the song by Kern and Hammerstein is also a musical work in its own right. Plan on getting permission for each, unless an exception such as fair use applies to your use."
+    ]
+  ]
+}
