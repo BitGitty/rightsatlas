@@ -1,0 +1,112 @@
+{
+  "id": "the-strawberry-blonde-1941",
+  "title": "The Strawberry Blonde",
+  "year": 1941,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Motion Pictures 1969 volume, renewal registrations: STRAWBERRY BLONDE, a photoplay in eleven reels by Warner Bros. Pictures, copyright 22 Feb 1941, L10270; renewed by United Artists Television, Inc. (PWH), 27 Dec 1968, R452007. The title, year and studio match this film.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures and Filmstrips, 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        },
+        {
+          "type": "term_math",
+          "note": "Registered in 1941 and renewed, so the term is 95 years. It runs through 31 December 2036, and the film as registered enters the US public domain on 1 January 2037.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack, including Heinz Roemheld's scoring, is part of the renewed motion picture. This entry is for the film; no separate music registrations were searched.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1969",
+          "url": "https://archive.org/details/catalogofc19693231213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The song The Band Played On (Charles B. Ward, John F. Palmer) is dated 1895, so the song itself is public domain in the US by term. That does not free the film's recording or arrangement of it.",
+          "source": "Santa Cruz Public Libraries Sheet Music Catalog",
+          "url": "https://sheetmusic.santacruzpl.org/items/show/47433"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "The film's screenplay by Julius J. and Philip G. Epstein is based on James Hagan's play One Sunday Afternoon.",
+          "source": "Turner Classic Movies article on The Strawberry Blonde",
+          "url": "https://www.tcm.com/articles/25791/the-strawberry-blonde"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "Dramas 1961 volume, renewal registrations: ONE SUNDAY AFTERNOON, a comedy in prologue, two acts & epilogue by James Hagan, copyright 6 Nov 1933, D25392; renewed by Sadie K. Hagan (W), R273458.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 3-4: Dramas and Works Prepared for Oral Delivery, 1961 (Vol. 15)",
+          "url": "https://archive.org/details/catalogofcopyri31534libr"
+        },
+        {
+          "type": "term_math",
+          "note": "Registered in 1933 and renewed, so the term is 95 years. The play as registered is protected through 31 December 2028 and enters the US public domain on 1 January 2029.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/copyright/publicdomain"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A Warner Archive Blu-ray reviewed in 2023 is described as a 1080p transfer from a 4K scan of the original nitrate camera negative, with restored DTS-HD 2.0 audio. The film on the disc remains under its renewed copyright. Whether the restoration adds separately protected material was not established.",
+          "source": "Geek Vibes Nation Blu-ray review",
+          "url": "https://geekvibesnation.com/the-strawberry-blonde-blu-ray-review"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1968,
+      1969,
+      1970
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries (archive.org) — browse the Motion Pictures renewal-year volume by hand",
+        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures"
+      },
+      {
+        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "The Strawberry Blonde is Raoul Walsh's 1941 Warner Bros. film, with James Cagney as Biff Grimes, Olivia de Havilland as Amy Lind and Rita Hayworth, on loan from Columbia, as Virginia Brush. Julius J. and Philip G. Epstein adapted James Hagan's play One Sunday Afternoon, James Wong Howe photographed it, and Heinz Roemheld's music earned an Academy Award nomination.\n\nThe picture is still under copyright. Its 22 February 1941 registration (L10270) was renewed on 27 December 1968 by United Artists Television (R452007), which keeps it protected in the US through 2036. Hagan's play was also renewed (R273458) and, as registered in 1933, is protected through 2028. The trap is the music: The Band Played On dates from 1895 and is free to perform or record anew, but lifting it from this soundtrack copies a protected film. Make your own recording from the old song instead.",
+  "faq": [
+    [
+      "Can I use clips from The Strawberry Blonde because it is an old film?",
+      "Not on public-domain grounds. The copyright was renewed in 1968 and runs through 31 December 2036, so reuse needs permission from the current rights holder or a valid exception such as fair use."
+    ],
+    [
+      "Can I use The Band Played On in my own project?",
+      "The 1895 song is public domain in the US, so you can make your own performance or arrangement from the original music and words. The recording and arrangement heard in the 1941 film are not free to copy."
+    ]
+  ]
+}
