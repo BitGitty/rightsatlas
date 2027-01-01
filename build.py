@@ -333,6 +333,18 @@ def es_tr(fid, s):
         return (f"Publicada en {m[1]}: el plazo más largo posible en EE. UU., 95 años, terminó el 31 de diciembre de "
                 f"{m[2]}. La copia de la película es de dominio público en EE. UU. desde el 1 de enero de {m[3]}, se "
                 f"haya renovado o no. (Las notas de abajo se escribieron antes de esa fecha.)")
+    m = re.fullmatch(r"Update: this film has been public domain in the US since 1 January (\d{4})\. .*", s)
+    if m:
+        return (f"Actualización: esta película es de dominio público en EE. UU. desde el 1 de enero de {m[1]}. El texto de "
+                f"abajo se escribió antes de esa fecha; donde dice que la película sigue protegida, eso ya terminó. La "
+                f"música, la historia, las marcas y las versiones más nuevas son asuntos aparte.")
+    if s == "Is this film in the public domain in the US now?":
+        return "¿Esta película ya es de dominio público en EE. UU.?"
+    m = re.fullmatch(r"Yes\. The film itself has been public domain in the US since 1 January (\d{4}), when .*", s)
+    if m:
+        return (f"Sí. La película en sí es de dominio público en EE. UU. desde el 1 de enero de {m[1]}, cuando terminó su "
+                f"plazo de 95 años. La música, la historia, las marcas y las restauraciones más nuevas son asuntos aparte: "
+                f"vea cada respuesta arriba.")
     m = re.fullmatch(r"Published (\d{4}): US copyright term \(95 years\) has expired for works published through "
                      r"(\d{4}) — the film print is public domain in the US by term expiry, regardless of country of "
                      r"origin\.", s)
@@ -561,7 +573,7 @@ se equivocan tan a menudo.</p>""")
     # 11-22 (Search Console: King Kong shown 1,831x, 1 click): people search "is X public domain / when". The Google
     # line must ANSWER: yes / not yet + the date / partly / not confirmed. Brand suffix dropped (titles were cut off).
     ft, fy, ps = f["title"], f["year"], f["layers"]["print"]["status"]
-    free_on = fy + 96 if 1923 <= fy <= 1977 else None      # 95-year term for 1923-1977 works
+    free_on = engine.term_year(f) + 96 if 1923 <= fy <= 1977 else None      # 95-year term for 1923-1977 works
     if es:
         title, desc = es_title_desc(ft, fy, ps, free_on, arch)
     elif ps in ("verified_pd", "likely_pd"):
@@ -701,7 +713,7 @@ Every answer shows where it comes from.</p>
 <li><a href="{BASE}tools/#renewal-finder">Renewal record finder</a>: open the exact copyright catalog pages for any 1931-1963 film.</li>
 <li><a href="{BASE}tools/#movie-night">Free movie night picker</a>: a random verified public domain film, ready to watch.</li>
 <li><a href="{BASE}tools/#by-year">What becomes public domain each year</a>, and <a href="{BASE}blog/">our blog</a>: a new sourced post every day.</li>
-<li><a href="{BASE}songs/">Public domain songs</a>: famous songs checked with sources, like the 1931 class that becomes free on 1 January 2027.</li>
+<li><a href="{BASE}songs/">Public domain songs</a>: famous songs checked with sources, like the songs of 1931 that became free on 1 January 2027.</li>
 </ul>
 </section>
 <section class="suggest">
@@ -833,10 +845,10 @@ def calendar_page(films):
     """12-23: our top Google queries are "when will King Kong be public domain". One page answers it for every
     checked film that is still protected: grouped by the 1 January its 95-year US term ends (publication year + 96).
     Only dossiers whose print is not already free; the date is the latest possible one (the dossier says if sooner)."""
-    waiting = [f for f in films if f["year"] >= NEXT_CLASS and f["layers"]["print"]["status"] != "verified_pd"]
+    waiting = [f for f in films if engine.term_year(f) >= NEXT_CLASS and f["layers"]["print"]["status"] != "verified_pd"]
     by_year = {}
     for f in sorted(waiting, key=lambda f: (f["year"], f["title"])):
-        by_year.setdefault(f["year"] + 96, []).append(f)
+        by_year.setdefault(engine.term_year(f) + 96, []).append(f)
     sections = ""
     for y in sorted(by_year):
         items = "".join(f'<li><a href="{BASE}film/{f["id"]}/">{e(f["title"])}</a> ({f["year"]})</li>'
@@ -846,7 +858,7 @@ def calendar_page(films):
     years = " · ".join(f'<a href="#y{y}">{y}</a>' for y in sorted(by_year))
     body = f"""<article class="dossier">
 <h1>Public domain calendar: when classic films become free</h1>
-<p class="lead">In the United States a film published from 1931 to 1977 stays protected for 95 years: it becomes public
+<p class="lead">In the United States a film published from {NEXT_CLASS} to 1977 stays protected for 95 years: it becomes public
 domain on 1 January of the 96th year after it came out. Here is every film we have checked that is still protected,
 by the day it becomes free.</p>
 <p class="meta">This is the <strong>latest</strong> possible date. A film whose copyright was never renewed may already be

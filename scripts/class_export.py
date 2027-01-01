@@ -57,6 +57,9 @@ def with_dossier(rec: dict, films_dir: Path = ROOT / "data" / "films") -> dict:
     is already free (copyright not renewed). A published verified_pd dossier wins; dossier_live says if the URL works."""
     p = films_dir / f"{rec['id']}.json"
     rec["dossier_live"] = p.exists()
+    if p.exists() and (ty := engine.term_year(json.loads(p.read_text(encoding="utf-8")))) != rec["year"]:
+        rec["us_public_domain_date"] = f"{ty + 96}-01-01"     # copyright date is a year later than the premiere
+        rec["print_status"] = f"protected_until_{ty + 96}-01-01" if ty > engine.pd_cutoff_year() else "public_domain_us"
     if p.exists() and json.loads(p.read_text(encoding="utf-8"))["layers"]["print"]["status"] == "verified_pd":
         rec["print_status"] = "public_domain_us_early"   # free before term expiry: see the dossier for why
         rec["us_public_domain_date"] = ""

@@ -143,6 +143,27 @@ def validate(film: dict) -> list:
     return errors
 
 
+def term_year(film: dict) -> int:
+    """Year the 95-year term counts from. Usually `year`. But a film that premiered in late December can carry a
+    copyright date in the NEXT year (Dr. Jekyll 5 Jan 1932, Sooky 2 Jan 1932, Arrowsmith 16 Jan 1932): when our own
+    record says the term may run one year longer, the later year counts. 2027-01-01: those three said "Yes, free"
+    for 8 hours on Public Domain Day while their evidence said 2028."""
+    y = film.get("year") or 9999
+    if not 1923 <= y <= 1977:
+        return y
+    text = " ".join([ev.get("note") or "" for ev in film["layers"]["print"].get("evidence") or []]
+                    + [film.get("editorial") or ""])
+    later = rf"(?:\b31 December|December 31,) {y + 96}\b|(?:\b1 January|January 1,) {y + 97}\b"
+    return y + 1 if re.search(later, text) else y
+
+
+# Sentences that were true before the term ended and are wrong after it (used on the Q&A of a film that just became free).
+STALE_AFTER_EXPIRY = re.compile(
+    r"\bnot (?:yet|until|safely|as of|on (?:the )?public[- ]domain)|(?:still|is|it|film|remains?|stays?) (?:therefore )?protected|"
+    r"still under (?:us )?copyright|protected (?:through|until)|until then|before then|"
+    r"renewal records|(?:31 December|December 31,|31 Dec|1 January|January 1,) 20[2-7]\d\b", re.I)
+
+
 def apply_term_expiry(film: dict, today: date | None = None) -> dict:
     """12-23: the one rule that makes a page MORE open, because it is bright-line law, not judgment: once the 95-year
     term of a work published in `year` has ended (year <= cutoff), its film print is public domain in the US whatever
@@ -151,7 +172,7 @@ def apply_term_expiry(film: dict, today: date | None = None) -> dict:
     restorations keep their own status."""
     cutoff = pd_cutoff_year(today)
     p = film["layers"]["print"]
-    y = film.get("year") or 9999
+    y = term_year(film)
     if 1923 <= y <= cutoff and p["status"] in ("not_pd", "likely_restored", "undetermined"):
         p["status"] = "verified_pd"
         p["evidence"] = [{"type": "term_expiry",
@@ -160,13 +181,22 @@ def apply_term_expiry(film: dict, today: date | None = None) -> dict:
                                   f"or not it was renewed. (The notes below were written before that date.)",
                           "source": "17 U.S.C. 304(b); Cornell University Library public domain chart",
                           "url": "https://guides.library.cornell.edu/copyright/publicdomain"}] + list(p.get("evidence") or [])
+        # the prose was written while the film was protected: say so first, and answer the main question correctly
+        if film.get("editorial"):
+            film["editorial"] = (f"Update: this film has been public domain in the US since 1 January {y + 96}. The text below was "
+                                 f"written before that date, so where it says the film is still protected, that has ended. "
+                                 f"Music, story, trademarks and newer versions are separate.\n\n") + film["editorial"]
+        film["faq"] = [["Is this film in the public domain in the US now?",
+                        f"Yes. The film itself has been public domain in the US since 1 January {y + 96}, when its 95-year term "
+                        f"ended. The music, the story, trademarks and newer restorations are separate: see each answer above."]
+                       ] + [qa for qa in film.get("faq") or [] if not STALE_AFTER_EXPIRY.search(f"{qa[0]} {qa[1]}")]
     return film
 
 
 def apply_auto_rules(film: dict, today: date | None = None) -> dict:
     """Rules may only make claims MORE cautious, never more optimistic."""
     cutoff = pd_cutoff_year(today)
-    year = film["year"]
+    year = term_year(film)
     country = (film.get("country") or "US").upper()
     print_layer = film["layers"]["print"]
     notes = film.setdefault("auto_notes", [])

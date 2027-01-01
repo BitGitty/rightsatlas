@@ -260,6 +260,28 @@ def t_term_expiry_flips_on_pd_day():
     assert not engine.validate(f), engine.validate(f)
 
 
+def t_later_copyright_date_never_flips_early():
+    """2027-01-01: Dr. Jekyll (c) 5 Jan 1932 was shown as free on 1 Jan 2027. A record that says 2028 waits for 2028."""
+    from datetime import date as _d
+    for i in ("dr-jekyll-and-mr-hyde-1931", "sooky-1931", "arrowsmith-1931"):
+        f = json.loads((FILMS / f"{i}.json").read_text(encoding="utf-8"))
+        assert engine.term_year(f) == 1932, i
+        g = engine.apply_term_expiry(engine.apply_auto_rules(json.loads(json.dumps(f)), _d(2027, 1, 1)), _d(2027, 1, 1))
+        assert g["layers"]["print"]["status"] == "not_pd" and not g["auto_notes"], i
+        assert engine.apply_term_expiry(f, _d(2028, 1, 1))["layers"]["print"]["status"] == "verified_pd", i
+
+
+def t_flipped_page_never_says_not_yet():
+    """2027-01-01: the Class of 1931 pages said Clear on top and "Not yet" in the Q&A that Google reads."""
+    from datetime import date as _d
+    for i in ("dracula-1931", "city-lights-1931", "m-1931", "the-public-enemy-1931"):
+        f = json.loads((FILMS / f"{i}.json").read_text(encoding="utf-8"))
+        g = engine.apply_term_expiry(f, _d(2027, 1, 1))
+        assert g["faq"][0][1].startswith("Yes."), i
+        assert not [q for q in g["faq"][1:] if re.search(r"not yet|still protected", " ".join(q), re.I)], i
+        assert g["editorial"].startswith("Update: this film has been public domain"), i
+
+
 def t_spanish_twin_same_verdict_never_stale():
     """12-26: a Spanish page shows the SAME verdict and layer badges as its English page, and a translation of an
     older English text is never rendered (a fix to the English page retires the twin until it is re-translated)."""

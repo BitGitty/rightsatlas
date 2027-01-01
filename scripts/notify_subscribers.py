@@ -27,6 +27,9 @@ from urllib.parse import quote
 from email.message import EmailMessage
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import engine  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 FILMS = ROOT / "data" / "films"
 SENT = Path(r"D:\rightsatlas-private\notify_sent.json")
@@ -62,7 +65,7 @@ def due(topic: str, film: dict | None, today: date):
         return None
     t, yr, st = film["title"], film["year"], film["layers"]["print"]["status"]
     link = f"{SITE}/film/{film['id']}/?utm_source=email"
-    if st == "verified_pd" or yr + 96 <= today.year:
+    if st == "verified_pd" or engine.term_year(film) + 96 <= today.year:
         return (f"{t} ({yr}) is now public domain in the US",
                 f"You asked us to tell you: {t} ({yr}) is now public domain in the United States (the film print).\n\n"
                 f"Our page shows the evidence, where to watch a free copy, and which parts can still be protected "
