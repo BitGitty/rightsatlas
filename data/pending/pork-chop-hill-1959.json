@@ -1,0 +1,114 @@
+{
+  "id": "pork-chop-hill-1959",
+  "title": "Pork Chop Hill",
+  "year": 1959,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "Motion picture renewal RE0000330629, \"Pork Chop Hill\", registered 28 January 1987, claimant Melville Productions, Inc. (PWH). The record links it to original registration LP0000013650, dated 27 May 1959. The renewal was made within the 28th-year window, so the term runs 95 years from 1959, through the end of 2054.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7227073"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office public records data for RE0000330629, showing the claimant, the renewal date and the link to original registration LP0000013650.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=RE0000330629&field_type=keyword"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "The music by Leonard Rosenman is heard as part of the film's soundtrack, which shares the status of the renewed motion picture (RE0000330629). No separate registration for the music as a standalone composition was confirmed.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7227073"
+        },
+        {
+          "type": "research_note",
+          "note": "Credits Leonard Rosenman with the music.",
+          "source": "Turner Classic Movies article",
+          "url": "https://www.tcm.com/articles/31521/pork-chop-hill"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "renewal_registration",
+          "note": "RE0000238146, registered 11 May 1984, renews S. L. A. Marshall's book \"Pork Chop Hill; the American fighting man in action, Korea, spring 1953\", claimant Cate F. Marshall (W), with the limitation \"on balance of book\". The film is based on this 1956 book.",
+          "source": "US Copyright Office public records",
+          "url": "https://publicrecords.copyright.gov/detailed-record/voyager_7134795"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office public records data showing the book renewal RE0000238146 and its claimant.",
+          "source": "US Copyright Office public records API",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?query=pork%20chop%20hill%20marshall&field_type=keyword"
+        },
+        {
+          "type": "research_note",
+          "note": "Catalog description of a later edition states the book was originally published in New York by Morrow in 1956.",
+          "source": "Internet Archive item metadata",
+          "url": "https://archive.org/metadata/porkchophillamer0000mars"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Imprint Collection #196 Blu-ray (Via Vision, 28 December 2022) is presented from a 2K scan and adds a new audio commentary by Steven Jay Rubin and Steve Mitchell. The new commentary is separate material from the 1959 film, and the film on the disc remains under its own renewed copyright.",
+          "source": "Via Vision product page",
+          "url": "https://viavision.com.au/products/pork-chop-hill-blu-ray"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1986,
+      1987,
+      1988
+    ],
+    "negative_result": false,
+    "diy_links": [
+      {
+        "label": "US Copyright Office public records (1978 onward): search “Pork Chop Hill” for renewals from 1986–1988.",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/turner_video_98861",
+      "label": "Pork Chop Hill (1959): trailer only, not the feature. Its rights status was not checked.",
+      "quality": "600x360 MP4, about 2 min 45 sec"
+    }
+  ],
+  "editorial": "Pork Chop Hill is Lewis Milestone's Korean War drama, written by James R. Webb from S. L. A. Marshall's book and produced by Sy Bartlett. Gregory Peck plays Lieutenant Joe Clemons, and the real Clemons served as technical adviser. Melville Productions made it. It opened in May 1959, with its New York opening at the Roxy Theatre on May 29, 1959. United Artists' cut of nearly twenty minutes before the premiere is part of its history. For a documentary maker or video essayist, it is a natural companion to Milestone's earlier war films, All Quiet on the Western Front and A Walk in the Sun.\n\nThe trap is assuming that an old war picture has lapsed. This one was renewed: Melville Productions filed RE0000330629 in January 1987 against the 1959 registration, which keeps the film protected through 2054. Marshall's book was separately renewed in 1984 by Cate F. Marshall, so going back to the source text does not get around the film's copyright. The historical events of the fight for the hill are facts anyone can retell from independent research, but the film's footage, dialogue and soundtrack, and Marshall's wording, are not free to reuse without permission or a legal exception such as fair use.",
+  "faq": [
+    [
+      "Is Pork Chop Hill (1959) in the public domain in the US?",
+      "No. The film's copyright was renewed on 28 January 1987 (RE0000330629, Melville Productions, Inc.), so it remains protected through the end of 2054. A copy being available online does not change that."
+    ],
+    [
+      "Can I adapt S. L. A. Marshall's book instead of using the film?",
+      "Not without permission. The 1956 book was renewed in 1984 (RE0000238146, claimant Cate F. Marshall). You can make your own work about the battle from historical facts and independent sources, as long as you do not copy protected expression from the book or the film."
+    ]
+  ]
+}

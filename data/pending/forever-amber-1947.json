@@ -1,0 +1,104 @@
+{
+  "id": "forever-amber-1947",
+  "title": "Forever Amber",
+  "year": 1947,
+  "country": "US",
+  "last_verified": "2027-01-01",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "Catalog of Copyright Entries, Motion Pictures, July-December 1974, renewal registrations, p. 163: 'Forever Amber. 15 reels. © 22Oct47; L1390. Twentieth Century-Fox Film Corporation (PWH); 19Dec74; R593725.' A renewed 1947 copyright lasts 95 years, running to the end of the calendar year, so through 31 December 2042.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13: Motion Pictures, 1974 (archive.org scan containing both half-year issues)",
+          "url": "https://archive.org/stream/catalogofcopyrig3281213li/catalogofcopyrig3281213li_djvu.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records include later recordations that cite the renewal number, for example 'Forever Amber /By Twentieth Century Fox Film Corporation. R593725.' (1997 and 2002) and 'Forever Amber. R593725.' (2010). These are later recorded documents, not the renewal record itself.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=R593725&field_type=keyword&records_per_page=10"
+        }
+      ]
+    },
+    "score": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "This is a sound film with a score credited to David Raksin. The recorded track as part of the film is treated as sharing the film's renewed status. No separate registration or renewal for the music compositions was checked.",
+          "source": "DiscDish, Blu-ray release notice for Forever Amber",
+          "url": "https://discdish.com/2017/12/13/blu-ray-release-forever-amber"
+        }
+      ]
+    },
+    "story": {
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "US Copyright Renewals, 1971 July-December, under 'WINSOR, KATHLEEN': 'Forever Amber. © 16Oct44; A183879. Kathleen Winsor (A); 3Nov71; R516062.' The novel the film adapts was therefore renewed. Its 95-year term runs through 31 December 2039.",
+          "source": "U.S. Copyright Renewals, 1971 July - December (Project Gutenberg transcription of the Catalog of Copyright Entries renewals)",
+          "url": "https://www.gutenberg.org/cache/epub/11844/pg11844.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "Copyright Office records also show a notice of termination, V3468D912, recorded 10 May 2001: 'Forever amber /By Kathleen Winsor Herwig. A183879 (1944) Termination effective 15May03.' It names Kathleen Winsor, Edwin A. Novak and G. Duane Vieth, trustees of the Kathleen Winsor Management Trust, and Twentieth Century Fox Film Corporation. Whether the termination took effect, and who holds the rights now, was not determined.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?page_number=1&query=A183879&field_type=keyword&records_per_page=50"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": []
+    },
+    "restorations": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Twilight Time issued a limited Blu-ray dated 19 December 2017 with an isolated music track and the featurette 'Linda Darnell: Hollywood's Fallen Angel'. The notice does not describe a restoration. The film on the disc is still under copyright.",
+          "source": "DiscDish, Blu-ray release notice for Forever Amber",
+          "url": "https://discdish.com/2017/12/13/blu-ray-release-forever-amber"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1974,
+      1975,
+      1976
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Film renewal: Catalog of Copyright Entries, Motion Pictures, July-December 1974, renewal registrations (see p. 163)",
+        "url": "https://archive.org/stream/catalogofcopyrig3281213li#page/153/mode/1up"
+      },
+      {
+        "label": "Novel renewal: US Copyright Renewals, 1971 July-December (search “WINSOR, KATHLEEN”)",
+        "url": "https://www.gutenberg.org/cache/epub/11844/pg11844.txt"
+      },
+      {
+        "label": "US Copyright Office public records: post-1977 recordations that cite the film renewal (search “R593725”)",
+        "url": "https://publicrecords.copyright.gov/"
+      }
+    ]
+  },
+  "watch": [],
+  "editorial": "Forever Amber is Twentieth Century-Fox's film of Kathleen Winsor's novel, with Linda Darnell as Amber and George Sanders as Charles II. Production was troubled. Shooting began in March 1946, Otto Preminger replaced the original director, John M. Stahl, and Darnell replaced Peggy Cummins in the title role. The film was released in New York in October 1947 and was initially condemned by the National Legion of Decency.\n\nFor a reuser the key fact is that both the film and the book were renewed. Fox renewed the picture on 19 December 1974 (R593725), which keeps it under copyright through 2042. Winsor renewed the 1944 novel on 3 November 1971 (R516062), which keeps it under copyright through 2039. Neither the footage nor the book is free to reuse on the strength of age, and the novel is not a free route to a new adaptation.",
+  "faq": [
+    [
+      "Is the 1947 film Forever Amber in the public domain in the US?",
+      "No. It was registered in 1947 (L1390) and renewed by Twentieth Century-Fox in 1974 (R593725). Its US copyright runs through 31 December 2042."
+    ],
+    [
+      "Can I adapt Kathleen Winsor's novel instead of using the film?",
+      "Not freely. The novel (A183879, 1944) was renewed in 1971 (R516062) and is protected in the US through 31 December 2039, so an adaptation generally needs the rights holder's permission. A termination notice recorded in 2001 means you should check who currently controls the rights. The novel's expiry would not free anything the 1947 film added to it."
+    ]
+  ]
+}
