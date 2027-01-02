@@ -3,34 +3,59 @@
   "title": "42nd Street",
   "year": 1933,
   "country": "US",
-  "last_verified": "2026-12-06",
+  "last_verified": "2027-01-02",
   "byline": null,
   "layers": {
     "print": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
           "type": "cce_renewal_entry",
-          "note": "The Internet Archive item is titled 'Catalog of Copyright Entries, Third Series. Parts 12-13: Motion Pictures and Filmstrips Jan-Dec 1960: Vol 14 No 1-2'. On 2026-12-06 the item's full-text file was fetched. The tool returned about 789,000 of 913,137 characters, so the last roughly 124,000 characters were not read. Within the portion read, no entry for 'FORTY-SECOND STREET', '42ND STREET' or '42 STREET' was found, in either the current registrations or the renewals. This does not show that no renewal exists. The unread portion, the 1959 and 1961 volumes, and the scan itself were not checked. No renewal entry (renewal number, date, page or claimant) has been located or confirmed. The status stays undetermined until the scan or another volume is checked.",
+          "note": "The January-June 1960 renewal section lists the film with the title spelled out: 'FORTY SECOND STREET, a photoplay in ten reels by Warner Bros. Pictures, Inc. © 29Mar33', renewed by United Artists Associated, Inc. (PWH) on 9 May 1960, renewal R256878. This was read from the scan's OCR text. A search for the numeral form '42nd Street' does not match this entry.",
           "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1960 (archive.org)",
           "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "Cornell's chart gives a term of 95 years after publication for a US work published from 1932 through 1963 with notice and renewed. For a 1933 film the term runs through 31 December 2028, so it enters the US public domain on 1 January 2029.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/c.php?g=999376&p=11787743"
         }
       ]
     },
     "score": {
-      "status": "undetermined",
+      "status": "not_pd",
       "evidence": [
         {
-          "type": "research_note",
-          "note": "No renewal for the film has been located, so it is not known whether the soundtrack is covered by one. The separately published songs (music by Harry Warren, lyrics by Al Dubin) are different works with their own copyright and renewal history. Their registrations and renewals have not been searched. A check would search the 1932-33 song registrations and the 1959-61 renewals in the CCE Musical Compositions volumes.",
-          "source": "Catalog of Copyright Entries, Motion Pictures 1960 (archive.org)",
+          "type": "cce_renewal_entry",
+          "note": "The recorded soundtrack is part of the motion picture, which was renewed as R256878 on 9 May 1960. It shares the film's protection.",
+          "source": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, Jan-Dec 1960 (archive.org)",
           "url": "https://archive.org/details/catalogofcopyr3141213libr"
+        },
+        {
+          "type": "research_note",
+          "note": "The songs by Harry Warren and Al Dubin are separate works with their own rights. A termination notice for 'Shuffle Off to Buffalo', recorded in 1982, cites a 1932 registration, EP33472. The results returned by a keyword query for 'Shuffle Off to Buffalo' in the Copyright Office public records showed no renewal record. Renewal volumes for the songs were not searched.",
+          "source": "US Copyright Office public records",
+          "url": "https://api.publicrecords.copyright.gov/search_service_external/simple_search_dsl?search_type=simple_search&query=Shuffle%20Off%20to%20Buffalo"
         }
       ]
     },
     "story": {
-      "status": "undetermined",
-      "evidence": []
+      "status": "not_pd",
+      "evidence": [
+        {
+          "type": "cce_renewal_entry",
+          "note": "The film is based on Bradford Ropes's 1932 novel '42nd Street', and the novel's copyright was renewed. The July-December 1959 renewal list reads: 'ROPES, BRADFORD. Forty-second Street. © 15Sep32; A54828. Bradford Ropes (A); 16Sep59; R242302.' The renewal claimant is Ropes, as author.",
+          "source": "U.S. Copyright Renewals, 1959 July-December (Project Gutenberg transcription of the Catalog of Copyright Entries)",
+          "url": "https://www.gutenberg.org/cache/epub/11820/pg11820.txt"
+        },
+        {
+          "type": "research_note",
+          "note": "Under Cornell's 95-year term for renewed works, the 1932 novel is protected through 31 December 2027 and enters the US public domain on 1 January 2028, a year before the film. The film's own expression of the story is covered by the film's renewal.",
+          "source": "Cornell University Library, Copyright Term and the Public Domain",
+          "url": "https://guides.library.cornell.edu/c.php?g=999376&p=11787743"
+        }
+      ]
     },
     "trademark": {
       "status": "undetermined",
@@ -43,22 +68,20 @@
   },
   "renewal_search": {
     "renewal_years": [
-      1959,
-      1960,
-      1961
+      1960
     ],
     "negative_result": false,
     "diy_links": [
       {
-        "label": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1960 (archive.org): search the scan directly for the film's renewal entry (the full-text fetch covered only part of the volume)",
+        "label": "Catalog of Copyright Entries, Motion Pictures, Jan-Dec 1960: see 'Forty Second Street', R256878, in the January-June renewals",
         "url": "https://archive.org/details/catalogofcopyr3141213libr"
       },
       {
-        "label": "Catalog of Copyright Entries, Motion Pictures, 1959 volume (archive.org): search for 'Forty-Second Street' renewals filed in 1959. Locate the volume on archive.org; no link has been verified.",
-        "url": "https://archive.org/search?query=catalog+of+copyright+entries+motion+pictures+1959"
+        "label": "U.S. Copyright Renewals, July-December 1959: see 'Ropes, Bradford', R242302, for the source novel",
+        "url": "https://www.gutenberg.org/cache/epub/11820/pg11820.txt"
       },
       {
-        "label": "US Copyright Office public records (1978+ renewals/assignments)",
+        "label": "US Copyright Office public records (for later transfers and recordations)",
         "url": "https://publicrecords.copyright.gov/"
       }
     ]
@@ -66,19 +89,19 @@
   "watch": [
     {
       "url": "https://archive.org/details/TheatricalTrailerFor42ndStreet",
-      "label": "Theatrical trailer for 42nd Street (1933). This is the trailer, not the feature.",
+      "label": "Theatrical trailer for 42nd Street (1933), about 2 minutes 19 seconds. This is the trailer, not the feature.",
       "quality": "trailer only"
     }
   ],
-  "editorial": "42nd Street is Warner Bros.' 1933 backstage musical, directed by Lloyd Bacon with musical numbers staged and directed by Busby Berkeley. A creator would want it for the Berkeley production numbers, which are some of the most recognizable early sound-era musical footage.\n\nThe copyright status of this film is not settled. No renewal entry has been located or confirmed. The partial check of the 1960 Motion Pictures volume found none in the part read, which does not prove that none exists. The 1959 and 1961 volumes were not checked. The soundtrack is part of the motion picture. The separately published songs have their own copyright and renewal history, which has not been searched. Full-length copies on the Internet Archive are not shown to be authorized by the rights holder, and being hosted there says nothing about their rights status. Only the trailer is cited here as a watch link.",
+  "editorial": "42nd Street is Warner Bros.' 1933 backstage musical, directed by Lloyd Bacon, with musical numbers staged and directed by Busby Berkeley and songs by Harry Warren and Al Dubin, including 'Shuffle Off to Buffalo' and 'Young and Healthy'. A creator would want it for those numbers and for its place in the early sound musical.\n\nThe film is still under US copyright. United Artists Associated renewed it on 9 May 1960 (R256878), and the protection runs through the end of 2028. The trap is the spelling: the renewal catalog files it as 'Forty Second Street', so a search for '42nd Street' can come up empty and suggest, wrongly, that no one renewed it.\n\nBradford Ropes's source novel was also renewed (R242302, 16 September 1959). It is protected through the end of 2027 and enters the US public domain on 1 January 2028. That frees the novel, not the film's own additions to the story. The songs need their own clearance check.",
   "faq": [
     [
       "Is 42nd Street (1933) in the public domain in the US?",
-      "Not determined. No renewal entry has been located or confirmed, and the search so far is partial. Part of the 1960 Catalog of Copyright Entries Motion Pictures volume was read and showed no entry. The rest of that volume and the 1959 and 1961 volumes were not checked. The separately published songs' own registrations and renewals have not been searched. Do not treat the film as public domain without finishing these checks."
+      "No. Its copyright was renewed on 9 May 1960 (R256878, listed as 'Forty Second Street'). The film enters the US public domain on 1 January 2029. The source novel by Bradford Ropes has its own renewal (R242302) and enters the public domain on 1 January 2028. Neither date settles the rights in the separate songs."
     ],
     [
-      "Can I use clips of 42nd Street because a copy is on archive.org?",
-      "Not on that basis. Full-film copies there are not shown to be authorized by the rights holder, and a copy being online does not change the film's copyright. Clips need a licence, or a fair-use analysis that fits your specific use."
+      "Can I use a musical number from 42nd Street in my own video?",
+      "Not as public-domain material before 2029. You need a licence for the footage and soundtrack, or a fair-use analysis that fits your specific use. Using one of the songs can also require permission from the song's rights holders, which is separate from the film."
     ]
   ]
 }
