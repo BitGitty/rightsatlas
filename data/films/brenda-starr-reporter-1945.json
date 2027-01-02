@@ -3,7 +3,7 @@
   "title": "Brenda Starr, Reporter",
   "year": 1945,
   "country": "US",
-  "last_verified": "2026-12-18",
+  "last_verified": "2027-01-02",
   "byline": null,
   "layers": {
     "print": {
@@ -11,8 +11,14 @@
       "evidence": [
         {
           "type": "cce_renewal_entry",
-          "note": "The 1972 Catalog of Copyright Entries (Motion Pictures and Filmstrips) lists renewals for a Columbia Pictures Corp. series of 'BRENDA STARR, REPORTER' photoplays, 2 reels each. The claimant is Columbia Pictures Industries, Inc. (PWH, work made for hire). Chapter no. 1, 'Hot News', was registered 26JAN45 (113282) and renewed 19MAY72. The OCR of the renewal number is cut off, so I do not cite it. Chapter no. 11, 'On the Spot', was registered 6APR45 (113419) and renewed in June 1972 as R532246. The OCR also shows a renewal line for chapter no. 12. Chapter 1 is the chapter hosted on the Internet Archive and is renewed. I did not confirm the renewal status of chapters 2 to 10 or 13 one by one, so the whole serial is treated as protected until each chapter is checked.",
-          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, Jan-Dec 1972 (OCR full text)",
+          "note": "The 1972 renewal listing for 'Brenda Starr, Reporter', claimant Columbia Pictures Industries, Inc. (PWH), includes chapters 1 to 10, renewed 19 May 1972. In chapter order the renewal numbers are R529215, R529216, R529217, R529219, R529187, R529188, R529189, R529192, R529193 and R529194. The number for chapter 10 is matched by its position in the sequence. Chapter 1, 'Hot News', was originally registered 26 January 1945 and renewed as R529215.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1972 (OCR full text)",
+          "url": "https://archive.org/details/catalogofc19723261213libr"
+        },
+        {
+          "type": "cce_renewal_entry",
+          "note": "A further 1972 renewal entry for the same Columbia series lists chapters 11 to 13. Chapter 11, 'On the Spot', registered 6 April 1945, was renewed in June 1972 as R532246. Chapter 12, 'Murder at Night', registered 13 April 1945, was renewed on 14 June 1972 (OCR reads '14dun72') as R532247 (OCR reads 'R5352247'). Chapter 13, 'The Mystery of the Payroll', registered 20 April 1945, is listed with them. Its number appears to be R532248, dated 14 June 1972. This is inferred from a displaced OCR line and should be checked against the page image. All 13 chapters are listed as renewed. A 95-year term counted from 1945 runs through the end of 2040.",
+          "source": "Catalog of Copyright Entries, Third Series, Parts 12-13, Motion Pictures and Filmstrips, 1972 (OCR full text)",
           "url": "https://archive.org/details/catalogofc19723261213libr"
         }
       ]
@@ -22,9 +28,9 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "This is a sound serial, and its recorded track normally shares the film's copyright status. Chapters 1 and 11 were renewed in 1972, so the track is treated as protected with the print. I did not identify a composer or any separate music rights.",
-          "source": "Inference from the print layer (CCE 1972 renewals)",
-          "url": ""
+          "note": "This is a sound serial, and its recorded track is treated as sharing the status of the renewed chapters. Edward J. Kay is credited with the music. Separate rights in individual music cues were not researched.",
+          "source": "Wikipedia, Brenda Starr, Reporter (film); inference from the print layer",
+          "url": "https://en.wikipedia.org/wiki/Brenda_Starr,_Reporter_(film)"
         }
       ]
     },
@@ -33,19 +39,33 @@
       "evidence": [
         {
           "type": "research_note",
-          "note": "The serial adapts Dale Messick's Brenda Starr comic strip. Archive.org metadata for Part 1 lists Dale Messick among its subjects. The strip's own copyright and renewal status was not checked. Its rights are separate from the film's, so the strip could still be protected even if some chapters were free.",
-          "source": "Internet Archive item metadata for brenda-starr-reporter-part-1-of-13",
-          "url": "https://archive.org/details/brenda-starr-reporter-part-1-of-13"
+          "note": "The serial was inspired by Dale Messick's Brenda Starr newspaper comic strip, which began on 30 June 1940. The strip's copyright registrations and renewals were not checked. Its rights are separate from the film's.",
+          "source": "Wikipedia, Brenda Starr, Reporter (comic strip and film articles)",
+          "url": "https://en.wikipedia.org/wiki/Brenda_Starr,_Reporter"
         }
       ]
     },
     "trademark": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A December 2010 Associated Press story states that Tribune Media Services owned Brenda Starr when it announced the end of the strip's syndication. No trademark registration or current mark owner was confirmed.",
+          "source": "TODAY (Associated Press), 9 December 2010",
+          "url": "https://www.today.com/news/brenda-starr-comic-strip-end-1C9494478"
+        }
+      ]
     },
     "restorations": {
       "status": "undetermined",
-      "evidence": []
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "VCI Entertainment released the serial on DVD in March 2011. What restoration work or new material that edition contains was not confirmed.",
+          "source": "Wikipedia, Brenda Starr, Reporter (film)",
+          "url": "https://en.wikipedia.org/wiki/Brenda_Starr,_Reporter_(film)"
+        }
+      ]
     }
   },
   "renewal_search": {
@@ -55,11 +75,11 @@
     "negative_result": false,
     "diy_links": [
       {
-        "label": "US Copyright Office public records: search 'Brenda Starr, Reporter' for each chapter's renewal",
-        "url": "https://publicrecords.copyright.gov/"
+        "label": "US Copyright Office public records: use the Virtual Card Catalog (1870-1977) to confirm chapter 13's renewal number",
+        "url": "https://www.copyright.gov/public-records/"
       },
       {
-        "label": "Catalog of Copyright Entries 1972, Motion Pictures and Filmstrips (archive.org): renewal section, check each chapter",
+        "label": "Catalog of Copyright Entries 1972, Motion Pictures and Filmstrips (archive.org): renewal listings",
         "url": "https://archive.org/details/catalogofc19723261213libr"
       }
     ]
@@ -68,18 +88,18 @@
     {
       "url": "https://archive.org/details/brenda-starr-reporter-part-1-of-13",
       "label": "Brenda Starr, Reporter, Part 1 of 13 (Hot News), Internet Archive",
-      "quality": "Single chapter. The item description reads '1945. Columbia chapter serial. 1. Hot News'. The subjects list Joan Woodbury, Kane Richmond, Wallace Fox, Sam Katzman and Dale Messick. The page does not say the rights are cleared."
+      "quality": "Chapter 1 only, about 24 minutes, 500x280. This chapter's copyright was renewed in 1972, so the upload is not a rights clearance."
     }
   ],
-  "editorial": "Brenda Starr, Reporter is a 13-chapter Columbia Pictures serial from 1945. It adapts Dale Messick's newspaper comic strip. The Internet Archive item for Part 1, 'Hot News', lists Joan Woodbury and Kane Richmond as the cast, Wallace Fox as director and Sam Katzman as producer. Serial collectors and comic-adaptation researchers want it as an early screen version of the strip.\n\nThe rights trap is that a free download is not a cleared copy. Columbia registered each chapter separately. The 1972 Catalog of Copyright Entries shows Columbia Pictures Industries, Inc. renewing chapters of the series. These include chapter 1, 'Hot News', renewed 19 May 1972, and chapter 11, 'On the Spot', renewed as R532246. Chapter 1 is the one on the Internet Archive. I did not check the other chapters one by one, and I did not check the comic strip's own copyright.",
+  "editorial": "Brenda Starr, Reporter is a 13-chapter serial released through Columbia Pictures in 1945, produced by Sam Katzman and directed by Wallace Fox. Joan Woodbury plays Dale Messick's newspaper heroine opposite Kane Richmond, in chapters running from 'Hot News' to 'The Mystery of the Payroll'. It offers creators an early screen version of a comic strip that had started only in 1940.\n\nThe trap is the chapter-by-chapter paper trail. All 13 chapters appear in the 1972 renewal listings for Columbia Pictures Industries: chapters 1 to 10 renewed on 19 May 1972 and chapters 11 to 13 in June 1972. A chapter being downloadable from the Internet Archive does not make it free to reuse. The comic strip carries its own rights, which were not researched.",
   "faq": [
     [
       "Is Brenda Starr, Reporter (1945) in the public domain?",
-      "Treat it as protected. The 1972 Catalog of Copyright Entries shows Columbia Pictures Industries, Inc. renewing chapters of the series. These include chapter 1, 'Hot News', and chapter 11, 'On the Spot'. I did not verify the renewal status of every chapter. Being on the Internet Archive is not a rights clearance."
+      "Treat it as protected. The 1972 Catalog of Copyright Entries shows Columbia Pictures Industries, Inc. renewing all 13 chapters, with chapter 12 as R532247 and chapter 13 apparently R532248 (its number is displaced in the OCR)."
     ],
     [
-      "Can I reuse clips from the Internet Archive copy of Part 1?",
-      "Not safely. Chapter 1 was renewed in 1972 by Columbia Pictures Industries, Inc., so its renewal term has most likely not expired. The Dale Messick comic strip is a separate source work that I did not check. Get a license from the rights holder before any commercial reuse."
+      "Can I reuse clips from the Internet Archive copy of chapter 1?",
+      "Not without permission or another legal basis such as fair use. Chapter 1, 'Hot News', was renewed on 19 May 1972 as R529215. The Brenda Starr character and comic strip may also involve separate rights."
     ]
   ]
 }
