@@ -1,0 +1,110 @@
+{
+  "id": "october-1928",
+  "title": "October",
+  "year": 1928,
+  "country": "SU",
+  "last_verified": "2027-01-02",
+  "byline": null,
+  "layers": {
+    "print": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film dates from 1928 (Moscow premiere 14 March 1928). The 95-year US term for a 1928 work ran through 31 December 2023, so the original film has been public domain in the US since 1 January 2024.",
+          "source": "Duke Center for the Study of the Public Domain, Public Domain Day 2024",
+          "url": "https://web.law.duke.edu/cspd/publicdomainday/2024/"
+        },
+        {
+          "type": "uraa_analysis",
+          "note": "Source country: the Soviet Union (Sovkino production). A copyright restored under the URAA lasts only for the rest of the term the work would have had if it had never entered the US public domain, generally 95 years from first publication for pre-1978 works. For a 1928 film that ended on 31 December 2023. This holds whether or not the film was protected in its source country on 1 January 1996, so no restored US copyright survives in the 1928 film.",
+          "source": "US Copyright Office, Circular 38B, Copyright Restoration Under the URAA",
+          "url": "https://www.copyright.gov/circs/circ38b.pdf"
+        }
+      ]
+    },
+    "score": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "Edmund Meisel wrote music for the 1928 film. For the 2012 restoration, composer Bernd Thewes reconstructed the Meisel score, and the Rundfunk-Sinfonieorchester Berlin under Frank Strobel made a new recording. That modern reconstruction and recording should be treated as protected, even though the 1928 images are free.",
+          "source": "German Wikipedia, Oktober (Film)",
+          "url": "https://de.wikipedia.org/wiki/Oktober_(Film)"
+        },
+        {
+          "type": "research_note",
+          "note": "A 1967 re-release version carries a compilation score of Shostakovich music, and a 2015 account reports that it was still being screened in Helsinki. It is a later addition to the 1928 silent film. No source checked here shows that this soundtrack is free in the US, so do not reuse it without clearance.",
+          "source": "Antti Alanen: Film Diary, Oktyabr / October",
+          "url": "https://anttialanenfilmdiary.blogspot.com/2015/10/oktyabr-october.html"
+        }
+      ]
+    },
+    "story": {
+      "status": "verified_pd",
+      "evidence": [
+        {
+          "type": "term_expiry",
+          "note": "The film's subtitle, Ten Days That Shook the World, matches the title of John Reed's book on the Russian Revolution. Project Gutenberg describes the book as published in 1919, which is past the US term, and lists it as public domain in the USA. Story material as it appears in the 1928 film expired with the film.",
+          "source": "Project Gutenberg, eBook 3076, John Reed, Ten Days That Shook the World",
+          "url": "https://www.gutenberg.org/ebooks/3076"
+        }
+      ]
+    },
+    "trademark": {
+      "status": "undetermined",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "No trademark search was run for either title, and no active mark tied to the film was identified in this research."
+        }
+      ]
+    },
+    "restorations": {
+      "status": "partially_protected",
+      "evidence": [
+        {
+          "type": "research_note",
+          "note": "A digital HD restoration of the silent version was shown at the Berlinale in 2012. It is based on a Munich Film Museum print, with added material from EYE (Amsterdam) and the Bundesarchiv, and has Meisel's score reconstructed and adapted to fit it. The 1928 images are public domain in the US, but new music, recordings, titles or other added material may be separately protected.",
+          "source": "Berlinale 2012 programme, Oktjabr / Oktober",
+          "url": "https://berlinale.de/en/2012/programme/20126598.html"
+        }
+      ]
+    }
+  },
+  "renewal_search": {
+    "renewal_years": [
+      1955,
+      1956
+    ],
+    "negative_result": null,
+    "diy_links": [
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1955 (check the renewal registrations in both half-year issues)",
+        "url": "https://archive.org/details/catalogofcopyrig391213lib"
+      },
+      {
+        "label": "Catalog of Copyright Entries, Motion Pictures and Filmstrips, 1956 (check the renewal registrations in both half-year issues)",
+        "url": "https://archive.org/details/catalogofcopyrig3101213li"
+      }
+    ]
+  },
+  "watch": [
+    {
+      "url": "https://archive.org/details/Eisenstein-October",
+      "label": "Eisenstein - October (Internet Archive upload)",
+      "quality": "About 102 minutes, 640x464 source file; restoration and soundtrack not identified, so do not assume the audio is free"
+    }
+  ],
+  "editorial": "October is Sergei Eisenstein and Grigori Aleksandrov's silent film about the Russian Revolution, made for Sovkino to mark the Revolution's tenth anniversary and premiered at the Bolshoi Theatre in Moscow on 14 March 1928. Eisenstein also produced a re-edited export version, and the film is known too by the title of John Reed's book, Ten Days That Shook the World. For an editor or documentary maker, the 1928 images can be cut, quoted and rescored, since they have been free in the US since 1 January 2024.\n\nThe trap is the soundtrack. A copy with music may carry Bernd Thewes's reconstruction of Edmund Meisel's score, newly recorded for the 2012 restoration, or the Shostakovich compilation attached to the 1967 re-release. Neither becomes free just because the pictures did. Running times and versions also differ between copies, so identify which one you have, strip any audio you cannot trace, and check for added titles or other new material before reuse.",
+  "faq": [
+    [
+      "Can I use footage from October in my own video in the US?",
+      "Yes, for the 1928 images, which are public domain in the US by expiry of term. Leave out any music or added material from a modern or re-released edition unless you have cleared it. This answer covers US law only."
+    ],
+    [
+      "Can I keep the music on the copy I downloaded?",
+      "Not safely unless you know what it is. The 2012 Meisel reconstruction and recording and the 1967 re-release soundtrack with Shostakovich music are separate from the silent picture. Mute the track and use music you have rights to."
+    ]
+  ]
+}
